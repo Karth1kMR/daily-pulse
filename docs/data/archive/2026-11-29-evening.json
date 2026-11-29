@@ -1,0 +1,140 @@
+{
+ "date": "2026-11-29",
+ "edition": "evening",
+ "city": "Bengaluru",
+ "generated_at": "2026-11-29T19:33:59+05:30",
+ "read_seconds": 80,
+ "edge": {
+  "id": "card-skim",
+  "category": "Money trap",
+  "title": "The machine that didn't work the first time",
+  "setup": "At a fuel pump on the way home, or paying the bill at a busy restaurant after a weekend outing: your card is taken out of sight, or the POS machine 'fails' and needs a second swipe, or the ATM card slot looks slightly proud of the panel. The failed transaction is the part worth noticing.",
+  "tell": "Your card leaving your sight, or a swipe that mysteriously needs doing twice.",
+  "move": [
+   "Never let the card leave your hand — carry it to the machine, or ask the machine to come to you.",
+   "Tap beats dip beats swipe. The magnetic stripe is the only part that can be cloned wholesale.",
+   "Tug the ATM card slot before inserting; skimmers are overlays and they move. Cover the keypad with your other hand regardless of who's around.",
+   "Turn on transaction alerts for every amount, not just large ones — test transactions are small on purpose."
+  ],
+  "why": "Cloning needs two things: the stripe data and the PIN. The 'failed' swipe captures the first; the camera or overlay captures the second. Defeating either half defeats the attack, which is why keeping the card in view is disproportionately effective.",
+  "variants": "Same shape: a waiter 'who'll bring the machine' and returns slowly, free-Wi-Fi payment pages, QR codes pasted over the shop's real one.",
+  "scenario": {
+   "question": "Paying for dinner, the waiter takes your card to the counter, comes back and says the machine failed and he needs to swipe it once more. What do you do?",
+   "choices": [
+    {
+     "text": "Ask for the machine to be brought to the table, tap or insert the card yourself, and check your SMS alerts for the 'failed' attempt before paying again.",
+     "verdict": "best"
+    },
+    {
+     "text": "Hand the card back so he can try again at the counter — machines fail all the time.",
+     "verdict": "trap"
+    },
+    {
+     "text": "Tell him your PIN so he can finish it quickly while you wait.",
+     "verdict": "trap"
+    },
+    {
+     "text": "Pay by UPI instead and forget about the failed card attempt.",
+     "verdict": "risky"
+    }
+   ]
+  }
+ },
+ "lens": {
+  "id": "sunk-cost",
+  "name": "Sunk cost",
+  "one_line": "Money and time already spent are gone, and should carry zero weight in what you do next.",
+  "detail": "Rationally, only future costs and benefits matter. Psychologically, abandoning something feels like converting an investment into a loss, so people escalate — another year in the wrong job, another ₹50,000 into a failing car, another two hours of a bad film. The trick that works: ask what you'd advise someone who'd just arrived at this exact situation with no history.",
+  "elsewhere": [
+   "Government projects continued because of money already spent.",
+   "Relationships extended by their length rather than their state.",
+   "Reading a book to the end because you're halfway."
+  ],
+  "test": "If I were arriving at this fresh today, with nothing already invested, would I choose it?",
+  "today": "A Bengaluru man who paid ₹55,000 for a Royaloak twin recliner got a defective replacement despite repeated complaints, and a consumer commission has now ordered a refund with 6% interest plus ₹40,000 in compensation and costs, The Times of India reports. The money already paid is what keeps buyers in a replace-and-wait loop; it is gone either way. The only useful question is which route gets you a working product or your money back from today, and a written complaint followed by the commission is one that demonstrably works."
+ },
+ "moved": [
+  {
+   "tag": "Commute",
+   "what": "Diljit Dosanjh's concert at BIEC is on tonight, with traffic restrictions near the venue and police warning of slow traffic on NH-4 / Tumakuru Road, The Hindu and Bangalore Mirror report.",
+   "so_what": "The crowd leaves together at the end of the show, so Tumakuru Road and the roads around BIEC will be slowest late tonight. If you're heading that way after dinner, go before the show ends or use another route."
+  },
+  {
+   "tag": "Your record",
+   "what": "A consumer commission has ordered Royaloak to refund a Bengaluru buyer for a ₹55,000 twin recliner, with 6% interest and ₹40,000 in compensation and costs, after he got a defective replacement despite repeated complaints, The Times of India reports.",
+   "so_what": "If a seller keeps 'replacing' instead of fixing, stop arguing on the phone. Put every complaint in writing or email, keep the invoice and photos, and if it drags on, the consumer commission can award interest and costs, not just the price."
+  },
+  {
+   "tag": "Civic",
+   "what": "Over 17,000 people are to benefit from Greater Bengaluru Authority (GBA) welfare schemes after a long wait, The New Indian Express reports.",
+   "so_what": "If you or someone in your household applied for a GBA or former BBMP scheme and heard nothing, this is the time to check the application status with your ward office rather than assume it lapsed."
+  },
+  {
+   "tag": "Worth visiting",
+   "what": "Cubbon Park's flower festival features 15 lakh flowers, Hoysala-style architecture and a floral Namma Metro train, Curly Tales reports.",
+   "so_what": "Weekend crowds are heaviest; a weekday morning visit is the easier way to see it, and the metro is simpler than parking near Cubbon Park."
+  }
+ ],
+ "carry_over": {
+  "id": "steep-discount-fake",
+  "prompt": "A branded product you know well shows up online at 60–70% off, with brand photos and thousands of ratings, and the sale ends tonight. What is the tell?",
+  "answer": "If the discount is deeper than any honest seller's margin could cover, you're not getting a cheaper version of the product — you're getting a different product."
+ },
+ "quiz": [
+  {
+   "question": "According to today's Edge, which moment is the tell for card skimming?",
+   "options": [
+    "The bill is higher than expected",
+    "Your card leaves your sight, or a swipe needs doing twice",
+    "The shop only takes cards",
+    "The machine prints a long receipt"
+   ],
+   "answer": 1,
+   "why": "Cloning needs the stripe data and the PIN; a 'failed' swipe out of sight captures the first."
+  },
+  {
+   "question": "Which way of paying by card does the Edge rank as safest?",
+   "options": [
+    "Swipe",
+    "Dip",
+    "Tap",
+    "Telling the PIN to the waiter"
+   ],
+   "answer": 2,
+   "why": "Tap beats dip beats swipe: the magnetic stripe is the only part that can be cloned wholesale."
+  },
+  {
+   "question": "What did the consumer commission order in the Royaloak recliner case?",
+   "options": [
+    "A second replacement",
+    "Only the refund of ₹55,000",
+    "A refund with 6% interest plus ₹40,000 compensation and costs",
+    "A store credit"
+   ],
+   "answer": 2,
+   "why": "The Times of India: refund with 6% interest and ₹40,000 compensation and costs."
+  },
+  {
+   "question": "How many people are to benefit from GBA schemes after a long wait?",
+   "options": [
+    "Over 1,700",
+    "Over 7,000",
+    "Over 17,000",
+    "Over 70,000"
+   ],
+   "answer": 2,
+   "why": "The New Indian Express: over 17,000 to benefit from GBA schemes."
+  },
+  {
+   "question": "How many flowers are on show at the Cubbon Park flower festival?",
+   "options": [
+    "1.5 lakh",
+    "5 lakh",
+    "15 lakh",
+    "50 lakh"
+   ],
+   "answer": 2,
+   "why": "Curly Tales: 15 lakh flowers, Hoysala architecture and a floral Namma Metro train."
+  }
+ ]
+}

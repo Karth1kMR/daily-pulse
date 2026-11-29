@@ -1,191 +1,9 @@
 {
-  "fetched_at": "2026-11-29T07:32:25.935766+05:30",
+  "fetched_at": "2026-11-29T19:32:27.146371+05:30",
   "city": "Bengaluru",
   "feeds": {
-    "google_news_bengaluru": [
-      {
-        "title": "Bengaluru: Accused in 15 molestation cases shot in leg while resisting arrest - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd3l0ZnNQUE5iZE83SEJYb2NTeWtSOTJhUUIxeXdnLXhxV0dSc1JQQThQQlB5YTU1VHNWRWpSTjloVHM0ekNaVHdpQnR6d1BneXZOMlN1cnZfR1N5NFF6Z0FFRGtjeGc2YjRCTE1OY0VDeGtUdFJBbmFoY1d2S3lyNDBickctbzRCNXVzbU1wV0NRdEtnWU1vOTdJNWpaekQxMzJjOXVueHBIeVFIeUtlVGJycjBUUmZJNk90M2VHZkc1MmJoT3ZjaE9KUEZ3b3dNUHBfQTN5M2lENlXSAeIBQVVfeXFMTUFSQ0dVT0xzR2pVa0QyV1dWVDhwbDhzZTk5OTMxZ2JQRFY0eVNPMFAwdFJ0TTZqVVlfSTNQUkd0ZWJnUUFRdXQwU1lHY2x4S2hacFFZdTh4aENrOHNDZnppRjk0XzFabFRsVHpmeENRRWRKYlE2UF9vNEJUX0d0VFZDZkp4NklWSVpDckgtekFrWEVTZDRDZDhfN1VFUTlseFlLTGVOcDVaX0NLSHEtVTd5RXhxcERFbTJDTk1BWTBkaS1XVzBRQzFxMXJJZGFveDRyWTVUeVh5Mm9PYWdVQTRFQQ?oc=5",
-        "published": "Sat, 28 Nov 2026 06:57:06 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "In Brief - Bangalore Mirror",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYWRxVVQ3eVlDcDRpcWYycDN6S0ZnVFBNTG94cnRVSzBQaWV2NmM2RW0ybE5IQU9icHYxX2JFQUl4NnhnSUZ0dURSVjVabXFfZ0h3bFBvTU9xMUtpRDFzS3U0TFloMnJGQk4xemNvS3YwUkhrX1hsb2pGejRkMFFYTVRvcGl6dTN6bUVlc3dOZGI3TXhN0gGaAUFVX3lxTE1tbzEyOWtwMW1fWkt0VnV3aDlVMmZmY21VVUlhN1E1ek1HQjJJZ1ktT2lmcnhHQlNqSHMyQXFDX05mbjJVLTZsWGlkSWRhZ1NJZHNkbmQzZWJEbkFmRGlsYXJUbjRxOXc5a1ZscDFiVzYtT1BmcERPc2RoNkhsXzBuSWNabmZZSUw3TlJCZkVVRENpcHRGZDhUU0E?oc=5",
-        "published": "Sun, 29 Nov 2026 00:30:00 GMT",
-        "source": "Bangalore Mirror"
-      },
-      {
-        "title": "Man, who 'flashed' at women in PGs, shot in leg by Bengaluru police - Deccan Herald",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa2FZaG5ZRlJVRy1KaElfZU1MTXU1Qml5UVBPV3p6NXp3YzBabVpNZEhINGxvdFA2MmVXOFVVTXdKamRRVmVVMXZITXh6N193MWowclBVTE45REJBVU5BbFVFNzRubUliRkJJX3NJRFREbmprYTE3emU1dXZhSWpkSDVFeXlySUE3NGtMUl85RFJ4SGZXOGJ3Qjk3c2VnY3FyV0QyTk0za2NMX0t6TmRaSEV6MnhrT1ZKSHNjeWNwbGdyNURNWDQ2Zw?oc=5",
-        "published": "Sat, 28 Nov 2026 13:01:59 GMT",
-        "source": "Deccan Herald"
-      },
-      {
-        "title": "Activists demand withdrawal of restrictions on protest in Bengaluru - The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLXFSU1lpOXNNbzh4UXZveWlfZWJkd19zN3pXV0pqS2EtVDNGNi1Gb3FvMjY3SVdBZzB1UW9yUm1KSjZGNE11SVRpdlMzcllhazJTWVJWbUxHdEpiRmhtbk1YalEzWUpMTXlLU1lSYmZybUJVcnhmQjdZYl9ia1ByRG1VNDFydzBQX2MtZDI4TzRQVEJqUXEtNHdubFlvTmE3RVc3LWNSUU1BYllZVFkyaEl4RjBjVFBwamJMNXBETElyd3JDRzU2adIB1gFBVV95cUxPbEhMLUJWTDBsNU1Gc2hIY3Nhb0J6RlBiMkxtbEExQ1hrX0NpSHFDWFUxWG11RVdZN21peGJDLVRxMXRUaUh2SG1LN2VNZ2FkZnB5ai05NWdINkNZSEp5dEZpckJ5bTRSTzJuSU5KYkJFTURIUHNCMEFHMXZXeWVNaFNaT2pEeHd4Rm1yRUVLSnNQdzBzNVlrZDl2SThLcWZsbVA5WGw3Ym9XdnE3Q0JyeHJZRXF3M0tnS0JMZ2NjZWl2Y1F2RGVBaFQzeGxRQldOa1ZwZ1BB?oc=5",
-        "published": "Sun, 29 Nov 2026 01:48:38 GMT",
-        "source": "The New Indian Express"
-      },
-      {
-        "title": "Right to protest: Many detained as demand grows to scrap Freedom Park restriction in Bengaluru - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc2pEQXljaFc3dll6ekxzX1BLeXdzNDdFRnRRSTZzbWYwUnZsb0I5OEdDSmFpaEhqVjJFSG5RQ0ZyWjUtVHNmT2tSTVJwdjdrWDhQQlJiMVVSS052T05tVXZtaVAyNGFTajNPT0J6U3NBblAzRVByMlN3LWFwbEEwZ3ZELW0xdDBDZzZpQ25naDFPRXF0bFRTSEgzaEotbEg4VE1ZNGUzQTVWYWdOWTA4cEhQeFYtZUstYmlDMTNTQ0JRTnFySmtSNFZ5QXhNY1owRHFaTTk2NjQzTnNIY1pxLTYtcl9TQUhBVEhoR0czYVNOcndm0gH7AUFVX3lxTFB2ZWYwQkRmYk5iNnhhc0FJVXB6aHhnOHJiUC1XUUZKYkN0RTluWTJlR1ByZDl2YUFyTGhpWDBzaTBKSzZzNGx4VVNXa2xpM3otNHRZQ0VfQkxyYjBxSUZCdS1EV3dWNE5CWnVkUkFCbmhCeVlCd29wcTkzdjRBSnNZeWx0eUdiU0JEZTREeWJwMGRraTVXRkVpNnVRQWNfWDdFYlBZa2JzUklWV1FJY3MybU0wd3hNYkNmYUd4TXd0TlRKZHZBWWxGaC0yWlhHYjl6TXNPc3ZYWWtaR0ZWWXU2UFZ1a1pzMktINmhyckpZUzdnX0RlVzNPY1BJ?oc=5",
-        "published": "Sat, 28 Nov 2026 13:37:49 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "Around 100 detained in Bengaluru during protests demanding 'freedom from Freedom Park' - Deccan Herald",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbThCaTZuMlc5a05udTl0MjNrel9vVmd6TlhBWkJPc0Zsa2phWERiWl82NEZhQ3loXzBmTDBYeHhPNWczcVVDUGpsbkdvanA2bzRUdy1XT01tYVhNTVNMbXpxMF93YnF3SVo3b0xWMXgtampxbTd5WHU1c3Y4bTd5Yk5IeGYycHFlX0kyMnMyRXh3ZFFWN1p2dUhDektzRkFIS2FZUzQ5RFBiSjhrT1J0MGY1Q2t5WXVDdU9pUHVsLVRRMzllTEQ0T2poaGg1b0xXdnVpMGR5U1VjWWpnSlBxTA?oc=5",
-        "published": "Sat, 28 Nov 2026 08:45:21 GMT",
-        "source": "Deccan Herald"
-      },
-      {
-        "title": "Bengaluru police raid spas across five areas over 'illegal' activities - Deccan Herald",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmljSGFaVXlIOFRmTmRFWWdpU3JMYU5Yc283Q21QS2k5bjJJV3B0QUpYV0NJUjZQNklEOUg4Y0FiUVFWSDZTOHZ1MGY5SDEzV0I4NGNWbnppamV2NnVnSVdfal9nUEJtRGsyUGtmbGwyQmVZOU1EanlvQmt6MURzLWs5RzJZeVpYYktrdHp0b0ZPZXVmQTFYdURQY0g3M1kwMzRxVkNSWm91YjV3b1A4anJUcnRCNXI0d3dTTjRzX1hBNHJwYzQ0NWJfNA?oc=5",
-        "published": "Sat, 28 Nov 2026 22:01:11 GMT",
-        "source": "Deccan Herald"
-      },
-      {
-        "title": "Bengaluru Police raid 79 spas in East Division, register cases for violations - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX2RaekV3QUo1YmlEcU1kUXdHNlVKTEg0QUlsRXd1eFJWZVJtVGExSC1XblhERlZCVUxpYkw5emx6YWtpNlJ4d2VjaElCVkh6ME1rdmktcGJELU5CY0VWMFNDcTRCVjg5Q3plNHpfUVRrSEVxYW5ZdUtza2hCbS1sUU1mWnJlT0RkYlFsYlNwRWFXQUNxQVMzelFnRFFXbEhUT1Y5RzJzWUN4LUZQRklsUnJQc3lyam1hZFIxUWVDNzFuR295NHI2LTc5a3FEZzQxTkhCeHR2UXZWaFRNcmfSAeQBQVVfeXFMTlNOVTRpWkp3SDFzRXFKNUI0akIyZmJLbXlMR3o0eUpxVEpKRHdPX0s0bjc2NnA0eG82MGVVczRNeEN4aER1TFpLNFk4Mk1yVlp2blBsNFc4Ti1RY1diTS0zX0I1SjhKNmZZWXFOY2dQT2ltSi1sV1ZFZURMd3cwZFBZS1k5bXJsMjR4dkZnbERKQ0xkSGQ0OWpTT3lpMDVXMUZ5UlF6S1htczI1OVozd3FLQUNkdGlhT0NpYjVTSDdraVV4OXZHZWh1MGtZa3ZTLXlpa3dNTG10TFJLeVMyZGZ0MUh5?oc=5",
-        "published": "Sat, 28 Nov 2026 17:13:48 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "Bengaluru Police Launch Special Inspection Drive Across City Spas - Asianet Newsable",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUlExQWFXNV9iVWIxeEdzUmZObEFDOFBkbmZvVnlJaGJjbTRubktXcDMxREdGRXFHa3FmOTJYVzhlVHgyUmQwaGlvd0FMd040WXRRYng5VVdQQzU1LWVMdlZEQmJxVldlazNlQXhGaUVONDNOZjRsMWZNNTFWZ21VTmtpM2pJMDh2ZElLTlJteGY5eDlIem5NeVV3bHJJWG8tY0hlc3MwUlVXOGtlVGFneVJXVlVKZFYxWEdidEZJVkF0d9IBxwFBVV95cUxORktxem85TzlTNFFZRmdhRGZoLTJ6UlNGMjh0MVI2d0tRYy1kSEtBYnQ5YWppaExDeFhDLVY5MEI4eTJlWFo4RDZsYzlqay0zWEZDR0lwRmk1M0ZqNWFrcU1LVDA3LXBNZDRULWhFSmZXZm11Wl9MMkdhVmxyLTB4Y3pwYTFqejdPcW1JRnpoRGUyOW1jSVk2RVB1YXZFRVNyaGx3V0x3QmhEY3ExVDNTZVJSUGNzLWhBWU01X1hIdmVyamxUcndn?oc=5",
-        "published": "Sat, 28 Nov 2026 15:30:03 GMT",
-        "source": "Asianet Newsable"
-      },
-      {
-        "title": "Suspicious Over Affair, Man Stabs Girlfriend To Death At Bengaluru Lodge - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOREJYcE9taVVPOWI4MXhYZVFpdnI5bF92b3MxZVA2SmhPek85clFEUVdqTHl2dzMySGdWMG45bk9Cb1VyZ2Q5dWp6eUFLZi01OGF3R2J0NkdWdjdvMlptbnVzNkdNeDUzU3dkMDlDUVNqelVJY2VPT0pPSUxIRjRmeWVwb3p1Tk9Velo3dm5uMXp5QXhMZWMwN2JnellWanFiQ1k1akZCOGdvZVoyTlBfV2xyUFFQV2hiWk5Rd095SEFZYi1zVmVr0gHPAUFVX3lxTE1hdVBzNkROcS1zbk1fWVlFcVJ3bmNaSVdoSElJa25SRlc1ZV9POVJIOVBuTGpCY2c0TTBuZDBjakJPd0VkdmZWUDY2ZnNUbnZIQ2xEazFyWmFzZW13Q2xaVmlvWTRqaUM2cE9IaWhYNHpMYXdVcXpjaG9tcy1Bd2tDd0hUY2Z6eV9SRFdSVGNfQ3RnQVpIbUl6V3BPZUFPa19sVFN1Z0RNY2djZHFsSmJNMU5EaTJvSFd2YllDSW1OWTB3WFRmajRjRnpfeFd6dw?oc=5",
-        "published": "Sat, 28 Nov 2026 04:04:42 GMT",
-        "source": "NDTV"
-      },
-      {
-        "title": "Nursing graduate from Keralam stabbed to death at Bengaluru lodge; friend arrested - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcGJLb2ttRi1rY3FzdHhqbWJ3by1IRXUwZTFZNWdFZjFNSXpXWUdRSUFJTnJLRHpmY2c3UWQyUmZETDlQYVZ2MDV4ZjVhX0hia0pXZXF2dkQ4bnBrd3J2Rmh0dEx4WnBzc3lnd1JLNWRQYTlmc2FVUkhLbEUyNXlORll4ZFJJN0RyQXBocU5kemxUR1pCcmRJT09KaDAyNE5Gd0ZhNWpsRjhBSlNNUjF5bVV6bVpnVzB5ZVp1VmFZNEJhZHpQQndVSlMtOEliVkp4UlpzM3FWejFhNmJmcU5ydjBSTFXSAesBQVVfeXFMT0NBdEtTMkxYQ2doNlotaVBLTlFxOE5uMUFRRllEc2ZocWxnSk5seU9nQlpxV29WNGhRZTZzcDdSdDF0a0ZST3pXYjROdFZSdjM2eVE0Z3AwX0lBTDFXNFZRTHNod1U1SmtrbTJqRF85ckRvcy15VHotZDF6WmstZWRsQzRuYlRHc0NSbk02ZUNQdFQ4eUFCOTRITXlQSlIyRWZKUEpwM3pjX3JodDhPcFA0U0x2RE1MMWVTWFc5LW1rTzFYcE13U0wwS3hRamcyMkhVZnNWZ05VX0xudW9wNllpdTNVQkowcmFxOA?oc=5",
-        "published": "Fri, 27 Nov 2026 13:27:26 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "Boyfriend stabs Kerala nursing graduate to death in Bengaluru lodge after argument - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGlDZFZIYmRxNjlCa0xNdlJheTVCOE4tRjFzSFZvM1J3LVRUQXQ3b252eVVQQlBXZC1Hc29xT1RoUmFzWG9BTGtKTGExQWRKeTdhOHVkTUxobHczU082a1hVZE0yN0RaUERHOWtzUk5uMlJXaTd2cEI3WUNHV1lrc29LODBNRnFQNjJFVHhWOXpqWUo1djdJWHBCRUFiMlhqUDRVTWtuYW1XemFELUdCbDdlNUJNd9IBvAFBVV95cUxOYzN1dHNpckx2ZEsyTlRVTTRsTEVkR210T3FHVFN6dmRpLWZja2tKeVlTQ3A3NU9XY2dQdmw1MWs2TmQ2NDljTDhUUlpkNVZXb2JMcEJJNGlOVklNdThxdjdRdDhNdWowU2lIUUdXRXB1RXhfS3p1R29XM3lfWHFObkdsYkVjNzNjOHVQS2c2dXJZZlptZklyNG10TU1EaFI5c0FVWTYyZWJzR0FZZm9USlEydHlrcHJOTVJ3QQ?oc=5",
-        "published": "Fri, 27 Nov 2026 15:02:23 GMT",
-        "source": "The Indian Express"
-      },
-      {
-        "title": "Denmark explores Bengaluru’s digital talent to bridge skills gap - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWXhGNHZnVC1zUlgwMTNiWkM0X2xOdkpqOWNSU0JMdktyek82NFJfNGlxUVRramFEbzFzTDdobzJqWHp4dkZ3T0pDYUt2Tl83NllrLXZIQVA5bTNZWUtiLTBNMEZudFU3MkpWTGU2ZmZUYjZfaEtmLXFKLTEwek1OdTlhbTJ4bmhWbkFNbjZnNFlMa245ZU81WVZvWDJtbE5zQ1hEamVMbmZTcUtlcG5meEhSVWFFNFFWb19kVUVRbGR5eXFyNEwtTmNlOXdKMUFGVTEzRnRPSdIB3AFBVV95cUxPOWs2cmlMdzlNdEltRlhHMkJZS2NiR0VUYTM4MUE1bUJBMUluY3lDSHhJRmozYzd4SXY2dFNJbWNzeVdsSUJjb012TUpSSlpHRUpzeVVnangzbmtGQkNGSFF5cVVmY1dCNjM5NmhrREhzS2NHcEgxa1pBSTI1djZmSUF6QXpabmFCWXZVaUROQW12U0VMd3RiOHh3UmtWWHg0RXB3aUNoUzEwQW5Canl4NGgxNVA1a2lHZl9LM3ozZTA2dmM4MUhUNDRuR1I1dWxLejZRNzZoSERPcEtm?oc=5",
-        "published": "Fri, 27 Nov 2026 17:33:00 GMT",
-        "source": "The Times of India"
-      },
-      {
-        "title": "Denmark Foreign Minister discusses technological ties, tapping Indian talent during Bengaluru visit - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYW82LXRqQndPbmRVb3JsQVp1UzRFblNNVy0wcm5UdmU2TzR6UGVyUk13b3F5SVo2bG81dHA5MUVlX0VRcWJNMDVLZkk3SkFZTzluSHltUFBpNW0tb1QtQUllZ3ZNdV8zUC1ycy03Qy1DU0hNUzRTMTVMSlVSbUg3MGEwM1JxZnJubHJHMVBfcURMUk9uRTYzbFhBdjhONzJVVGhoWVZ3OEZqQkstajJsUmRESmhZOEx5bGtnOF9pU0RyVkVaZmpMWGdUdTFvMGJxckRyM3ppaW9walh0RDZOTjdKeURZTTBjMDkzb1Q5ZWdsRHRrQVg1NtIB_wFBVV95cUxQOFR4WnkzZFhNb253ZDNFazk0c0VwQ2FQa28talcweUhpclJxLXpGdnZUN05tLWc5cXpXREtoNVRjN01jSjBsNVJxOHBXcUZpbzlscUw1THFHM0VkVTR3RE14MU9yRkJCa2QzdFU0cU50NGN2SlJQaW5MSFlJdlFsc1F2RHJnaE1EMWFELWZBYUlfakdJbGdVYy16M1BhUUNYcHR4TTFLb1kybXM0STE2UW9HQ2dRVENVc0VnTThaeXdTVmo1MzItbXNydktuaVhTcy1jZi1HNHU5R0lkQ1BtWGJadGQwelhzU3Z6Q1YzaEhQT0NGVzhsS04zemNqSVU?oc=5",
-        "published": "Fri, 27 Nov 2026 13:29:20 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "Amid talent crunch, Denmark eyes India’s T-2 cities for investment - The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR3dnUEdZTUFLRkJlRi1zVTN5bHhkTWZtVnhuNVQ5dWFIZHBtVVpBWUFwQkh4ZnRUbVo3cnRSOWNXaDdTUFJ0ZXNYdnc2SC1HME5pU1lfd2tFNjd6a3dKRERsRnlUNk5QYkw1amI4WXV6ZG85OFlSQnROTFpjYXlLLWNqV21jOEExWDdRX0trbF93ZHNCa09HZ3BsWlNmQ01mZGU0MGdJcDRQZVc3VWRSTEtyY0t0RmVzaFRCc2c3UFZmVkhw0gHSAUFVX3lxTE1oTWJ1R3hWUUVYVlZUaTFRblVwbFFFdzJHTXktR181UzJkb0xYVWFDTFJJUmg0Q0ZIVGdVaHptVkJfMHo1bDc3a0VBZkd5MXhmdTY2U1JOcmNNM3Fka1NJVVM4aEhPeTlzVE5UbHlCdlFPSFU4NkEtRGVfU3dNUV9aMmNSUVpqRW14U1l4VmtlUm51YXlVODU1aG5lcEd4Q2UyRUdzSHJqak5fUjR4UWxNbXEtYkhCdVRkODlZamRRSnh2UDBWeVlZZXZNZUJjTU1kUQ?oc=5",
-        "published": "Sat, 28 Nov 2026 01:46:18 GMT",
-        "source": "The New Indian Express"
-      }
-    ],
-    "google_news_traffic": [
-      {
-        "title": "Diljit concert to slow traffic on NH-4 in Bengaluru on Sunday - The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa20xdDlpaGdEeS1vUElGSFlxbTFTeUlwVFlaSC02YUpzMWRKblpUM0dfSkc1aVJBcTJ4bnlNZ2l2UFpGNWhKUDBoOThZNFUxSGhSbTFaMEVPbHFtdmFCZllLMEY3dW4yY0tiQ3lwQzgtR0lIazBUeHQtUXhaSS1oeF9SMlZSYmRQR1B3V0o1UkpINXJKcmk3ZU9rTnc2ek83dFZwQWxBYXNOLUljY3RQRzBVY2NKQUN1b0Z2bkNleEvSAc4BQVVfeXFMTXJZN2JhOEF6aHFzRlE2d3p5R2hZMUpoQndTTjFFZWJHc2Q1YmhINWxZcDlEWVFQcExWUjlTMy1lZXRIMDU0SFJ4dG51THdyNDRMbVVhZEtUMmhUSk56V2t2cTVNT1VqNFhZeXpiTFYtbjk2UkItSms2TXZSZHhfcXhqd3I2OVVvNjBURHR0eC1SN2xIaU5LUHl0UWI5MWRPbDhiY0hGSWlDeUV0ZGV0bHJqRm0wMk9XSHFfOGJjdkpsdjUtaFk2UXpyOU5Rb0E?oc=5",
-        "published": "Sun, 29 Nov 2026 01:51:23 GMT",
-        "source": "The New Indian Express"
-      },
-      {
-        "title": "Japan-model metro with 5-acre parking, hotels for future lines: CM Shivakumar - Deccan Herald",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNanc5WVRKdEJOQmFzdXFaYmNrek1hbE1ucjdRMkRKREQ0WDg2MTk2MVpLRkVjVnp4SUpQZWVvZWpXX2pJUVhnY2hHT0xEelNSeHlEckFUQ29peWV6c1N6OGRwQ3BjU0FkY202ekZOTkxPT3FCaUtQRGJVeThwLTJLcUUtQU12NVpMOEVWVFVqMlhqMjdYMmJGcGJxMXZlSC15OWdWVnlWRlJ4M2k2ODlvYS1Zdnotb2J2MGl4Z0pJTV96U25jejFHaE5lbzRnbXhBS3p5bg?oc=5",
-        "published": "Sat, 28 Nov 2026 22:45:50 GMT",
-        "source": "Deccan Herald"
-      },
-      {
-        "title": "Traffic restrictions near BIEC for Diljit Dosanjh concert on Sunday - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObjRYTmRPLTNwSUxUV3daSk1CdWdET1Job19FbkVwZ21wVzJkZDl5cXk0cG1JeTVRZHdXXzdNTFFCRnVOV2xjejkweFJNaEdFS0hheVBJNHgtSWtNekZIZlMzM0FlQVdGeTZlSVlvMmpfRWJ2enpDZXVobHpreGdXLWJNQnlFNGM2Y3FQc3JGdFdJYzY5YnlzTW83M2VrU095S29FMlhCQzdwVnlzcnkzU2JGNVNkUkFJQlpJT3RCV2VJejM3SmJPTVdNVjEtR2ZOMFo4NWdURXPSAdgBQVVfeXFMTm40WE5kTy0zcElMVFd3WkpNQnVnRE9SaG9fRW5FcGdtcFcyZGQ5eXF5NHBtSXk1UWR3V183TUxRQkZ1TldsY3o5MHhSTWhHRUtIYXlQSTR4LUlrTXpGSGZTMzNBZUFXRnk2ZUlZbzJqX0Vidnp6Q2V1aGx6a3hnVy1iTUJ5RTRjNmNxUHNyRnRXSWM2OWJ5c01vNzNla1NPeUtvRTJYQkM3cFZ5c3J5M1NiRjVTZFJBSUJaSU90QldlSXozN0piT01XTVYxLUdmTjBaODVnVEVz?oc=5",
-        "published": "Sat, 28 Nov 2026 14:02:58 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "17 track-fall cases since 2024: Tejasvi Surya writes third reminder to Karnataka govt demanding Platform Screen Doors in Namma Metro - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdEpCZjdkd1ZjTnpSTENkVlJFRTJnaFRESmdaaXZxTnhMRzBpWTBLWEJtYUZEQ21pY2dXTUdmdV9pa3JuWGpPaWdtb1QzUHlQOGFJd3pJaGxHaUo1cjA4cGQ4eXhtcmNZaU1mNk5MTFhfVFk2U3dnMU5tNWhjVWJwTzNXenRnNVViMHdGQ2RxSTFfRkR3ZGI3bEprYlNFTy15c1Blb1liUUhqR1oxbDZORno2ZXBORjVxZG00ZHZrVVBiOS1vRzZQVXdRbi1tUXoxWW1uNU9ub3ZCb0ZwVkRCOHhtS0dYNDRPT3JkWDlaWUh5ZXpRN28tZmp5cGliTTRqTjlSR0dwaWdBa0t1Yk1kVlJjT1VLR2ZQWFE4?oc=5",
-        "published": "Sat, 28 Nov 2026 15:05:00 GMT",
-        "source": "ANI News"
-      },
-      {
-        "title": "Heading to Diljit’s concert? Brace for traffic snarls on Tumakuru Road - Deccan Herald",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbkZvRkJOdS1VSEl5TXpEbXB3RHEzVjJ6WkN3ZE9Wd1R1NTBndk1qZnJlaERyZW84bVZJNlI5SVI2Unc3elNSdWJncTJIZHNZZHdkeXVyLUdYUFZxeEVDeU5GeDBMUTdjOF95RFpzR3pocmsxT3VNUTB5emhmcnhaZnZoTWJEaVd2MzVWazVXZUR0OFZic0RUSDFrTnl5U2RLalA2Z1JPSDhhZVdXMVowcXpWZUpYTWFQMTNKbk1BcFdQQ0EyUEFVVnpIbw?oc=5",
-        "published": "Sat, 28 Nov 2026 21:50:06 GMT",
-        "source": "Deccan Herald"
-      },
-      {
-        "title": "Bengaluru Metro Blue Line Trials Begin, Services Targeted for Mid-2027 - Construction World",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYzB3bWRVYnMzR2o5WWx4T2EtVHRYTkF0SUtqWkU4cVpaVVJKYWZBNXkzZUVzVmxVWXo0Qi1EbWQxRm14SU5NWlpXLU5VZ2V0UHBtNVlfWGJTVkhobFh1T2lYUENVZ1p0TjEyNERhWWQ2dWg1OXlkZ0FxdmxyYzYtU2JuTXdlbWVWUTlzbDJ4Zm1UOGxPSnpHbXlwd0x0ak1ZRFBvck9aMEV3UUZ5Qng2VU9INW5YdFdBT1ZNWTBRb0hhbEM1dnc0bWZfUWRIRWhYQXRzdGF4SWQxSkprWkJVNFZjalJUWEZ2UER4YW9iRVdIUzF5aDZNX1JXbVlQZDJJWU1v?oc=5",
-        "published": "Sat, 28 Nov 2026 04:17:31 GMT",
-        "source": "Construction World"
-      },
-      {
-        "title": "Bengaluru sees 51 new projects in Oct, most in 4 months - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNekhGNGZ3QXE4S0NWNE9wc3d3dGdxTURlUTJUcjI3ei1TNWd3Rm9QT1hzZWRYZVE5YTFDMGNFUE9ISC1pV0ktd19iZ01EcTFtZlNjSHFfbldnSzBXRm02a0lDOFIwVHltQzdMMTNRNzJiUFZxRUZrRE1vSUlvMlZuNmxlUnVzbWpDMlh0ZTlMUExySTdFZUtBSjFHekQ3ZkhDNGRXakYzLTg5STBmQUNTTUh5VGxIbUtQcTFfTVd1cUxMYlJZa2U4Q05Pa9IB0AFBVV95cUxOdVRmQmNVVDQ4bzBhYVF1bEx1UkZxaXVhMlBVcHZCcXRpUHg1UGlTS0RuYkxRVVIxNXdTTGRTamdnRjNrWThIeS1jelUxcjhFbEJ2YkxhUkpRNnRzajhZM2RGbEE1c3dpaWhqbk9PQk8zYV9UdC04QWFvSVNXNTh0ZUlzVXU2c2tENERqSlR4NVdMMDdOa2Nrc3I2a2tMZE1uRWxBbzNjUzhVTkg5WWJ1cTd3dXZYbW1tYVVlLXMyLXVmVVkyNzNSXzQzeU9ES0JO?oc=5",
-        "published": "Sat, 28 Nov 2026 15:56:00 GMT",
-        "source": "The Times of India"
-      },
-      {
-        "title": "Amid bomb threat, Diljit Dosanjh's Bengaluru show to go ahead as planned; police step up security - https://www.indiagazette.com/",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVjhjVHJnNE9oN24xVGcxcUdzcEowY1RqUFV6bFRGSC1NcEQwUFNzV3BLZzlmcWV5WjNnVld2R3gwUW9IdUdtSGJ4NWVPNTVlMjdpczN2SDdOS3Y2MUtxS0FhanBMZTlpQkdLMjlBLVVZbjVqU19lM3hjVlZJUlUwOExDd29PU3lVeGtPNDRzZThRa0lmUnM3MW9vamFLYXNnM19ZcmZJTXVhVThwWndLWF9femNqc216ODJJQVI4WW9pa2Fmel81dXpnQ0lRY2xKZVVB?oc=5",
-        "published": "Sat, 28 Nov 2026 11:45:00 GMT",
-        "source": "https://www.indiagazette.com/"
-      },
-      {
-        "title": "M5MahendraGroup #Bengaluru #Chandapura #ChandapuraCircle #BengaluruCityPolice #CSRInitiative #CorporateSocialResponsibility #RoadSafety #TrafficManagement #CivicInfrastructure #PublicSafety #Bengalur - City Today News",
-        "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQbzZxZ0FLNTQ5dFZRSjl2aHFpRlhUaHZTb2hvVVhQOGRBRnhXc0FBUUdGR2RubWdGdm1nc1dsU2lBS0IwazBzNUlIbzBTaEJoOVdNTVJuVS0wZmFma1FHVkxsS1lTbVFibjFuWU1Qck1sNGxNdDgya1VWRkV6SnJsc1RieDVwMkpuV3NhZ2pSOURGWjRVVjZOWTlaWDNsbGdaejUzWUJpVXR2NGc3UzU2U1ZhQ0NTZGlaZExISFJGT1JURWR4b2JQandkM2NmWUtWbWt0aVgzR2VSbkljYWROUlJRQ3pFcHhvb3g2NlJPLXAtY0NJeVRPUGlQdUh3b1dONjVxV0FmSGNVQTVLSEdXc1NXZEdud2xSY3RrSGRIRFBhdVlGbVppMWJLY0NGYlNtSGZGdHgyOXQ3bENITFE?oc=5",
-        "published": "Sat, 28 Nov 2026 12:54:42 GMT",
-        "source": "City Today News"
-      },
-      {
-        "title": "Dosanjh concert at BIEC to slow Bengaluru traffic Nov 29 - NewsBytes",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFA1TXMyQU0zbkl1SDNkYkV3Ym9xT2lGdkxqZmxXNG5HVDZPX0lmZ0poTGhCOXl4eGtVcl80NDZyMWxGYzRPMm1qM19nbENQeGdKYmhpMmlJd1REYUZIcGpOY2szU29rbTZJNUJRRUVYNlI4dkt4b3FndWlWSFdaNXBPc192Z0owNXktNzJZSG13cHloZC1OcUEzaTh4SmFvTWE3R29UOFE3dm8tQWc?oc=5",
-        "published": "Sat, 28 Nov 2026 14:18:53 GMT",
-        "source": "NewsBytes"
-      },
-      {
-        "title": "Platform Screen Doors Still Missing on Namma Metro: Tejasvi Surya Writes to State Government a Third Time, Seeks Time-Bound Plan - The Bengaluru Live",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNkI5RW5waG5qS0FNV3NsYmhlQU9uVnQzVTk5bkh5YWIzLWdCWjRBYURmVS1tcDVSUU11WC1UQWVqZjAzWDlPV3Jvc1JSNmJHMXBydkk2M0laNVl1UzVhZnJRMkhWWENWZlU4TnV3cmZlT3ExR1BueFlFRXRhdkFKZ2hiUHJ5cUtVeU5TQzhOVnNxQmN5V2ticlplQWV0WTc4d1BEazR4TFBfell4ZjZWSGJXR3hPNmEtT0pxaGotdUM1NGduaWU2SjJJNmhLZUFSUDJCdmtZVjBVdVA4aHVxYkxKZ2FZSDlveXhsbg?oc=5",
-        "published": "Sat, 28 Nov 2026 13:07:00 GMT",
-        "source": "The Bengaluru Live"
-      },
-      {
-        "title": "Bomb threat names concert venue and metro station, but Diljit Dosanjh show stays on - Mathrubhumi English",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDZtdGRZR2dJVjdKazZPR0xSVi1pOC10UDZaZ052bldXYWxSYi1GSTVLRVg4emZTSW4zOWpHS0owT1B4dXBvNEM5dWdqYmVkQkdWSXR6a3NfNG14c3hnZm1Wd1ozcVpNZTJmdm9sajh6NWJwbWtwdFBrWFhBVnFQZmttek9iczN1cDh6LUtXY2xzYkFrSTY1X1BaLVdRZ3Nsa3dRZ3BaNWJOMHVPYWhQTmFB0gGyAUFVX3lxTE0wNm10ZFlHZ0lWN0prNk9HTFJWLWk4LXRQNlpnTnZuV1dhbFJiLUZJNUtFWDh6ZlNJbjM5akdLSjBPUHh1cG80Qzl1Z2piZWRCR1ZJdHprc180bXhzeGdmbVZ3WjNxWk1lMmZ2b2xqOHo1YnBta3B0UGtYWEFWcVBma216T2JzM3VwOHotS1djbHNiQWtJNjVfUFotV1Fnc2xrd1FncFo1Yk4wdU9haFBOYUE?oc=5",
-        "published": "Sat, 28 Nov 2026 15:48:56 GMT",
-        "source": "Mathrubhumi English"
-      },
-      {
-        "title": "Diljit Dosanjh’s Bengaluru concert proceeds despite bomb threat - The News Mill",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjN2NnNYYVlXQVY1RDhsLWRqLUFNM2JKQ21GZl82OWJ4YW1hLTJRMkxKWlktUEhyaGNMcXpfY3Ayam1XanU4UTdSYzRod2JSR1lrN0lfZGxMTThwUGxSeFpvU1pkNlpick53cG5IcDhKMTRKRlhvX0JENzZtYUJIRVFlWnh0dUxVdTRFR3ROSUFLelRBamZKeXBfdw?oc=5",
-        "published": "Sat, 28 Nov 2026 15:42:26 GMT",
-        "source": "The News Mill"
-      },
-      {
-        "title": "Traffic restrictions around BIEC for Diljit Dosanjh concert on Sunday - Country and Politics",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONkQ3aHpjUlBHbWJZOUhaVnRxSlYyMVNLM3l5TGdXRTcwY0RMMHdFaVQxNTRqNzJQcS1qVFZGTDdFNDlrcHh5c1hpamgwV25WbDhlNElUT25CdkxpWW1abUJKM2F2M0M3ZWN3S29ZQlNKVFVOZGtMUm1Ka3BTb0Q4UXVaWHZVRjJUS21pR0I3TnNyYXBqMWVQak9HS2ZWZVd3TGltaTVuSGVBUWNUbWw0dEtSZWRHdw?oc=5",
-        "published": "Sat, 28 Nov 2026 13:45:24 GMT",
-        "source": "Country and Politics"
-      },
-      {
-        "title": "Karnataka to go the Japan way: Less garbage going to landfills, more to do at Metro stations & job opportu - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNd0pzVHZIel9oY1kweDhYOFE1ZEpLREI1Y3IyT1E1VzNidnRfSWJZN1JUODFsQ1dKRTl0d3c0UEo0MVpnYkRoaWkxdDJUeXRLem8yZ05zbmd3U3pCb2w1OHVnTl9yQk5LTU9rWTRrTUgySWdTZ2NBLXVlSEJNUjR6X1YyNjdaTGJLcDhyMmZ6STQ4QzVaSUNidTl0U0xyM1J1R3ZOczY1c2lvdGVndndVTzhra1o4VG1CcUQtVjBKSzM4ZlNvbjFJSUJHNXVEQTh6cUdKczRaQlJXampmM1dqa3VCbW80aW9taEM4cnlSbFM3OUNUcm53S1p1VjFjcVpEM25YY2o2bkRaMkV2MzlDNElxZmRrU0pfNTJxc3luRmI5bnJYbnBnN1FWQXdSRjlMdnVKaDAzc9IBvAJBVV95cUxPZElFcGVTNXhyRkpYQXg1TnBpdHFGMkhpV2Z0Nm01aWx0T05KSm1UZlktOVVkN0ZZejR1T3dZcmFINUpkVURHekVUQTl2MDlJNmQ2WUFNT1o2MUhmb2UteVVVRlFDdmRaSXBhQjFlT2dXTG8xVWMtU3lzNXRIZzNfdFcwSEFQMDYtOUstNEw5TWxPVkd4dXd6cTAxWTZ4RnBDVElqdFprSVVjWmRVbVdGZEVDbTJEZmROMU1qaUYwMVlpbXZOa003ZVlTVFNxcEQwZFJ0alRuMXRJOV8wM0NxQlRNbUhUSXE3a1ZIaEIwckdsNDhJQkJZdWNVZWJMU2hCREhpTzR5a1ZUVi16MW5mZV9tM2hNY3Mxb1FoSkFIRUV5aGsxSjRPRHdBWEhyZGhORWNiNnlzd3hVejEx?oc=5",
-        "published": "Sat, 28 Nov 2026 08:33:20 GMT",
-        "source": "The Economic Times"
-      }
-    ],
+    "google_news_bengaluru": [],
+    "google_news_traffic": [],
     "google_news_events": [
       {
         "title": "Diljit concert to slow traffic on NH-4 in Bengaluru on Sunday - The New Indian Express",
@@ -194,22 +12,46 @@
         "source": "The New Indian Express"
       },
       {
+        "title": "Sunday Read: Big band theory - Bangalore Mirror",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU5GSVZ2SUlZU2xlSjZBWFVzUElrbmFTdkliejlkTlQyZlo2NFppMHlpa3B2Z09rZHp1S0o2NHQyZmVsY0FsVDVVTld3czM2NlhBRGo5Ql9EamRnbWM3ZjZ0NDROVWstaFNVYzRUZnBPRWNmYnd2eTdYd1pfOWEzZXA0YjM4YWExa3JWdGF5OHA5cWxsN2tmZWc4ZTlNNnVQY0ZyWEx4NmpPU1gwX1EwM0JB0gG3AUFVX3lxTE5nWVg2N1NLM3lLSkZTbmhUNzFrVW5FTy14OF82QVU4OUNqNjMxVFlhdmUzbFg5X0s3cE5STnpfQW5rZEc2XzJQNms5MVV6MXM0aXZGd2JFNU4yd21jR05hampnSV9aZkNBUWotSEQ1TXZJdXZfalNKaDdQYUZDWHNtVUM4eUtkRkNtZWpScnJrUXAyQUFSM0YtRVhSWlRsblZQZW5DbkxWNEZveWVQNHdSSjFLckJKRQ?oc=5",
+        "published": "Sun, 29 Nov 2026 00:30:00 GMT",
+        "source": "Bangalore Mirror"
+      },
+      {
+        "title": "Historic First Prof (Dr) Dhote makes it to podium at Deadly Dozen in Bengaluru - The Hitavada",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVkxUTBGRDctS3R4ck8zd29sUmJaSGkteGF1VzVRRmVxSXloTE1jVm40SkJCRk5ZNC12eDdfLTFSZTNlNTUyRFcyUU1BN08ybjJrRE1OWVRPMHRXZ0VveHdKdk1CYXg0bm5ibzRFYUJ5NklGMkcwMUZFd05FZC1rcUlGZWgtTWRleXpUN2RoQkdndXZzZ0lEQm5HbmZuWDJWSVBVYVJaOHRRU0xtYm1Ra1QxYmNDWGZCdUFrbkF1ZklnWFIt?oc=5",
+        "published": "Sun, 29 Nov 2026 04:33:51 GMT",
+        "source": "The Hitavada"
+      },
+      {
         "title": "Heading to Diljit’s concert? Brace for traffic snarls on Tumakuru Road - Deccan Herald",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbkZvRkJOdS1VSEl5TXpEbXB3RHEzVjJ6WkN3ZE9Wd1R1NTBndk1qZnJlaERyZW84bVZJNlI5SVI2Unc3elNSdWJncTJIZHNZZHdkeXVyLUdYUFZxeEVDeU5GeDBMUTdjOF95RFpzR3pocmsxT3VNUTB5emhmcnhaZnZoTWJEaVd2MzVWazVXZUR0OFZic0RUSDFrTnl5U2RLalA2Z1JPSDhhZVdXMVowcXpWZUpYTWFQMTNKbk1BcFdQQ0EyUEFVVnpIbw?oc=5",
         "published": "Sat, 28 Nov 2026 21:50:06 GMT",
         "source": "Deccan Herald"
       },
       {
-        "title": "Traffic restrictions near BIEC for Diljit Dosanjh concert on Sunday - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObjRYTmRPLTNwSUxUV3daSk1CdWdET1Job19FbkVwZ21wVzJkZDl5cXk0cG1JeTVRZHdXXzdNTFFCRnVOV2xjejkweFJNaEdFS0hheVBJNHgtSWtNekZIZlMzM0FlQVdGeTZlSVlvMmpfRWJ2enpDZXVobHpreGdXLWJNQnlFNGM2Y3FQc3JGdFdJYzY5YnlzTW83M2VrU095S29FMlhCQzdwVnlzcnkzU2JGNVNkUkFJQlpJT3RCV2VJejM3SmJPTVdNVjEtR2ZOMFo4NWdURXPSAdgBQVVfeXFMTm40WE5kTy0zcElMVFd3WkpNQnVnRE9SaG9fRW5FcGdtcFcyZGQ5eXF5NHBtSXk1UWR3V183TUxRQkZ1TldsY3o5MHhSTWhHRUtIYXlQSTR4LUlrTXpGSGZTMzNBZUFXRnk2ZUlZbzJqX0Vidnp6Q2V1aGx6a3hnVy1iTUJ5RTRjNmNxUHNyRnRXSWM2OWJ5c01vNzNla1NPeUtvRTJYQkM3cFZ5c3J5M1NiRjVTZFJBSUJaSU90QldlSXozN0piT01XTVYxLUdmTjBaODVnVEVz?oc=5",
-        "published": "Sat, 28 Nov 2026 14:02:58 GMT",
-        "source": "The Hindu"
+        "title": "Beach Boys Co-Founder Mike Love Dies At 85 - Deccan Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOG1BRDRDd1Y2TlVldkJJMTJlWW5ubnhtVGtqSWdDZWFSRVNGVmNmTUd5MGZIREFaZDdGd3NZRGdWcTNiLTdKdFN6SW8tazFJN09LUVIwd0E1NWNXbjVaclduRWNPU2FfSVRQcE4zQjIwZW9MQjI5U0FQcGhuZnZleDZMUGxQSXgxNEtYckl5aVlVMHdPSUZYRjh4ZTBTMGNCcnFMNDZRWWNJUdIBqgFBVV95cUxPOG1BRDRDd1Y2TlVldkJJMTJlWW5ubnhtVGtqSWdDZWFSRVNGVmNmTUd5MGZIREFaZDdGd3NZRGdWcTNiLTdKdFN6SW8tazFJN09LUVIwd0E1NWNXbjVaclduRWNPU2FfSVRQcE4zQjIwZW9MQjI5U0FQcGhuZnZleDZMUGxQSXgxNEtYckl5aVlVMHdPSUZYRjh4ZTBTMGNCcnFMNDZRWWNJUQ?oc=5",
+        "published": "Sun, 29 Nov 2026 06:44:21 GMT",
+        "source": "Deccan Chronicle"
+      },
+      {
+        "title": "Cubbon Park Flower Festival: 15 Lakh Flowers, Hoysala Architecture & A Floral Namma Metro Train - Curly Tales",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0lrVEgycm5rZ0RKTG0wNWF0QnVuSERWTVRfeGhNbk9LWFdIRHQ0WFFFenpVYWlBT2ZSQ2xKTS1KblpMckJWeTBFT1ZBYzAtckxOeVN1U1pDOExUaEtfNDRUb1pFNkdNWnhwWDBrVlVVaF8wMkx4dW9aNFpzU0NoSHdIeVhaMUdxRWpWeEVraTVzQ3ZkVlBHdWhvYkFRU3J3MzI0VVlzRlNJN2dRZHp1LWJkUUtfN2lndnI4MzNpVGsyS3VX0gHKAUFVX3lxTE5BV3JoNnhfTWpabWVGWnkxSEFYYVF0Z0ZzVURyTF9venFNY3hyX1AzQ0lzV0NjQk9Td1dOWGRXN3Q0enV1WldacHpvaWtvSWU1cEdDOUxrVWQwVXFFN3VuX1RmT2Z4QncybXlicUg0V0dlalQ4UXdOZURIb0V4RkJEd3c5SDRJLTNtNUtYZzFWcWNBc01QM29iLUJLNTJkXzBMY3cydnVxUVIxQm5sT2hWY09fdHIzY2wzdzNxMS1rNlFMX0FkY0xJZGc?oc=5",
+        "published": "Sun, 29 Nov 2026 09:52:36 GMT",
+        "source": "Curly Tales"
       },
       {
         "title": "How Bengaluru’s cosmopolitan nature connects art markets across regions, themes and genres - YourStory.com",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlh6X3ZnTHZia1F4NkJTVVJLdmdqMFFuS2hCWS1EZ0U4UGF6dVo3OHZfaTZsREZoV0VyRGZsWG5XejFpTDhHREZIVVg2VlBES0hld1ZVSTJKWHAwYmxETGNEeThhbWlJZHNtZHY2X1U5bmdmTVV3dm9BcmpyTUk4QjlNTQ?oc=5",
         "published": "Sat, 28 Nov 2026 04:37:48 GMT",
         "source": "YourStory.com"
+      },
+      {
+        "title": "Traffic restrictions near BIEC for Diljit Dosanjh concert on Sunday - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObjRYTmRPLTNwSUxUV3daSk1CdWdET1Job19FbkVwZ21wVzJkZDl5cXk0cG1JeTVRZHdXXzdNTFFCRnVOV2xjejkweFJNaEdFS0hheVBJNHgtSWtNekZIZlMzM0FlQVdGeTZlSVlvMmpfRWJ2enpDZXVobHpreGdXLWJNQnlFNGM2Y3FQc3JGdFdJYzY5YnlzTW83M2VrU095S29FMlhCQzdwVnlzcnkzU2JGNVNkUkFJQlpJT3RCV2VJejM3SmJPTVdNVjEtR2ZOMFo4NWdURXPSAdgBQVVfeXFMTm40WE5kTy0zcElMVFd3WkpNQnVnRE9SaG9fRW5FcGdtcFcyZGQ5eXF5NHBtSXk1UWR3V183TUxRQkZ1TldsY3o5MHhSTWhHRUtIYXlQSTR4LUlrTXpGSGZTMzNBZUFXRnk2ZUlZbzJqX0Vidnp6Q2V1aGx6a3hnVy1iTUJ5RTRjNmNxUHNyRnRXSWM2OWJ5c01vNzNla1NPeUtvRTJYQkM3cFZ5c3J5M1NiRjVTZFJBSUJaSU90QldlSXozN0piT01XTVYxLUdmTjBaODVnVEVz?oc=5",
+        "published": "Sat, 28 Nov 2026 14:02:58 GMT",
+        "source": "The Hindu"
       },
       {
         "title": "IIM Bangalore Alumni Sports Festival 2026 Begins Today in Bengaluru - College Mentor",
@@ -220,7 +62,7 @@
       {
         "title": "Artezia Hotel Bengaluru introduces lobster and blue crab weekend menus - BW Hotelier",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0Noa0RtWHhSWWRDLVNZQU5hRGI2bmVkZUR0bTBpUFQxajdaaThxZnlMYlM1RTJGd2h3RUZqYklyMHVmWDR4OTVrTGlIVy0zR2hISFJPZVJib0MwUWJyRDRRQnh1RDh3VWRvR2JjS3ZMYkdSUThaaG4wckcxTV90OEpubXZUajlkRWNZYmo1YUJuSjBtb3VJM0t2ZVIzWHVqV1pURjZtVGJnU0RzLVFpZW9B?oc=5",
-        "published": "Sat, 28 Nov 2026 21:13:59 GMT",
+        "published": "Sun, 29 Nov 2026 03:29:44 GMT",
         "source": "BW Hotelier"
       },
       {
@@ -230,147 +72,129 @@
         "source": "MediaNews4U"
       },
       {
-        "title": "10 Events In Bengaluru In December For Sonu Nigam Live, Mahjong & More - Curly Tales",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVHNrcjA0VFJNWXh0M3FvQllkVzBtaFlMdEVCX1NkZ05fbzdRTWZJR1lqbEZRVl9mQi00ZjNzTmk4YmRDa3NIcldGZ3ltWU5TNDNTNHBJVV9DdFlNb2tJM21vNFlTbnlvSDZUSEpYeU1Vd3NnVUNlRnBuSGs4cnA3MXlwQndZRjBsdUp6TGFWaG9DUDBTR0d2T1Ftb2lrOXd6d3FEbHU2SGljd9IBrwFBVV95cUxQUTRKUTFyYkF5NzJGNTBLcHRYOEM3Qjg5cGRuNWx4WjZSaXNZcnZ5aVZQWm9GaG9sdFowajRxOURtY2dFYkJPalpiRFpYYmlaVFA2b1RkQ1FmZ3ljaWYwT3RXVEpJSXY3aWtKZEtDdThNa19qTzBNSjU2bThCWFdxNDdNQmU1NHlaX2NQdmF4a19zUUU1cFFfcW9UYUhHeUVSWmt1SW5RUWsweml5R2dB?oc=5",
-        "published": "Fri, 27 Nov 2026 14:58:21 GMT",
-        "source": "Curly Tales"
-      },
-      {
-        "title": "Diljit Dosanjh gets Sanya Malhotra blushing with Charmer moment at Mumbai concert - IndulgExpress",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOGRIZGs5Zk5HZ0drQXIyQ3hjOXZ1WjdEd25RRVpQQ2FYWlJKcHJqY3Z3V3I5VEROZ0pzMTU2ZVpUdXpyYVRXeXpGZk54VG1BZjU4YlM4TUJvdVJzeEZUeGFXSzZPeU9leTJwcjhzSlF0czFXOWx1cGxVWm1weVNNQXVwdGMtODBGZHFEMFdCNmptbVhpNG54eUJ0SVJub0p0bnl3eDJVbS1RRVF1T2YxOUVlSmNwV3lCZ2NHQmx0dDBySGp5T045RFdPbXRhSkdxX1FTdDBFUHF4SE1N0gHqAUFVX3lxTE1FVURBM0hhMmVaM2N4STNGbFlKTDltc3hqVmtKakU0d2xFcDFkRE10X19BR0Z6NDNha25mUGpPZ19IeDNCQjRIRGJscmcydG9MRWZjVE9ZemJKNlZNVzRLNzBMNVNObkhpMVV3YUZMNTJYZ1JibzNxWmMwTWE0Tl9neHI1Q2Ewb1RiSEZ6SG5ZSm5SeDdoSDMxck9sLTU1dHVES2duOGNVYTFxa2NMakhuWVZVam9nUkRfaWczcUdrVmY3U2NpUEM4RVJtcEYzbFN1b0sxX3dodTNGZEdUcGFZLTBQSjJjbl9yQQ?oc=5",
-        "published": "Sat, 28 Nov 2026 10:06:50 GMT",
-        "source": "IndulgExpress"
-      },
-      {
-        "title": "Airfares stay 28% above pre-festival levels 3 weeks after Diwali and Chhath, with wedding-season demand a - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPQUtfRjhQNW54QXduWmhEQUpjUXNaV1F6MnlFWnR3NWVibVFPNVIycDhONi0wVDlSR2NNTDMxMTZzQ0ltTUF2SFdvZ3ljQ1JOOTdnZzltSlA0Mm8tNGRST29Qc01CaEF2MGRQX0J4SUVkOWFOZDZIa3NUR21HT1ExMnFuX19UcEZLQlVkRFNWMnVxNTRhYzlEYTZoY2I2Z2s3dkFYSU9wNHYyN0VBTDVzOExzOXhiUHQ4bmRPNFZRb0RNYmdRWlM4bFFObnZIb0RTU1VXQ01yQ09SaXZqTkhZSXFnRHI2aHJpTUlZMG5mXzdKZXFZOEc4NGl4bnBFZHZkY3NTOUVqejNEanM2bk92WW02RG8taS1qbHB1RUFKdDRiNzZPSTdsWTdmNE5zRVBzSTlmTldPZUVxeVBlbGVpQVBCdnJ1UHhJbG9SSUYtRnZOamhxdUpSdjNSa3VGaXRXNjRrQlVSYzdjYVM4bXpDV19iZVNUSWxVaDlZaXMwS2kxcEhOaTFEZVYzSm4wTGPSAZQDQVVfeXFMTk55UmRvVC1QX3lqbnk3OElZa2pJU1dYNFYtS0RZY1prcnJyal9kYU1fblZ1ZlQ4RUx2d01SVDdBcTJjRTJpdHJBTlE1WHg4MG1LakcwQnlHd0FEVF9LUlBJQUtpUE9ZWF9aVnlyZjZxRDlBVC1wa2VwWS1od2MwMTJsdDV5dUhyb1RVT1dQVnM4SWtteFVJSl9QNDNuWlQ3WlJZRzhpcVM2RF9rclNhejdvTGJ1N0pPMUtUVndfQlpfNW5WSlJYWnNBWF92YUdadkpOWEtUUDZTWUUyeUdMLVlHanktSlFzdm9GaThnMTlSYzRTTXNNbFNLZGFsWmxrbDFpMWw5WVAzTDZSTUJaV0VqVHB6XzM2QWdVU0hPTHIwUWZkWUFoRGhiaV9La21SbXZXWHVhVjE0QWVaMFpFTFFINWk5WWRRSHE3NjRwR2pEZklJSS13UTVmOTRPYnJtUm9QajdTWXp4bHhHaWV0SERsdFZ6RVMzOTd6Zkp4VXV0LTBDQUtaTmJmaXFtLVZYTE5GelA?oc=5",
-        "published": "Fri, 27 Nov 2026 09:13:00 GMT",
-        "source": "The Times of India"
-      },
-      {
         "title": "'Go Krida' returns to Bengaluru with sports festival for neurodiverse students - Deccan Herald",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTldwQ1hTajJEOVk0bnlJOXY3bW55dktwYXA4X0kyd0hPUjloT3JycGtwa1dIcV96Y05hcTFJVlZsMHpJZ2pGT1lhQmJ6dHQzdWFaYlctc2NCZVNOa0ExMGMtQzgteHpMYlloSDBNT1pMOTdoVzJnZmtNelB2WHExNVFiLVE3cGF1RW1yaG9QWGR6XzUtMWlvS29TQU1aZjM4blduZ1ZBNlBycWhGV1lCTUhxYVN1WTFJTjNraXpUSjdyQXg3YWUwX2VKNHNXbVRrZEVUU3N3?oc=5",
         "published": "Fri, 27 Nov 2026 22:38:39 GMT",
         "source": "Deccan Herald"
       },
       {
-        "title": "Threat to bomb Amitabh Bachchan’s home for fifth time - OnlineKhabar English News",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnRMUXBBR2ZDcXJuVDZYcjJJUzV5Z0NCN1dEdDJCM1BQMkVQVVpRaC1EeDEwbzBmM01jbnZzOUlYcXdpeXFJeUpOaGVTRjN5YllRaWxPbHQxLXhLX2tRVFJFZjRtSkplMGVKYjZKVDJiVVFaMi1BQ2ZHaVJRM2Z5TEFnV2xOVTYxTmFoSlBHVkVGQmk2?oc=5",
-        "published": "Fri, 27 Nov 2026 10:21:37 GMT",
-        "source": "OnlineKhabar English News"
+        "title": "Bengaluru: Over 17,000 to benefit from GBA schemes after a long wait - The New Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1NqbzZJalk3MHpoTnJUb0R2RWpndVpUQThQaFdxb1VxTHVlSGt2X1oxY2dmRWg4RFBXcU1hbzZza3BGckV5anlPN05tYkhnUFkxRWt5U1MyeTQ4amJ6YzM0ZlViaFk4cURiVXdBMXF3aEl0UGRGaWYxdVA0dDBqbzRWNEhoMG5EOGNJbjhrQ3dVQXZUX2owSTNwb3NSRl9kWFZsTU5IclpjclVpZGJJbEtiWHRldEctelV3ejVYZWxZZjRtRFZF0gHUAUFVX3lxTE96SnpIVXBISzFxMmw4UWNoaC1VVjhJZkZnYjVsZnVoNzM2T2VsTFFTc3ZGbmJ6X2RjZkFKSTZrakQxM3lNRHhGSzZlS0pnUDVoZDFpZlVaNlRET3BLZTZGQ2N0NDg5TVVBbWQwY3FVY01haHJDaWdkRlo3NkNmX1Jja0pNc24tNUZlajEzTC1TUHM3NE1YejJ4bDdnTS1lV0p2djhydVZ4RkJaYmdIcHQyYTJmYTVwdVV5bElnbkpHbk1PVHplNk1TYlpiSGJkNkNmT3li?oc=5",
+        "published": "Sun, 29 Nov 2026 01:52:28 GMT",
+        "source": "The New Indian Express"
       },
       {
-        "title": "The Measure of Movement: Dimpy Menon and Naina Maithani Exhibit at KYNKYNY Bangalore - Caleidoscope",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVpJdlg1ZEhwWDlBMlJJakFHMlNESW80ajJlV0ZGZ0pXd1kxQmlEdDRTaVlITlFlSTFyX3JUSjNNZWh6OVlra0Q4RFVrdHdMX3pLRG9IYkZnSTAwSTMyTWdmOFhreUktbWE0VkRTTDAwUWRiYWZ2dFkzQUhtVWgzTG56XzkwNmZxdnpuMXZncXoyTmtmNXlWS0F1d3BOcXAwMG9URGh1bXFNdGhlUmNhWVJhb0JpREpRRVE?oc=5",
-        "published": "Fri, 27 Nov 2026 03:49:17 GMT",
-        "source": "Caleidoscope"
+        "title": "Tumakuru Road alert All roads lead to the concert today - Bangalore Mirror",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNmQ4emE1QWtJaDN5VUVJYUpOTmo3YmZ2c3pIS3VmUk4tSzlkSHpjeUxuTnluZjhTdUpSWUgtN3pYT25CZU40ZG1HNmJaWTl3cVFyNndEaS1tc21wanpsLVI1c3lTSVp1X2VSV2gwUUpTdnJtb3BCell2TEtOVWZITHpLYXBodElkWGtCMm1maEhXVGR6b2ZETVNxbndhVFVKbWloLTAwTEw3ZzdIM0pvbnIwZDVKQ3VLRXVRQWFRZ3hPOXNQSXlxY1JKQXdDLXJRNHdN0gHYAUFVX3lxTE9nMkE3dFlZa1FhSERGUkN6eHM1d0JKX29MaldrcmpZVzdRYVFIbnVtZFRnT1k5aDVWS1lWNFVVcVZtY19FRFBrSUpjYjM2TkpyaC1nanJRUjIweHEyNnFpZzZ0Zi1DQkw3ampxU3UtOEdjQ2l1QzFMT3lZbk1UXzZzNC1MblNVcWFUX0paSlVTQnZDMzBKbXB0VFVFNzllenNvdVFBLVNkQ3NXdDVTejZSa0t0ODk1TXVWMWUtblRYSUxmVmVsM2lYUkJrOWV1amhsT3QtQzlCdA?oc=5",
+        "published": "Sun, 29 Nov 2026 00:30:00 GMT",
+        "source": "Bangalore Mirror"
       },
       {
-        "title": "Flags, Posters And Banners Not Allowed In Diljit Dosanjh’s Mumbai Concert; Here’s Why - MissMalini",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnJ5VWFQdXRRZzNUdkJzWm03TzNzdDdFYkh0Y2RUN3FPc1oyTXJHdDJYSXpkS0FBZGljME9qMHJyZndUa2RlUElRMTdqdXpoUVVKOGdLVWJZei1iSWtMVmMtaVB5NFNTd21tY1hNY0VOejloVGVFc2w2WEdiNUJPVXdWSEhDdV92eExjWERVdnQ2VWVSSU9UN2J2SWRoOVRMcVlVd3dOb1ZnYTZpUS1KNklyNDFtXzhvTGVYNW1TbjDSAcABQVVfeXFMTXJyeVVhUHV0UWczVHZCc1ptN08zc3Q3RWJIdGNkVDdxT3NaMk1yR3QyWEl6ZEtBQWRpYzBPajBycmZ3VGtkZVBJUTE3anV6aFFVSjhnS1ViWXotYklrTFZjLWlQeTRTU3dtbWNYTWNFTno5aFRlRXNsNlhHYjVCT1V3VkhIQ3VfdnhMY1hEVXZ0NlVlUklPVDdidklkaDlUTHFZVXd3Tm9WZ2E2aVEtSjZJcjQxbV84b0xlWDVtU24w?oc=5",
-        "published": "Fri, 27 Nov 2026 10:24:15 GMT",
-        "source": "MissMalini"
-      },
-      {
-        "title": "What's up Bengaluru: Events between November 27 and December 3 - IndulgExpress",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR25zOXJnUjVBSFNDN1FEUXhpNEJ2NjlxM2YybEh0NVpzRXlZTVZtNkFBTzg5alVtWVVBRHNtUnVSMTVCX003dHA4aHZhWjgyV2NRRnJ5WWZRM1NQVDZQZDlvRmxHRnZFcFJFY0hFZUFCc2pCTV9qR2NzbHhyV1lKellfbVc2QWd6M0w5aDNyaG1ZY3NUV0dFdlFFZmZpeEJoR3djcGJtaTRhOXNfQXfSAbsBQVVfeXFMTzljYXlYaEgxb1hRVjFWMG0xTmdCT05NOTFqRjQ4ZnY1LUs3N1pyNk81N2dNa1JVcXhrZ2VlTE1zb1RIZnhCOWhvOW9heWFpZDh3Vng2MGlHdzBQamNJNEt3TzVScFN0eGpCUFBtWmE1YWN4Ul93NUpjU3RkZWlyWWsta3ZsQzIwb3JEdUwyaDNCc0REZllHbWxrUWJrUk82TGpMc2Z4WGwteUlJU3Q3eVpUanFoV2VwWHZEUQ?oc=5",
-        "published": "Fri, 27 Nov 2026 09:50:49 GMT",
-        "source": "IndulgExpress"
+        "title": "Three-day 'Science in Action' exhibition kicks off at Bengaluru planetarium - Deccan Herald",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa0VGT3gtZTc1LTVyYlU4OHFCZnVKZjA5U2Q0a2FBOU1PWDVPcTMtdzVaMW1LT2tyNDdPS2I5RTJyNGR2YS1GRUVXYlNrYkdxUGthRmhIa1J2ZlFnVm9FTFIweFhEa3RRMEpqYURSbkRWRWV5eml4bHlLRG5UaGNGRDBkVHUzeThSMFprRFMxX1F3eU9fYmFsVmQ3TDhxUVRiUHFLWmgwN2c5Z0dOeDlvMHFJZW1hTXRERVU2MWhpYTVJZmY4MlFlX3cwSVdZOE11ZEE?oc=5",
+        "published": "Fri, 27 Nov 2026 22:41:35 GMT",
+        "source": "Deccan Herald"
       }
     ],
     "google_news_india": [
       {
-        "title": "Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObnluZ1FjVjVnYVlqVlBjWERqdFc0YmVYb2dWYk1ZWTVESmFwTXN4WlVXWHU1UHFodlFkYzB6blBhODFLeHN0T1R4ZS12RE5zaWR2OEt0eTF6ekk1U2hwS091VUdkOURYdWVPdlVzcVJaNUw4Mi1DOG5Tbko0cmp6cm5VRWlHeXZ2Q1FBT0g5RFphOEFxNF9RT2I2ODJxRGRXWERueUp0NU1qWWpkWENVVnhpRVVkYUg4OTB3ZXduR0RaOGxwNFVoRnBxeFU3RzNoemIwOHBqaXhsWWljRXNIcmZIUTMyZTFIRnlWQmJuS0Z1VEZHM080WkRVd9IBggJBVV95cUxNMEZPcFRESmhIWGx2SzlEWDFaR3pIZDBtb3BMUGlyZWRXUl81bWk3cVVlRlEwREJHMFpYWVAxZmtRNzFhMVA3TnhKamYtcmUwX0RfNkh5M3lyaEc2VVlVSlJhMGhqT3k1NVN6YlY0WDRieXVhQm9CTzVKTkxaUDNFemJfb0lPX1Q1R0QybjNnTXFfallJOEQweExhVEpranJ5WTdQV0kteXROSXAtdnRhR0dEZ2FvOTZvakF2aExwb3BkSUZWd202cXR3SzB3XzVNMVlHcTJCdWRaQnF2SWJuQW50amV1a3c1V2plbVBVdEJCd3VCbEc2RjVxR2xCdHVlWGc?oc=5",
-        "published": "Sat, 28 Nov 2026 17:46:53 GMT",
+        "title": "Hemant Soren's JMM May Support Delimitation Push In Big Blow To Congress: Sources - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOFVwb2RzYlJ1NkgtN0NrS080VTY3bXZwM0JmWXN2dy1qc2x6MGtPQngtZXJMOFRSVlk4QjlMdkpqTlhoNld2aHJKbVV6RVBJNUtpb0txVW5LVndiSHI0VkF3bVpDV3hyNVd6NzZqeF9YbWc3N0VlUTBEX0ZjX2ZoSlNKZVV4OVh5dER4dTE1UUc0RXJRcTd1dXB3MkpxaWlWQTVVbmdrcndGOC1oajU4Qm1iTGIwTXhkcjRVS3BHdlBhTDFfTnpiX3dibUk?oc=5",
+        "published": "Sun, 29 Nov 2026 10:39:18 GMT",
+        "source": "NDTV"
+      },
+      {
+        "title": "Delimitation Bill Live: INDIA bloc leaders at DMK chief Stalin's residence, as party firm on delimitation stand - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd2xSRi0wREt1bW1PeEFFUHVaNkV3OEFCLWViMkNJVEp3cW9MMmhnZ1VRUTdiQWx5LTdCNk5fSUgtbUlxc2ZCTW14RkxWSk5zTXJQeldKc3NHVk5DRUJGVkRzWm1LYTdHd3dsU2F1dFdud2Z0NUpIblY4VjBWeTFseGhiZ3B4VVduQW95MjZBTmdEMVNqZlMzQV9VQ2dRdDlnR2xKMGhjTDdXam5nT2NjTng2eHVhdXhhLWg5YTZyNmdsa1FIZjVTY1EwWXR3bzNYRW9SNVljWUFtdzByUk00UnFPY2xLdE50STZNaNIB8wFBVV95cUxOSEN2TEhpTmZQcEdKNWJLOUxoNUtRVDdkWllZUUZhYWVzd3h5aWh4VjFEaElQN1FMeUM3eXlHNFlNNXVUYXdmOU9fTDU4VzI1U3RGSi1FZnVSWHR6N2JRMjB5S2dHYlc5bjBwYWk4Mk01bkJRMEMxLWIyZkx6ODR5emZYR0hwWmFZMk9XWVhmOGJiNUZGbmUyVDhfYVlZaTNTRmpXOWloYUhxa0hMS2NRRmhYd01xX21YRGhfa2gyV1VLaWFuSVlvb1NzVkZ6aFREb2s1RXFGYWtYRXRjc2NDVDkwLWVpVkRYcXNxVUQ2OXJETkU?oc=5",
+        "published": "Sun, 29 Nov 2026 13:28:52 GMT",
         "source": "The Hindu"
       },
       {
-        "title": "Israel unity government talks stall: What happens now? - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdURFSUdxMzhfd3lZa2JrenF3Rmx5X2xfZlRadFh1aTBDVHNVakJXY0N1eDRsc3Z0ZlA2ejRFakdhLUlkc1ZES2RHZ1pQcVp5YWtnbVZfdG1FVS1pOXNQc1ZmaVgtVVgwYUpub1lsQ3Y2VHl1VWcwY0xFcXcyNnd0Ym5nLVhZZkU4TnA1dXhrRUU4R2ViRU91SXdR0gGfAUFVX3lxTE56ZFhKRzUtZ2l6ZzhsZVVWdHQtUkFXR3RBZWdsWm1ENmNlVUp4QmQ1MG4ydUhrcUZIcks5Rkh2RXdPaGxlRFh5YVRMdlh4OVJtdVZKSzJDcktibnplZTZjZnZhcUhfUEVtMjh4S09hcUt5YzFOR3FqMkNJUWNTYXBPcmY2V2xVUy1pd2Zkb3pub3BCTi1yRURndm5EOUJSVQ?oc=5",
-        "published": "Sat, 28 Nov 2026 11:32:52 GMT",
-        "source": "Al Jazeera"
-      },
-      {
-        "title": "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOLURYRVBkZ0VWT0lKWFhVVThjNW03T3F4QVN6Mlg3dEZHNU5zWnpGa1p1b3ItamNIcERsZWIwcFFoQVVvQ19uTWFiODJtblRrRzRPTFhuajh5RmNOMXRTckhTQnFMcURiZXpKN2xobVVMZ2hfR2hDMlVNSm41V3VRbXAtOXBpRjhRQXkxTmViMzdFUUJOMzBRcGVxeldJUkhDX2U5REt6dTBWelFlb2llUXlhMDdUZ09XN0hLQjRkbHdvUHVRRV9PaVZ1R29WWmlRVUFQUFIwcEtjWjFpRUoxbmtNb2lYZVk5Tzc2djc4Nk1tSm440gH7AUFVX3lxTE9uV2I4T2tOSEFNZWN2bjVCQjBnUDFYbEloc2dQVUVIeHM3emkwVHhYVE5xRUJtT1RRUm5NSV9DUkMwUHowOHd3UTdVYW5Ma0VOd2I2bkFIOXNUSk5FQ0U2YkpuNG9SajRDSFhQMXJiSy1rczBzNzBCYVdDOWZqUGxGSFBqU3BVakRSeHVrQmNfT0ZqNWRpRmRiNHB2VHp6LVBJSF9haTRURVMwQVhxSmdvX2gtTVA0M1ljX2JWdUFLY29hcHpneDNuUGEtTlJtTnVIT2sxTzlodVNMWDBMXzVxWHhQWHU2a2hvVmh6Y0N0azFOVTVVWkJSX3pB?oc=5",
-        "published": "Sat, 28 Nov 2026 12:48:57 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "Spain elections: What a government with the far right, a first since Franco, could mean | HT Explainers - Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORF9CdDg4Q2otaEZJNEF3Q3NiejY3cUxmSDF1cmZPc2hYcmRnTGVHZV9lNmdWMjJmQ0ZqbjBxSXdSUXRLNEdzWm43ejJGand6Z1FVMGFkU1YzOUNtN3pJNnRqdGxIeC0zZ2RiZXJmUUtoNm1FdzM5d1lyQm1hZmtHbWhkTFc3bXVSOU93Vm9MM1h2WVBGQU5jRVZVaFNuTUJ3THFpVDFXQW9yS0VycXZRbmsxZGxndUdBekZVcllUYzUyY3JSbC1teFN2QXpNQ2NTYjZFVnNkMUhaV0RsaldWTDV0akhtR1NhbDVFcFRleEpBVmhEUDE5dGVyVnNiVnJrU2FQVUg0dkFoeGlRc1NhbjZYeFloa2lrSXZMbXhuY9IBpAJBVV95cUxQZEh5Z1dWeXY5REdwMTJQbUZ4bzBPSHlkM3Y5Vk5TQUFldy1VVGtCYWdYRm9hMDB2dHMxVHRxYUNQUUE1YnliX3poNFNCYUZmNXFYQ1JiZVZvOHM5OXIyX1FkalJuRnRsOHk2X1BVdzhXbmE4VktwSEtvMDJfbXctVmVocHhzLUg3MzhzSXo5S3pLdTNDQVBFdXU5YVNtMzJ3eGI4VnZfRHprM3VsSDIzTUJFVWJzQXlFc1NkeG02Z2ZfaGcwaU5yczBxcl8tQktqX3h2Y2ViN2RYcklRN0JHZWpUbWVnam1heUVTTmRlUTh2TmhMRnFFN1g3MVRoeUFPSXJYbVpQd2N0dTJERWU0UjYzbU1sUGtPdDQ1QUl2MnhxSmZY?oc=5",
-        "published": "Sat, 28 Nov 2026 14:11:12 GMT",
-        "source": "Hindustan Times"
-      },
-      {
-        "title": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
-        "published": "Sat, 28 Nov 2026 05:09:00 GMT",
-        "source": "Reuters"
-      },
-      {
-        "title": "U.S. announces new 25% tariffs on India, second-highest in the 14 countries against which action has been taken - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWFOY0thSEtyVEZhM0ZieEd1SllxLVBNVzVMdW1HTF9Zdjc5Sm5jcFBHU3Z6NWx1RlVjN0xZWWZqWjNJa1QwenVCTmFuOHRkN1hBYXlIRXpmalFKNERZYTdDLWl4ZmU0THBvTWRSdmNVQ3Z4Mjh0cFJTR19iYVdCRVROVmxObDdnbmpBdW9OOVVlNnpvRlA2S193QkZ3cHhwV1lIbnpUd3nSAa8BQVVfeXFMTTNEaFZldldFYTVqS21rYVBEUnVqa2pEWTZ6LUwwQm5YZnRvSHhRUFczSWp3WWx6SGxyajViWjRpYjdjdVNCM1hWQmxrWXk0cnpySUJFTVR5TDdkWEVadlUwZmZKZWJyVmFld0hVd0pLZ2RGUWx2S0U1MHI0ZVVjUE1DczRmOE50V3NYNWNBZWFtS3c5SEZaYW80WU4tOWxSZUp3T3lLZlBLbkFmbHQ3NA?oc=5",
-        "published": "Wed, 25 Nov 2026 14:24:03 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "DMK backs delimitation Bill, says key demands addressed - The News Minute",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUJuZWFRMllRd2prWGlxTTA3VEE3YktqOGgycHlteGp0bUtOYlBOSnZNOFNwNlphODZlZ2xLYVNpOTNWb3RydndYOWd3WmllT0tTa1czMkVMbzA0Mkl3SnYxZFhYSlZsdFEwb09PMkVjbnAtd004T015NGRpYUpfNkJOWVQyY1ZHall5TklPbHJRSzFFWlU3V3F5dHZoekVlaWk2WDl3X2dOZw?oc=5",
-        "published": "Sat, 28 Nov 2026 16:00:50 GMT",
-        "source": "The News Minute"
-      },
-      {
-        "title": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0lzSE1rejJtRTNtZHdnNVF1OGxrN3RWenRnbW85dWhKYnNuTTk5eUExeXp0dU5rbUI0S2pvSzlmYjA4YlV2N1MzQzQwOTZ6NjlYTHhfM2xsRHNqdUpoYnJZclhESHNZY3ZKa2pZQmVDTjQ1WWp1Q1gwSFdVMlhzRXdUSUdhZFotRXFHcXRSTG1MRW0yM0k5WUl5RWpMcEdWdVR2TmxiZUJQZzJPRVpXOTBzUExaZEVSXzdKYUdFREZnRDBBM3hNOS1aTS0wZWFxMnNCTXpDSQ?oc=5",
-        "published": "Sat, 28 Nov 2026 18:00:45 GMT",
-        "source": "The Hindu"
-      },
-      {
-        "title": "Sonia Gandhi's name was included in voters' list before she became Indian citizen: Delhi Police tells Delhi court - Bar and Bench",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNVlLSVZCd0lST2FYLWRMT1BGQ3duXzZrSXRDYnYxd2tDRjhoWXdjMGRFcTBjZUpWZlBjbl9pUjdKQkdDUzlUNUk4NTE3WC00bjFUMHZfNVc5QnFCWU9iTzlUeUJCb2Q0ZmRiaG5QUmd5eGREUDQxQkQtZWp2QkpfaW5XNElUMVpWcER4VzJmcE55M1owTUJrNTF1cmR4VXcxRFB3ZllFS2J5WDFQUXZwaEUzNllBLXFfbWM5ZGpWdmhwM0ZFOG01QVdLX2NnQ2ZOTHJVcExaRHFhS1nSAegBQVVfeXFMUHl5SGNoTk52Q25CcllCS0toeDVkMzMyUGhrdV9mNk5pNXFSTGU1enp0VkxPLThld3BXdGc5bVIxZXNKbXNCenF1S1B3Z1pLcmZvdHVrSnRlOTZrOWI0S0Q0ZkVIdXdxanExcnJzbnFaNXlwUjFPYU52aFNxRUdKaFdIQk8tT1ZBYTFRZHFieXVpclF3ZFM0bGU5RGI0YVlHRzlCVVhVVXY5VVg4a3NaWjVMMXR3UVg3d3JKakdRLVJZZG5SOVI5bVhMU3dYN0szR2t5WXF6Q3hnRnpXWVFWZ2VTaWFzUmlBWQ?oc=5",
-        "published": "Sat, 28 Nov 2026 14:52:21 GMT",
-        "source": "Bar and Bench"
-      },
-      {
-        "title": "Justice Satish Chandra Sharma Retires, Propriety Question Remains - Live Law",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcGV0NENjU080Y0VuY3M5YWNNWGVWWFRVUWRtaVRCQ3JBV081S0FRZzZnWV9mU0JZOUxySG44aThiNDlqalpZd19ydjFETTc3ZjdkcEJiYVpHQ3AzYW5xMkV6V2hYak1PSnZZM2FQVU4zLWtTT0FlbDZ0akUxM2xYaldqbm5sdVo0RGFZSHJ1TzM4NVBwNmVKaHNzSmZVSFVNX0RGVTR30gGrAUFVX3lxTFBFRkh5ck12aWUxODFFOEo3cTRrbjJSRG5JZUx5YWNTcGpSeFdBWnZ0WklVNWgtSTU0SzlYTjBzQVRoWmI0Ymc2MzQ2S1BSeS14YUQzVGdTN0tzSmRTMkpSMWpYMnQ1NVNwUjZSV0p2WHN0ZFNoMlNJSlRXdHJRd3N0cVdteXVXQWhlT3JMQ1hNWktUMEROOFM3TEdHMG12Y2EyMVdodjNhb1lnZw?oc=5",
-        "published": "Sat, 28 Nov 2026 12:03:39 GMT",
-        "source": "Live Law"
-      },
-      {
-        "title": "Iowa blast: EPA finds no lead contamination in drinking water, further test results awaited - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUlhjM2hTRG5rbGN4OWppcm9NQUJEeERyS21ZaXdVaUhUNzBYdmFCN1ppUS1ScHRqVm5SbGlObzNjdXk5WGduZ1dBZDJFbVUtWkEyQmxZM0k0SDI4OENDbENZVkxUZDVyckxockVhQUIxRnhsenQ0UDFnajlxb2hyWjE2ZmREWExNSmRmQ1VsWnhidUFvTGN3SDJjTFlvQldYMThOZUgzN0FiR3k2MjFWRTFha2ItdTRmVklWUThzSGZpMHBKWE5PWmNaem9nUWhxTzFsYW5ZY0lkclBjYXNXVVJIaVJleldxUTZLOTFLT1hNZw?oc=5",
-        "published": "Sat, 28 Nov 2026 23:37:00 GMT",
+        "title": "Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms - The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVi1pYWNWUEhHNC1kNEoyTUgxTTRjZTFhTzNZbUJLOWNUZU1SM2s0ZjhhUTFraUZKU3YyODk4T2tPc3JNcTFWRzcyUGZOQmxBM1RocFdXaE5lVzl3STJmM2F4VUNkRzdyYV9vR1V5bDBmZEdQU2FBZEtYRnNFcGpnZUR1WDlnTW1rT1ZiLWVrSDdBRXlTMFVLLVprQWVCSXlURjN0dkdEQ2FtNW1xc1Axa2VPdnBfZmVaYUk0RmV5aEc1MFFueXpaLWtIVThmZVpwWjRFSVNHWjhzYjc4bkh0OGVYNWVhNENtVEE?oc=5",
+        "published": "Sun, 29 Nov 2026 08:04:00 GMT",
         "source": "The Times of India"
       },
       {
-        "title": "Iran used Starlink internet to attack the US, report claims; it left Elon Musk 'fuming' | Hindustan Times - Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZmxFdk1Ld1dtNlJSRjd1b2dvVk9PWkxFWm1HdklZZjRHWG5fWE1qRjRwaWhKNVNXbG5oRUxVb3UwbUxqVW1xbXFKR09qZk9kLWxKWUdaYW1LNW9pYXNSRGxBRUN4R3dla2hBNkw5SGlaZFJSbnhqOVdjRjh5cG5pNVNNTWpVMGJ1S0VaMFhiRFZZWTBBdXZUMnItSll4dm1wWXhUTVE4Nmt0VERmQWdHdllPTUpZUHh0cGJOY282cGVuczhWRl9XMDZkcGV6Qk9iNDhTN2ROYXZZSGRtckNaaThJNGVnbmfSAewBQVVfeXFMT2RFWFlRODNydElzV1MzLXF6LUdLcG9rZkFhdE9tdHJUVno4WHNpX24zV1M0d0ZtSlFaM0habFVyb0pHOE5mTEIzZDA0eEpQNWFDV0dpMmFPSzFhcGU1Y3c2OFNZYU8zdm1jTVdTelFWNGJ4TTFGQzhWaGhlc1E2ZXUya3Ewc2toNS1seVZmUTNXSXppb2ozcWNfbkhYOHNOaWxBX2praDNhYjhhVnJKRkp1VGpEdk9UU3N0V1VKSmZDV1paMWVHeVUtUGd0SkY4WnJvWnZIRmMtVEdoM3VCNjlQUVdiZm5mS0JoRGE?oc=5",
-        "published": "Sat, 28 Nov 2026 21:26:36 GMT",
-        "source": "Hindustan Times"
+        "title": "Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief? - Live Law",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYzRqOWRCelozTEVlQmRueV9DNkZCdlJOSnItVURlZkNGbFBiN1UxeUEybDVpRUV6MmNoZ053WUhMVDhhT3JOeS1GeE9HVWJMdXpjNFk4Z3N6YlB3UDllZHY5Ny1XRWhhTEJnUEUyNVdRRFByc1NoU09ZTC1TazQ1WGszQ0l3cmlDZDZmZlhDaVpDM2pKR19ZM0szYjUydW0tSlhQNFR1d0FxM0hlaGxJSFJobmJPUHRvWmtLUEw0Rmh1NkhJMWFNTlJyODJCdzQ5NlBqcXNoQdIB3AFBVV95cUxQRmgwN205aFM2eExkZ0VOaVh5RVF2UEF1RjJqbFVrVDNpRVlreHFpYmlyZHdMWW5iZDVMTnAyLWdMSkg4ZHI1NW54ZkRYRHJmTUNWUnMzc3BQb3RfbjNZbDhqTUhrRnRZWVVsN1B4c2NXM09PZzNxWHZxOVpMUjNsQi11cnFwb1ZiUlYwSzhtSVMxd3dPQ2tfSVlzeUxtS2Nvb19vUmYtQm9pTkVrVXJPTmNWc2hPU3ZQaUZVbXVGTnlUN1N4dENYX0ZvbUZac3ZNNnlLaE1ZcmpwRHM2?oc=5",
+        "published": "Sun, 29 Nov 2026 09:18:37 GMT",
+        "source": "Live Law"
       },
       {
-        "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmRRZW52dkgyQ0k2dlltXzJ3S0FPWHFzYVJfWXFENmpfRlFHYnBBQ3dZbkRqbk1LQVktMjM4SENvdjVNWXVPWG02aXRpOG0zYnlTNHU4U1FuS0VlQmZpYU5INUNLSWVfeURJRzVWOUUzTGc3ZVM4WjBPTTJUY3c5MV9EaE1UWlNDSWpMQXl6MGFQSExDUFJXUGJFQnJlMDFjekFwaHVzTjJlTVNoOE95aXZZbmFucVRRLTFZbGp4dDNUOGFzYnV1NzRXOW9ZRm8?oc=5",
-        "published": "Sat, 28 Nov 2026 12:31:09 GMT",
+        "title": "Congress directs all Lok Sabha MPs to close ranks as Centre prepares to push delimitation Bills - The New Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObG5pRnI1M0Nmb0VFTDZOWm0weE1RTDNycFMxUm1JVTg4X3V1U040Z09MeVlqZnF5eDlTblV6QWRiWDlHbE4wMjljM2xEVGZEcXhscjJPMmxlU2pPZjJ4U0VVTXVlRlZaS0xNX0xWT21UYUhsa0hsTHN4R3lPc2xnRmxYLWoyekpDOFN4ZGc4UldEVno5WE5lZzFndVY2eFdhMHVtT2JPSFl4QUdpTWtSTWZCTDVXTERYdjFMUWhFejl2YXZBeDFyaFp6ZWZoTEZPQWNqcGltRU1hdUN1dGFv0gHsAUFVX3lxTE1WMUhuRHJRMmZ0cWFNNmxfWFRlNkZDLWFCRWpzc2pRb3NnZ2M2YXBBQTBvRFc1MFNLWHJMSXVUdUxfN1UzSno5R1BIUkVEVTQ3NjZqWlpta3dmeS03SGxjd0ZmUzE4cUVWam0tWmdWaEl6ZDVnaTdsWEl4LTJhcl9ZVkhEX0V6UTJLc2xhSkI5cHpPdUp4ZURGWHpCZ0xsd05aQWFwTXh2ZlFVRG9JaUM2UXU4ckZzbUpIemV2cHMtYy1OMEJrMG82MUs1OUM3bzJCUlZzOWs3aUNFdjZKV2FGRFJDS1pycmd5VTJs?oc=5",
+        "published": "Sun, 29 Nov 2026 08:36:50 GMT",
+        "source": "The New Indian Express"
+      },
+      {
+        "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+        "published": "Sun, 29 Nov 2026 08:59:43 GMT",
         "source": "Reuters"
       },
       {
+        "title": "Drug addiction major challenge to dreams of youth: PM Modi - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZkFCc3ZWajNCZTE2NkNGa0JjdERpN3hVUHJSOUw5MWt1dDFFalBLX1FBMDVLZlNobGF4RXgtNFUzOXJraTJuOG1aU0pSakhTcFlkWW5td0RUSnVPRDc2OGd6QWdkYUlTUFdFYkdpM3RIdTRnQnM5Z0ZGcGtxNGtxQmFSZ1JJd1F6UEs3Q0x6VEdlbjdRX0IzN3N1elB3NExYdWIzcEhKMFlNczJPSmE1T090RkpFR00?oc=5",
+        "published": "Sun, 29 Nov 2026 06:27:18 GMT",
+        "source": "The Hindu"
+      },
+      {
+        "title": "I got offers too: Uddhav Thackeray urges Pawar to put Maharashtra first over delimitation - India Today",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlRqR3BwRWxzcmg2MmlMaWUwOVRHSmc2Wll6dTd1VVRyTW5KWnNUNDU3T2IwX1pzOURzQU9hWTBjX3Q1X3lsNUk3dTlpaGhkUW9kT1hoLUJMcXVrU1N4dXNsNzhLUUdLcUFFa3RHdHdNMmptZTEtdEtwdWdCQ3RoRDVrZ2s0NTdRQUs3bXdFMmw2LU5RQVlNN3hhc1VYSUtST2paSzNIbC1tMW41SlBBbGUtY3FqQVVJd05CbzdR0gHDAUFVX3lxTE5seWppa3RhRi1UVGVKZFFyOU9QTFR2YUxpZHpjeVhpb1pjZGJNRk52dHR2MmtzRHI5dGRwNW9nZHVPWkJhZ1B4b2xCRWZlX2FyTlVsQnRhLTNTLWNYRmxtT0JnS2UySWFQLWZPVUdMY19RRHlMRzd3Smd1UUY1dEl0VFFvYW45eVN1NURSZEhjRExhVDRtbzFCMjE0WGVVWVRKdTZ0S1RNMlFYUXBhd3ROY3lOcUtRVVEzNDdMZHFpRmRhNA?oc=5",
+        "published": "Sun, 29 Nov 2026 11:42:55 GMT",
+        "source": "India Today"
+      },
+      {
+        "title": "Punjab AAP MLA Charanjit Singh joins Akali Dal after ticket snub - Rediff.com",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRl9Kb1p4a3J2TXdHXzc3bXMyVUQ5aF85TjVSRWVEeE0wZmMtVHN0RXh5YlRUTk9BNlpCMVhpQW41cDVtdXJwMUFoTWc2QllPNi1YV0RKcGhtUDM3SF84RHJRTTQxcEhTbTRkd3hwR2FSMUpZV1BCUFZxcUhOSUZua3JTZFVJQk14ZW5PNUswUi1GVGI0a1ZmV0hiUDTSAaIBQVVfeXFMTmhTckp3MjRHTTVPLWlHWHlZTFlsTlhPRFRnNmVBZTRsUS1IV3hiV3RmeW5GdWRYWFFadVhuS2R4bjd3eExMZ2xLMVJWU1pMSmx5ZFNFSlUxM0VXb1U5NzJ6SlRndVlSNWRQNGxfb1g1WF9iXy1CWGtwVWRDV0x1UHVxUEVOQ0t2QmswdkJMV1NQZTZVeFJzSHFrZG9wQ3lVNk5B?oc=5",
+        "published": "Sun, 29 Nov 2026 07:43:31 GMT",
+        "source": "Rediff.com"
+      },
+      {
+        "title": "No govt accommodation yet, ex-VP Jagdeep Dhankhar moves into private house | India News - Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUERRbXdYaUdad2ZyelR6VEMyMEt4SjJQbkpSbmZnUHc0ek9JTUxreGQ5aXNUcnJ5RW1BWFR1aFZlWlVpVXFOMUxSTktRZmlVMjQwV3NuOVpsNXBMSi1Ea2dGaUV5Y2xsVjEwV2p1Q2xxTktXTXVYNWMyZEpMRFNjM1FmOFpDWmpIblN0MEd2Z0JuZVk0dWZDS25UbGJSVC1XUmRfVDJZeE00elM3NG9sZVpWcVZaNUVpY1c3SzJUdWZPejMw0gHKAUFVX3lxTE15UHlXZ1FFLUxEb2xMZVR2RldxWjM1ZG9FcTZheEgzcF9tZXJqZkNMWkVxNnpWYmd1bzdSTTkxQ1lkSVRoVmdkYko2ZHJZalZPb1BtZENabXFaNXFoZ2JIeFR4WWljSEJPNmZrTGx4RmNwNzRVYkxNc1UyanZyUXhMNmFWWkZBR243d1k4c3FNdFJSNE52NzJmcVhlaWtWcl9jaVoyUE1DRUU3TDlmQlhlOVJQMTR2Y0RuN1V3NE5leHBtdWJFV1o0YXc?oc=5",
+        "published": "Sun, 29 Nov 2026 07:32:12 GMT",
+        "source": "Hindustan Times"
+      },
+      {
         "title": "A warm-up vote in Taiwan - The Economist",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVE9aUzNJN0tiNE9fQlI3M2Nud08zdFNYOTNCYjBncmN4TWFVMTNqQzZvanJWbzRQV214d2NpLS14Rmx6VGlSQzVhcW0xZnVxTW5SQ3dwUEdNOUxseUpKc0IyZ1IzRUwwWGVfWEdTVVlPdXlTNnlsVHdIYlVneElwcWVnSjVRQ0w1ZzhoWWZoWll4c2FkVG9v?oc=5",
-        "published": "Sat, 28 Nov 2026 00:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUThTdWIxLWJiVkE5bmlBRjZ5QUItNW43R2w5TTJkMkhwZGttVWhDS0dsYk1Za20xMmdISmg3V0hGYTM3Q192ajlDUFJyallMVzAzZ3V1YkhoWU9kYlNwOFZySDQ3YTJDeEdIWE5fd3NKOGY5bGdoVl9lLTBQVjFVcGE4UGY3RE9LdTdFZ0NQUFhNUzg0Q3lv?oc=5",
+        "published": "Sun, 29 Nov 2026 06:46:32 GMT",
         "source": "The Economist"
       },
       {
-        "title": "India sees robust growth momentum, flags El Nino, West Asia risks - Moneycontrol.com",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVWZ3WW40QXdLcVJLMlpJcVlhMnJjZktyXzhCajN5U2dibWxaR3dmUVBFQUxHU1RBQUlFUXlmcWhjZW51UElMRVRqSzltX0d2bGVKekZhblBqLV9JNHZxODAwdWtKYVJzbkJKS3FnOG43X2VVQVlhVDB5M29kQk82QUtWWEd5eVZrQ3h0UTIzd19jT3NmQTFWTFh1eWpFZEt5NkRmV2xWX2pnODlYc0NGYVpkdFl4YWJEMXM4OWk3NkhackhEbE04?oc=5",
-        "published": "Sat, 28 Nov 2026 12:05:00 GMT",
-        "source": "Moneycontrol.com"
+        "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+        "published": "Sun, 29 Nov 2026 10:44:12 GMT",
+        "source": "Reuters"
+      },
+      {
+        "title": "Spain votes in snap election dominated by housing and immigration issues - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWVSRWR1RW4wY0czY1NNQUxSQVM4dFVfd3kwYTFzWkFvWGplV3psZndoek1PR2g4MkZKWEpoZld4Vl9RU3JzR05kVlRVdXF5QTRMU2dBUm9qSjV5WmIyNzF3RlpoYldkbW9JLW0wVE13ZFhuOHc1MFFQTUJkU3Z4UXJyd3JVVV8wTER0TGZxUndWRzViNU9sQUNsRVZLZ2d6WGNpaE1wOEhBZlh3cmhrSms5cXjSAboBQVVfeXFMUEEwUWxJejRJa2NTcF9aME9kaDRfUkNfc0VaTzBOV0VSejhscFNhOFRxa3RlNjVyYXZCcEhmcTBOLU54UHpOWHdWNWF5ZWQzUVB0TDU2VkREdGNaVDFSakxfNkwtWTZjdGRTLWhYUGhfRzF2X3Z5RkJBMHJ1Uk5UT1BiWEZYbUMtanFZQ2RmVGM3ZmxqV1IydUpDNTFxLWszREprTXVGSklxeDZxRFVpYlh1ZEpEbWtpZHR3?oc=5",
+        "published": "Sun, 29 Nov 2026 08:04:42 GMT",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "'Go Around, We're Having A Big Earthquake': Moment US Flight Aborted Landing - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUXV3TUlkQVFoTTZ2YU84UGhPMGRjMElmWlBFSExibDJwaXVhTllzUkhzSE5raTl1dTNMbDRCMl9KX0o3RTFfckUwMW1zdVpVVndYYWFRcUxPZzRYZkNNUGZpS1JFTHVTV2FCMlBaQTJ2VTZVcGROVHg4Z1BIOW44bU1QVk5aV2NBbl9WSi1ZM2FmNjZ2OTdGRkxzemNDRVJVcFN5NDVYNF9na0V6N2VZenhHVEdrd3hyLTNsS3h5LTVHc3M?oc=5",
+        "published": "Sun, 29 Nov 2026 01:52:49 GMT",
+        "source": "NDTV"
+      },
+      {
+        "title": "Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdFRIdGhiSUlXQVpGTmRlZmkxck9LNHZDcHF6WXNiM1QtbHY4d3laeExhaUx3clM2bXVBdGFRdGZzVkFmN1NFeFc4WlNMNnQ0SU1zOU5iYkowQUt3Z24wNy1VVXpZR2stNUktbHV5azdBSUIyejUzMUUzUldOeWN1OUhxenNYTFl2RmFYWTZqdGR3VEhuZXA3TlpWWHpTWHB0RVV0QzMzMTZoYVpKbWRmUzM0dUZNSFBDbUwwR3BObEFjYmdkNXNGLUVGVFZlcWJTdXBhOTBkWWpnREZkV1HSAeQBQVVfeXFMUHVTbWNCVFE1YnZYQjNKRGZKMmxYYTljTUpING5ZN2duOEVkZDRQTjhTNjRmZVdvQkZ0dlkzNlZlR0JlNE5OMUdORzZ3ZzdlejFJOUJMSDlSY1lGVnFtSFh2MndGZzVEdjBQTzRQUm9YLUpVT1hlOTBiWDc4QjBLZy1ibDBNNlptM0k1OS1waTAzTUxjVUk5cEszb241YnM0ejBEU0dpbUVYdDZRYlUwdTVubHc0dW5YOVltWEdxcDh5VHo4ZHlvUkprekpMejlxWTlPelRkMnBxNlpOc0c5WEl2Y2ly?oc=5",
+        "published": "Sat, 28 Nov 2026 16:14:57 GMT",
+        "source": "The Hindu"
       }
     ],
     "toi_bengaluru": [
+      {
+        "title": "Bengaluru man buys Rs 55,000 twin recliner from Royaloak, gets defective replacement despite repeated complaints; consumer commission orders refund with 6% interest and Rs 40,000 compensation and costs",
+        "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-buys-rs-55000-twin-recliner-from-royaloak-gets-defective-replacement-despite-repeated-complaints-consumer-commission-orders-refund-with-6-interest-and-rs-40000-compensation-and-costs/articleshow/136259733.cms",
+        "published": "2026-11-29T10:21:06+05:30",
+        "source": ""
+      },
       {
         "title": "A week of giving back under #IamBengaluru – Volunteer for Parks: Green guardians take charge, one park at a time",
         "link": "https://timesofindia.indiatimes.com/city/bengaluru/a-week-of-giving-back-under-iambengaluru-volunteer-for-parks-green-guardians-take-charge-one-park-at-a-time/articleshow/136253958.cms",
@@ -444,7 +268,7 @@
         "source": ""
       },
       {
-        "title": "Life convict jumps parole in Karnataka, marries psychiatrist &amp; caught after burglary",
+        "title": "Life convict jumps parole in Karnataka, marries psychiatrist and caught after theft",
         "link": "https://timesofindia.indiatimes.com/city/bengaluru/life-convict-jumps-parole-in-karnataka-marries-psychiatrist-caught-after-burglary/articleshow/136251399.cms",
         "published": "2026-11-28T22:02:00+05:30",
         "source": ""
@@ -454,17 +278,13 @@
         "link": "https://timesofindia.indiatimes.com/city/bengaluru/crane-choked-by-plastic-jolts-bengalurus-park-volunteers-into-action/articleshow/136251241.cms",
         "published": "2026-11-28T21:50:37+05:30",
         "source": ""
-      },
-      {
-        "title": "Karnataka govt spares Turahalli forest, plans mega tree park on adjoining land",
-        "link": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-govt-spares-turahalli-forest-plans-mega-tree-park-on-adjoining-land/articleshow/136250935.cms",
-        "published": "2026-11-28T21:31:00+05:30",
-        "source": ""
       }
     ]
   },
   "weather": null,
   "errors": [
-    "weather: HTTP Error 500: Internal Server Error"
+    "google_news_bengaluru: HTTP Error 503: Service Unavailable",
+    "google_news_traffic: HTTP Error 429: Too Many Requests",
+    "weather: HTTP Error 429: Too Many Requests"
   ]
 }

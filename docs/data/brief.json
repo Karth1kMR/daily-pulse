@@ -1,146 +1,140 @@
 {
  "date": "2026-11-29",
- "edition": "morning",
+ "edition": "evening",
  "city": "Bengaluru",
- "generated_at": "2026-11-29T07:34:17+05:30",
- "read_seconds": 85,
+ "generated_at": "2026-11-29T19:33:59+05:30",
+ "read_seconds": 80,
  "edge": {
-  "id": "steep-discount-fake",
+  "id": "card-skim",
   "category": "Money trap",
-  "title": "The discount that's too deep",
-  "anchor": "A report finds 90% of Bengaluru consumers have bought fake products, and a trade association warns that steep online discounts can signal counterfeits, The Times of India reports.",
-  "setup": "A branded product you know well — earbuds, a perfume, a pair of running shoes — shows up online at 60–70% off. The photos are the brand's own, the listing has thousands of ratings, and the sale ends tonight. It arrives looking right, and you only find out months later when it fails, or never find out at all.",
-  "tell": "If the discount is deeper than any honest seller's margin could cover, you're not getting a cheaper version of the product — you're getting a different product.",
+  "title": "The machine that didn't work the first time",
+  "setup": "At a fuel pump on the way home, or paying the bill at a busy restaurant after a weekend outing: your card is taken out of sight, or the POS machine 'fails' and needs a second swipe, or the ATM card slot looks slightly proud of the panel. The failed transaction is the part worth noticing.",
+  "tell": "Your card leaving your sight, or a swipe that mysteriously needs doing twice.",
   "move": [
-   "Before paying, open the seller's name on the listing, not just the platform's, and buy branded goods only from the brand's own store or a seller the brand lists as authorised.",
-   "For electronics, check the serial number or IMEI on the brand's own website the day it arrives, while the return window is still open.",
-   "Record a short video while unboxing anything expensive; it is your evidence if the item is fake or wrong.",
-   "If it turns out fake, raise a return or complaint with the platform in writing first, then go to the National Consumer Helpline (1915) or e-daakhil.nic.in."
+   "Never let the card leave your hand — carry it to the machine, or ask the machine to come to you.",
+   "Tap beats dip beats swipe. The magnetic stripe is the only part that can be cloned wholesale.",
+   "Tug the ATM card slot before inserting; skimmers are overlays and they move. Cover the keypad with your other hand regardless of who's around.",
+   "Turn on transaction alerts for every amount, not just large ones — test transactions are small on purpose."
   ],
-  "why": "A genuine product has a floor price: what the brand charges its distributors, plus tax and the seller's margin. A price far below that floor can only come from three places — old stock, stolen stock, or a fake — and only the fake is available in unlimited quantity. Ratings and brand photos cost a counterfeiter nothing to copy, so they say nothing about what is actually in the box. The listing's seller name and the brand's own serial check are the two things a faker cannot cheaply produce.",
-  "variants": "Same shape: 'export surplus' branded clothes on Instagram, 'original' spare parts at a fraction of the service-centre price, cosmetics at a flash-sale price on an unknown site.",
+  "why": "Cloning needs two things: the stripe data and the PIN. The 'failed' swipe captures the first; the camera or overlay captures the second. Defeating either half defeats the attack, which is why keeping the card in view is disproportionately effective.",
+  "variants": "Same shape: a waiter 'who'll bring the machine' and returns slowly, free-Wi-Fi payment pages, QR codes pasted over the shop's real one.",
   "scenario": {
-   "question": "A shopping app shows branded wireless earbuds that normally sell for ₹14,000 at ₹4,200, 'sale ends at midnight', with 3,000 four-star ratings. What do you do?",
+   "question": "Paying for dinner, the waiter takes your card to the counter, comes back and says the machine failed and he needs to swipe it once more. What do you do?",
    "choices": [
     {
-     "text": "Open the seller's name on the listing. If it isn't the brand's own store or a seller the brand lists as authorised, skip it. If you do buy, record the unboxing and check the serial number on the brand's website the same day.",
+     "text": "Ask for the machine to be brought to the table, tap or insert the card yourself, and check your SMS alerts for the 'failed' attempt before paying again.",
      "verdict": "best"
     },
     {
-     "text": "Buy it — 3,000 ratings and the brand's own photos mean it must be genuine.",
+     "text": "Hand the card back so he can try again at the counter — machines fail all the time.",
      "verdict": "trap"
     },
     {
-     "text": "Buy it quickly before midnight and deal with any problem later through the platform.",
+     "text": "Tell him your PIN so he can finish it quickly while you wait.",
      "verdict": "trap"
     },
     {
-     "text": "Message the seller and ask whether the product is original before ordering.",
+     "text": "Pay by UPI instead and forget about the failed card attempt.",
      "verdict": "risky"
     }
    ]
   }
  },
  "lens": {
-  "id": "costly-signals",
-  "name": "Costly signals",
-  "one_line": "A signal is only trustworthy if it is expensive for a liar to fake.",
-  "detail": "We rely on cheap markers of trust: a local phone number, a logo, a polished video, a confident tone. They work only while faking them costs more than the fraud earns. When technology makes a marker cheap to copy, it stops carrying information, and you must switch to something the faker cannot produce cheaply.",
+  "id": "sunk-cost",
+  "name": "Sunk cost",
+  "one_line": "Money and time already spent are gone, and should carry zero weight in what you do next.",
+  "detail": "Rationally, only future costs and benefits matter. Psychologically, abandoning something feels like converting an investment into a loss, so people escalate — another year in the wrong job, another ₹50,000 into a failing car, another two hours of a bad film. The trick that works: ask what you'd advise someone who'd just arrived at this exact situation with no history.",
   "elsewhere": [
-   "A letterhead or PDF 'offer letter' versus a verified company email domain.",
-   "A five-star review count versus a reviewer with a long, varied history.",
-   "A flat shown in a video versus a key that turns in the lock."
+   "Government projects continued because of money already spent.",
+   "Relationships extended by their length rather than their state.",
+   "Reading a book to the end because you're halfway."
   ],
-  "test": "What would this signal cost a liar to fake? If almost nothing, treat it as no evidence.",
-  "today": "Diljit Dosanjh's concert at BIEC goes ahead today despite a bomb threat that named the venue and a metro station, several outlets report, and Amitabh Bachchan's home has been threatened for a fifth time. A threat by email or message costs the sender almost nothing, so on its own it carries very little information, which is why police check, step up security and keep the event on rather than cancel. Apply the same test to the forwards you'll see today: a scary message is cheap; an official police advisory is what should change your plans."
+  "test": "If I were arriving at this fresh today, with nothing already invested, would I choose it?",
+  "today": "A Bengaluru man who paid ₹55,000 for a Royaloak twin recliner got a defective replacement despite repeated complaints, and a consumer commission has now ordered a refund with 6% interest plus ₹40,000 in compensation and costs, The Times of India reports. The money already paid is what keeps buyers in a replace-and-wait loop; it is gone either way. The only useful question is which route gets you a working product or your money back from today, and a written complaint followed by the commission is one that demonstrably works."
  },
  "moved": [
   {
    "tag": "Commute",
-   "what": "Diljit Dosanjh's concert at BIEC is on today, with traffic restrictions near the venue and police warning of slow traffic on NH-4 / Tumakuru Road, The Hindu and The New Indian Express report.",
-   "so_what": "If you're driving out on Tumakuru Road this afternoon or evening, leave well ahead of the crowd or go another way. If you're going to the show, carry little: security checks are tighter after the threat."
-  },
-  {
-   "tag": "Worth booking",
-   "what": "Airfares are still about 28% above pre-festival levels three weeks after Diwali and Chhath, with wedding-season demand keeping them up, The Times of India reports.",
-   "so_what": "Don't wait for December fares to fall back on their own. If your dates are fixed, book now; if they're flexible, compare midweek flights against weekend ones before choosing."
-  },
-  {
-   "tag": "Prices",
-   "what": "Poor rains have hit groundnut supplies for Basavanagudi's Kadalekai Parishe, and prices have risen sharply, The Times of India reports.",
-   "so_what": "Expect to pay more per kilo at the fair this year, and ask the price before the vendor weighs it out, since the old rate is no longer a safe guess."
+   "what": "Diljit Dosanjh's concert at BIEC is on tonight, with traffic restrictions near the venue and police warning of slow traffic on NH-4 / Tumakuru Road, The Hindu and Bangalore Mirror report.",
+   "so_what": "The crowd leaves together at the end of the show, so Tumakuru Road and the roads around BIEC will be slowest late tonight. If you're heading that way after dinner, go before the show ends or use another route."
   },
   {
    "tag": "Your record",
-   "what": "A defeated Congress candidate in Bengaluru's tech corridor lost his election petition over a delay in paying ₹2,000, The Times of India reports.",
-   "so_what": "In any formal filing, the fee and its deadline are part of the case, not an afterthought. When you file a consumer complaint, an RTI appeal or a tax response, pay the fee the same day and keep the receipt with the filing."
+   "what": "A consumer commission has ordered Royaloak to refund a Bengaluru buyer for a ₹55,000 twin recliner, with 6% interest and ₹40,000 in compensation and costs, after he got a defective replacement despite repeated complaints, The Times of India reports.",
+   "so_what": "If a seller keeps 'replacing' instead of fixing, stop arguing on the phone. Put every complaint in writing or email, keep the invoice and photos, and if it drags on, the consumer commission can award interest and costs, not just the price."
   },
   {
-   "tag": "Safety",
-   "what": "A metal bolt was found in a vada served on the Bengaluru–Belagavi Vande Bharat Express, and IRCTC has ordered action, The Times of India reports.",
-   "so_what": "If you find something wrong in food on a train or flight, photograph it on the tray before handing it back, and complain with your PNR and coach number. Evidence collected on the spot is what makes the complaint go somewhere."
+   "tag": "Civic",
+   "what": "Over 17,000 people are to benefit from Greater Bengaluru Authority (GBA) welfare schemes after a long wait, The New Indian Express reports.",
+   "so_what": "If you or someone in your household applied for a GBA or former BBMP scheme and heard nothing, this is the time to check the application status with your ward office rather than assume it lapsed."
+  },
+  {
+   "tag": "Worth visiting",
+   "what": "Cubbon Park's flower festival features 15 lakh flowers, Hoysala-style architecture and a floral Namma Metro train, Curly Tales reports.",
+   "so_what": "Weekend crowds are heaviest; a weekday morning visit is the easier way to see it, and the metro is simpler than parking near Cubbon Park."
   }
  ],
  "carry_over": {
-  "id": "phone-snatch",
-  "prompt": "Your phone has just been lifted from your bag on a crowded bus, with UPI, net banking and your email on it. What is the tell?",
-  "answer": "The sequence is SIM, then banking, then handset — in that order, and the order is the whole thing."
+  "id": "steep-discount-fake",
+  "prompt": "A branded product you know well shows up online at 60–70% off, with brand photos and thousands of ratings, and the sale ends tonight. What is the tell?",
+  "answer": "If the discount is deeper than any honest seller's margin could cover, you're not getting a cheaper version of the product — you're getting a different product."
  },
  "quiz": [
   {
-   "question": "An online listing offers a well-known branded product at a steep discount. What does today's Edge say to check first?",
+   "question": "According to today's Edge, which moment is the tell for card skimming?",
    "options": [
-    "The number of ratings",
-    "The seller's name on the listing",
-    "Whether the photos look official",
-    "How long the sale lasts"
+    "The bill is higher than expected",
+    "Your card leaves your sight, or a swipe needs doing twice",
+    "The shop only takes cards",
+    "The machine prints a long receipt"
    ],
    "answer": 1,
-   "why": "Ratings and brand photos cost a counterfeiter nothing; whether the seller is the brand or an authorised seller is what a faker can't cheaply copy."
+   "why": "Cloning needs the stripe data and the PIN; a 'failed' swipe out of sight captures the first."
   },
   {
-   "question": "According to the report in The Times of India, what share of Bengaluru consumers have bought fake products?",
+   "question": "Which way of paying by card does the Edge rank as safest?",
    "options": [
-    "30%",
-    "50%",
-    "75%",
-    "90%"
-   ],
-   "answer": 3,
-   "why": "The Times of India: a report finds 90% of Bengaluru consumers bought fakes."
-  },
-  {
-   "question": "Which road do police expect to slow down for Diljit Dosanjh's BIEC concert on Sunday?",
-   "options": [
-    "Hosur Road",
-    "Old Airport Road",
-    "NH-4 / Tumakuru Road",
-    "Mysuru Road"
+    "Swipe",
+    "Dip",
+    "Tap",
+    "Telling the PIN to the waiter"
    ],
    "answer": 2,
-   "why": "The New Indian Express and Deccan Herald: traffic snarls are expected on NH-4 / Tumakuru Road."
+   "why": "Tap beats dip beats swipe: the magnetic stripe is the only part that can be cloned wholesale."
   },
   {
-   "question": "How far above pre-festival levels are airfares three weeks after Diwali and Chhath?",
+   "question": "What did the consumer commission order in the Royaloak recliner case?",
    "options": [
-    "About 8%",
-    "About 18%",
-    "About 28%",
-    "About 48%"
+    "A second replacement",
+    "Only the refund of ₹55,000",
+    "A refund with 6% interest plus ₹40,000 compensation and costs",
+    "A store credit"
    ],
    "answer": 2,
-   "why": "The Times of India: airfares stay 28% above pre-festival levels, held up by wedding-season demand."
+   "why": "The Times of India: refund with 6% interest and ₹40,000 compensation and costs."
   },
   {
-   "question": "What cost a defeated Congress candidate in Bengaluru his election petition?",
+   "question": "How many people are to benefit from GBA schemes after a long wait?",
    "options": [
-    "A missing signature",
-    "A ₹2,000 delay",
-    "A wrong constituency name",
-    "Filing in the wrong court"
+    "Over 1,700",
+    "Over 7,000",
+    "Over 17,000",
+    "Over 70,000"
    ],
-   "answer": 1,
-   "why": "The Times of India: a ₹2,000 delay cost him the petition."
+   "answer": 2,
+   "why": "The New Indian Express: over 17,000 to benefit from GBA schemes."
+  },
+  {
+   "question": "How many flowers are on show at the Cubbon Park flower festival?",
+   "options": [
+    "1.5 lakh",
+    "5 lakh",
+    "15 lakh",
+    "50 lakh"
+   ],
+   "answer": 2,
+   "why": "Curly Tales: 15 lakh flowers, Hoysala architecture and a floral Namma Metro train."
   }
  ]
 }
