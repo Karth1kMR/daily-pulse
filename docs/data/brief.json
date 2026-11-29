@@ -1,149 +1,146 @@
 {
- "date": "2026-11-28",
- "edition": "evening",
+ "date": "2026-11-29",
+ "edition": "morning",
  "city": "Bengaluru",
- "generated_at": "2026-11-28T19:34:29+05:30",
+ "generated_at": "2026-11-29T07:34:17+05:30",
  "read_seconds": 85,
- "weather": {
-  "now_c": 23.7,
-  "condition": "Clear",
-  "high_c": 28.2,
-  "low_c": 19.6,
-  "rain_chance_pct": 2,
-  "tip": "A clear, dry evening at 23.7° with a 2% chance of rain, dropping to about 19.6° overnight, so weekend crowds will be out at the planetarium exhibition and the concerts. Crowds are where phones get lifted: front pocket, zip closed, and know your IMEI before you leave home."
- },
  "edge": {
-  "id": "phone-snatch",
-  "category": "Safety",
-  "title": "The first twenty minutes after your phone goes",
-  "anchor": "A serial PG intruder in Bengaluru, out on bail, flashed women and stole phones before he was held, The Indian Express reports; The Hindu says he was shot in the leg while resisting arrest.",
-  "setup": "Phone gone — lifted from a PG room or a bag on a crowded bus, snatched at a signal, left in an auto. The handset is the small loss. What's sitting on it: UPI apps, bank OTPs arriving by SMS, email that can reset every password you own, photos of documents.",
-  "tell": "The sequence is SIM, then banking, then handset — in that order, and the order is the whole thing.",
+  "id": "steep-discount-fake",
+  "category": "Money trap",
+  "title": "The discount that's too deep",
+  "anchor": "A report finds 90% of Bengaluru consumers have bought fake products, and a trade association warns that steep online discounts can signal counterfeits, The Times of India reports.",
+  "setup": "A branded product you know well — earbuds, a perfume, a pair of running shoes — shows up online at 60–70% off. The photos are the brand's own, the listing has thousands of ratings, and the sale ends tonight. It arrives looking right, and you only find out months later when it fails, or never find out at all.",
+  "tell": "If the discount is deeper than any honest seller's margin could cover, you're not getting a cheaper version of the product — you're getting a different product.",
   "move": [
-   "Block the SIM first, from any phone. While it's live, every OTP you own is being delivered to the thief.",
-   "From a laptop: sign out of all sessions on Google/Apple, then freeze UPI and net banking.",
-   "Block the handset itself on ceir.gov.in using the IMEI — it bricks the device across all networks in India. File the FIR; you'll need it.",
-   "Keep your IMEI somewhere that isn't your phone. Today."
+   "Before paying, open the seller's name on the listing, not just the platform's, and buy branded goods only from the brand's own store or a seller the brand lists as authorised.",
+   "For electronics, check the serial number or IMEI on the brand's own website the day it arrives, while the return window is still open.",
+   "Record a short video while unboxing anything expensive; it is your evidence if the item is fake or wrong.",
+   "If it turns out fake, raise a return or complaint with the platform in writing first, then go to the National Consumer Helpline (1915) or e-daakhil.nic.in."
   ],
-  "why": "People instinctively chase the hardware and lose the accounts. The thief's value is almost never resale — it's the twenty-minute window where your SMS inbox is in their hand. Speed on the SIM beats everything else combined.",
-  "variants": "Same shape: a lost wallet (cards before cash), a compromised email (sessions before password), a stolen laptop (remote wipe before FIR).",
+  "why": "A genuine product has a floor price: what the brand charges its distributors, plus tax and the seller's margin. A price far below that floor can only come from three places — old stock, stolen stock, or a fake — and only the fake is available in unlimited quantity. Ratings and brand photos cost a counterfeiter nothing to copy, so they say nothing about what is actually in the box. The listing's seller name and the brand's own serial check are the two things a faker cannot cheaply produce.",
+  "variants": "Same shape: 'export surplus' branded clothes on Instagram, 'original' spare parts at a fraction of the service-centre price, cosmetics at a flash-sale price on an unknown site.",
   "scenario": {
-   "question": "It's 21:30 and your phone has been lifted from your bag on a crowded BMTC bus. A friend hands you theirs. You have UPI, net banking and your email on the stolen phone. What do you do first?",
+   "question": "A shopping app shows branded wireless earbuds that normally sell for ₹14,000 at ₹4,200, 'sale ends at midnight', with 3,000 four-star ratings. What do you do?",
    "choices": [
     {
-     "text": "Call your mobile operator from your friend's phone and block the SIM now. Then, from a laptop, sign out of all Google or Apple sessions and freeze UPI and net banking, block the handset on ceir.gov.in using the IMEI, and file the FIR.",
+     "text": "Open the seller's name on the listing. If it isn't the brand's own store or a seller the brand lists as authorised, skip it. If you do buy, record the unboxing and check the serial number on the brand's website the same day.",
      "verdict": "best"
     },
     {
-     "text": "Keep calling your own number in the hope that whoever has it picks up and agrees to return it.",
+     "text": "Buy it — 3,000 ratings and the brand's own photos mean it must be genuine.",
      "verdict": "trap"
     },
     {
-     "text": "Go home, sleep on it, and visit the operator's store for a duplicate SIM in the morning.",
+     "text": "Buy it quickly before midnight and deal with any problem later through the platform.",
      "verdict": "trap"
     },
     {
-     "text": "Spend the first half hour tracking the phone's location on a map and heading there yourself.",
+     "text": "Message the seller and ask whether the product is original before ordering.",
      "verdict": "risky"
     }
    ]
   }
  },
  "lens": {
-  "id": "more-looking-more-finding",
-  "name": "More looking, more finding",
-  "one_line": "A rise in what gets found often means more people are looking, not that more is happening.",
-  "detail": "Every count of failures, frauds or faults is really two numbers multiplied together: how often the thing happens, and how hard anyone is looking for it. When a regulator starts testing, a police unit starts a drive, or a hospital buys a better scanner, the reported number jumps even if reality has not moved. The reverse matters more for daily life: the products, landlords and companies that have never appeared in a failure report have usually not been cleared, only not been checked. Absence of bad news is evidence of a test only where a test was actually run.",
+  "id": "costly-signals",
+  "name": "Costly signals",
+  "one_line": "A signal is only trustworthy if it is expensive for a liar to fake.",
+  "detail": "We rely on cheap markers of trust: a local phone number, a logo, a polished video, a confident tone. They work only while faking them costs more than the fraud earns. When technology makes a marker cheap to copy, it stops carrying information, and you must switch to something the faker cannot produce cheaply.",
   "elsewhere": [
-   "A spike in reported cyber fraud cases after a new complaint portal launches, which partly measures how easy it has become to report.",
-   "A building with no recorded fire-safety violations because no inspector has visited it in years.",
-   "A used car with a clean record that simply has never been taken to an authorised service centre."
+   "A letterhead or PDF 'offer letter' versus a verified company email domain.",
+   "A five-star review count versus a reviewer with a long, varied history.",
+   "A flat shown in a video versus a key that turns in the lock."
   ],
-  "test": "Was this actually tested, or has it just not been looked at yet?",
-  "today": "India's bottled-water crackdown has widened after a new Bisleri sample was found with bacteria, Reuters reports. Each new failure is partly a sign that more samples are now being tested, so a brand that has not been named has not been cleared; it may simply not have been checked yet. Judge the water by the seal, the batch number and the date on the bottle in your hand, not by whether the brand has been in the news."
+  "test": "What would this signal cost a liar to fake? If almost nothing, treat it as no evidence.",
+  "today": "Diljit Dosanjh's concert at BIEC goes ahead today despite a bomb threat that named the venue and a metro station, several outlets report, and Amitabh Bachchan's home has been threatened for a fifth time. A threat by email or message costs the sender almost nothing, so on its own it carries very little information, which is why police check, step up security and keep the event on rather than cancel. Apply the same test to the forwards you'll see today: a scary message is cheap; an official police advisory is what should change your plans."
  },
  "moved": [
   {
-   "tag": "Safety",
-   "what": "India's bottled-water crackdown has widened, with a new Bisleri sample found to contain bacteria, Reuters reports.",
-   "so_what": "A well-known brand is not a test result. Buy only bottles with an intact seal and a legible batch number and date, and if anyone at home falls ill after drinking packaged water, keep the bottle: the batch number is what makes a complaint traceable."
-  },
-  {
-   "tag": "Money",
-   "what": "A Bengaluru woman gave a new ₹12,540 silk saree to Tumbledry for dry cleaning and got it back with burnt zari and black marks; a consumer commission has ordered the firm to pay her the full cost, The Times of India reports.",
-   "so_what": "Before handing over anything expensive for cleaning or repair, photograph it and have its condition written on the receipt. That record is what turns 'it was already like that' into a refund at a consumer commission."
-  },
-  {
    "tag": "Commute",
-   "what": "Trials have begun on the Metro Blue Line, with passenger services targeted for mid-2027, Construction World reports.",
-   "so_what": "Trials are not service. Keep planning airport and Outer Ring Road trips by road through 2027, and treat 'mid-2027' as the earliest date, not the expected one."
+   "what": "Diljit Dosanjh's concert at BIEC is on today, with traffic restrictions near the venue and police warning of slow traffic on NH-4 / Tumakuru Road, The Hindu and The New Indian Express report.",
+   "so_what": "If you're driving out on Tumakuru Road this afternoon or evening, leave well ahead of the crowd or go another way. If you're going to the show, carry little: security checks are tighter after the threat."
+  },
+  {
+   "tag": "Worth booking",
+   "what": "Airfares are still about 28% above pre-festival levels three weeks after Diwali and Chhath, with wedding-season demand keeping them up, The Times of India reports.",
+   "so_what": "Don't wait for December fares to fall back on their own. If your dates are fixed, book now; if they're flexible, compare midweek flights against weekend ones before choosing."
+  },
+  {
+   "tag": "Prices",
+   "what": "Poor rains have hit groundnut supplies for Basavanagudi's Kadalekai Parishe, and prices have risen sharply, The Times of India reports.",
+   "so_what": "Expect to pay more per kilo at the fair this year, and ask the price before the vendor weighs it out, since the old rate is no longer a safe guess."
+  },
+  {
+   "tag": "Your record",
+   "what": "A defeated Congress candidate in Bengaluru's tech corridor lost his election petition over a delay in paying ₹2,000, The Times of India reports.",
+   "so_what": "In any formal filing, the fee and its deadline are part of the case, not an afterthought. When you file a consumer complaint, an RTI appeal or a tax response, pay the fee the same day and keep the receipt with the filing."
   },
   {
    "tag": "Safety",
-   "what": "Diljit Dosanjh says he will not cancel his Bengaluru concert despite bomb threats, Mid-Day and The Economic Times report.",
-   "so_what": "If you hold tickets, the show is on, so expect slower security checks at the gate. Arrive early, carry as little as possible, keep your phone in a front pocket, and note the exits on the way in, not on the way out."
+   "what": "A metal bolt was found in a vada served on the Bengaluru–Belagavi Vande Bharat Express, and IRCTC has ordered action, The Times of India reports.",
+   "so_what": "If you find something wrong in food on a train or flight, photograph it on the tray before handing it back, and complain with your PNR and coach number. Evidence collected on the spot is what makes the complaint go somewhere."
   }
  ],
  "carry_over": {
-  "id": "loan-app-harassment",
-  "prompt": "After one missed repayment on a ₹10,000 app loan, an agent is messaging your manager and relatives, threatening morphed photos unless you pay ₹38,000 to a personal UPI ID within the hour. What is the tell?",
-  "answer": "The pressure is aimed at your reputation, not your bank account — which means it's outside the law, not inside it."
+  "id": "phone-snatch",
+  "prompt": "Your phone has just been lifted from your bag on a crowded bus, with UPI, net banking and your email on it. What is the tell?",
+  "answer": "The sequence is SIM, then banking, then handset — in that order, and the order is the whole thing."
  },
  "quiz": [
   {
-   "question": "After a phone is stolen, what should you block first?",
+   "question": "An online listing offers a well-known branded product at a steep discount. What does today's Edge say to check first?",
    "options": [
-    "The handset, on ceir.gov.in",
-    "The SIM",
-    "Your email password",
-    "Your social media accounts"
+    "The number of ratings",
+    "The seller's name on the listing",
+    "Whether the photos look official",
+    "How long the sale lasts"
    ],
    "answer": 1,
-   "why": "Today's Edge: SIM, then banking, then handset. While the SIM is live, every OTP goes to the thief."
+   "why": "Ratings and brand photos cost a counterfeiter nothing; whether the seller is the brand or an authorised seller is what a faker can't cheaply copy."
   },
   {
-   "question": "What was found in the new Bisleri sample, per Reuters?",
+   "question": "According to the report in The Times of India, what share of Bengaluru consumers have bought fake products?",
    "options": [
-    "Microplastics",
-    "Lead",
-    "Bacteria",
-    "Excess fluoride"
+    "30%",
+    "50%",
+    "75%",
+    "90%"
+   ],
+   "answer": 3,
+   "why": "The Times of India: a report finds 90% of Bengaluru consumers bought fakes."
+  },
+  {
+   "question": "Which road do police expect to slow down for Diljit Dosanjh's BIEC concert on Sunday?",
+   "options": [
+    "Hosur Road",
+    "Old Airport Road",
+    "NH-4 / Tumakuru Road",
+    "Mysuru Road"
    ],
    "answer": 2,
-   "why": "Reuters: India's bottled-water crackdown widened as a new Bisleri sample was found with bacteria."
+   "why": "The New Indian Express and Deccan Herald: traffic snarls are expected on NH-4 / Tumakuru Road."
   },
   {
-   "question": "What did the consumer commission order Tumbledry to pay for the damaged ₹12,540 silk saree?",
+   "question": "How far above pre-festival levels are airfares three weeks after Diwali and Chhath?",
    "options": [
-    "Half its cost",
-    "A free re-cleaning",
-    "The full cost",
-    "A ₹1,000 voucher"
+    "About 8%",
+    "About 18%",
+    "About 28%",
+    "About 48%"
    ],
    "answer": 2,
-   "why": "The Times of India: the commission ordered the firm to pay the full cost."
+   "why": "The Times of India: airfares stay 28% above pre-festival levels, held up by wedding-season demand."
   },
   {
-   "question": "When are passenger services on the Metro Blue Line targeted to start?",
+   "question": "What cost a defeated Congress candidate in Bengaluru his election petition?",
    "options": [
-    "December 2026",
-    "January 2027",
-    "Mid-2027",
-    "2028"
-   ],
-   "answer": 2,
-   "why": "Construction World: trials have begun, with services targeted for mid-2027."
-  },
-  {
-   "question": "About how many people were detained in Bengaluru during protests over the Freedom Park restriction, per Deccan Herald?",
-   "options": [
-    "About 10",
-    "About 100",
-    "About 500",
-    "About 1,000"
+    "A missing signature",
+    "A ₹2,000 delay",
+    "A wrong constituency name",
+    "Filing in the wrong court"
    ],
    "answer": 1,
-   "why": "Deccan Herald: around 100 were detained during protests demanding 'freedom from Freedom Park'."
+   "why": "The Times of India: a ₹2,000 delay cost him the petition."
   }
  ]
 }

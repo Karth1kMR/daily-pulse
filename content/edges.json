@@ -702,6 +702,21 @@
       ],
       "why": "The whole scheme runs on shame and speed: the footage takes seconds to capture, and the threat works only if you pay before you think. Paying buys nothing, because there is no way to check that a copy was deleted, and it proves you are someone who pays, so the demand usually comes back larger. The leverage disappears once the blackmailer sees you will not engage and the matter is already with the police.",
       "variants": "Same shape: a 'wrong number' video call that shows a stranger undressing, a fake 'police officer' who calls afterwards about the video, a 'YouTube removal' agent who charges a fee to take a clip down."
+    },
+    {
+      "id": "steep-discount-fake",
+      "category": "Money trap",
+      "title": "The discount that's too deep",
+      "setup": "A branded product you know well — earbuds, a perfume, a pair of running shoes — shows up online at 60–70% off. The photos are the brand's own, the listing has thousands of ratings, and the sale ends tonight. It arrives looking right, and you only find out months later when it fails, or never find out at all.",
+      "tell": "If the discount is deeper than any honest seller's margin could cover, you're not getting a cheaper version of the product — you're getting a different product.",
+      "move": [
+        "Before paying, open the seller's name on the listing, not just the platform's, and buy branded goods only from the brand's own store or a seller the brand lists as authorised.",
+        "For electronics, check the serial number or IMEI on the brand's own website the day it arrives, while the return window is still open.",
+        "Record a short video while unboxing anything expensive; it is your evidence if the item is fake or wrong.",
+        "If it turns out fake, raise a return or complaint with the platform in writing first, then go to the National Consumer Helpline (1915) or e-daakhil.nic.in."
+      ],
+      "why": "A genuine product has a floor price: what the brand charges its distributors, plus tax and the seller's margin. A price far below that floor can only come from three places — old stock, stolen stock, or a fake — and only the fake is available in unlimited quantity. Ratings and brand photos cost a counterfeiter nothing to copy, so they say nothing about what is actually in the box. The listing's seller name and the brand's own serial check are the two things a faker cannot cheaply produce.",
+      "variants": "Same shape: 'export surplus' branded clothes on Instagram, 'original' spare parts at a fraction of the service-centre price, cosmetics at a flash-sale price on an unknown site."
     }
   ]
 }
