@@ -1,0 +1,148 @@
+{
+ "date": "2026-11-30",
+ "edition": "morning",
+ "city": "Bengaluru",
+ "generated_at": "2026-11-30T07:34:15+05:30",
+ "read_seconds": 85,
+ "weather": {
+  "now_c": 16.5,
+  "condition": "Mostly clear",
+  "high_c": 26.3,
+  "low_c": 15.6,
+  "rain_chance_pct": 0,
+  "tip": "Mostly clear and dry, 16.5° now and 26.3° by afternoon with a 0% chance of rain. On cool, low-light mornings like this, riders see pedestrians late at unlit crossings — cross where it's lit, and if you ever see a hit-and-run, note the nearest cameras (see below)."
+ },
+ "edge": {
+  "id": "loan-release-fee",
+  "category": "Money trap",
+  "title": "The loan that needs a fee first",
+  "anchor": "A Bengaluru man lost ₹1.9 lakh in a WhatsApp 'Keralam lottery' scam, and cybercrime police have filed a case, The Times of India reports.",
+  "setup": "A WhatsApp message says you've won a lottery, or that your government-scheme loan has been approved. The prize or loan is large; all that stands between you and it is a small 'tax', processing, insurance or 'release' charge, payable today. Then another charge appears, and another. The agent is warm, patient and has official-looking papers.",
+  "tell": "A lender asking for money before any money reaches you.",
+  "move": [
+   "Hang up and walk into the bank branch, or open the scheme's official portal yourself, to ask whether any loan in your name exists.",
+   "Never pay a private agent or personal UPI ID to 'release' or 'insure' a sanctioned loan; real charges are deducted by the lender from the loan and shown in the sanction letter.",
+   "If you have already paid, call 1930 or report at cybercrime.gov.in at once, and tell your bank."
+  ],
+  "why": "The fee is the whole product: the loan was never real. Hope for a large sum makes a smaller upfront payment feel like a toll, and each 'one more charge' that follows is cheaper to pay than to admit the first was a mistake. A sunk payment is the scammer's best leverage.",
+  "variants": "Same shape: lottery 'tax' before the prize, a job fee before the joining letter, 'GST clearance' on a courier or inheritance.",
+  "scenario": {
+   "question": "A WhatsApp message says you've won ₹25 lakh in a state lottery you don't remember entering. To release it you must first pay ₹4,999 as 'GST and processing' to a UPI ID. What do you do?",
+   "choices": [
+    {
+     "text": "Pay nothing. A real prize or loan deducts any charges from the payout; money flowing from you first means there is no payout. Block the number, and if you've already paid, call 1930 and your bank at once.",
+     "verdict": "best"
+    },
+    {
+     "text": "Pay the ₹4,999 — it's tiny next to ₹25 lakh, and you can ask questions once the prize arrives.",
+     "verdict": "trap"
+    },
+    {
+     "text": "You've already paid one fee, so pay the second 'clearance' charge too, or the first is wasted.",
+     "verdict": "trap"
+    },
+    {
+     "text": "Ask them to send the lottery certificate and a photo of their ID before you decide.",
+     "verdict": "risky"
+    }
+   ]
+  }
+ },
+ "lens": {
+  "id": "the-denominator",
+  "name": "Ask for the denominator",
+  "one_line": "A count means nothing until you know what it was out of.",
+  "detail": "Big numbers in headlines are usually numerators: cases filed, notices issued, people listed, defects found. Without the number it was drawn from — how many were checked, how many exist, over what period — the figure cannot tell you whether something is common or rare, getting better or worse. The same event reported as '91 notices' and '11 violations' can sound like a crackdown or a clean bill of health depending on which numerator the writer picked. The habit is cheap: before reacting to any count, ask 'out of how many?', and if nobody says, treat the number as decoration.",
+  "elsewhere": [
+   "'5,000 complaints against an app' — out of how many million users, and compared with its rivals?",
+   "A coaching centre's '300 selections', with no mention of how many thousand enrolled.",
+   "'Accidents rose by 200' on a road whose traffic doubled."
+  ],
+  "test": "Out of how many — and who chose which number to show me?",
+  "today": "The same police drive has been reported three ways: 1,154 massage parlours and spas checked, 91 given notices (Deccan Herald), and 11 safety violations found (The Times of India); separately, the anti-rowdy squad says 7,582 rowdies are listed in the city. Each figure means something different only once you know what it was out of — 11 of 1,154 is under 1%, 91 is about 8%. When a headline number makes you feel safe or scared, ask which count was chosen and what it was divided by."
+ },
+ "moved": [
+  {
+   "tag": "Safety",
+   "what": "A Bengaluru woman's intimate videos were uploaded to adult websites by her former live-in partner after they broke up; police have registered a case, The Hindu, NDTV and Deccan Herald report.",
+   "so_what": "If this ever happens to you or someone you know, don't negotiate with the uploader. Save the links and screenshots, report at cybercrime.gov.in or 1930 the same day, and file takedown requests with each site — speed matters more than anything else in limiting spread."
+  },
+  {
+   "tag": "Your record",
+   "what": "A Bengaluru toddler's death has been linked to a motorcycle hit-and-run after CCTV footage and the autopsy established a head injury as the cause, The Times of India reports.",
+   "so_what": "In a hit-and-run, footage from nearby shops and homes is often the only evidence, and many recorders overwrite themselves within days. If you're ever hit, or witness one, ask the nearest cameras' owners to save the clip that day and tell the police which ones exist."
+  },
+  {
+   "tag": "Money",
+   "what": "Bengaluru's anti-rowdy squad chief Hemanth Nimbalkar has flagged links between rowdies, real estate and extortion, with 7,582 rowdies listed in the city, The Times of India reports.",
+   "so_what": "If you're buying land or a flat and someone offers, for cash, to 'settle' occupants, neighbours or a title dispute, you have found the link he's describing. Clear titles don't need muscle; walk away or route everything through a lawyer and the sub-registrar's records."
+  },
+  {
+   "tag": "Commute",
+   "what": "BMTC is bringing in 100 minibuses for last-mile connectivity, The Times of India reports.",
+   "so_what": "If your daily trip ends in a short auto ride from a metro station or bus stop, watch for a minibus route on that stretch — over a month, that is the leg where the savings are."
+  }
+ ],
+ "carry_over": {
+  "id": "card-skim",
+  "prompt": "At a restaurant or fuel pump, your card is taken out of sight and comes back with 'the machine failed, one more swipe' — what is the tell?",
+  "answer": "Your card leaving your sight, or a swipe that mysteriously needs doing twice."
+ },
+ "quiz": [
+  {
+   "question": "According to today's Edge, what is the tell for an advance-fee scam?",
+   "options": [
+    "The message has spelling mistakes",
+    "A lender or prize-giver asking for money before any money reaches you",
+    "The amount offered is small",
+    "The caller doesn't know your name"
+   ],
+   "answer": 1,
+   "why": "Real charges are deducted from the loan or prize; money flowing from you first means it was never real."
+  },
+  {
+   "question": "How much did a Bengaluru man lose in the WhatsApp 'Keralam lottery' scam?",
+   "options": [
+    "₹19,000",
+    "₹1.9 lakh",
+    "₹19 lakh",
+    "₹1.9 crore"
+   ],
+   "answer": 1,
+   "why": "The Times of India: ₹1.9 lakh; cybercrime police have filed a case."
+  },
+  {
+   "question": "The police spa drive checked 1,154 places and found 11 safety violations. Roughly what share is that?",
+   "options": [
+    "Under 1%",
+    "About 8%",
+    "About 11%",
+    "About 50%"
+   ],
+   "answer": 0,
+   "why": "11 out of 1,154 is under 1%. The 91 notices are about 8% — which is why the denominator matters."
+  },
+  {
+   "question": "How many rowdies are listed in Bengaluru, according to the anti-rowdy squad chief?",
+   "options": [
+    "758",
+    "2,582",
+    "7,582",
+    "75,820"
+   ],
+   "answer": 2,
+   "why": "The Times of India: 7,582 rowdies listed, with links to real estate and extortion flagged."
+  },
+  {
+   "question": "How many minibuses is BMTC bringing in for last-mile connectivity?",
+   "options": [
+    "10",
+    "50",
+    "100",
+    "1,000"
+   ],
+   "answer": 2,
+   "why": "The Times of India: 100 BMTC minibuses."
+  }
+ ]
+}

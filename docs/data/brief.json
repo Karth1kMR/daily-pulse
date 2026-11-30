@@ -1,140 +1,148 @@
 {
- "date": "2026-11-29",
- "edition": "evening",
+ "date": "2026-11-30",
+ "edition": "morning",
  "city": "Bengaluru",
- "generated_at": "2026-11-29T19:33:59+05:30",
- "read_seconds": 80,
+ "generated_at": "2026-11-30T07:34:15+05:30",
+ "read_seconds": 85,
+ "weather": {
+  "now_c": 16.5,
+  "condition": "Mostly clear",
+  "high_c": 26.3,
+  "low_c": 15.6,
+  "rain_chance_pct": 0,
+  "tip": "Mostly clear and dry, 16.5° now and 26.3° by afternoon with a 0% chance of rain. On cool, low-light mornings like this, riders see pedestrians late at unlit crossings — cross where it's lit, and if you ever see a hit-and-run, note the nearest cameras (see below)."
+ },
  "edge": {
-  "id": "card-skim",
+  "id": "loan-release-fee",
   "category": "Money trap",
-  "title": "The machine that didn't work the first time",
-  "setup": "At a fuel pump on the way home, or paying the bill at a busy restaurant after a weekend outing: your card is taken out of sight, or the POS machine 'fails' and needs a second swipe, or the ATM card slot looks slightly proud of the panel. The failed transaction is the part worth noticing.",
-  "tell": "Your card leaving your sight, or a swipe that mysteriously needs doing twice.",
+  "title": "The loan that needs a fee first",
+  "anchor": "A Bengaluru man lost ₹1.9 lakh in a WhatsApp 'Keralam lottery' scam, and cybercrime police have filed a case, The Times of India reports.",
+  "setup": "A WhatsApp message says you've won a lottery, or that your government-scheme loan has been approved. The prize or loan is large; all that stands between you and it is a small 'tax', processing, insurance or 'release' charge, payable today. Then another charge appears, and another. The agent is warm, patient and has official-looking papers.",
+  "tell": "A lender asking for money before any money reaches you.",
   "move": [
-   "Never let the card leave your hand — carry it to the machine, or ask the machine to come to you.",
-   "Tap beats dip beats swipe. The magnetic stripe is the only part that can be cloned wholesale.",
-   "Tug the ATM card slot before inserting; skimmers are overlays and they move. Cover the keypad with your other hand regardless of who's around.",
-   "Turn on transaction alerts for every amount, not just large ones — test transactions are small on purpose."
+   "Hang up and walk into the bank branch, or open the scheme's official portal yourself, to ask whether any loan in your name exists.",
+   "Never pay a private agent or personal UPI ID to 'release' or 'insure' a sanctioned loan; real charges are deducted by the lender from the loan and shown in the sanction letter.",
+   "If you have already paid, call 1930 or report at cybercrime.gov.in at once, and tell your bank."
   ],
-  "why": "Cloning needs two things: the stripe data and the PIN. The 'failed' swipe captures the first; the camera or overlay captures the second. Defeating either half defeats the attack, which is why keeping the card in view is disproportionately effective.",
-  "variants": "Same shape: a waiter 'who'll bring the machine' and returns slowly, free-Wi-Fi payment pages, QR codes pasted over the shop's real one.",
+  "why": "The fee is the whole product: the loan was never real. Hope for a large sum makes a smaller upfront payment feel like a toll, and each 'one more charge' that follows is cheaper to pay than to admit the first was a mistake. A sunk payment is the scammer's best leverage.",
+  "variants": "Same shape: lottery 'tax' before the prize, a job fee before the joining letter, 'GST clearance' on a courier or inheritance.",
   "scenario": {
-   "question": "Paying for dinner, the waiter takes your card to the counter, comes back and says the machine failed and he needs to swipe it once more. What do you do?",
+   "question": "A WhatsApp message says you've won ₹25 lakh in a state lottery you don't remember entering. To release it you must first pay ₹4,999 as 'GST and processing' to a UPI ID. What do you do?",
    "choices": [
     {
-     "text": "Ask for the machine to be brought to the table, tap or insert the card yourself, and check your SMS alerts for the 'failed' attempt before paying again.",
+     "text": "Pay nothing. A real prize or loan deducts any charges from the payout; money flowing from you first means there is no payout. Block the number, and if you've already paid, call 1930 and your bank at once.",
      "verdict": "best"
     },
     {
-     "text": "Hand the card back so he can try again at the counter — machines fail all the time.",
+     "text": "Pay the ₹4,999 — it's tiny next to ₹25 lakh, and you can ask questions once the prize arrives.",
      "verdict": "trap"
     },
     {
-     "text": "Tell him your PIN so he can finish it quickly while you wait.",
+     "text": "You've already paid one fee, so pay the second 'clearance' charge too, or the first is wasted.",
      "verdict": "trap"
     },
     {
-     "text": "Pay by UPI instead and forget about the failed card attempt.",
+     "text": "Ask them to send the lottery certificate and a photo of their ID before you decide.",
      "verdict": "risky"
     }
    ]
   }
  },
  "lens": {
-  "id": "sunk-cost",
-  "name": "Sunk cost",
-  "one_line": "Money and time already spent are gone, and should carry zero weight in what you do next.",
-  "detail": "Rationally, only future costs and benefits matter. Psychologically, abandoning something feels like converting an investment into a loss, so people escalate — another year in the wrong job, another ₹50,000 into a failing car, another two hours of a bad film. The trick that works: ask what you'd advise someone who'd just arrived at this exact situation with no history.",
+  "id": "the-denominator",
+  "name": "Ask for the denominator",
+  "one_line": "A count means nothing until you know what it was out of.",
+  "detail": "Big numbers in headlines are usually numerators: cases filed, notices issued, people listed, defects found. Without the number it was drawn from — how many were checked, how many exist, over what period — the figure cannot tell you whether something is common or rare, getting better or worse. The same event reported as '91 notices' and '11 violations' can sound like a crackdown or a clean bill of health depending on which numerator the writer picked. The habit is cheap: before reacting to any count, ask 'out of how many?', and if nobody says, treat the number as decoration.",
   "elsewhere": [
-   "Government projects continued because of money already spent.",
-   "Relationships extended by their length rather than their state.",
-   "Reading a book to the end because you're halfway."
+   "'5,000 complaints against an app' — out of how many million users, and compared with its rivals?",
+   "A coaching centre's '300 selections', with no mention of how many thousand enrolled.",
+   "'Accidents rose by 200' on a road whose traffic doubled."
   ],
-  "test": "If I were arriving at this fresh today, with nothing already invested, would I choose it?",
-  "today": "A Bengaluru man who paid ₹55,000 for a Royaloak twin recliner got a defective replacement despite repeated complaints, and a consumer commission has now ordered a refund with 6% interest plus ₹40,000 in compensation and costs, The Times of India reports. The money already paid is what keeps buyers in a replace-and-wait loop; it is gone either way. The only useful question is which route gets you a working product or your money back from today, and a written complaint followed by the commission is one that demonstrably works."
+  "test": "Out of how many — and who chose which number to show me?",
+  "today": "The same police drive has been reported three ways: 1,154 massage parlours and spas checked, 91 given notices (Deccan Herald), and 11 safety violations found (The Times of India); separately, the anti-rowdy squad says 7,582 rowdies are listed in the city. Each figure means something different only once you know what it was out of — 11 of 1,154 is under 1%, 91 is about 8%. When a headline number makes you feel safe or scared, ask which count was chosen and what it was divided by."
  },
  "moved": [
   {
-   "tag": "Commute",
-   "what": "Diljit Dosanjh's concert at BIEC is on tonight, with traffic restrictions near the venue and police warning of slow traffic on NH-4 / Tumakuru Road, The Hindu and Bangalore Mirror report.",
-   "so_what": "The crowd leaves together at the end of the show, so Tumakuru Road and the roads around BIEC will be slowest late tonight. If you're heading that way after dinner, go before the show ends or use another route."
+   "tag": "Safety",
+   "what": "A Bengaluru woman's intimate videos were uploaded to adult websites by her former live-in partner after they broke up; police have registered a case, The Hindu, NDTV and Deccan Herald report.",
+   "so_what": "If this ever happens to you or someone you know, don't negotiate with the uploader. Save the links and screenshots, report at cybercrime.gov.in or 1930 the same day, and file takedown requests with each site — speed matters more than anything else in limiting spread."
   },
   {
    "tag": "Your record",
-   "what": "A consumer commission has ordered Royaloak to refund a Bengaluru buyer for a ₹55,000 twin recliner, with 6% interest and ₹40,000 in compensation and costs, after he got a defective replacement despite repeated complaints, The Times of India reports.",
-   "so_what": "If a seller keeps 'replacing' instead of fixing, stop arguing on the phone. Put every complaint in writing or email, keep the invoice and photos, and if it drags on, the consumer commission can award interest and costs, not just the price."
+   "what": "A Bengaluru toddler's death has been linked to a motorcycle hit-and-run after CCTV footage and the autopsy established a head injury as the cause, The Times of India reports.",
+   "so_what": "In a hit-and-run, footage from nearby shops and homes is often the only evidence, and many recorders overwrite themselves within days. If you're ever hit, or witness one, ask the nearest cameras' owners to save the clip that day and tell the police which ones exist."
   },
   {
-   "tag": "Civic",
-   "what": "Over 17,000 people are to benefit from Greater Bengaluru Authority (GBA) welfare schemes after a long wait, The New Indian Express reports.",
-   "so_what": "If you or someone in your household applied for a GBA or former BBMP scheme and heard nothing, this is the time to check the application status with your ward office rather than assume it lapsed."
+   "tag": "Money",
+   "what": "Bengaluru's anti-rowdy squad chief Hemanth Nimbalkar has flagged links between rowdies, real estate and extortion, with 7,582 rowdies listed in the city, The Times of India reports.",
+   "so_what": "If you're buying land or a flat and someone offers, for cash, to 'settle' occupants, neighbours or a title dispute, you have found the link he's describing. Clear titles don't need muscle; walk away or route everything through a lawyer and the sub-registrar's records."
   },
   {
-   "tag": "Worth visiting",
-   "what": "Cubbon Park's flower festival features 15 lakh flowers, Hoysala-style architecture and a floral Namma Metro train, Curly Tales reports.",
-   "so_what": "Weekend crowds are heaviest; a weekday morning visit is the easier way to see it, and the metro is simpler than parking near Cubbon Park."
+   "tag": "Commute",
+   "what": "BMTC is bringing in 100 minibuses for last-mile connectivity, The Times of India reports.",
+   "so_what": "If your daily trip ends in a short auto ride from a metro station or bus stop, watch for a minibus route on that stretch — over a month, that is the leg where the savings are."
   }
  ],
  "carry_over": {
-  "id": "steep-discount-fake",
-  "prompt": "A branded product you know well shows up online at 60–70% off, with brand photos and thousands of ratings, and the sale ends tonight. What is the tell?",
-  "answer": "If the discount is deeper than any honest seller's margin could cover, you're not getting a cheaper version of the product — you're getting a different product."
+  "id": "card-skim",
+  "prompt": "At a restaurant or fuel pump, your card is taken out of sight and comes back with 'the machine failed, one more swipe' — what is the tell?",
+  "answer": "Your card leaving your sight, or a swipe that mysteriously needs doing twice."
  },
  "quiz": [
   {
-   "question": "According to today's Edge, which moment is the tell for card skimming?",
+   "question": "According to today's Edge, what is the tell for an advance-fee scam?",
    "options": [
-    "The bill is higher than expected",
-    "Your card leaves your sight, or a swipe needs doing twice",
-    "The shop only takes cards",
-    "The machine prints a long receipt"
+    "The message has spelling mistakes",
+    "A lender or prize-giver asking for money before any money reaches you",
+    "The amount offered is small",
+    "The caller doesn't know your name"
    ],
    "answer": 1,
-   "why": "Cloning needs the stripe data and the PIN; a 'failed' swipe out of sight captures the first."
+   "why": "Real charges are deducted from the loan or prize; money flowing from you first means it was never real."
   },
   {
-   "question": "Which way of paying by card does the Edge rank as safest?",
+   "question": "How much did a Bengaluru man lose in the WhatsApp 'Keralam lottery' scam?",
    "options": [
-    "Swipe",
-    "Dip",
-    "Tap",
-    "Telling the PIN to the waiter"
+    "₹19,000",
+    "₹1.9 lakh",
+    "₹19 lakh",
+    "₹1.9 crore"
    ],
-   "answer": 2,
-   "why": "Tap beats dip beats swipe: the magnetic stripe is the only part that can be cloned wholesale."
+   "answer": 1,
+   "why": "The Times of India: ₹1.9 lakh; cybercrime police have filed a case."
   },
   {
-   "question": "What did the consumer commission order in the Royaloak recliner case?",
+   "question": "The police spa drive checked 1,154 places and found 11 safety violations. Roughly what share is that?",
    "options": [
-    "A second replacement",
-    "Only the refund of ₹55,000",
-    "A refund with 6% interest plus ₹40,000 compensation and costs",
-    "A store credit"
+    "Under 1%",
+    "About 8%",
+    "About 11%",
+    "About 50%"
    ],
-   "answer": 2,
-   "why": "The Times of India: refund with 6% interest and ₹40,000 compensation and costs."
+   "answer": 0,
+   "why": "11 out of 1,154 is under 1%. The 91 notices are about 8% — which is why the denominator matters."
   },
   {
-   "question": "How many people are to benefit from GBA schemes after a long wait?",
+   "question": "How many rowdies are listed in Bengaluru, according to the anti-rowdy squad chief?",
    "options": [
-    "Over 1,700",
-    "Over 7,000",
-    "Over 17,000",
-    "Over 70,000"
+    "758",
+    "2,582",
+    "7,582",
+    "75,820"
    ],
    "answer": 2,
-   "why": "The New Indian Express: over 17,000 to benefit from GBA schemes."
+   "why": "The Times of India: 7,582 rowdies listed, with links to real estate and extortion flagged."
   },
   {
-   "question": "How many flowers are on show at the Cubbon Park flower festival?",
+   "question": "How many minibuses is BMTC bringing in for last-mile connectivity?",
    "options": [
-    "1.5 lakh",
-    "5 lakh",
-    "15 lakh",
-    "50 lakh"
+    "10",
+    "50",
+    "100",
+    "1,000"
    ],
    "answer": 2,
-   "why": "Curly Tales: 15 lakh flowers, Hoysala architecture and a floral Namma Metro train."
+   "why": "The Times of India: 100 BMTC minibuses."
   }
  ]
 }

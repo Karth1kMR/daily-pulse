@@ -420,6 +420,18 @@
         "A used car with a clean record that simply has never been taken to an authorised service centre."
       ],
       "test": "Was this actually tested, or has it just not been looked at yet?"
+    },
+    {
+      "id": "the-denominator",
+      "name": "Ask for the denominator",
+      "one_line": "A count means nothing until you know what it was out of.",
+      "detail": "Big numbers in headlines are usually numerators: cases filed, notices issued, people listed, defects found. Without the number it was drawn from — how many were checked, how many exist, over what period — the figure cannot tell you whether something is common or rare, getting better or worse. The same event reported as '91 notices' and '11 violations' can sound like a crackdown or a clean bill of health depending on which numerator the writer picked. The habit is cheap: before reacting to any count, ask 'out of how many?', and if nobody says, treat the number as decoration.",
+      "elsewhere": [
+        "'5,000 complaints against an app' — out of how many million users, and compared with its rivals?",
+        "A coaching centre's '300 selections', with no mention of how many thousand enrolled.",
+        "'Accidents rose by 200' on a road whose traffic doubled."
+      ],
+      "test": "Out of how many — and who chose which number to show me?"
     }
   ]
 }
