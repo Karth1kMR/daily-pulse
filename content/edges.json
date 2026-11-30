@@ -717,6 +717,21 @@
       ],
       "why": "A genuine product has a floor price: what the brand charges its distributors, plus tax and the seller's margin. A price far below that floor can only come from three places — old stock, stolen stock, or a fake — and only the fake is available in unlimited quantity. Ratings and brand photos cost a counterfeiter nothing to copy, so they say nothing about what is actually in the box. The listing's seller name and the brand's own serial check are the two things a faker cannot cheaply produce.",
       "variants": "Same shape: 'export surplus' branded clothes on Instagram, 'original' spare parts at a fraction of the service-centre price, cosmetics at a flash-sale price on an unknown site."
+    },
+    {
+      "id": "bundled-cover",
+      "category": "Money trap",
+      "title": "The cover that came free with your account",
+      "setup": "Your salary account, debit card or credit card comes with 'free' accident or life cover — sometimes lakhs, sometimes more than your own term policy. Nobody handed you the policy wording, and nobody mentioned that it may hold only if conditions are met: the card used recently, the account in a certain state, a document valid on the day. Your family learns those conditions when they file the claim.",
+      "tell": "Cover you never bought comes with conditions you never read — find them before your family has to.",
+      "move": [
+        "Ask your bank, by email so there is a record, for the certificate of insurance and the policy wording for every cover attached to your accounts and cards.",
+        "Write down the conditions that keep each cover alive, and tell your nominee that it exists, which insurer holds it and how to claim.",
+        "Count bundled cover as a bonus, never as your family's protection; that is what a term or accident policy in your own name is for.",
+        "If a claim is rejected, complain to the insurer's grievance cell first, then the Insurance Ombudsman or a consumer commission — keep every rejection letter."
+      ],
+      "why": "Bundled cover is priced to cost the bank almost nothing per customer, and the conditions are what keep it cheap. A claim is paid only when the fine print is met, and the people who must prove it are the family, at the worst moment, often without the documents. A promise whose terms you have never seen is worth whatever the other side decides it is worth when it is tested.",
+      "variants": "Same shape: 'free' travel insurance with a card booking, an extended warranty that needs registering within days, lounge access that needs a minimum spend, loan protection cover quietly added to an EMI."
     }
   ]
 }

@@ -1,0 +1,128 @@
+{
+ "date": "2026-11-30",
+ "edition": "evening",
+ "city": "Bengaluru",
+ "generated_at": "2026-11-30T19:35:05+05:30",
+ "read_seconds": 90,
+ "weather": {
+  "now_c": 22.3,
+  "condition": "Clear",
+  "high_c": 27.0,
+  "low_c": 15.6,
+  "rain_chance_pct": 0,
+  "tip": "Clear and dry, 22.3° now, falling towards 15.6° before dawn, with a 27.0° high and a 0% chance of rain. Dry, empty roads tonight invite faster rides — the trip you're tempted to make with the chin strap open is the one where it matters (see below)."
+ },
+ "edge": {
+  "id": "bundled-cover",
+  "category": "Money trap",
+  "title": "The cover that came free with your account",
+  "anchor": "A consumer panel has ordered IDFC First Bank and its insurer to pay after the insurer rejected a ₹35 lakh accident cover linked to a Bengaluru employee's salary account, citing licence and debit card rules, The Times of India reports.",
+  "setup": "Your salary account, debit card or credit card comes with 'free' accident or life cover — sometimes lakhs, sometimes more than your own term policy. Nobody handed you the policy wording, and nobody mentioned that it may hold only if conditions are met: the card used recently, the account in a certain state, a document valid on the day. Your family learns those conditions when they file the claim.",
+  "tell": "Cover you never bought comes with conditions you never read — find them before your family has to.",
+  "move": [
+   "Ask your bank, by email so there is a record, for the certificate of insurance and the policy wording for every cover attached to your accounts and cards.",
+   "Write down the conditions that keep each cover alive, and tell your nominee that it exists, which insurer holds it and how to claim.",
+   "Count bundled cover as a bonus, never as your family's protection; that is what a term or accident policy in your own name is for.",
+   "If a claim is rejected, complain to the insurer's grievance cell first, then the Insurance Ombudsman or a consumer commission — keep every rejection letter."
+  ],
+  "why": "Bundled cover is priced to cost the bank almost nothing per customer, and the conditions are what keep it cheap. A claim is paid only when the fine print is met, and the people who must prove it are the family, at the worst moment, often without the documents. A promise whose terms you have never seen is worth whatever the other side decides it is worth when it is tested.",
+  "variants": "Same shape: 'free' travel insurance with a card booking, an extended warranty that needs registering within days, lounge access that needs a minimum spend, loan protection cover quietly added to an EMI."
+ },
+ "lens": {
+  "id": "fungibility",
+  "name": "Money is fungible",
+  "one_line": "Money labelled for one purpose can be spent on another, so a ring-fenced fund is only as safe as the next shortfall.",
+  "detail": "A rupee in the 'next phase' column buys the same concrete as a rupee in the 'this phase' column. Labels on money are statements of intent, not walls, so when one project overruns, the easiest fix is to borrow from whatever has not started yet. The cost does not disappear; it moves to the later project, which now starts later or needs fresh money nobody has found. The habit is simple: whenever you hear funds were 'diverted' or 'reallocated', ask what they were meant to build, and when that now happens.",
+  "elsewhere": [
+   "A household emergency fund that quietly pays for a phone upgrade.",
+   "A cess collected for one purpose that sits in the general pool.",
+   "A company protecting this year's profit by cutting next year's maintenance."
+  ],
+  "test": "If this money moved here, what was it going to do there — and who is now waiting?",
+  "today": "Namma Metro is moving about ₹9,300 crore earmarked for future phases into Phase 2 to cover a cost overrun amid a funding deadlock, Deccan Herald and Metro Rail News report. That makes Phase 2 lines less likely to stall for money, but the lines that money was meant for have lost their head start — treat any date announced for the next phases with more scepticism than before."
+ },
+ "moved": [
+  {
+   "tag": "Money",
+   "what": "A Bengaluru man who put ₹8.21 lakh in a cooperative society FD promising up to 14% interest got nothing back at maturity; a consumer commission has ordered the society to repay ₹12.85 lakh plus ₹1 lakh compensation, The Times of India reports.",
+   "so_what": "If anyone in your family holds a 'society' deposit paying well above bank FD rates, check whether it is a bank or a credit cooperative society — the second is not covered by the deposit insurance that protects bank deposits. Keep the receipts and certificates; they are what won this case."
+  },
+  {
+   "tag": "Your record",
+   "what": "Author Manu Joseph says a Bengaluru landlord is not returning the security deposit paid by his 80-year-old parents and that they are preparing to go to court, The Times of India and Moneycontrol report.",
+   "so_what": "Before you hand over a deposit, get the amount, permitted deductions and refund timeline written into the rental agreement, and photograph the flat on the day you move in and the day you return the keys. In a deposit dispute, whoever has the record usually wins."
+  },
+  {
+   "tag": "Prices",
+   "what": "A consumer panel dismissed a Bengaluru man's complaint that a restaurant sold him a Bisleri bottle for ₹20 against an ₹18 MRP, because he could not prove the overcharge, The Times of India reports.",
+   "so_what": "Being right is not enough; you need the bill. If you're charged above MRP, ask for an itemised bill before paying and photograph the printed MRP — without both, a complaint goes nowhere."
+  },
+  {
+   "tag": "Safety",
+   "what": "Helmet use in Bengaluru has dropped sharply, with only 25% of riders wearing one correctly, The Times of India reports.",
+   "so_what": "A helmet with an open chin strap can come off in a fall before it does its job. Buckle it on every ride, including short hops and as a pillion, and check the strap on the helmet you hand a passenger."
+  }
+ ],
+ "carry_over": {
+  "id": "loan-release-fee",
+  "prompt": "A WhatsApp message says your lottery prize or sanctioned loan is ready — you just need to pay a small release charge today. What is the tell?",
+  "answer": "A lender asking for money before any money reaches you."
+ },
+ "quiz": [
+  {
+   "question": "Your bank says your salary account carries ₹35 lakh of free accident cover. What is the best move?",
+   "options": [
+    "Drop your own term policy, since the account already covers you",
+    "Assume the bank will pay automatically if anything happens",
+    "Ask the bank by email for the certificate and policy wording, note the conditions, and tell your nominee",
+    "Ignore it — free cover is never real"
+   ],
+   "answer": 2,
+   "why": "Bundled cover can be real but conditional; the trap is relying on it without knowing the terms, or replacing your own policy with it."
+  },
+  {
+   "question": "In the cooperative society FD case, how much did the consumer commission order the society to repay on a ₹8.21 lakh investment?",
+   "options": [
+    "₹8.21 lakh",
+    "₹10 lakh",
+    "₹12.85 lakh",
+    "₹14 lakh"
+   ],
+   "answer": 2,
+   "why": "The Times of India: ₹12.85 lakh, plus ₹1 lakh compensation."
+  },
+  {
+   "question": "Why did the consumer panel dismiss the ₹2-over-MRP water bottle complaint?",
+   "options": [
+    "₹2 was too small to matter",
+    "He could not prove the overcharge",
+    "Restaurants may charge above MRP",
+    "He filed too late"
+   ],
+   "answer": 1,
+   "why": "The Times of India: the complaint was dismissed because he failed to prove overcharging — the record decides."
+  },
+  {
+   "question": "What share of Bengaluru riders wear a helmet correctly, according to today's report?",
+   "options": [
+    "10%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "answer": 1,
+   "why": "The Times of India: only 25% wear them correctly."
+  },
+  {
+   "question": "Roughly how much has Namma Metro moved from future phases to fund Phase 2?",
+   "options": [
+    "₹930 crore",
+    "₹3,000 crore",
+    "₹9,300 crore",
+    "₹93,000 crore"
+   ],
+   "answer": 2,
+   "why": "Metro Rail News puts it at ₹9,307 crore; Deccan Herald at about ₹9,000 crore."
+  }
+ ]
+}

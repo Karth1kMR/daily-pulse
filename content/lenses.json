@@ -432,6 +432,18 @@
         "'Accidents rose by 200' on a road whose traffic doubled."
       ],
       "test": "Out of how many — and who chose which number to show me?"
+    },
+    {
+      "id": "fungibility",
+      "name": "Money is fungible",
+      "one_line": "Money labelled for one purpose can be spent on another, so a ring-fenced fund is only as safe as the next shortfall.",
+      "detail": "A rupee in the 'next phase' column buys the same concrete as a rupee in the 'this phase' column. Labels on money are statements of intent, not walls, so when one project overruns, the easiest fix is to borrow from whatever has not started yet. The cost does not disappear; it moves to the later project, which now starts later or needs fresh money nobody has found. The habit is simple: whenever you hear funds were 'diverted' or 'reallocated', ask what they were meant to build, and when that now happens.",
+      "elsewhere": [
+        "A household emergency fund that quietly pays for a phone upgrade.",
+        "A cess collected for one purpose that sits in the general pool.",
+        "A company protecting this year's profit by cutting next year's maintenance."
+      ],
+      "test": "If this money moved here, what was it going to do there — and who is now waiting?"
     }
   ]
 }
