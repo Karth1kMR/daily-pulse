@@ -1,128 +1,132 @@
 {
- "date": "2026-11-30",
- "edition": "evening",
+ "date": "2026-12-01",
+ "edition": "morning",
  "city": "Bengaluru",
- "generated_at": "2026-11-30T19:35:05+05:30",
- "read_seconds": 90,
+ "generated_at": "2026-12-01T07:34:08+05:30",
+ "read_seconds": 85,
  "weather": {
-  "now_c": 22.3,
+  "now_c": 17.4,
   "condition": "Clear",
-  "high_c": 27.0,
-  "low_c": 15.6,
+  "high_c": 27.8,
+  "low_c": 16.3,
   "rain_chance_pct": 0,
-  "tip": "Clear and dry, 22.3° now, falling towards 15.6° before dawn, with a 27.0° high and a 0% chance of rain. Dry, empty roads tonight invite faster rides — the trip you're tempted to make with the chin strap open is the one where it matters (see below)."
+  "tip": "Clear and dry: 17.4° now, up to 27.8°, back towards 16.3° tonight, 0% chance of rain. A cool start on two wheels, so take a layer if you are riding pillion on a bike taxi this morning — and see below for the rules being drafted for those rides."
  },
  "edge": {
-  "id": "bundled-cover",
+  "id": "paid-in-paper",
   "category": "Money trap",
-  "title": "The cover that came free with your account",
-  "anchor": "A consumer panel has ordered IDFC First Bank and its insurer to pay after the insurer rejected a ₹35 lakh accident cover linked to a Bengaluru employee's salary account, citing licence and debit card rules, The Times of India reports.",
-  "setup": "Your salary account, debit card or credit card comes with 'free' accident or life cover — sometimes lakhs, sometimes more than your own term policy. Nobody handed you the policy wording, and nobody mentioned that it may hold only if conditions are met: the card used recently, the account in a certain state, a document valid on the day. Your family learns those conditions when they file the claim.",
-  "tell": "Cover you never bought comes with conditions you never read — find them before your family has to.",
+  "title": "The compensation that isn't cash",
+  "setup": "Part of your land, or your building's setback, is needed — for a road, a drain, a widening. Nobody offers you money. You are offered a certificate, a share of built-up area, extra floors, a credit you can sell on later. The officer is helpful, the paper looks official, and the number printed on it sounds larger than any cash you were expecting.",
+  "tell": "You hand over the asset today; the paper's price gets set by someone else, later.",
   "move": [
-   "Ask your bank, by email so there is a record, for the certificate of insurance and the policy wording for every cover attached to your accounts and cards.",
-   "Write down the conditions that keep each cover alive, and tell your nominee that it exists, which insurer holds it and how to claim.",
-   "Count bundled cover as a bonus, never as your family's protection; that is what a term or accident policy in your own name is for.",
-   "If a claim is rejected, complain to the insurer's grievance cell first, then the Insurance Ombudsman or a consumer commission — keep every rejection letter."
+   "Do not part with possession, a signature or an original deed until the certificate exists in your name. A sanction or an approval is not a certificate.",
+   "Ask in writing who buys this paper and at what discount to its face value — then ask a second buyer the same question.",
+   "Get face value and realisable value as two separate numbers, from someone who is not the party acquiring your asset.",
+   "Keep every acknowledgement with a date and an inward number. The delay, not the rate, is usually what costs you."
   ],
-  "why": "Bundled cover is priced to cost the bank almost nothing per customer, and the conditions are what keep it cheap. A claim is paid only when the fine print is met, and the people who must prove it are the family, at the worst moment, often without the documents. A promise whose terms you have never seen is worth whatever the other side decides it is worth when it is tested.",
-  "variants": "Same shape: 'free' travel insurance with a card booking, an extended warranty that needs registering within days, lounge access that needs a minimum spend, loan protection cover quietly added to an EMI."
+  "why": "Cash settles now, at a price you can verify. Paper settles later, at a price discovered in a thin market you are not part of. The mechanism is not fraud — it is a quiet transfer of timing risk and valuation risk from the body taking your asset onto you. Whoever controls when the paper converts controls what it is worth, and that is never the person holding it.",
+  "variants": "Same shape: a builder offering area-sharing instead of a sale price, a refund offered as store credit or a voucher, salary deferred into stock or a joining bonus, an 'assured bonus' on an insurance policy, dues settled as a future adjustment."
  },
  "lens": {
-  "id": "fungibility",
-  "name": "Money is fungible",
-  "one_line": "Money labelled for one purpose can be spent on another, so a ring-fenced fund is only as safe as the next shortfall.",
-  "detail": "A rupee in the 'next phase' column buys the same concrete as a rupee in the 'this phase' column. Labels on money are statements of intent, not walls, so when one project overruns, the easiest fix is to borrow from whatever has not started yet. The cost does not disappear; it moves to the later project, which now starts later or needs fresh money nobody has found. The habit is simple: whenever you hear funds were 'diverted' or 'reallocated', ask what they were meant to build, and when that now happens.",
+  "id": "path-dependence",
+  "name": "Path dependence",
+  "one_line": "Whatever gets built first fixes the options of everything built after it, so early plans are the least reliable promises.",
+  "detail": "A flyover, a pipeline or a pillar is poured once and stays for decades; everything that comes later has to route around it. So the cheapest moment to choose a route is before anything is built, and the most expensive is after. That is why a later project's alignment, station or exit is often redrawn once engineers meet the concrete already in the ground. The habit: when a plan shows a station, exit or road near you, ask what is already built in that spot — and treat the map as provisional until construction there has actually started.",
   "elsewhere": [
-   "A household emergency fund that quietly pays for a phone upgrade.",
-   "A cess collected for one purpose that sits in the general pool.",
-   "A company protecting this year's profit by cutting next year's maintenance."
+   "A building's first floor plan deciding where every later renovation can put a bathroom.",
+   "An early software choice that every later feature has to work around.",
+   "A city's first ring road setting where the next forty years of offices and homes went."
   ],
-  "test": "If this money moved here, what was it going to do there — and who is now waiting?",
-  "today": "Namma Metro is moving about ₹9,300 crore earmarked for future phases into Phase 2 to cover a cost overrun amid a funding deadlock, Deccan Herald and Metro Rail News report. That makes Phase 2 lines less likely to stall for money, but the lines that money was meant for have lost their head start — treat any date announced for the next phases with more scepticism than before."
+  "test": "What is already in the ground here that the new plan has to bend around?",
+  "today": "Metro Rail News reports that the elevated corridor at Mekhri Circle is forcing the Red Line's tunnel to be realigned, and the station there may shift. The concrete already in the ground decided the new line's route, not the other way round. If you are choosing a flat or an office because of where a future station is drawn, treat that dot as provisional until boring starts at that spot."
  },
  "moved": [
   {
+   "tag": "Commute",
+   "what": "Karnataka has begun drafting rules for bike taxis after the Supreme Court's nod, and is likely to base them on the Centre's 2025 rulebook, The Times of India reports.",
+   "so_what": "If you ride pillion often, read the draft when it is published for three things: what fares are allowed, what insurance must cover the passenger, and who answers if there is a crash. Those decide what you are actually protected by on every ride."
+  },
+  {
    "tag": "Money",
-   "what": "A Bengaluru man who put ₹8.21 lakh in a cooperative society FD promising up to 14% interest got nothing back at maturity; a consumer commission has ordered the society to repay ₹12.85 lakh plus ₹1 lakh compensation, The Times of India reports.",
-   "so_what": "If anyone in your family holds a 'society' deposit paying well above bank FD rates, check whether it is a bank or a credit cooperative society — the second is not covered by the deposit insurance that protects bank deposits. Keep the receipts and certificates; they are what won this case."
+   "what": "Insurance cover is opening up for people with epilepsy, The Times of India reports.",
+   "so_what": "If someone in your family was turned down for health cover because of epilepsy, ask insurers again now — and if you are refused, get the refusal and its reason in writing."
   },
   {
-   "tag": "Your record",
-   "what": "Author Manu Joseph says a Bengaluru landlord is not returning the security deposit paid by his 80-year-old parents and that they are preparing to go to court, The Times of India and Moneycontrol report.",
-   "so_what": "Before you hand over a deposit, get the amount, permitted deductions and refund timeline written into the rental agreement, and photograph the flat on the day you move in and the day you return the keys. In a deposit dispute, whoever has the record usually wins."
-  },
-  {
-   "tag": "Prices",
-   "what": "A consumer panel dismissed a Bengaluru man's complaint that a restaurant sold him a Bisleri bottle for ₹20 against an ₹18 MRP, because he could not prove the overcharge, The Times of India reports.",
-   "so_what": "Being right is not enough; you need the bill. If you're charged above MRP, ask for an itemised bill before paying and photograph the printed MRP — without both, a complaint goes nowhere."
+   "tag": "Worth booking",
+   "what": "The 15th Bangalore Literature Festival runs 11–13 December at Freedom Park, with 125 sessions, The Hindu reports.",
+   "so_what": "Ten days away, across a Friday-to-Sunday stretch. Check the schedule this week and mark the two or three sessions you want before the weekend crowd decides for you."
   },
   {
    "tag": "Safety",
-   "what": "Helmet use in Bengaluru has dropped sharply, with only 25% of riders wearing one correctly, The Times of India reports.",
-   "so_what": "A helmet with an open chin strap can come off in a fall before it does its job. Buckle it on every ride, including short hops and as a pillion, and check the strap on the helmet you hand a passenger."
+   "what": "The government will roll out Bharat NCAP 2.0, the next version of the car safety rating programme, from October 2027, The Hindu reports.",
+   "so_what": "If you are buying a car before then, it will be rated under today's scheme. Compare the current Bharat NCAP star rating of each model you shortlist — and a car not yet rated is an unknown, not a safe default."
+  },
+  {
+   "tag": "Commute",
+   "what": "BMTC will run a shuttle service between Majestic and Mysuru Road, Deccan Herald reports.",
+   "so_what": "If you change at Majestic for Mysuru Road, check BMTC's timings for the shuttle before you next pay for an auto on that stretch."
   }
  ],
  "carry_over": {
-  "id": "loan-release-fee",
-  "prompt": "A WhatsApp message says your lottery prize or sanctioned loan is ready — you just need to pay a small release charge today. What is the tell?",
-  "answer": "A lender asking for money before any money reaches you."
+  "id": "bundled-cover",
+  "prompt": "Your salary account or card comes with 'free' accident cover worth lakhs, but nobody has shown you the policy wording or the conditions — what is the tell?",
+  "answer": "Cover you never bought comes with conditions you never read — find them before your family has to."
  },
  "quiz": [
   {
-   "question": "Your bank says your salary account carries ₹35 lakh of free accident cover. What is the best move?",
+   "question": "Your land is needed for a road widening, and instead of cash you are offered a certificate with a large face value that you can 'sell on later'. What is the best move?",
    "options": [
-    "Drop your own term policy, since the account already covers you",
-    "Assume the bank will pay automatically if anything happens",
-    "Ask the bank by email for the certificate and policy wording, note the conditions, and tell your nominee",
-    "Ignore it — free cover is never real"
+    "Hand over possession now — the certificate is official and the number is bigger than any cash offer",
+    "Refuse any discussion until they offer cash",
+    "Keep possession and your original deed until the certificate exists in your name, and ask two buyers in writing what they would pay for it",
+    "Accept the sanction letter as proof and sign the handover"
    ],
    "answer": 2,
-   "why": "Bundled cover can be real but conditional; the trap is relying on it without knowing the terms, or replacing your own policy with it."
+   "why": "You hand over the asset today; the paper's price gets set by someone else, later. Get realisable value, not face value, before you give anything up. Handing over early, or treating a sanction as a certificate, are the traps."
   },
   {
-   "question": "In the cooperative society FD case, how much did the consumer commission order the society to repay on a ₹8.21 lakh investment?",
+   "question": "Karnataka is likely to base its bike-taxi rules on what?",
    "options": [
-    "₹8.21 lakh",
-    "₹10 lakh",
-    "₹12.85 lakh",
-    "₹14 lakh"
-   ],
-   "answer": 2,
-   "why": "The Times of India: ₹12.85 lakh, plus ₹1 lakh compensation."
-  },
-  {
-   "question": "Why did the consumer panel dismiss the ₹2-over-MRP water bottle complaint?",
-   "options": [
-    "₹2 was too small to matter",
-    "He could not prove the overcharge",
-    "Restaurants may charge above MRP",
-    "He filed too late"
+    "The Motor Vehicles Act of 1988 alone",
+    "The Centre's 2025 rulebook",
+    "Maharashtra's rules",
+    "BMTC's fare chart"
    ],
    "answer": 1,
-   "why": "The Times of India: the complaint was dismissed because he failed to prove overcharging — the record decides."
+   "why": "The Times of India: the draft is likely to be based on the Centre's 2025 rulebook."
   },
   {
-   "question": "What share of Bengaluru riders wear a helmet correctly, according to today's report?",
+   "question": "When and where is the Bangalore Literature Festival this year?",
    "options": [
-    "10%",
-    "25%",
-    "50%",
-    "75%"
+    "1–3 December, Palace Grounds",
+    "11–13 December, Freedom Park",
+    "20–22 December, Cubbon Park",
+    "11–13 January, Freedom Park"
    ],
    "answer": 1,
-   "why": "The Times of India: only 25% wear them correctly."
+   "why": "The Hindu: 11–13 December at Freedom Park, with 125 sessions."
   },
   {
-   "question": "Roughly how much has Namma Metro moved from future phases to fund Phase 2?",
+   "question": "From when will Bharat NCAP 2.0 apply?",
    "options": [
-    "₹930 crore",
-    "₹3,000 crore",
-    "₹9,300 crore",
-    "₹93,000 crore"
+    "January 2027",
+    "April 2027",
+    "October 2027",
+    "October 2028"
    ],
    "answer": 2,
-   "why": "Metro Rail News puts it at ₹9,307 crore; Deccan Herald at about ₹9,000 crore."
+   "why": "The Hindu: the programme rolls out from October 2027."
+  },
+  {
+   "question": "Why may the Red Line's Mekhri Circle tunnel and station have to move?",
+   "options": [
+    "A court order",
+    "The elevated corridor already at Mekhri Circle",
+    "Groundwater",
+    "A funding gap"
+   ],
+   "answer": 1,
+   "why": "Metro Rail News: the Mekhri Circle elevated corridor forces the tunnel realignment — the structure built first decides the route."
   }
  ]
 }

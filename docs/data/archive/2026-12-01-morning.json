@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-01",
+ "edition": "morning",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-01T07:34:08+05:30",
+ "read_seconds": 85,
+ "weather": {
+  "now_c": 17.4,
+  "condition": "Clear",
+  "high_c": 27.8,
+  "low_c": 16.3,
+  "rain_chance_pct": 0,
+  "tip": "Clear and dry: 17.4° now, up to 27.8°, back towards 16.3° tonight, 0% chance of rain. A cool start on two wheels, so take a layer if you are riding pillion on a bike taxi this morning — and see below for the rules being drafted for those rides."
+ },
+ "edge": {
+  "id": "paid-in-paper",
+  "category": "Money trap",
+  "title": "The compensation that isn't cash",
+  "setup": "Part of your land, or your building's setback, is needed — for a road, a drain, a widening. Nobody offers you money. You are offered a certificate, a share of built-up area, extra floors, a credit you can sell on later. The officer is helpful, the paper looks official, and the number printed on it sounds larger than any cash you were expecting.",
+  "tell": "You hand over the asset today; the paper's price gets set by someone else, later.",
+  "move": [
+   "Do not part with possession, a signature or an original deed until the certificate exists in your name. A sanction or an approval is not a certificate.",
+   "Ask in writing who buys this paper and at what discount to its face value — then ask a second buyer the same question.",
+   "Get face value and realisable value as two separate numbers, from someone who is not the party acquiring your asset.",
+   "Keep every acknowledgement with a date and an inward number. The delay, not the rate, is usually what costs you."
+  ],
+  "why": "Cash settles now, at a price you can verify. Paper settles later, at a price discovered in a thin market you are not part of. The mechanism is not fraud — it is a quiet transfer of timing risk and valuation risk from the body taking your asset onto you. Whoever controls when the paper converts controls what it is worth, and that is never the person holding it.",
+  "variants": "Same shape: a builder offering area-sharing instead of a sale price, a refund offered as store credit or a voucher, salary deferred into stock or a joining bonus, an 'assured bonus' on an insurance policy, dues settled as a future adjustment."
+ },
+ "lens": {
+  "id": "path-dependence",
+  "name": "Path dependence",
+  "one_line": "Whatever gets built first fixes the options of everything built after it, so early plans are the least reliable promises.",
+  "detail": "A flyover, a pipeline or a pillar is poured once and stays for decades; everything that comes later has to route around it. So the cheapest moment to choose a route is before anything is built, and the most expensive is after. That is why a later project's alignment, station or exit is often redrawn once engineers meet the concrete already in the ground. The habit: when a plan shows a station, exit or road near you, ask what is already built in that spot — and treat the map as provisional until construction there has actually started.",
+  "elsewhere": [
+   "A building's first floor plan deciding where every later renovation can put a bathroom.",
+   "An early software choice that every later feature has to work around.",
+   "A city's first ring road setting where the next forty years of offices and homes went."
+  ],
+  "test": "What is already in the ground here that the new plan has to bend around?",
+  "today": "Metro Rail News reports that the elevated corridor at Mekhri Circle is forcing the Red Line's tunnel to be realigned, and the station there may shift. The concrete already in the ground decided the new line's route, not the other way round. If you are choosing a flat or an office because of where a future station is drawn, treat that dot as provisional until boring starts at that spot."
+ },
+ "moved": [
+  {
+   "tag": "Commute",
+   "what": "Karnataka has begun drafting rules for bike taxis after the Supreme Court's nod, and is likely to base them on the Centre's 2025 rulebook, The Times of India reports.",
+   "so_what": "If you ride pillion often, read the draft when it is published for three things: what fares are allowed, what insurance must cover the passenger, and who answers if there is a crash. Those decide what you are actually protected by on every ride."
+  },
+  {
+   "tag": "Money",
+   "what": "Insurance cover is opening up for people with epilepsy, The Times of India reports.",
+   "so_what": "If someone in your family was turned down for health cover because of epilepsy, ask insurers again now — and if you are refused, get the refusal and its reason in writing."
+  },
+  {
+   "tag": "Worth booking",
+   "what": "The 15th Bangalore Literature Festival runs 11–13 December at Freedom Park, with 125 sessions, The Hindu reports.",
+   "so_what": "Ten days away, across a Friday-to-Sunday stretch. Check the schedule this week and mark the two or three sessions you want before the weekend crowd decides for you."
+  },
+  {
+   "tag": "Safety",
+   "what": "The government will roll out Bharat NCAP 2.0, the next version of the car safety rating programme, from October 2027, The Hindu reports.",
+   "so_what": "If you are buying a car before then, it will be rated under today's scheme. Compare the current Bharat NCAP star rating of each model you shortlist — and a car not yet rated is an unknown, not a safe default."
+  },
+  {
+   "tag": "Commute",
+   "what": "BMTC will run a shuttle service between Majestic and Mysuru Road, Deccan Herald reports.",
+   "so_what": "If you change at Majestic for Mysuru Road, check BMTC's timings for the shuttle before you next pay for an auto on that stretch."
+  }
+ ],
+ "carry_over": {
+  "id": "bundled-cover",
+  "prompt": "Your salary account or card comes with 'free' accident cover worth lakhs, but nobody has shown you the policy wording or the conditions — what is the tell?",
+  "answer": "Cover you never bought comes with conditions you never read — find them before your family has to."
+ },
+ "quiz": [
+  {
+   "question": "Your land is needed for a road widening, and instead of cash you are offered a certificate with a large face value that you can 'sell on later'. What is the best move?",
+   "options": [
+    "Hand over possession now — the certificate is official and the number is bigger than any cash offer",
+    "Refuse any discussion until they offer cash",
+    "Keep possession and your original deed until the certificate exists in your name, and ask two buyers in writing what they would pay for it",
+    "Accept the sanction letter as proof and sign the handover"
+   ],
+   "answer": 2,
+   "why": "You hand over the asset today; the paper's price gets set by someone else, later. Get realisable value, not face value, before you give anything up. Handing over early, or treating a sanction as a certificate, are the traps."
+  },
+  {
+   "question": "Karnataka is likely to base its bike-taxi rules on what?",
+   "options": [
+    "The Motor Vehicles Act of 1988 alone",
+    "The Centre's 2025 rulebook",
+    "Maharashtra's rules",
+    "BMTC's fare chart"
+   ],
+   "answer": 1,
+   "why": "The Times of India: the draft is likely to be based on the Centre's 2025 rulebook."
+  },
+  {
+   "question": "When and where is the Bangalore Literature Festival this year?",
+   "options": [
+    "1–3 December, Palace Grounds",
+    "11–13 December, Freedom Park",
+    "20–22 December, Cubbon Park",
+    "11–13 January, Freedom Park"
+   ],
+   "answer": 1,
+   "why": "The Hindu: 11–13 December at Freedom Park, with 125 sessions."
+  },
+  {
+   "question": "From when will Bharat NCAP 2.0 apply?",
+   "options": [
+    "January 2027",
+    "April 2027",
+    "October 2027",
+    "October 2028"
+   ],
+   "answer": 2,
+   "why": "The Hindu: the programme rolls out from October 2027."
+  },
+  {
+   "question": "Why may the Red Line's Mekhri Circle tunnel and station have to move?",
+   "options": [
+    "A court order",
+    "The elevated corridor already at Mekhri Circle",
+    "Groundwater",
+    "A funding gap"
+   ],
+   "answer": 1,
+   "why": "Metro Rail News: the Mekhri Circle elevated corridor forces the tunnel realignment — the structure built first decides the route."
+  }
+ ]
+}

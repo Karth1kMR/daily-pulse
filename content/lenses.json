@@ -444,6 +444,18 @@
         "A company protecting this year's profit by cutting next year's maintenance."
       ],
       "test": "If this money moved here, what was it going to do there — and who is now waiting?"
+    },
+    {
+      "id": "path-dependence",
+      "name": "Path dependence",
+      "one_line": "Whatever gets built first fixes the options of everything built after it, so early plans are the least reliable promises.",
+      "detail": "A flyover, a pipeline or a pillar is poured once and stays for decades; everything that comes later has to route around it. So the cheapest moment to choose a route is before anything is built, and the most expensive is after. That is why a later project's alignment, station or exit is often redrawn once engineers meet the concrete already in the ground. The habit: when a plan shows a station, exit or road near you, ask what is already built in that spot — and treat the map as provisional until construction there has actually started.",
+      "elsewhere": [
+        "A building's first floor plan deciding where every later renovation can put a bathroom.",
+        "An early software choice that every later feature has to work around.",
+        "A city's first ring road setting where the next forty years of offices and homes went."
+      ],
+      "test": "What is already in the ground here that the new plan has to bend around?"
     }
   ]
 }
