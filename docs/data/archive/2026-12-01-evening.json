@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-01",
+ "edition": "evening",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-01T19:35:32+05:30",
+ "read_seconds": 90,
+ "weather": null,
+ "edge": {
+  "id": "prepaid-package",
+  "category": "Money trap",
+  "title": "The package you pay for on day one",
+  "anchor": "A Bengaluru consumer commission ordered an aesthetic clinic to refund ₹70,000 with 9% interest to a woman who had paid ₹1.05 lakh for a package of treatments, suffered burn marks and bleeding, and was left with sessions incomplete (The Times of India).",
+  "setup": "A clinic, a salon, a gym, a coaching centre or an online boutique offers a bundle — six sessions, a full course, eight outfits — at a better price if you pay the whole amount now. The staff are attentive, the first visit goes well, and the discount for paying upfront looks like plain good sense.",
+  "tell": "You have paid for everything before you have received anything that shows you the rest will come.",
+  "move": [
+   "Pay per session or per delivery, or in stages tied to what has actually been delivered. A smaller discount is cheaper than losing your leverage.",
+   "Before paying, get in writing what is included, the number of sessions or items, the timeline, and the refund terms for whatever is not delivered.",
+   "Keep the invoice, payment proof and every chat. If the provider stops delivering, a complaint to the District Consumer Disputes Redressal Commission is the route — orders like today's are built on exactly those papers."
+  ],
+  "why": "Payment is your only leverage over someone delivering a service over time. Once all of it is paid, the provider's incentive to deliver the remaining sessions well — or at all — drops, and you become an unsecured lender to their business. Staged payment keeps the incentive alive until the last delivery. Upfront discounts are priced to buy exactly that leverage from you.",
+  "variants": "Same shape: annual gym memberships, prepaid coaching fees, wedding vendors paid in full a year ahead, builder flats paid ahead of construction milestones, pre-orders from small online sellers, multi-year AMC contracts."
+ },
+ "lens": {
+  "id": "prevention-paradox",
+  "name": "Prevention is invisible",
+  "one_line": "An accident that was prevented leaves no evidence, so safety usually gets funded after the incidents, not before them.",
+  "detail": "A barrier that works produces nothing to point at: no injuries, no headlines, no line in the budget review. A barrier that is missing produces a count of incidents. So the case for prevention is almost always made with the tally of things that already went wrong, and fixes arrive late and in the places that have already hurt someone. The habit: in any system you use daily, ask which safeguard is missing that nobody has been hurt by yet — and protect yourself there before the count starts.",
+  "elsewhere": [
+   "A housing society installing a gate or CCTV only after a theft.",
+   "A junction getting a signal only after a fatal crash.",
+   "A company buying backups only after it loses its data once."
+  ],
+  "test": "What safeguard here is missing only because nobody has been hurt by its absence yet?",
+  "today": "Metro Rail News reports that platform screen doors are being sought for Namma Metro after 17 track incidents, as part of a safety plan. The doors were an engineering option before any of them happened; it took a count of incidents to make the case. Until doors are fitted, the platform edge is the safeguard — stand behind the yellow line, and well back when the platform is packed."
+ },
+ "moved": [
+  {
+   "tag": "Commute",
+   "what": "Overnight rain waterlogged Bengaluru roads and disrupted morning traffic, DD News reports.",
+   "so_what": "The stretches that flooded this morning are the ones that flood at the next heavy shower. If yours was one of them, note it and plan an alternate route or an earlier start for the next rainy morning, rather than discovering it again in the queue."
+  },
+  {
+   "tag": "Worth booking",
+   "what": "Bengaluru airport has opened a registration counter for the Fast Track Immigration – Trusted Traveller Programme (FTI-TTP), which lets enrolled travellers clear immigration at e-gates, The Hindu, The Indian Express and Inshorts report.",
+   "so_what": "If you have an international trip coming up, check the eligibility rules and enrol now, while you have time to visit the counter — not on the day you fly, when you will be in the ordinary queue anyway."
+  },
+  {
+   "tag": "Money",
+   "what": "The Enforcement Directorate has raided Bengaluru firms over a ₹4,000-crore crypto trail and flagged entities that had no real office, The Indian Express reports.",
+   "so_what": "Before you send money to any crypto platform or 'trading firm', check that the registered address is a real office and that the platform is registered with FIU-IND, which Indian law has required of crypto exchanges since 2023. A firm that cannot be visited cannot be held to account."
+  },
+  {
+   "tag": "Commute",
+   "what": "A four-lane underpass on Old Airport Road is targeted for completion by January 2027, Construction World reports.",
+   "so_what": "If you use Old Airport Road, expect the works and diversions to stay for at least another year. Treat January 2027 as the best case, not the plan — choose your route and timings around the work, not around the deadline."
+  },
+  {
+   "tag": "Commute",
+   "what": "BMTC has floated tenders for 200 metro feeder minibuses, Construction World reports, as Forbes India notes that weak last-mile connectivity is holding down metro ridership.",
+   "so_what": "A tender is the start of the process, not a bus at your station. If the walk or auto from the metro is what makes your trip slow, do not move house or office on the promise of a feeder route until it is running."
+  }
+ ],
+ "carry_over": {
+  "id": "paid-in-paper",
+  "prompt": "Your land or setback is needed for a road, and instead of cash you are offered a certificate with a large face value you can 'sell on later' — what is the tell?",
+  "answer": "You hand over the asset today; the paper's price gets set by someone else, later."
+ },
+ "quiz": [
+  {
+   "question": "A clinic offers you a six-session treatment package at 25% off if you pay the full amount today. What is the best move?",
+   "options": [
+    "Pay in full today — the discount is only on offer now",
+    "Pay per session or in stages tied to sessions delivered, with what is included and the refund terms in writing",
+    "Pay in full but ask the staff to promise a refund if something goes wrong",
+    "Pay in full in cash to get an extra discount"
+   ],
+   "answer": 1,
+   "best": 1,
+   "traps": [
+    0,
+    2,
+    3
+   ],
+   "why": "You have paid for everything before you have received anything that shows you the rest will come. Staged payment keeps your leverage; paying in full — with a verbal promise, or in cash with no record — hands it over."
+  },
+  {
+   "question": "After how many track incidents are platform screen doors being sought for Namma Metro?",
+   "options": [
+    "7",
+    "12",
+    "17",
+    "27"
+   ],
+   "answer": 2,
+   "why": "Metro Rail News: platform screen doors are sought after 17 track incidents, as part of a safety plan."
+  },
+  {
+   "question": "What did the consumer commission order the aesthetic clinic to refund?",
+   "options": [
+    "The full ₹1.05 lakh",
+    "₹70,000 with 9% interest and ₹5,000 costs",
+    "₹50,000 with no interest",
+    "₹10,459 with 6% interest"
+   ],
+   "answer": 1,
+   "why": "The Times of India: ₹70,000 with 9% interest and ₹5,000 costs. ₹10,459 with 6% interest was a separate case, against a Kerala boutique that never delivered."
+  },
+  {
+   "question": "By when is the four-lane underpass on Old Airport Road targeted for completion?",
+   "options": [
+    "December 2026",
+    "January 2027",
+    "June 2027",
+    "January 2028"
+   ],
+   "answer": 1,
+   "why": "Construction World: January 2027."
+  },
+  {
+   "question": "How many metro feeder minibuses has BMTC floated tenders for?",
+   "options": [
+    "50",
+    "100",
+    "200",
+    "500"
+   ],
+   "answer": 2,
+   "why": "Construction World: BMTC has floated tenders for 200 metro feeder minibuses."
+  }
+ ]
+}

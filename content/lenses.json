@@ -456,6 +456,18 @@
         "A city's first ring road setting where the next forty years of offices and homes went."
       ],
       "test": "What is already in the ground here that the new plan has to bend around?"
+    },
+    {
+      "id": "prevention-paradox",
+      "name": "Prevention is invisible",
+      "one_line": "An accident that was prevented leaves no evidence, so safety usually gets funded after the incidents, not before them.",
+      "detail": "A barrier that works produces nothing to point at: no injuries, no headlines, no line in the budget review. A barrier that is missing produces a count of incidents. So the case for prevention is almost always made with the tally of things that already went wrong, and fixes arrive late and in the places that have already hurt someone. The habit: in any system you use daily, ask which safeguard is missing that nobody has been hurt by yet — and protect yourself there before the count starts.",
+      "elsewhere": [
+        "A housing society installing a gate or CCTV only after a theft.",
+        "A junction getting a signal only after a fatal crash.",
+        "A company buying backups only after it loses its data once."
+      ],
+      "test": "What safeguard here is missing only because nobody has been hurt by its absence yet?"
     }
   ]
 }
