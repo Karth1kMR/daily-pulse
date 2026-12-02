@@ -1,78 +1,79 @@
 {
- "date": "2026-12-01",
- "edition": "evening",
+ "date": "2026-12-02",
+ "edition": "morning",
  "city": "Bengaluru",
- "generated_at": "2026-12-01T19:35:32+05:30",
- "read_seconds": 90,
- "weather": null,
+ "generated_at": "2026-12-02T07:33:46+05:30",
+ "read_seconds": 85,
+ "weather": {
+  "now_c": 18.9,
+  "condition": "Overcast",
+  "high_c": 28.4,
+  "low_c": 18.5,
+  "rain_chance_pct": 88,
+  "tip": "Overcast, 18.9° now, a 28.4° high and an 88% chance of rain. Rain fills the sunken patches on freshly dug roads and hides how deep they are — on any stretch with recent utility work, slow down and ride where the vehicles ahead have already gone."
+ },
  "edge": {
-  "id": "prepaid-package",
+  "id": "deepfake-endorsement",
   "category": "Money trap",
-  "title": "The package you pay for on day one",
-  "anchor": "A Bengaluru consumer commission ordered an aesthetic clinic to refund ₹70,000 with 9% interest to a woman who had paid ₹1.05 lakh for a package of treatments, suffered burn marks and bleeding, and was left with sessions incomplete (The Times of India).",
-  "setup": "A clinic, a salon, a gym, a coaching centre or an online boutique offers a bundle — six sessions, a full course, eight outfits — at a better price if you pay the whole amount now. The staff are attentive, the first visit goes well, and the discount for paying upfront looks like plain good sense.",
-  "tell": "You have paid for everything before you have received anything that shows you the rest will come.",
+  "title": "When a minister endorses a trading app",
+  "setup": "A video of a public figure — a finance minister, a cricketer, a known investor — announcing a government-backed platform with guaranteed monthly returns. Voice, face and mannerisms are right. A 'relationship manager' shows a dashboard where your ₹10,000 test deposit has grown to ₹13,400, and a small withdrawal actually reaches your account. Then he suggests moving the FD.",
+  "tell": "A guaranteed return. Nothing legitimate guarantees one — the video is irrelevant.",
   "move": [
-   "Pay per session or per delivery, or in stages tied to what has actually been delivered. A smaller discount is cheaper than losing your leverage.",
-   "Before paying, get in writing what is included, the number of sessions or items, the timeline, and the refund terms for whatever is not delivered.",
-   "Keep the invoice, payment proof and every chat. If the provider stops delivering, a complaint to the District Consumer Disputes Redressal Commission is the route — orders like today's are built on exactly those papers."
+   "Judge the claim, never the face. A minister endorsing a trading app is checkable in ten seconds on any news site.",
+   "The successful small withdrawal is the hook, not the proof — it's the cheapest money they'll ever spend.",
+   "Verify any intermediary on sebi.gov.in yourself. Never accept a registration number from the person being verified."
   ],
-  "why": "Payment is your only leverage over someone delivering a service over time. Once all of it is paid, the provider's incentive to deliver the remaining sessions well — or at all — drops, and you become an unsecured lender to their business. Staged payment keeps the incentive alive until the last delivery. Upfront discounts are priced to buy exactly that leverage from you.",
-  "variants": "Same shape: annual gym memberships, prepaid coaching fees, wedding vendors paid in full a year ahead, builder flats paid ahead of construction milestones, pre-orders from small online sellers, multi-year AMC contracts."
+  "why": "Deepfakes have broken 'seeing is believing' as a test, so the test has to move to the claim. Finance has a hard arithmetic floor: 15% a month is 435% a year. No real instrument does that, so no amount of video realism can make it true.",
+  "variants": "Same shape: celebrity crypto giveaways, WhatsApp 'stock tip' groups with fake P&L screenshots, cloned brokerage apps."
  },
  "lens": {
-  "id": "prevention-paradox",
-  "name": "Prevention is invisible",
-  "one_line": "An accident that was prevented leaves no evidence, so safety usually gets funded after the incidents, not before them.",
-  "detail": "A barrier that works produces nothing to point at: no injuries, no headlines, no line in the budget review. A barrier that is missing produces a count of incidents. So the case for prevention is almost always made with the tally of things that already went wrong, and fixes arrive late and in the places that have already hurt someone. The habit: in any system you use daily, ask which safeguard is missing that nobody has been hurt by yet — and protect yourself there before the count starts.",
+  "id": "costs-stack",
+  "name": "Costs stack",
+  "one_line": "Each increase is judged on its own, but you pay all of them together — so your budget moves more than any single hike suggests.",
+  "detail": "A milk price revision, a fare hike, a new civic fee: each is small enough to be defended on its own terms and small enough to be shrugged off on its own terms. Nobody announces the sum. Your monthly budget absorbs the sum, while fixed obligations like rent and EMIs do not shrink to make room. The habit: when a new charge is announced, don't ask only 'is this one reasonable?' — ask 'what do my fixed recurring costs add up to now, against a year ago?' and decide from that number.",
   "elsewhere": [
-   "A housing society installing a gate or CCTV only after a theft.",
-   "A junction getting a signal only after a fatal crash.",
-   "A company buying backups only after it loses its data once."
+   "Subscriptions — each ₹199 looks trivial, together they are a bill.",
+   "Bank charges: SMS alerts, card fees, minimum-balance penalties, each small on its own.",
+   "A housing society's maintenance, plus sinking fund, plus 'one-time' levies that recur."
   ],
-  "test": "What safeguard here is missing only because nobody has been hurt by its absence yet?",
-  "today": "Metro Rail News reports that platform screen doors are being sought for Namma Metro after 17 track incidents, as part of a safety plan. The doors were an engineering option before any of them happened; it took a count of incidents to make the case. Until doors are fitted, the platform edge is the safeguard — stand behind the yellow line, and well back when the platform is packed."
+  "test": "What is the total of this cost and every other one like it, against a year ago?",
+  "today": "The Times of India reports a draft bill that would sharply raise Bengaluru's waste collection charges and bring steep fines for civic violations — arriving after recent hikes in milk prices and bus fares. Each will be argued over separately; your household pays them together. When the final figures are notified, add them to the milk and fare increases and look at the monthly total, not the single line."
  },
  "moved": [
   {
+   "tag": "Prices",
+   "what": "A draft bill proposes a hefty increase in waste collection charges for Bengaluru residents, along with steep fines for civic violations, The Times of India reports — following recent hikes in milk prices and bus fares.",
+   "so_what": "It is a draft, so nothing changes on your bill yet. The fines are the part you control: if your household or building does not segregate waste properly today, fix that habit now, before penalties attach to it."
+  },
+  {
+   "tag": "Your record",
+   "what": "Bengaluru added 20,915 voters in the latest summary revision, taking its electorate to 59.29 lakh (Deccan Herald). Statewide, Karnataka added only 1.43 lakh after a large cut in the special intensive revision (The Times of India).",
+   "so_what": "After a large deletion drive, do not assume your name is still on the roll. Search for yourself and each adult in your family on the Election Commission's electoral roll search now — fixing an entry takes weeks, and finding out on polling day is too late."
+  },
+  {
    "tag": "Commute",
-   "what": "Overnight rain waterlogged Bengaluru roads and disrupted morning traffic, DD News reports.",
-   "so_what": "The stretches that flooded this morning are the ones that flood at the next heavy shower. If yours was one of them, note it and plan an alternate route or an earlier start for the next rainy morning, rather than discovering it again in the queue."
+   "what": "Overlapping utility works have left a Bengaluru layout road dotted with sinkholes, with vehicles getting stuck in sunken patches, The Times of India reports.",
+   "so_what": "Freshly dug and refilled strips settle unevenly, and in rain they fill with water and hide their depth. On any road with recent digging, slow down and follow the line the vehicles ahead have already taken — especially on a two-wheeler."
   },
   {
    "tag": "Worth booking",
-   "what": "Bengaluru airport has opened a registration counter for the Fast Track Immigration – Trusted Traveller Programme (FTI-TTP), which lets enrolled travellers clear immigration at e-gates, The Hindu, The Indian Express and Inshorts report.",
-   "so_what": "If you have an international trip coming up, check the eligibility rules and enrol now, while you have time to visit the counter — not on the day you fly, when you will be in the ordinary queue anyway."
-  },
-  {
-   "tag": "Money",
-   "what": "The Enforcement Directorate has raided Bengaluru firms over a ₹4,000-crore crypto trail and flagged entities that had no real office, The Indian Express reports.",
-   "so_what": "Before you send money to any crypto platform or 'trading firm', check that the registered address is a real office and that the platform is registered with FIU-IND, which Indian law has required of crypto exchanges since 2023. A firm that cannot be visited cannot be held to account."
-  },
-  {
-   "tag": "Commute",
-   "what": "A four-lane underpass on Old Airport Road is targeted for completion by January 2027, Construction World reports.",
-   "so_what": "If you use Old Airport Road, expect the works and diversions to stay for at least another year. Treat January 2027 as the best case, not the plan — choose your route and timings around the work, not around the deadline."
-  },
-  {
-   "tag": "Commute",
-   "what": "BMTC has floated tenders for 200 metro feeder minibuses, Construction World reports, as Forbes India notes that weak last-mile connectivity is holding down metro ridership.",
-   "so_what": "A tender is the start of the process, not a bus at your station. If the walk or auto from the metro is what makes your trip slow, do not move house or office on the promise of a feeder route until it is running."
+   "what": "The 15th Bangalore Literature Festival runs December 11–13 at Freedom Park, with 125 sessions, The Hindu reports.",
+   "so_what": "Nine days out. If you want to go, block the dates now and check the festival's own programme for the sessions you care about, so you pick a day rather than turning up at random."
   }
  ],
  "carry_over": {
-  "id": "paid-in-paper",
-  "prompt": "Your land or setback is needed for a road, and instead of cash you are offered a certificate with a large face value you can 'sell on later' — what is the tell?",
-  "answer": "You hand over the asset today; the paper's price gets set by someone else, later."
+  "id": "prepaid-package",
+  "prompt": "A clinic offers a six-session package at a better price if you pay the whole amount today — what is the tell?",
+  "answer": "You have paid for everything before you have received anything that shows you the rest will come."
  },
  "quiz": [
   {
-   "question": "A clinic offers you a six-session treatment package at 25% off if you pay the full amount today. What is the best move?",
+   "question": "A video of a well-known minister promotes a 'government-backed' trading platform with guaranteed monthly returns. Your ₹10,000 test deposit shows ₹13,400 and a small withdrawal actually reaches your bank. The relationship manager suggests moving your FD. What is the best move?",
    "options": [
-    "Pay in full today — the discount is only on offer now",
-    "Pay per session or in stages tied to sessions delivered, with what is included and the refund terms in writing",
-    "Pay in full but ask the staff to promise a refund if something goes wrong",
-    "Pay in full in cash to get an extra discount"
+    "Move part of the FD — the withdrawal proves the platform pays",
+    "Stop: a guaranteed return is the tell, whatever the video shows; verify any intermediary on sebi.gov.in yourself",
+    "Ask the relationship manager for the platform's SEBI registration number and invest if he sends one",
+    "Wait for one more successful withdrawal before moving the FD"
    ],
    "answer": 1,
    "best": 1,
@@ -81,51 +82,51 @@
     2,
     3
    ],
-   "why": "You have paid for everything before you have received anything that shows you the rest will come. Staged payment keeps your leverage; paying in full — with a verbal promise, or in cash with no record — hands it over."
+   "why": "A guaranteed return is the tell; nothing legitimate guarantees one. The small withdrawal is the hook, not the proof, and a registration number supplied by the person being verified checks nothing."
   },
   {
-   "question": "After how many track incidents are platform screen doors being sought for Namma Metro?",
+   "question": "What is Bengaluru's electorate strength after the latest summary revision?",
    "options": [
-    "7",
-    "12",
-    "17",
-    "27"
-   ],
-   "answer": 2,
-   "why": "Metro Rail News: platform screen doors are sought after 17 track incidents, as part of a safety plan."
-  },
-  {
-   "question": "What did the consumer commission order the aesthetic clinic to refund?",
-   "options": [
-    "The full ₹1.05 lakh",
-    "₹70,000 with 9% interest and ₹5,000 costs",
-    "₹50,000 with no interest",
-    "₹10,459 with 6% interest"
+    "42.15 lakh",
+    "59.29 lakh",
+    "71.80 lakh",
+    "1.43 crore"
    ],
    "answer": 1,
-   "why": "The Times of India: ₹70,000 with 9% interest and ₹5,000 costs. ₹10,459 with 6% interest was a separate case, against a Kerala boutique that never delivered."
+   "why": "Deccan Herald: 20,915 new voters take the electorate to 59.29 lakh."
   },
   {
-   "question": "By when is the four-lane underpass on Old Airport Road targeted for completion?",
+   "question": "How many voters did Karnataka add under the special summary revision, after the large SIR cut?",
    "options": [
-    "December 2026",
-    "January 2027",
-    "June 2027",
-    "January 2028"
+    "20,915",
+    "1.43 lakh",
+    "5.9 lakh",
+    "14.3 lakh"
    ],
    "answer": 1,
-   "why": "Construction World: January 2027."
+   "why": "The Times of India: just 1.43 lakh. 20,915 is Bengaluru's addition."
   },
   {
-   "question": "How many metro feeder minibuses has BMTC floated tenders for?",
+   "question": "When and where is the 15th Bangalore Literature Festival?",
    "options": [
-    "50",
-    "100",
-    "200",
-    "500"
+    "December 11–13, Freedom Park",
+    "January 12–13, Palace Grounds",
+    "December 2–4, Cubbon Park",
+    "January 13, Freedom Park"
+   ],
+   "answer": 0,
+   "why": "The Hindu: December 11–13 at Freedom Park, with 125 sessions. January 12–13 is the Bengaluru Sustainability Summit."
+  },
+  {
+   "question": "By when are Namma Metro's Pink and Yellow Line trains to go fully driverless?",
+   "options": [
+    "2026",
+    "2027",
+    "2028",
+    "2030"
    ],
    "answer": 2,
-   "why": "Construction World: BMTC has floated tenders for 200 metro feeder minibuses."
+   "why": "The Hindu: fully driverless by 2028."
   }
  ]
 }

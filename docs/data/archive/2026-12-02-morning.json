@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-02",
+ "edition": "morning",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-02T07:33:46+05:30",
+ "read_seconds": 85,
+ "weather": {
+  "now_c": 18.9,
+  "condition": "Overcast",
+  "high_c": 28.4,
+  "low_c": 18.5,
+  "rain_chance_pct": 88,
+  "tip": "Overcast, 18.9° now, a 28.4° high and an 88% chance of rain. Rain fills the sunken patches on freshly dug roads and hides how deep they are — on any stretch with recent utility work, slow down and ride where the vehicles ahead have already gone."
+ },
+ "edge": {
+  "id": "deepfake-endorsement",
+  "category": "Money trap",
+  "title": "When a minister endorses a trading app",
+  "setup": "A video of a public figure — a finance minister, a cricketer, a known investor — announcing a government-backed platform with guaranteed monthly returns. Voice, face and mannerisms are right. A 'relationship manager' shows a dashboard where your ₹10,000 test deposit has grown to ₹13,400, and a small withdrawal actually reaches your account. Then he suggests moving the FD.",
+  "tell": "A guaranteed return. Nothing legitimate guarantees one — the video is irrelevant.",
+  "move": [
+   "Judge the claim, never the face. A minister endorsing a trading app is checkable in ten seconds on any news site.",
+   "The successful small withdrawal is the hook, not the proof — it's the cheapest money they'll ever spend.",
+   "Verify any intermediary on sebi.gov.in yourself. Never accept a registration number from the person being verified."
+  ],
+  "why": "Deepfakes have broken 'seeing is believing' as a test, so the test has to move to the claim. Finance has a hard arithmetic floor: 15% a month is 435% a year. No real instrument does that, so no amount of video realism can make it true.",
+  "variants": "Same shape: celebrity crypto giveaways, WhatsApp 'stock tip' groups with fake P&L screenshots, cloned brokerage apps."
+ },
+ "lens": {
+  "id": "costs-stack",
+  "name": "Costs stack",
+  "one_line": "Each increase is judged on its own, but you pay all of them together — so your budget moves more than any single hike suggests.",
+  "detail": "A milk price revision, a fare hike, a new civic fee: each is small enough to be defended on its own terms and small enough to be shrugged off on its own terms. Nobody announces the sum. Your monthly budget absorbs the sum, while fixed obligations like rent and EMIs do not shrink to make room. The habit: when a new charge is announced, don't ask only 'is this one reasonable?' — ask 'what do my fixed recurring costs add up to now, against a year ago?' and decide from that number.",
+  "elsewhere": [
+   "Subscriptions — each ₹199 looks trivial, together they are a bill.",
+   "Bank charges: SMS alerts, card fees, minimum-balance penalties, each small on its own.",
+   "A housing society's maintenance, plus sinking fund, plus 'one-time' levies that recur."
+  ],
+  "test": "What is the total of this cost and every other one like it, against a year ago?",
+  "today": "The Times of India reports a draft bill that would sharply raise Bengaluru's waste collection charges and bring steep fines for civic violations — arriving after recent hikes in milk prices and bus fares. Each will be argued over separately; your household pays them together. When the final figures are notified, add them to the milk and fare increases and look at the monthly total, not the single line."
+ },
+ "moved": [
+  {
+   "tag": "Prices",
+   "what": "A draft bill proposes a hefty increase in waste collection charges for Bengaluru residents, along with steep fines for civic violations, The Times of India reports — following recent hikes in milk prices and bus fares.",
+   "so_what": "It is a draft, so nothing changes on your bill yet. The fines are the part you control: if your household or building does not segregate waste properly today, fix that habit now, before penalties attach to it."
+  },
+  {
+   "tag": "Your record",
+   "what": "Bengaluru added 20,915 voters in the latest summary revision, taking its electorate to 59.29 lakh (Deccan Herald). Statewide, Karnataka added only 1.43 lakh after a large cut in the special intensive revision (The Times of India).",
+   "so_what": "After a large deletion drive, do not assume your name is still on the roll. Search for yourself and each adult in your family on the Election Commission's electoral roll search now — fixing an entry takes weeks, and finding out on polling day is too late."
+  },
+  {
+   "tag": "Commute",
+   "what": "Overlapping utility works have left a Bengaluru layout road dotted with sinkholes, with vehicles getting stuck in sunken patches, The Times of India reports.",
+   "so_what": "Freshly dug and refilled strips settle unevenly, and in rain they fill with water and hide their depth. On any road with recent digging, slow down and follow the line the vehicles ahead have already taken — especially on a two-wheeler."
+  },
+  {
+   "tag": "Worth booking",
+   "what": "The 15th Bangalore Literature Festival runs December 11–13 at Freedom Park, with 125 sessions, The Hindu reports.",
+   "so_what": "Nine days out. If you want to go, block the dates now and check the festival's own programme for the sessions you care about, so you pick a day rather than turning up at random."
+  }
+ ],
+ "carry_over": {
+  "id": "prepaid-package",
+  "prompt": "A clinic offers a six-session package at a better price if you pay the whole amount today — what is the tell?",
+  "answer": "You have paid for everything before you have received anything that shows you the rest will come."
+ },
+ "quiz": [
+  {
+   "question": "A video of a well-known minister promotes a 'government-backed' trading platform with guaranteed monthly returns. Your ₹10,000 test deposit shows ₹13,400 and a small withdrawal actually reaches your bank. The relationship manager suggests moving your FD. What is the best move?",
+   "options": [
+    "Move part of the FD — the withdrawal proves the platform pays",
+    "Stop: a guaranteed return is the tell, whatever the video shows; verify any intermediary on sebi.gov.in yourself",
+    "Ask the relationship manager for the platform's SEBI registration number and invest if he sends one",
+    "Wait for one more successful withdrawal before moving the FD"
+   ],
+   "answer": 1,
+   "best": 1,
+   "traps": [
+    0,
+    2,
+    3
+   ],
+   "why": "A guaranteed return is the tell; nothing legitimate guarantees one. The small withdrawal is the hook, not the proof, and a registration number supplied by the person being verified checks nothing."
+  },
+  {
+   "question": "What is Bengaluru's electorate strength after the latest summary revision?",
+   "options": [
+    "42.15 lakh",
+    "59.29 lakh",
+    "71.80 lakh",
+    "1.43 crore"
+   ],
+   "answer": 1,
+   "why": "Deccan Herald: 20,915 new voters take the electorate to 59.29 lakh."
+  },
+  {
+   "question": "How many voters did Karnataka add under the special summary revision, after the large SIR cut?",
+   "options": [
+    "20,915",
+    "1.43 lakh",
+    "5.9 lakh",
+    "14.3 lakh"
+   ],
+   "answer": 1,
+   "why": "The Times of India: just 1.43 lakh. 20,915 is Bengaluru's addition."
+  },
+  {
+   "question": "When and where is the 15th Bangalore Literature Festival?",
+   "options": [
+    "December 11–13, Freedom Park",
+    "January 12–13, Palace Grounds",
+    "December 2–4, Cubbon Park",
+    "January 13, Freedom Park"
+   ],
+   "answer": 0,
+   "why": "The Hindu: December 11–13 at Freedom Park, with 125 sessions. January 12–13 is the Bengaluru Sustainability Summit."
+  },
+  {
+   "question": "By when are Namma Metro's Pink and Yellow Line trains to go fully driverless?",
+   "options": [
+    "2026",
+    "2027",
+    "2028",
+    "2030"
+   ],
+   "answer": 2,
+   "why": "The Hindu: fully driverless by 2028."
+  }
+ ]
+}

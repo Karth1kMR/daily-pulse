@@ -468,6 +468,18 @@
         "A company buying backups only after it loses its data once."
       ],
       "test": "What safeguard here is missing only because nobody has been hurt by its absence yet?"
+    },
+    {
+      "id": "costs-stack",
+      "name": "Costs stack",
+      "one_line": "Each increase is judged on its own, but you pay all of them together — so your budget moves more than any single hike suggests.",
+      "detail": "A milk price revision, a fare hike, a new civic fee: each is small enough to be defended on its own terms and small enough to be shrugged off on its own terms. Nobody announces the sum. Your monthly budget absorbs the sum, while fixed obligations like rent and EMIs do not shrink to make room. The habit: when a new charge is announced, don't ask only 'is this one reasonable?' — ask 'what do my fixed recurring costs add up to now, against a year ago?' and decide from that number.",
+      "elsewhere": [
+        "Subscriptions — each ₹199 looks trivial, together they are a bill.",
+        "Bank charges: SMS alerts, card fees, minimum-balance penalties, each small on its own.",
+        "A housing society's maintenance, plus sinking fund, plus 'one-time' levies that recur."
+      ],
+      "test": "What is the total of this cost and every other one like it, against a year ago?"
     }
   ]
 }
