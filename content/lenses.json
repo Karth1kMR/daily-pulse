@@ -480,6 +480,18 @@
         "A housing society's maintenance, plus sinking fund, plus 'one-time' levies that recur."
       ],
       "test": "What is the total of this cost and every other one like it, against a year ago?"
+    },
+    {
+      "id": "commitment-ladder",
+      "name": "The commitment ladder",
+      "one_line": "A project announced is not a project built — every plan sits on a rung, and each rung down from 'built' is a smaller promise.",
+      "detail": "Public works climb a ladder: idea, proposal, feasibility study, detailed project report, approval, funding, tender, construction, opening. Headlines treat every rung as news, so 'metro to your area' can mean anything from a consultant's study to trains next month. Each rung is cheaper to announce than the next is to deliver, and many plans stop partway. The habit: when a project touches your money — a flat priced on 'upcoming metro', a commute you're planning around — find out which rung it is on, and price it as if it ends there.",
+      "elsewhere": [
+        "A builder's brochure listing an 'upcoming' road, mall or metro station near the site.",
+        "A company 'exploring' or 'in talks' about a move, versus one that has signed.",
+        "A government scheme announced in a budget speech, versus one with notified rules and a working portal."
+      ],
+      "test": "Which rung is this on — and would I still want it if it stopped there?"
     }
   ]
 }

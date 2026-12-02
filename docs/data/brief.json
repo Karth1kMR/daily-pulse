@@ -1,79 +1,73 @@
 {
  "date": "2026-12-02",
- "edition": "morning",
+ "edition": "evening",
  "city": "Bengaluru",
- "generated_at": "2026-12-02T07:33:46+05:30",
- "read_seconds": 85,
- "weather": {
-  "now_c": 18.9,
-  "condition": "Overcast",
-  "high_c": 28.4,
-  "low_c": 18.5,
-  "rain_chance_pct": 88,
-  "tip": "Overcast, 18.9° now, a 28.4° high and an 88% chance of rain. Rain fills the sunken patches on freshly dug roads and hides how deep they are — on any stretch with recent utility work, slow down and ride where the vehicles ahead have already gone."
- },
+ "generated_at": "2026-12-02T19:34:43+05:30",
+ "read_seconds": 80,
+ "weather": null,
  "edge": {
-  "id": "deepfake-endorsement",
-  "category": "Money trap",
-  "title": "When a minister endorses a trading app",
-  "setup": "A video of a public figure — a finance minister, a cricketer, a known investor — announcing a government-backed platform with guaranteed monthly returns. Voice, face and mannerisms are right. A 'relationship manager' shows a dashboard where your ₹10,000 test deposit has grown to ₹13,400, and a small withdrawal actually reaches your account. Then he suggests moving the FD.",
-  "tell": "A guaranteed return. Nothing legitimate guarantees one — the video is irrelevant.",
+  "id": "festival-sweets",
+  "category": "Everyday safety",
+  "title": "The sweets with no date on them",
+  "setup": "Wedding season, or guests arriving tonight. The shop's trays are piled with bright, glossy mithai, loose, in a glass counter, no date anywhere. A box is ₹400 cheaper than the packaged brand next door and the shopkeeper says it was made fresh this morning. Everyone is buying; you have ten minutes and a house full of guests.",
+  "tell": "If nobody can show you a date on the tray or a food licence number on the wall, 'fresh this morning' is just a sentence.",
   "move": [
-   "Judge the claim, never the face. A minister endorsing a trading app is checkable in ten seconds on any news site.",
-   "The successful small withdrawal is the hook, not the proof — it's the cheapest money they'll ever spend.",
-   "Verify any intermediary on sebi.gov.in yourself. Never accept a registration number from the person being verified."
+   "Look for the best-before date on the tray or counter: FSSAI requires loose sweets to display one. No date means walk on.",
+   "Look for the shop's FSSAI licence or registration number displayed at the counter.",
+   "Prefer milk-based sweets from a high-turnover shop on a busy day over a bargain from a quiet one.",
+   "If you fall ill or find something wrong, keep the box and bill, and report it to the food safety authority through the FSSAI Food Safety Connect app."
   ],
-  "why": "Deepfakes have broken 'seeing is believing' as a test, so the test has to move to the claim. Finance has a hard arithmetic floor: 15% a month is 435% a year. No real instrument does that, so no amount of video realism can make it true.",
-  "variants": "Same shape: celebrity crypto giveaways, WhatsApp 'stock tip' groups with fake P&L screenshots, cloned brokerage apps."
+  "why": "Freshness and safety are invisible at the counter, so the seller knows what you can't, and festival rush removes your time to check. A displayed date and licence number turn an unverifiable claim into a checkable one; an unwillingness to display them is itself the information.",
+  "variants": "Same shape: loose ghee and oil sold by weight, 'organic' produce with no label, street food at a mela where nothing is traceable."
  },
  "lens": {
-  "id": "costs-stack",
-  "name": "Costs stack",
-  "one_line": "Each increase is judged on its own, but you pay all of them together — so your budget moves more than any single hike suggests.",
-  "detail": "A milk price revision, a fare hike, a new civic fee: each is small enough to be defended on its own terms and small enough to be shrugged off on its own terms. Nobody announces the sum. Your monthly budget absorbs the sum, while fixed obligations like rent and EMIs do not shrink to make room. The habit: when a new charge is announced, don't ask only 'is this one reasonable?' — ask 'what do my fixed recurring costs add up to now, against a year ago?' and decide from that number.",
+  "id": "commitment-ladder",
+  "name": "The commitment ladder",
+  "one_line": "A project announced is not a project built — every plan sits on a rung, and each rung down from 'built' is a smaller promise.",
+  "detail": "Public works climb a ladder: idea, proposal, feasibility study, detailed project report, approval, funding, tender, construction, opening. Headlines treat every rung as news, so 'metro to your area' can mean anything from a consultant's study to trains next month. Each rung is cheaper to announce than the next is to deliver, and many plans stop partway. The habit: when a project touches your money — a flat priced on 'upcoming metro', a commute you're planning around — find out which rung it is on, and price it as if it ends there.",
   "elsewhere": [
-   "Subscriptions — each ₹199 looks trivial, together they are a bill.",
-   "Bank charges: SMS alerts, card fees, minimum-balance penalties, each small on its own.",
-   "A housing society's maintenance, plus sinking fund, plus 'one-time' levies that recur."
+   "A builder's brochure listing an 'upcoming' road, mall or metro station near the site.",
+   "A company 'exploring' or 'in talks' about a move, versus one that has signed.",
+   "A government scheme announced in a budget speech, versus one with notified rules and a working portal."
   ],
-  "test": "What is the total of this cost and every other one like it, against a year ago?",
-  "today": "The Times of India reports a draft bill that would sharply raise Bengaluru's waste collection charges and bring steep fines for civic violations — arriving after recent hikes in milk prices and bus fares. Each will be argued over separately; your household pays them together. When the final figures are notified, add them to the milk and fare increases and look at the monthly total, not the single line."
+  "test": "Which rung is this on — and would I still want it if it stopped there?",
+  "today": "BMRCL has only sought feasibility studies for two more airport metro links — Nagawara–KIA and Kattamallur Gate–KIA — and detailed project reports for 38 km of other proposed corridors, The Times of India reports. Those are the bottom rungs: studies, not sanctioned lines. If a flat near either route is being priced on 'airport metro coming', price it as though the metro is not coming, and treat anything more as a bonus."
  },
  "moved": [
   {
-   "tag": "Prices",
-   "what": "A draft bill proposes a hefty increase in waste collection charges for Bengaluru residents, along with steep fines for civic violations, The Times of India reports — following recent hikes in milk prices and bus fares.",
-   "so_what": "It is a draft, so nothing changes on your bill yet. The fines are the part you control: if your household or building does not segregate waste properly today, fix that habit now, before penalties attach to it."
-  },
-  {
-   "tag": "Your record",
-   "what": "Bengaluru added 20,915 voters in the latest summary revision, taking its electorate to 59.29 lakh (Deccan Herald). Statewide, Karnataka added only 1.43 lakh after a large cut in the special intensive revision (The Times of India).",
-   "so_what": "After a large deletion drive, do not assume your name is still on the roll. Search for yourself and each adult in your family on the Election Commission's electoral roll search now — fixing an entry takes weeks, and finding out on polling day is too late."
+   "tag": "Money",
+   "what": "A Bengaluru man paid Design Cafe ₹3.96 lakh for home interiors and cancelled over incomplete and defective work. The company refused a refund citing a 'non-refundable' clause; a consumer panel ordered a full refund with 6% interest and ₹20,000 compensation, The Times of India reports.",
+   "so_what": "A 'non-refundable' line in a contract did not protect a seller who did not deliver. If you are paying for interiors or any long job, pay in stages tied to finished work, and keep dated photos and written complaints of every defect — that record is what wins the case."
   },
   {
    "tag": "Commute",
-   "what": "Overlapping utility works have left a Bengaluru layout road dotted with sinkholes, with vehicles getting stuck in sunken patches, The Times of India reports.",
-   "so_what": "Freshly dug and refilled strips settle unevenly, and in rain they fill with water and hide their depth. On any road with recent digging, slow down and follow the line the vehicles ahead have already taken — especially on a two-wheeler."
+   "what": "BMRCL is seeking feasibility studies for two more metro links to the airport, Nagawara–KIA and Kattamallur Gate–KIA, and detailed project reports for 38 km of other proposed corridors — four corridors, about 88 km in all, The Times of India and Moneycontrol report.",
+   "so_what": "These are studies, not approved lines; nothing changes for your airport trip for years. Plan airport runs on today's options, and discount any property pitch that leans on these routes."
   },
   {
-   "tag": "Worth booking",
-   "what": "The 15th Bangalore Literature Festival runs December 11–13 at Freedom Park, with 125 sessions, The Hindu reports.",
-   "so_what": "Nine days out. If you want to go, block the dates now and check the festival's own programme for the sessions you care about, so you pick a day rather than turning up at random."
+   "tag": "Commute",
+   "what": "Prestige, Embassy and Bagmane have backed a proposed 3.5-km skywalk linking metro stations along the Outer Ring Road, The Indian Express reports.",
+   "so_what": "It is a proposal, not a project. If you work on ORR and are weighing the Blue Line for your commute, plan the last stretch from the station on foot or by feeder as things stand today."
+  },
+  {
+   "tag": "Safety",
+   "what": "An auto driver was beaten with a cricket stump by two men, a woman and a minor girl in a road-rage incident in Bengaluru, The Times of India reports.",
+   "so_what": "A traffic argument can turn into a group against one in seconds. If a dispute starts, stay in or near your vehicle, don't trade words, note the vehicle number, and call 112 rather than settling it on the road."
   }
  ],
  "carry_over": {
-  "id": "prepaid-package",
-  "prompt": "A clinic offers a six-session package at a better price if you pay the whole amount today — what is the tell?",
-  "answer": "You have paid for everything before you have received anything that shows you the rest will come."
+  "id": "deepfake-endorsement",
+  "prompt": "A video of a public figure promotes a 'government-backed' trading platform with guaranteed monthly returns, and your small test withdrawal actually arrives — what is the tell?",
+  "answer": "A guaranteed return. Nothing legitimate guarantees one — the video is irrelevant."
  },
  "quiz": [
   {
-   "question": "A video of a well-known minister promotes a 'government-backed' trading platform with guaranteed monthly returns. Your ₹10,000 test deposit shows ₹13,400 and a small withdrawal actually reaches your bank. The relationship manager suggests moving your FD. What is the best move?",
+   "question": "Guests arrive tonight. A sweet shop's loose mithai has no date on the tray and no licence number on the wall, and a box is ₹400 cheaper than the packaged brand next door. The shopkeeper says it was made fresh this morning. What is the best move?",
    "options": [
-    "Move part of the FD — the withdrawal proves the platform pays",
-    "Stop: a guaranteed return is the tell, whatever the video shows; verify any intermediary on sebi.gov.in yourself",
-    "Ask the relationship manager for the platform's SEBI registration number and invest if he sends one",
-    "Wait for one more successful withdrawal before moving the FD"
+    "Buy it — the shop is crowded, so stock must be moving fast",
+    "Walk on: with no date on the tray and no licence displayed, 'fresh this morning' is just a sentence",
+    "Ask the shopkeeper to confirm again that it was made today, then buy",
+    "Buy it and taste one piece before serving the rest"
    ],
    "answer": 1,
    "best": 1,
@@ -82,51 +76,51 @@
     2,
     3
    ],
-   "why": "A guaranteed return is the tell; nothing legitimate guarantees one. The small withdrawal is the hook, not the proof, and a registration number supplied by the person being verified checks nothing."
+   "why": "FSSAI requires loose sweets to display a best-before date. With no date and no licence number, nothing you can check backs the claim — repeating it or tasting a piece tells you nothing about safety."
   },
   {
-   "question": "What is Bengaluru's electorate strength after the latest summary revision?",
+   "question": "A Bengaluru customer cancelled a ₹3.96 lakh interiors project over incomplete and defective work. What did the consumer panel order?",
    "options": [
-    "42.15 lakh",
-    "59.29 lakh",
-    "71.80 lakh",
-    "1.43 crore"
-   ],
-   "answer": 1,
-   "why": "Deccan Herald: 20,915 new voters take the electorate to 59.29 lakh."
-  },
-  {
-   "question": "How many voters did Karnataka add under the special summary revision, after the large SIR cut?",
-   "options": [
-    "20,915",
-    "1.43 lakh",
-    "5.9 lakh",
-    "14.3 lakh"
-   ],
-   "answer": 1,
-   "why": "The Times of India: just 1.43 lakh. 20,915 is Bengaluru's addition."
-  },
-  {
-   "question": "When and where is the 15th Bangalore Literature Festival?",
-   "options": [
-    "December 11–13, Freedom Park",
-    "January 12–13, Palace Grounds",
-    "December 2–4, Cubbon Park",
-    "January 13, Freedom Park"
-   ],
-   "answer": 0,
-   "why": "The Hindu: December 11–13 at Freedom Park, with 125 sessions. January 12–13 is the Bengaluru Sustainability Summit."
-  },
-  {
-   "question": "By when are Namma Metro's Pink and Yellow Line trains to go fully driverless?",
-   "options": [
-    "2026",
-    "2027",
-    "2028",
-    "2030"
+    "Nothing — the 'non-refundable' clause applied",
+    "Half the amount refunded",
+    "A full refund with 6% interest and ₹20,000 compensation",
+    "The company to finish the work within 30 days"
    ],
    "answer": 2,
-   "why": "The Hindu: fully driverless by 2028."
+   "why": "The Times of India: a full refund with 6% interest and ₹20,000 compensation, despite the 'non-refundable' clause."
+  },
+  {
+   "question": "Which two new airport metro links is BMRCL seeking feasibility studies for?",
+   "options": [
+    "Nagawara–KIA and Kattamallur Gate–KIA",
+    "Hebbal–KIA and Yelahanka–KIA",
+    "Silk Board–KIA and Whitefield–KIA",
+    "Majestic–KIA and Peenya–KIA"
+   ],
+   "answer": 0,
+   "why": "The Times of India: Nagawara–KIA and Kattamallur Gate–KIA, along with DPRs for 38 km of other proposed corridors."
+  },
+  {
+   "question": "About how long is the skywalk that ORR developers have backed to link metro stations?",
+   "options": [
+    "800 m",
+    "1.5 km",
+    "3.5 km",
+    "8.8 km"
+   ],
+   "answer": 2,
+   "why": "The Indian Express: a proposed 3.5-km skywalk along the Outer Ring Road metro corridor."
+  },
+  {
+   "question": "How many kilometres do the four corridors in BMRCL's new round of studies cover in total?",
+   "options": [
+    "38 km",
+    "58 km",
+    "88 km",
+    "120 km"
+   ],
+   "answer": 2,
+   "why": "Moneycontrol: about 88 km across four corridors. 38 km is the stretch for which DPRs are being sought."
   }
  ]
 }
