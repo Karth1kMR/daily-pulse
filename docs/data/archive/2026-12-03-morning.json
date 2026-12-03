@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-03",
+ "edition": "morning",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-03T07:33:42+05:30",
+ "read_seconds": 85,
+ "weather": {
+  "now_c": 18.8,
+  "condition": "Overcast",
+  "high_c": 28.3,
+  "low_c": 18.2,
+  "rain_chance_pct": 2,
+  "tip": "Dry all day — 2% rain, 18° now rising to 28°. With Parishe diversions slowing roads, it's a good day to walk the last kilometre from the metro instead of waiting on an auto."
+ },
+ "edge": {
+  "id": "auto-refusal",
+  "category": "Street tactic",
+  "title": "Meter politics at the junction",
+  "setup": "Morning rush, traffic diversions in place for the Kadalekai Parishe, and the stand outside the metro is down to one auto. He refuses the meter and quotes a flat fare, double. You're late, there's no other auto, and he knows both. This is not fraud — it's a negotiation where he currently holds every card.",
+  "tell": "If you're arguing about the price, you've already accepted that he's the only option.",
+  "move": [
+   "Change where you stand. Walk 100m to the main road; scarcity was the only leverage he had.",
+   "Open an app and let him watch. The visible alternative resets the price more reliably than argument.",
+   "If you need the formal route: the refusal, auto number and location go to the Bengaluru Traffic Police app or 080-22868550. Mentioning you're noting the number often ends the matter.",
+   "Never start with anger. Start with the alternative — anger is a worse tool than a visible option."
+  ],
+  "why": "Price is set by alternatives, not by fairness. Every effective move here manufactures an alternative — distance, an app, a complaint channel — rather than appealing to rules. This is the whole of negotiation in miniature.",
+  "variants": "Same shape: surge pricing you can wait out, 'last room available' at a hotel desk, the mechanic who found three more problems."
+ },
+ "lens": {
+  "id": "loss-aversion",
+  "name": "Loss aversion",
+  "one_line": "Losing ₹1,000 hurts about twice as much as gaining ₹1,000 pleases — and salespeople know it.",
+  "detail": "The same offer framed as a loss moves people far harder than framed as a gain, so persuasion is engineered to make inaction feel like losing something: expiring offers, 'you'll lose your spot', free trials that auto-convert once the thing feels yours. Noticing the frame restores the actual choice underneath it.",
+  "elsewhere": [
+   "'Only 2 left at this price' converting far better than a discount.",
+   "Holding a falling stock to avoid realising a loss.",
+   "Free trials relying on the pain of giving something up."
+  ],
+  "test": "Is this being framed as something I'd lose? Restate it as a plain gain and see if I still want it.",
+  "today": "India Today reports a Bhopal techie took a 30% pay cut to leave Bengaluru's traffic and work from his hometown. Most people won't make that trade because a pay cut is a loss they can see on a payslip, while the hours lost in traffic every week never appear as a line item. Before you dismiss a lower offer closer to home or a shorter commute, put a rupee value on your daily commute hours and compare the two as plain gains."
+ },
+ "moved": [
+  {
+   "tag": "Commute",
+   "what": "Traffic diversions are in place for the Kadalekai Parishe, the annual groundnut fair, Deccan Herald reports.",
+   "so_what": "Expect slow roads and full parking around the fair. If you are going, or your route passes near it, take the metro or walk the last stretch rather than drive into the diversions."
+  },
+  {
+   "tag": "Commute",
+   "what": "Flyovers, a tunnel road and a Metro line are all planned at the St John's junction, and The Times of India warns the overlap could turn it into a choke point.",
+   "so_what": "If your daily route crosses St John's, the risk is years of overlapping construction, not one bad month. Factor that in now if you are choosing where to rent or which way to commute."
+  },
+  {
+   "tag": "Your record",
+   "what": "A woman has filed a police complaint against a Greater Bengaluru Authority engineer over her daughter's pothole accident, The Times of India reports.",
+   "so_what": "A pothole injury can be pinned on a named official, not just 'the city'. If it happens to you or yours, photograph the spot the same day, keep the medical bills, and file in writing — the record is what makes the complaint stick."
+  },
+  {
+   "tag": "Safety",
+   "what": "Three fatal crashes on the city's highway edges were reported together: a couple killed when their mini-goods vehicle hit a KSRTC bus on the Bengaluru–Tumakuru highway, a couple killed when a speeding tipper hit a parked goods vehicle, and a businessman killed when his car hit a toll plaza divider.",
+   "so_what": "Two of the three involved something standing still — a parked vehicle, a divider at a toll plaza. On the outskirts highways, slow down well before toll plazas and give vehicles parked on the shoulder a full lane of room, especially at night."
+  },
+  {
+   "tag": "Worth booking",
+   "what": "The Bengaluru Jatre opens on 4 December at 4 PM, NammaWard reports; Cubbon Park is also hosting its Flower Festival 2026.",
+   "so_what": "Opening evenings draw the biggest crowds. If you want either without the crush, go on a weekday after the opening rather than on day one."
+  }
+ ],
+ "carry_over": {
+  "id": "festival-sweets",
+  "prompt": "Guests are arriving, the shop's loose mithai has no date anywhere, and the shopkeeper swears it was made fresh this morning — what is the tell?",
+  "answer": "If nobody can show you a date on the tray or a food licence number on the wall, 'fresh this morning' is just a sentence."
+ },
+ "quiz": [
+  {
+   "question": "Diversions are on, you're late, and the only auto at the metro stand refuses the meter and quotes double. What is the best move?",
+   "options": [
+    "Argue that the meter is the law until he agrees",
+    "Pay the double fare — you're late and he's the only option",
+    "Walk 100 m to the main road or open an app where he can see it, and let the alternative set the price",
+    "Get angry and threaten to complain so he backs down"
+   ],
+   "answer": 2,
+   "best": 2,
+   "traps": [
+    0,
+    1,
+    3
+   ],
+   "why": "Price is set by alternatives, not by fairness. If you're arguing about the price, you've already accepted that he's the only option; an alternative is a better tool than argument or anger."
+  },
+  {
+   "question": "What is the Kadalekai Parishe, for which traffic diversions are in place?",
+   "options": [
+    "A flower show",
+    "The annual groundnut fair",
+    "A metro station opening",
+    "A literature festival"
+   ],
+   "answer": 1,
+   "why": "Deccan Herald reports diversions for the Kadalekai Parishe, Bengaluru's annual groundnut fair."
+  },
+  {
+   "question": "Which Bengaluru junction does The Times of India warn could become a choke point from overlapping flyover, tunnel and Metro projects?",
+   "options": [
+    "Silk Board",
+    "Hebbal",
+    "St John's",
+    "KR Puram"
+   ],
+   "answer": 2,
+   "why": "The Times of India: 'One junction, multiple projects' at St John's."
+  },
+  {
+   "question": "How big a pay cut did a Bhopal techie reportedly take to escape Bengaluru traffic and work from his hometown?",
+   "options": [
+    "10%",
+    "20%",
+    "30%",
+    "50%"
+   ],
+   "answer": 2,
+   "why": "India Today: a 30% pay cut."
+  },
+  {
+   "question": "When does the Bengaluru Jatre open?",
+   "options": [
+    "3 December at 10 AM",
+    "4 December at 4 PM",
+    "5 December at 6 PM",
+    "10 December at 4 PM"
+   ],
+   "answer": 1,
+   "why": "NammaWard: the Bengaluru Jatre opening is set for 4 December at 4 PM."
+  }
+ ]
+}
