@@ -492,6 +492,18 @@
         "A government scheme announced in a budget speech, versus one with notified rules and a working portal."
       ],
       "test": "Which rung is this on — and would I still want it if it stopped there?"
+    },
+    {
+      "id": "perishable-inventory",
+      "name": "Perishable inventory",
+      "one_line": "An empty seat, room or slot is worth nothing once the moment passes — so its price bends toward whoever is still buying.",
+      "detail": "Some things cannot be stored: a flight seat after take-off, a hotel room after midnight, a cinema seat once the show starts, a vendor's unsold greens at closing. A seller of that kind of stock compares your offer not with a 'fair price' but with zero. Early on they price for the eager buyer; if the deadline nears with stock left over, the floor drops. When the stock is genuinely running out, the opposite happens and prices climb. Knowing which way the stock is moving tells you whether waiting is a bargain or a gamble.",
+      "elsewhere": [
+        "Hotel rates on booking apps dropping the same evening for rooms still unsold.",
+        "Vegetable vendors cutting prices at closing time rather than carrying stock home.",
+        "Coaching classes and gyms discounting seats in a batch that has already started."
+      ],
+      "test": "Does this expire unsold — and is it running out, or left over?"
     }
   ]
 }

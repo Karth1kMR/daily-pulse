@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-03",
+ "edition": "evening",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-03T19:34:08+05:30",
+ "read_seconds": 90,
+ "edge": {
+  "id": "crowd-exit",
+  "category": "Safety trap",
+  "title": "The crowd with one way out",
+  "setup": "The Bengaluru Jatre opens tomorrow at 4 PM with a folk-arts procession and a Ricky Kej musical show, and opening evenings draw the biggest crowds. You came in through one gate and have not looked for another. There is a temporary stage, barricades and stalls, and people are still streaming in behind you. The good view is deep in the middle; the exit is somewhere behind a few thousand people.",
+  "tell": "If you cannot point to two exits without crossing the thickest part of the crowd, you are standing in a bottleneck.",
+  "move": [
+   "On arrival, spend one minute locating two exits and note which side of the ground they are on; stay on that side, not in the centre.",
+   "Keep children and older family members at the edge, and agree a meeting point outside the gate in case you are separated.",
+   "If the crowd starts to compress, do not push against it: keep your feet moving with the flow, arms up near your chest, and angle sideways toward an edge.",
+   "Stay clear of makeshift stages, scaffolding and temporary stands, and leave before the closing rush rather than in it."
+  ],
+  "why": "Crowd disasters rarely need a big trigger. A rumour, a loud noise or a small structural failure becomes deadly only where density is high and people cannot disperse. You cannot control the trigger; you can control where you stand and how fast you can leave. Choosing position before anything goes wrong is the whole defence.",
+  "variants": "Same shape: cricket stadium gates after a match, concert and rally grounds, temple queues on festival days, railway foot-over-bridges at peak hour."
+ },
+ "lens": {
+  "id": "perishable-inventory",
+  "name": "Perishable inventory",
+  "one_line": "An empty seat, room or slot is worth nothing once the moment passes — so its price bends toward whoever is still buying.",
+  "detail": "Some things cannot be stored: a flight seat after take-off, a hotel room after midnight, a cinema seat once the show starts, a vendor's unsold greens at closing. A seller of that kind of stock compares your offer not with a 'fair price' but with zero. Early on they price for the eager buyer; if the deadline nears with stock left over, the floor drops. When the stock is genuinely running out, the opposite happens and prices climb. Knowing which way the stock is moving tells you whether waiting is a bargain or a gamble.",
+  "elsewhere": [
+   "Hotel rates on booking apps dropping the same evening for rooms still unsold.",
+   "Vegetable vendors cutting prices at closing time rather than carrying stock home.",
+   "Coaching classes and gyms discounting seats in a batch that has already started."
+  ],
+  "test": "Does this expire unsold — and is it running out, or left over?",
+  "today": "The Times of India reports December fares fell 9.8%, from ₹7,744 to ₹6,985, between 60 and 30 days before travel, with 65.7% of flights seeing a drop — against the usual rule that booking early is cheaper. A seat unsold at departure is worth zero, so when seats are left over the price bends down rather than up. If you are planning a December trip, set a fare alert instead of booking in a panic — but the report only covers the 60-to-30-day window, so don't stretch the wait into the final days, when the seats that remain may be the scarce ones."
+ },
+ "moved": [
+  {
+   "tag": "Money",
+   "what": "December airfares are falling as departure nears: average fares dropped 9.8%, from ₹7,744 to ₹6,985, between 60 and 30 days before travel, and 65.7% of flights saw a drop, The Times of India reports.",
+   "so_what": "If a December trip is still unbooked, don't panic-buy tonight. Set a fare alert on your route and aim to book inside the 30-day mark rather than stretching into the last week."
+  },
+  {
+   "tag": "Safety",
+   "what": "An external staffer with forged degrees issued six fake job offers in Deloitte's name; four people have been booked in Bengaluru, The Times of India reports.",
+   "so_what": "An offer letter that comes through someone 'inside' can still be fake. Before you resign from your current job, confirm the offer through the company's official careers portal or HR switchboard — not a number or email on the letter."
+  },
+  {
+   "tag": "Your record",
+   "what": "A consumer commission ordered the manufacturer, the seller and Amazon to refund an ₹11,999 Agaro foot massager that failed within two months despite two repairs, with 6% interest, ₹5,000 compensation and ₹3,000 costs.",
+   "so_what": "The platform was held liable alongside the maker. When a gadget fails under warranty, keep the invoice and every repair job sheet — that paper trail is what turned an ₹11,999 complaint into a full refund."
+  },
+  {
+   "tag": "Money",
+   "what": "A cooperative society withheld a woman's matured ₹10 lakh FD over its president's personal land dispute; a consumer panel ordered a refund with 12% interest and ₹65,000 compensation.",
+   "so_what": "A cooperative society is not a bank, and a high rate comes with its management's troubles attached. If you hold such an FD, note its maturity date and ask for the money in writing the day it falls due."
+  },
+  {
+   "tag": "Commute",
+   "what": "BMRCL is seeking studies for four new corridors spanning 88 km, including two more links to the airport, and will explore a double-decker option and PPP funding, The Hindu and The Times of India report. Separately, the state cabinet gave in-principle approval to a ₹19,101 crore, 55 km Tumakuru Metro.",
+   "so_what": "These are studies and in-principle approvals, not construction. If a broker or builder prices a flat on an 'upcoming airport metro' line from this news, treat it as years away at best."
+  }
+ ],
+ "carry_over": {
+  "id": "auto-refusal",
+  "prompt": "You're late, the only auto at the metro stand refuses the meter and quotes double — what is the tell?",
+  "answer": "If you're arguing about the price, you've already accepted that he's the only option."
+ },
+ "quiz": [
+  {
+   "question": "The Bengaluru Jatre ground is packed on opening evening, you came in through one gate, and the best view is in the middle. What is the best move?",
+   "options": [
+    "Push into the middle for the view and leave with everyone at the end",
+    "Spend a minute finding two exits, stay on that side of the ground, and leave before the closing rush",
+    "Stand beside the temporary stage and scaffolding, where there is more room",
+    "If the crowd starts to compress, push back hard to make space around you"
+   ],
+   "answer": 1,
+   "best": 1,
+   "traps": [
+    0,
+    2,
+    3
+   ],
+   "why": "If you cannot point to two exits without crossing the thickest part of the crowd, you are standing in a bottleneck. You cannot control the trigger; you can control where you stand and how fast you can leave."
+  },
+  {
+   "question": "By how much did average December airfares fall between 60 and 30 days before travel, per The Times of India?",
+   "options": [
+    "2.5%",
+    "9.8%",
+    "18%",
+    "30%"
+   ],
+   "answer": 1,
+   "why": "Fares fell 9.8%, from ₹7,744 to ₹6,985, with 65.7% of flights seeing a drop."
+  },
+  {
+   "question": "In the failed Agaro foot massager case, whom did the consumer commission order to refund the buyer?",
+   "options": [
+    "Only the manufacturer",
+    "Only Amazon",
+    "The manufacturer, the seller and Amazon",
+    "Nobody — it dismissed the complaint"
+   ],
+   "answer": 2,
+   "why": "The commission ordered the manufacturer, seller and Amazon to refund the full amount with 6% interest, plus ₹5,000 compensation and ₹3,000 costs."
+  },
+  {
+   "question": "How many fake Deloitte job offers did the external staffer with forged degrees issue?",
+   "options": [
+    "2",
+    "6",
+    "15",
+    "40"
+   ],
+   "answer": 1,
+   "why": "The Times of India: six fake job offers; four people booked in Bengaluru."
+  },
+  {
+   "question": "What did the Karnataka cabinet give in-principle approval to, according to reports?",
+   "options": [
+    "A ₹19,101 crore, 55 km Tumakuru Metro",
+    "A second airport for Bengaluru",
+    "Screen doors across Namma Metro",
+    "A tunnel road under ORR"
+   ],
+   "answer": 0,
+   "why": "Reports say the cabinet gave in-principle approval to a ₹19,101 crore plan for a 55 km Tumakuru Metro extension."
+  }
+ ]
+}
