@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-04",
+ "edition": "morning",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-04T07:33:02+05:30",
+ "read_seconds": 90,
+ "weather": {
+  "now_c": 19.1,
+  "condition": "Overcast",
+  "high_c": 28.5,
+  "low_c": 18.1,
+  "rain_chance_pct": 0,
+  "tip": "Dry all day — 0% rain, 19° now rising to 28°. Jatre traffic diversions and no-parking rules start today and Namma Metro is adding trains, so this is a good day to leave the car at home rather than risk a tow."
+ },
+ "edge": {
+  "id": "broker-urgency",
+  "category": "Street tactic",
+  "title": "The other party who is always interested",
+  "setup": "A broker shows you a flat. Before you've reached the lift, there's a call about another family deciding tonight, and the owner may raise the quote tomorrow. You're asked for a token amount to 'hold' it — ₹25,000, adjustable later. This in a week when The Hindu counts 80,200 unsold 'ghost homes' priced at ₹2 crore and above in the city.",
+  "tell": "A deadline you can't verify, created by a person paid on commission.",
+  "move": [
+   "Token money is almost never genuinely refundable, whatever is said aloud. Treat it as spent.",
+   "Say: 'If it goes, it goes.' Watch what happens to the deadline — real urgency survives this; manufactured urgency dissolves.",
+   "Ask for the owner's number and talk directly. Brokers resist this precisely because the pressure lives in the gap between you."
+  ],
+  "why": "A broker is paid for a transaction closing, not for you choosing well. That isn't villainy, it's structure — and once you see the structure, 'another party is interested' stops reading as information and starts reading as a job being done.",
+  "variants": "Same shape: car dealers' 'this EMI scheme ends today', gym joining fees waived 'only this month', insurance agents' quarter-end calls."
+ },
+ "lens": {
+  "id": "moral-hazard",
+  "name": "Moral hazard",
+  "one_line": "People take more risk when someone else carries the downside.",
+  "detail": "Insurance against theft reduces the care taken to prevent theft. Bailouts reduce the caution of the next lender. Deductibles, co-pays and skin-in-the-game rules exist specifically to re-link a decision to its consequence — which is why their removal, however humane it sounds, changes behaviour.",
+  "elsewhere": [
+   "Limited liability encourages risk-taking — deliberately, as a feature.",
+   "A free replacement warranty subtly reduces how carefully a device is handled.",
+   "Deposit guarantees reduce depositors' scrutiny of their bank."
+  ],
+  "test": "Who eats the loss if this goes wrong? Whoever it is, their caution is the only caution in the system.",
+  "today": "Deccan Herald reports that towed vehicles in Bengaluru may attract a daily charge on top of the fine. When storage costs the owner nothing after the fine is paid, leaving a car in the yard is someone else's problem — the yard carries the cost of the delay. A per-day charge moves that cost back to the person who decides when to collect, which is the whole point of the proposal."
+ },
+ "moved": [
+  {
+   "tag": "Commute",
+   "what": "Bengaluru Jatre opens today with a folk-arts procession and a Ricky Kej concert. Traffic police have announced restrictions, diversions and no-parking rules from 4 to 13 December, and Namma Metro will run additional trains during the festival, Deccan Herald reports.",
+   "so_what": "For the next ten days, check the BTP advisory before driving into the centre, and prefer the metro for any Jatre evening — parking near venues is where the fines and tows will land."
+  },
+  {
+   "tag": "Money",
+   "what": "Towed vehicles in Bengaluru may attract a daily charge in addition to the fine, Deccan Herald reports. It is a proposal, not yet a rule.",
+   "so_what": "If your vehicle is towed, collect it the same day. With Jatre no-parking zones live from today, the cheapest move is not parking in them at all."
+  },
+  {
+   "tag": "Commute",
+   "what": "Namma Metro's Green Line was disrupted for about two hours yesterday by a train fault before services were restored, The Hindu reports.",
+   "so_what": "If the Green Line is your only route to work, keep one fallback — a bus route or a cab budget — ready before a Jatre-crowded evening, not after you're stuck on the platform."
+  },
+  {
+   "tag": "Prices",
+   "what": "The Karnataka government has flagged large gaps between landing costs and MRPs for medicines and medical devices and sought an investigation, The Times of India reports.",
+   "so_what": "MRP is a ceiling, not the price. On a regular prescription, ask for the discount or a generic equivalent and compare one other pharmacy — the margin is evidently there."
+  },
+  {
+   "tag": "Money",
+   "what": "Bengaluru has 80,200 unsold 'ghost homes' priced at ₹2 crore and above, The Hindu reports.",
+   "so_what": "If you are shopping in that bracket, the buyer holds the leverage. A broker's 'another family is deciding tonight' should be weighed against tens of thousands of empty flats."
+  },
+  {
+   "tag": "Civic",
+   "what": "Bengaluru has gone six years without civic polls and awaits a Supreme Court nod this month, The Indian Express reports.",
+   "so_what": "Nothing to do on the date yet, but if polls are cleared the roll will matter fast. Check your name on the electoral roll now, while fixing an error is a form rather than a missed vote."
+  }
+ ],
+ "carry_over": {
+  "id": "crowd-exit",
+  "prompt": "The festival ground is packed on opening evening, you came in through one gate, and the best view is deep in the middle — what is the tell?",
+  "answer": "If you cannot point to two exits without crossing the thickest part of the crowd, you are standing in a bottleneck."
+ },
+ "quiz": [
+  {
+   "question": "A broker shows you a flat, takes a call about 'another family deciding tonight', and asks for a ₹25,000 token to hold it, 'adjustable later'. What is the best move?",
+   "options": [
+    "Pay the token now so you don't lose the flat",
+    "Say 'If it goes, it goes', ask for the owner's number, and treat any token as money already spent",
+    "Offer ₹10,000 instead to show you're serious",
+    "Ask the broker to put the refund promise in a WhatsApp message and pay"
+   ],
+   "answer": 1,
+   "best": 1,
+   "traps": [
+    0,
+    2,
+    3
+   ],
+   "why": "A deadline you can't verify, created by a person paid on commission. Real urgency survives 'if it goes, it goes'; manufactured urgency dissolves."
+  },
+  {
+   "question": "How many unsold 'ghost homes' priced at ₹2 crore and above does Bengaluru have, per The Hindu?",
+   "options": [
+    "8,020",
+    "28,000",
+    "80,200",
+    "2,00,000"
+   ],
+   "answer": 2,
+   "why": "The Hindu counts 80,200 such homes."
+  },
+  {
+   "question": "Between which dates do the Bengaluru Jatre traffic restrictions and no-parking rules apply?",
+   "options": [
+    "4–6 December",
+    "4–13 December",
+    "11–12 December",
+    "1–31 December"
+   ],
+   "answer": 1,
+   "why": "Traffic police announced restrictions, diversions and no-parking rules from 4 to 13 December."
+  },
+  {
+   "question": "Roughly how long was Namma Metro's Green Line disrupted by yesterday's train fault?",
+   "options": [
+    "15 minutes",
+    "Two hours",
+    "Six hours",
+    "The whole day"
+   ],
+   "answer": 1,
+   "why": "Services were restored after a disruption of about two hours."
+  },
+  {
+   "question": "What may towed vehicles in Bengaluru attract in addition to the fine, per Deccan Herald?",
+   "options": [
+    "A licence suspension",
+    "A daily charge",
+    "Mandatory insurance top-up",
+    "Nothing more"
+   ],
+   "answer": 1,
+   "why": "A daily charge on top of the fine has been proposed."
+  }
+ ]
+}
