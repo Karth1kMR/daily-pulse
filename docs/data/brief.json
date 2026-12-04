@@ -1,142 +1,130 @@
 {
  "date": "2026-12-04",
- "edition": "morning",
+ "edition": "evening",
  "city": "Bengaluru",
- "generated_at": "2026-12-04T07:33:02+05:30",
+ "generated_at": "2026-12-04T19:33:14+05:30",
  "read_seconds": 90,
- "weather": {
-  "now_c": 19.1,
-  "condition": "Overcast",
-  "high_c": 28.5,
-  "low_c": 18.1,
-  "rain_chance_pct": 0,
-  "tip": "Dry all day — 0% rain, 19° now rising to 28°. Jatre traffic diversions and no-parking rules start today and Namma Metro is adding trains, so this is a good day to leave the car at home rather than risk a tow."
- },
+ "weather": null,
  "edge": {
-  "id": "broker-urgency",
-  "category": "Street tactic",
-  "title": "The other party who is always interested",
-  "setup": "A broker shows you a flat. Before you've reached the lift, there's a call about another family deciding tonight, and the owner may raise the quote tomorrow. You're asked for a token amount to 'hold' it — ₹25,000, adjustable later. This in a week when The Hindu counts 80,200 unsold 'ghost homes' priced at ₹2 crore and above in the city.",
-  "tell": "A deadline you can't verify, created by a person paid on commission.",
+  "id": "salary-anchor",
+  "category": "Leverage",
+  "title": "The number you say first",
+  "setup": "An interview goes well. HR asks your current CTC and your expectation. Whatever you answer becomes the ceiling of everything that follows — and you're being asked before you know what the role is budgeted at.",
+  "tell": "You're being asked to price yourself before you know what the buyer budgeted.",
   "move": [
-   "Token money is almost never genuinely refundable, whatever is said aloud. Treat it as spent.",
-   "Say: 'If it goes, it goes.' Watch what happens to the deadline — real urgency survives this; manufactured urgency dissolves.",
-   "Ask for the owner's number and talk directly. Brokers resist this precisely because the pressure lives in the gap between you."
+   "Deflect once, politely: 'I'd like to understand the scope first — what range is budgeted for this role?' Asking costs nothing and often works.",
+   "If pressed, give a researched range for the role and market, not your current salary. Your past pay is a fact about your last employer, not about this job.",
+   "Karnataka has no salary-history ban, so you may have to answer eventually — but 'eventually' after you've heard their number is a different conversation.",
+   "Negotiate the whole package: notice period, joining bonus, level, WFH days. Single-number fights are the easiest to lose."
   ],
-  "why": "A broker is paid for a transaction closing, not for you choosing well. That isn't villainy, it's structure — and once you see the structure, 'another party is interested' stops reading as information and starts reading as a job being done.",
-  "variants": "Same shape: car dealers' 'this EMI scheme ends today', gym joining fees waived 'only this month', insurance agents' quarter-end calls."
+  "why": "This is anchoring. The first number stated pulls every subsequent number toward it, even when both sides know it's arbitrary. Street smarts in a salon or a showroom and street smarts in an HR call are the same skill wearing different clothes.",
+  "variants": "Same shape: 'what's your budget?' from any contractor, the first quote at a furniture shop, a landlord asking what you currently pay."
  },
  "lens": {
-  "id": "moral-hazard",
-  "name": "Moral hazard",
-  "one_line": "People take more risk when someone else carries the downside.",
-  "detail": "Insurance against theft reduces the care taken to prevent theft. Bailouts reduce the caution of the next lender. Deductibles, co-pays and skin-in-the-game rules exist specifically to re-link a decision to its consequence — which is why their removal, however humane it sounds, changes behaviour.",
+  "id": "payout-flip",
+  "name": "Easy to pay in, hard to take out",
+  "one_line": "A firm's incentives flip at the moment money has to flow back to you, so the terms get read most strictly then.",
+  "detail": "While you are paying instalments or premiums, every party wants you happy and nobody checks the fine print. At payout the same contract becomes a cost to them, and every clause, form and missing disclosure gets tested. The contract didn't change; whose money is moving did. That's why disputes cluster at claims, maturities, refunds and deposit returns, not at sign-up.",
   "elsewhere": [
-   "Limited liability encourages risk-taking — deliberately, as a feature.",
-   "A free replacement warranty subtly reduces how carefully a device is handled.",
-   "Deposit guarantees reduce depositors' scrutiny of their bank."
+   "A rental deposit is collected in one transfer and returned after a list of deductions.",
+   "A refund on a cancelled booking takes 'seven to ten working days'; the charge took seconds.",
+   "An exit load or surrender charge matters only on the day you want out."
   ],
-  "test": "Who eats the loss if this goes wrong? Whoever it is, their caution is the only caution in the system.",
-  "today": "Deccan Herald reports that towed vehicles in Bengaluru may attract a daily charge on top of the fine. When storage costs the owner nothing after the fine is paid, leaving a car in the yard is someone else's problem — the yard carries the cost of the delay. A per-day charge moves that cost back to the person who decides when to collect, which is the whole point of the proposal."
+  "test": "Before paying in, ask: on the day they owe me, what will they check, and do I have it in writing?",
+  "today": "Two consumer-commission rulings in today's Times of India have the same shape. A chit fund subscriber who paid 30 instalments and won a ₹3 lakh auction was paid only ₹55,000, with ₹1.61 lakh withheld; an 87-year-old doctor who ported his mediclaim and paid ₹2.72 lakh to renew had a ₹9.59 lakh heart-treatment claim rejected for non-disclosure. Both firms took the money in without dispute and contested only when it had to go out, and in both cases the commission ordered payment with 9% interest."
  },
  "moved": [
   {
-   "tag": "Commute",
-   "what": "Bengaluru Jatre opens today with a folk-arts procession and a Ricky Kej concert. Traffic police have announced restrictions, diversions and no-parking rules from 4 to 13 December, and Namma Metro will run additional trains during the festival, Deccan Herald reports.",
-   "so_what": "For the next ten days, check the BTP advisory before driving into the centre, and prefer the metro for any Jatre evening — parking near venues is where the fines and tows will land."
+   "tag": "Your record",
+   "what": "An 87-year-old Bengaluru doctor ported a 10-year mediclaim policy for better coverage and paid ₹2.72 lakh to renew, but the insurer rejected a ₹9.59 lakh heart-treatment claim over non-disclosure. A consumer commission has ordered the ₹9.59 lakh refunded with 9% interest, The Times of India reports.",
+   "so_what": "If you port or renew a health policy, declare every existing condition on the proposal form in writing and keep a copy of what you submitted. That form, not the agent's assurance, is what gets read at claim time — and a rejection can be challenged at the consumer commission."
   },
   {
    "tag": "Money",
-   "what": "Towed vehicles in Bengaluru may attract a daily charge in addition to the fine, Deccan Herald reports. It is a proposal, not yet a rule.",
-   "so_what": "If your vehicle is towed, collect it the same day. With Jatre no-parking zones live from today, the cheapest move is not parking in them at all."
-  },
-  {
-   "tag": "Commute",
-   "what": "Namma Metro's Green Line was disrupted for about two hours yesterday by a train fault before services were restored, The Hindu reports.",
-   "so_what": "If the Green Line is your only route to work, keep one fallback — a bus route or a cab budget — ready before a Jatre-crowded evening, not after you're stuck on the platform."
+   "what": "A chit fund subscriber who won a ₹3 lakh auction after 30 instalments was paid only ₹55,000 while the company withheld ₹1.61 lakh. A consumer panel ordered the ₹1.61 lakh paid with 9% interest plus ₹35,000 compensation, The Times of India reports.",
+   "so_what": "If you are in a chit, ask for the payout calculation — every deduction — in writing before you bid, and keep receipts for each instalment. Those receipts are what won this case."
   },
   {
    "tag": "Prices",
-   "what": "The Karnataka government has flagged large gaps between landing costs and MRPs for medicines and medical devices and sought an investigation, The Times of India reports.",
-   "so_what": "MRP is a ceiling, not the price. On a regular prescription, ask for the discount or a generic equivalent and compare one other pharmacy — the margin is evidently there."
+   "what": "Metro-city flight fares, including Bengaluru, have fallen 13.6% since the Chhath peak, but wedding-season demand keeps median fares 14.5% above October levels, The Times of India reports.",
+   "so_what": "If you are flying for a December wedding, don't wait for October prices — they are not coming back this month. Compare across dates and book once a fare looks reasonable."
   },
   {
-   "tag": "Money",
-   "what": "Bengaluru has 80,200 unsold 'ghost homes' priced at ₹2 crore and above, The Hindu reports.",
-   "so_what": "If you are shopping in that bracket, the buyer holds the leverage. A broker's 'another family is deciding tonight' should be weighed against tens of thousands of empty flats."
+   "tag": "Commute",
+   "what": "Bengaluru Jatre traffic restrictions, diversions and no-parking rules run until 13 December, and IIMB will host Jatre events on 11–12 December, The Times of India and Deccan Herald report.",
+   "so_what": "If you use Bannerghatta Road, expect heavier evening traffic near IIMB on 11–12 December and plan around it now; for any Jatre venue, the metro is running extra trains."
   },
   {
-   "tag": "Civic",
-   "what": "Bengaluru has gone six years without civic polls and awaits a Supreme Court nod this month, The Indian Express reports.",
-   "so_what": "Nothing to do on the date yet, but if polls are cleared the roll will matter fast. Check your name on the electoral roll now, while fixing an error is a form rather than a missed vote."
+   "tag": "Worth booking",
+   "what": "A mental health festival runs in Bengaluru on 5 and 6 December, The Hindu reports, and MAP's annual Art is Life festival returns this weekend, per IndulgExpress.",
+   "so_what": "Both are this weekend only — check timings and registration tonight if either interests you."
   }
  ],
  "carry_over": {
-  "id": "crowd-exit",
-  "prompt": "The festival ground is packed on opening evening, you came in through one gate, and the best view is deep in the middle — what is the tell?",
-  "answer": "If you cannot point to two exits without crossing the thickest part of the crowd, you are standing in a bottleneck."
+  "id": "broker-urgency",
+  "prompt": "A broker shows you a flat, takes a call about another family deciding tonight, and asks for a ₹25,000 'adjustable' token to hold it — what is the tell?",
+  "answer": "A deadline you can't verify, created by a person paid on commission."
  },
  "quiz": [
   {
-   "question": "A broker shows you a flat, takes a call about 'another family deciding tonight', and asks for a ₹25,000 token to hold it, 'adjustable later'. What is the best move?",
+   "question": "In a final HR round, before telling you anything about the budget for the role, the recruiter asks for your current CTC and expected salary. What is the best move?",
    "options": [
-    "Pay the token now so you don't lose the flat",
-    "Say 'If it goes, it goes', ask for the owner's number, and treat any token as money already spent",
-    "Offer ₹10,000 instead to show you're serious",
-    "Ask the broker to put the refund promise in a WhatsApp message and pay"
+    "State your current CTC exactly and ask for a 30% hike on it",
+    "Politely ask what range is budgeted for the role first; if pressed, give a researched market range for the role, not your current pay",
+    "Name a deliberately low figure so you don't lose the offer",
+    "Refuse to discuss pay at all until you have a written offer"
    ],
    "answer": 1,
    "best": 1,
    "traps": [
     0,
-    2,
-    3
+    2
    ],
-   "why": "A deadline you can't verify, created by a person paid on commission. Real urgency survives 'if it goes, it goes'; manufactured urgency dissolves."
+   "why": "You're being asked to price yourself before you know what the buyer budgeted. The first number anchors everything after it, so hear theirs first."
   },
   {
-   "question": "How many unsold 'ghost homes' priced at ₹2 crore and above does Bengaluru have, per The Hindu?",
+   "question": "After paying 30 instalments and winning a ₹3 lakh chit auction, how much was the Bengaluru subscriber actually paid at first?",
    "options": [
-    "8,020",
-    "28,000",
-    "80,200",
-    "2,00,000"
+    "₹3 lakh",
+    "₹1.61 lakh",
+    "₹55,000",
+    "₹35,000"
    ],
    "answer": 2,
-   "why": "The Hindu counts 80,200 such homes."
+   "why": "The company paid ₹55,000 and withheld ₹1.61 lakh; the consumer panel ordered the ₹1.61 lakh paid with 9% interest plus ₹35,000 compensation."
   },
   {
-   "question": "Between which dates do the Bengaluru Jatre traffic restrictions and no-parking rules apply?",
+   "question": "On what ground did the insurer reject the 87-year-old doctor's ₹9.59 lakh heart-treatment claim after he ported his policy?",
    "options": [
-    "4–6 December",
-    "4–13 December",
+    "Policy lapsed",
+    "Non-disclosure",
+    "Treatment not covered",
+    "Hospital outside network"
+   ],
+   "answer": 1,
+   "why": "The insurer cited non-disclosure; the consumer commission ordered the full amount refunded with 9% interest."
+  },
+  {
+   "question": "Compared with October levels, where are median metro flight fares now, per The Times of India?",
+   "options": [
+    "13.6% below",
+    "Back to October levels",
+    "14.5% above",
+    "50% above"
+   ],
+   "answer": 2,
+   "why": "Fares fell 13.6% after the Chhath peak but wedding season keeps the median 14.5% above October."
+  },
+  {
+   "question": "On which dates will IIMB host Bengaluru Jatre events?",
+   "options": [
+    "4–5 December",
+    "5–6 December",
     "11–12 December",
-    "1–31 December"
+    "13–14 December"
    ],
-   "answer": 1,
-   "why": "Traffic police announced restrictions, diversions and no-parking rules from 4 to 13 December."
-  },
-  {
-   "question": "Roughly how long was Namma Metro's Green Line disrupted by yesterday's train fault?",
-   "options": [
-    "15 minutes",
-    "Two hours",
-    "Six hours",
-    "The whole day"
-   ],
-   "answer": 1,
-   "why": "Services were restored after a disruption of about two hours."
-  },
-  {
-   "question": "What may towed vehicles in Bengaluru attract in addition to the fine, per Deccan Herald?",
-   "options": [
-    "A licence suspension",
-    "A daily charge",
-    "Mandatory insurance top-up",
-    "Nothing more"
-   ],
-   "answer": 1,
-   "why": "A daily charge on top of the fine has been proposed."
+   "answer": 2,
+   "why": "The Times of India reports IIMB will host Jatre on 11–12 December."
   }
  ]
 }

@@ -504,6 +504,18 @@
         "Coaching classes and gyms discounting seats in a batch that has already started."
       ],
       "test": "Does this expire unsold — and is it running out, or left over?"
+    },
+    {
+      "id": "payout-flip",
+      "name": "Easy to pay in, hard to take out",
+      "one_line": "A firm's incentives flip at the moment money has to flow back to you, so the terms get read most strictly then.",
+      "detail": "While you are paying instalments or premiums, every party wants you happy and nobody checks the fine print. At payout the same contract becomes a cost to them, and every clause, form and missing disclosure gets tested. The contract didn't change; whose money is moving did. That's why disputes cluster at claims, maturities, refunds and deposit returns, not at sign-up.",
+      "elsewhere": [
+        "A rental deposit is collected in one transfer and returned after a list of deductions.",
+        "A refund on a cancelled booking takes 'seven to ten working days'; the charge took seconds.",
+        "An exit load or surrender charge matters only on the day you want out."
+      ],
+      "test": "Before paying in, ask: on the day they owe me, what will they check, and do I have it in writing?"
     }
   ]
 }

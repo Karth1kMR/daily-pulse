@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-04",
+ "edition": "evening",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-04T19:33:14+05:30",
+ "read_seconds": 90,
+ "weather": null,
+ "edge": {
+  "id": "salary-anchor",
+  "category": "Leverage",
+  "title": "The number you say first",
+  "setup": "An interview goes well. HR asks your current CTC and your expectation. Whatever you answer becomes the ceiling of everything that follows — and you're being asked before you know what the role is budgeted at.",
+  "tell": "You're being asked to price yourself before you know what the buyer budgeted.",
+  "move": [
+   "Deflect once, politely: 'I'd like to understand the scope first — what range is budgeted for this role?' Asking costs nothing and often works.",
+   "If pressed, give a researched range for the role and market, not your current salary. Your past pay is a fact about your last employer, not about this job.",
+   "Karnataka has no salary-history ban, so you may have to answer eventually — but 'eventually' after you've heard their number is a different conversation.",
+   "Negotiate the whole package: notice period, joining bonus, level, WFH days. Single-number fights are the easiest to lose."
+  ],
+  "why": "This is anchoring. The first number stated pulls every subsequent number toward it, even when both sides know it's arbitrary. Street smarts in a salon or a showroom and street smarts in an HR call are the same skill wearing different clothes.",
+  "variants": "Same shape: 'what's your budget?' from any contractor, the first quote at a furniture shop, a landlord asking what you currently pay."
+ },
+ "lens": {
+  "id": "payout-flip",
+  "name": "Easy to pay in, hard to take out",
+  "one_line": "A firm's incentives flip at the moment money has to flow back to you, so the terms get read most strictly then.",
+  "detail": "While you are paying instalments or premiums, every party wants you happy and nobody checks the fine print. At payout the same contract becomes a cost to them, and every clause, form and missing disclosure gets tested. The contract didn't change; whose money is moving did. That's why disputes cluster at claims, maturities, refunds and deposit returns, not at sign-up.",
+  "elsewhere": [
+   "A rental deposit is collected in one transfer and returned after a list of deductions.",
+   "A refund on a cancelled booking takes 'seven to ten working days'; the charge took seconds.",
+   "An exit load or surrender charge matters only on the day you want out."
+  ],
+  "test": "Before paying in, ask: on the day they owe me, what will they check, and do I have it in writing?",
+  "today": "Two consumer-commission rulings in today's Times of India have the same shape. A chit fund subscriber who paid 30 instalments and won a ₹3 lakh auction was paid only ₹55,000, with ₹1.61 lakh withheld; an 87-year-old doctor who ported his mediclaim and paid ₹2.72 lakh to renew had a ₹9.59 lakh heart-treatment claim rejected for non-disclosure. Both firms took the money in without dispute and contested only when it had to go out, and in both cases the commission ordered payment with 9% interest."
+ },
+ "moved": [
+  {
+   "tag": "Your record",
+   "what": "An 87-year-old Bengaluru doctor ported a 10-year mediclaim policy for better coverage and paid ₹2.72 lakh to renew, but the insurer rejected a ₹9.59 lakh heart-treatment claim over non-disclosure. A consumer commission has ordered the ₹9.59 lakh refunded with 9% interest, The Times of India reports.",
+   "so_what": "If you port or renew a health policy, declare every existing condition on the proposal form in writing and keep a copy of what you submitted. That form, not the agent's assurance, is what gets read at claim time — and a rejection can be challenged at the consumer commission."
+  },
+  {
+   "tag": "Money",
+   "what": "A chit fund subscriber who won a ₹3 lakh auction after 30 instalments was paid only ₹55,000 while the company withheld ₹1.61 lakh. A consumer panel ordered the ₹1.61 lakh paid with 9% interest plus ₹35,000 compensation, The Times of India reports.",
+   "so_what": "If you are in a chit, ask for the payout calculation — every deduction — in writing before you bid, and keep receipts for each instalment. Those receipts are what won this case."
+  },
+  {
+   "tag": "Prices",
+   "what": "Metro-city flight fares, including Bengaluru, have fallen 13.6% since the Chhath peak, but wedding-season demand keeps median fares 14.5% above October levels, The Times of India reports.",
+   "so_what": "If you are flying for a December wedding, don't wait for October prices — they are not coming back this month. Compare across dates and book once a fare looks reasonable."
+  },
+  {
+   "tag": "Commute",
+   "what": "Bengaluru Jatre traffic restrictions, diversions and no-parking rules run until 13 December, and IIMB will host Jatre events on 11–12 December, The Times of India and Deccan Herald report.",
+   "so_what": "If you use Bannerghatta Road, expect heavier evening traffic near IIMB on 11–12 December and plan around it now; for any Jatre venue, the metro is running extra trains."
+  },
+  {
+   "tag": "Worth booking",
+   "what": "A mental health festival runs in Bengaluru on 5 and 6 December, The Hindu reports, and MAP's annual Art is Life festival returns this weekend, per IndulgExpress.",
+   "so_what": "Both are this weekend only — check timings and registration tonight if either interests you."
+  }
+ ],
+ "carry_over": {
+  "id": "broker-urgency",
+  "prompt": "A broker shows you a flat, takes a call about another family deciding tonight, and asks for a ₹25,000 'adjustable' token to hold it — what is the tell?",
+  "answer": "A deadline you can't verify, created by a person paid on commission."
+ },
+ "quiz": [
+  {
+   "question": "In a final HR round, before telling you anything about the budget for the role, the recruiter asks for your current CTC and expected salary. What is the best move?",
+   "options": [
+    "State your current CTC exactly and ask for a 30% hike on it",
+    "Politely ask what range is budgeted for the role first; if pressed, give a researched market range for the role, not your current pay",
+    "Name a deliberately low figure so you don't lose the offer",
+    "Refuse to discuss pay at all until you have a written offer"
+   ],
+   "answer": 1,
+   "best": 1,
+   "traps": [
+    0,
+    2
+   ],
+   "why": "You're being asked to price yourself before you know what the buyer budgeted. The first number anchors everything after it, so hear theirs first."
+  },
+  {
+   "question": "After paying 30 instalments and winning a ₹3 lakh chit auction, how much was the Bengaluru subscriber actually paid at first?",
+   "options": [
+    "₹3 lakh",
+    "₹1.61 lakh",
+    "₹55,000",
+    "₹35,000"
+   ],
+   "answer": 2,
+   "why": "The company paid ₹55,000 and withheld ₹1.61 lakh; the consumer panel ordered the ₹1.61 lakh paid with 9% interest plus ₹35,000 compensation."
+  },
+  {
+   "question": "On what ground did the insurer reject the 87-year-old doctor's ₹9.59 lakh heart-treatment claim after he ported his policy?",
+   "options": [
+    "Policy lapsed",
+    "Non-disclosure",
+    "Treatment not covered",
+    "Hospital outside network"
+   ],
+   "answer": 1,
+   "why": "The insurer cited non-disclosure; the consumer commission ordered the full amount refunded with 9% interest."
+  },
+  {
+   "question": "Compared with October levels, where are median metro flight fares now, per The Times of India?",
+   "options": [
+    "13.6% below",
+    "Back to October levels",
+    "14.5% above",
+    "50% above"
+   ],
+   "answer": 2,
+   "why": "Fares fell 13.6% after the Chhath peak but wedding season keeps the median 14.5% above October."
+  },
+  {
+   "question": "On which dates will IIMB host Bengaluru Jatre events?",
+   "options": [
+    "4–5 December",
+    "5–6 December",
+    "11–12 December",
+    "13–14 December"
+   ],
+   "answer": 2,
+   "why": "The Times of India reports IIMB will host Jatre on 11–12 December."
+  }
+ ]
+}
