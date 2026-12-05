@@ -1,134 +1,126 @@
 {
  "date": "2026-12-05",
- "edition": "morning",
+ "edition": "evening",
  "city": "Bengaluru",
- "generated_at": "2026-12-05T07:32:41+05:30",
+ "generated_at": "2026-12-05T19:33:22+05:30",
  "read_seconds": 85,
  "weather": {
-  "now_c": 18.9,
+  "now_c": 24.2,
   "condition": "Overcast",
-  "high_c": 28.7,
-  "low_c": 17.9,
+  "high_c": 27.8,
+  "low_c": 17.6,
   "rain_chance_pct": 0,
-  "tip": "Dry all day, overcast, and down to about 18°C by late evening — a good night for an outdoor Jatre programme. Take the metro and a light layer."
+  "tip": "Dry and overcast, dropping to about 18°C overnight — fine for a Jatre evening, with extra metro trips running. If you drive Sarjapur Road on Monday, the Ejipura diversions start then; leave early."
  },
  "edge": {
-  "id": "gold-windfall",
+  "id": "deadline-verification",
   "category": "Money trap",
-  "title": "The gold with a story attached",
-  "anchor": "Two brothers from Keralam lost ₹26 lakh in a gold bar deal after the sellers fled with their cash and a cheque, The Times of India's Bengaluru edition reports.",
-  "setup": "A stranger or a friend-of-a-friend has gold — inherited, found, blessed, or 'from a closed jeweller'. He will sell it well below market, or hand you a little as proof and offer more if you put money in. The story is detailed and slightly sacred, and there is a reason it must stay quiet.",
-  "tell": "A price below market, with a story that explains why it must be quick and secret.",
+  "title": "The government deadline that arrives with a link",
+  "setup": "Ration card e-KYC is due soon. A message or a helpful stranger says it must be done today, shares a link or app, and mentions a small 'processing fee' or asks for an OTP to 'complete verification'.",
+  "tell": "A real deadline, delivered through a channel you did not open yourself, asking for money or an OTP.",
   "move": [
-   "Never pay, lend or hand over anything before the metal is tested. A small sample being real is the bait, not the proof.",
-   "Test at a BIS-hallmarked jeweller or an assay centre of your choosing, not one the seller suggests.",
-   "Buy gold only from a registered jeweller who gives a bill and hallmarked pieces. If a seller refuses a bill, that refusal is the answer.",
-   "If you have already paid, report on 1930 or cybercrime.gov.in, and to the local police, the same day."
+   "Do not tap the link or share any OTP. Go to the department's own website or office, which you reach yourself.",
+   "Check the deadline on the official notice, not in the message that is pushing you.",
+   "If you already shared an OTP or paid, call your bank and the 1930 cybercrime helpline now."
   ],
-  "why": "A genuine bargain does not need a secret, a sacred reason or a deadline. The story exists to make you skip the one step that kills the con, which is verification. The secrecy also stops you from asking someone who would say no.",
-  "variants": "Same shape: 'treasure' found while digging, double-your-money schemes, a tout selling 'seized' goods cheap, crypto 'insider tips'."
+  "why": "Scammers do not need to invent urgency when a real deadline already exists. They ride on it. The deadline is true; the channel is the fake. So judge who contacted whom, not whether the deadline is real.",
+  "variants": "Same shape: PAN-Aadhaar linking 'last date' texts, FASTag KYC calls, electricity 'disconnection tonight' messages, bank KYC-update links."
  },
  "lens": {
-  "id": "survivorship-bias",
-  "name": "Survivorship bias",
-  "one_line": "You only see the things that made it, so you learn the wrong lesson from them.",
-  "detail": "The classic case: WWII engineers wanted to armour the bullet holes on returning planes, until Abraham Wald pointed out those were the survivable hits — the armour belonged where returning planes had no holes, because planes hit there never came back. Every 'habits of successful people' list has the same flaw: the identically-behaving failures aren't available to interview.",
+  "id": "second-order",
+  "name": "Second-order effects",
+  "one_line": "The first consequence of a change is usually obvious and usually not the one that matters.",
+  "detail": "First order: a metro line opens, your commute drops 40 minutes. Second order: everyone else's does too, so rents near the stations rise, which prices out the people the line was meant to serve, which changes who rides it. Most policy arguments are conducted entirely in first-order terms, which is why they keep surprising everyone.",
   "elsewhere": [
-   "Dropout-founder stories, drawn from the tiny surviving tail.",
-   "Fund performance tables that quietly exclude closed funds.",
-   "Old buildings seeming better built — the shoddy ones were demolished."
+   "A subsidy lowers a price, so demand rises, so the queue becomes the real cost.",
+   "A company bans a tool, so work routes through an unmonitored one.",
+   "Rent control holds rents, so landlords stop maintaining and supply shrinks."
   ],
-  "test": "Who is missing from this dataset because they didn't make it this far?",
-  "today": "Bengaluru police traced a Serbian tourist's lost iPhone within 10 hours, The Times of India reports. Recovered phones are the ones that make the news; the phones never traced don't get a headline, so the story says little about your odds. Plan as if a lost phone stays lost: a strong lock screen, device tracking switched on, and a UPI PIN you use nowhere else."
+  "test": "Ask 'and then what?' three times. The answer that surprises you is where the real story is.",
+  "today": "The RBI raised the repo rate by 50 bps to 6%, The Hindu reports. First order is the obvious one: floating-rate EMIs go up. Ask 'and then what?' — banks usually pass a hike on to loans faster than to deposits, and many keep your EMI flat by quietly adding years to the loan. So the decisions that matter are yours: choose EMI over tenure at the next reset, and compare fixed-deposit rates over the coming weeks before renewing anything."
  },
  "moved": [
   {
-   "tag": "Commute",
-   "what": "Traffic on Sarjapur Road will be diverted for about a week from Monday, 7 December, for Ejipura flyover work, The Times of India and Deccan Herald report.",
-   "so_what": "If you drive through Ejipura or Sarjapur Road on weekdays, add buffer time from Monday and check the diversion map on Sunday night rather than finding it at the barricade."
+   "tag": "Prices",
+   "what": "Flight fares on metro routes, Bengaluru included, are up 32.3% since April; two Ahmedabad routes have more than doubled, and only four domestic routes are cheaper, The Times of India reports.",
+   "so_what": "If you're flying for Christmas or New Year, price your route tonight and book once it's acceptable. With fares climbing across the board, waiting for a drop is a bet against the trend; check the train as a fallback."
   },
   {
-   "tag": "Money",
-   "what": "Reuters reports an outsized RBI rate hike, which has helped the rupee hold against a firmer dollar.",
-   "so_what": "If you have a floating-rate home or car loan linked to the repo rate, your rate will rise at the next reset. Ask your lender whether it will raise the EMI or stretch the tenure — a quietly extended tenure costs more in total interest, and you can usually choose."
-  },
-  {
-   "tag": "Commute",
-   "what": "Bengaluru Jatre has opened across the city, with programmes at about 400 locations, and Namma Metro is adding trains for it, Deccan Herald and ThePrint report.",
-   "so_what": "For a Jatre evening around Brigade Road or another central venue this weekend, take the metro; parking near the venues will be the bottleneck, not the trains."
+   "tag": "Your record",
+   "what": "A Bengaluru man who paid ₹20,000 for a TV serial audition 'registration' and a 'compulsory' photoshoot, and got no photos, won a consumer commission order: refund with 6% interest, ₹5,000 compensation and ₹2,000 costs, The Times of India reports.",
+   "so_what": "Small consumer disputes are winnable when you can prove payment and the promise. Pay such fees digitally, screenshot what was promised, and if it isn't delivered, the district consumer commission is a real route, not a threat."
   },
   {
    "tag": "Commute",
-   "what": "Trial runs begin on the Pink Line's underground section, the longest in Bengaluru Metro, Moneycontrol reports.",
-   "so_what": "Trials come before safety clearance and passenger service. Don't pay a premium for a flat near a Pink Line station on a broker's promise that it opens next month."
+   "what": "The Pink Line's underground trials have reached Shivajinagar, with a passenger launch targeted for May 2027, Swarajya and Deccan Herald report.",
+   "so_what": "When a broker says a nearby station 'opens soon', the official target is May 2027, and targets slip. Price a flat on today's commute, not the promised one."
+  },
+  {
+   "tag": "Commute",
+   "what": "Namma Metro is running 8 extra trips for Bengaluru Jatre, which runs across the city until 13 December, Metro Rail News and Public TV report.",
+   "so_what": "For central Jatre venues this week and next weekend, use the metro; the extra trips help on the train, while parking near Brigade Road will not improve."
   }
  ],
  "carry_over": {
-  "id": "salary-anchor",
-  "prompt": "In a final HR round, before telling you the role's budget, the recruiter asks for your current CTC and expected salary — what is the tell?",
-  "answer": "You're being asked to price yourself before you know what the buyer budgeted."
+  "id": "gold-windfall",
+  "prompt": "A friend-of-a-friend offers inherited gold well below market, quietly and quickly, and gives you a small piece that tests genuine as proof — what is the tell?",
+  "answer": "A price below market, with a story that explains why it must be quick and secret."
  },
  "quiz": [
   {
-   "question": "A friend-of-a-friend offers you a gold bar at well below market rate. It is inherited, the family needs cash quietly, and he hands you a small piece that a jeweller confirms is real. He wants ₹2 lakh today to hold the rest. What is the best move?",
+   "question": "A message says your ration card e-KYC is due today and links to a site to 'complete verification'. What gives it away?",
    "options": [
-    "Pay the ₹2 lakh — the sample was tested and is real",
-    "Pay nothing until the full bar is tested at a hallmarked jeweller or assay centre you choose, with a bill",
-    "Pay half now and half after testing, to show good faith",
-    "Take the bar to the jeweller he recommends for a quick check"
+    "The deadline is fake",
+    "The deadline may be real, but it reached you through a channel you didn't open",
+    "The message has spelling errors",
+    "It came on WhatsApp instead of SMS"
    ],
    "answer": 1,
-   "best": 1,
-   "traps": [
-    0,
-    2,
-    3
-   ],
-   "why": "A price below market, with a story that explains why it must be quick and secret. The real sample is the bait, not the proof; only testing the whole lot yourself counts."
+   "why": "Scammers ride real deadlines. Judge who contacted whom, not whether the date is true."
   },
   {
-   "question": "From which day do the Sarjapur Road diversions for the Ejipura flyover work begin?",
+   "question": "By how much has the RBI raised the repo rate, according to The Hindu?",
    "options": [
-    "Saturday, 5 December",
-    "Monday, 7 December",
-    "Friday, 11 December",
-    "Sunday, 13 December"
+    "25 bps, to 5.75%",
+    "50 bps, to 6%",
+    "50 bps, to 6.5%",
+    "75 bps, to 6.25%"
    ],
    "answer": 1,
-   "why": "The Times of India and Deccan Herald report diversions for about a week from Monday, 7 December."
+   "why": "The Hindu reports a 50 bps hike taking the repo rate to 6%."
   },
   {
-   "question": "How much did the two brothers lose in the gold bar deal reported in The Times of India?",
+   "question": "How much have flight fares on metro routes risen since April, per The Times of India?",
    "options": [
-    "₹2.6 lakh",
-    "₹6 lakh",
-    "₹26 lakh",
-    "₹2.6 crore"
+    "12.3%",
+    "22.3%",
+    "32.3%",
+    "52.3%"
    ],
    "answer": 2,
-   "why": "They lost ₹26 lakh; the sellers fled with the cash and a cheque."
+   "why": "Fares are up 32.3%, with two Ahmedabad routes more than doubling."
   },
   {
-   "question": "The Karnataka-cleared Bengaluru–Tumakuru metro proposal is worth about ₹19,101 crore. Which funding route is it eyeing?",
+   "question": "What did the consumer commission order for the man charged ₹20,000 for an audition and photoshoot?",
    "options": [
-    "Fully state-funded",
-    "Public–private partnership (PPP)",
-    "World Bank loan",
-    "Central government grant"
+    "A refund only",
+    "Refund with 6% interest, ₹5,000 compensation and ₹2,000 costs",
+    "A warning to the company, no refund",
+    "Refund of half the amount"
    ],
    "answer": 1,
-   "why": "BW Businessworld and Railway Supply report an in-principle nod for a PPP route."
+   "why": "The Times of India reports a refund with 6% interest plus ₹5,000 compensation and ₹2,000 litigation costs."
   },
   {
-   "question": "How quickly did Bengaluru police trace the Serbian tourist's lost iPhone?",
+   "question": "When is the Pink Line's underground section targeted to open for passengers?",
    "options": [
-    "Within 10 hours",
-    "Within 3 days",
-    "Within a week",
-    "It was not found"
+    "December 2026",
+    "March 2027",
+    "May 2027",
+    "December 2027"
    ],
-   "answer": 0,
-   "why": "The Times of India reports it was found within 10 hours — and that's exactly why it made the news."
+   "answer": 2,
+   "why": "Swarajya reports a May 2027 launch target as trials begin."
   }
  ]
 }
