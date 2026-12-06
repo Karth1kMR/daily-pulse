@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-06",
+ "edition": "morning",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-06T07:33:05+05:30",
+ "read_seconds": 80,
+ "weather": {
+  "now_c": 19.1,
+  "condition": "Overcast",
+  "high_c": 28.1,
+  "low_c": 18.1,
+  "rain_chance_pct": 0,
+  "tip": "Overcast and dry, about 19°C now and 28°C by afternoon, with no rain expected: good weather for walking from a metro station to a Jatre venue, which is the way to get there while CBD roads are crawling."
+ },
+ "edge": {
+  "id": "cafe-bag-theft",
+  "category": "Safety trap",
+  "title": "The bag you can't see",
+  "setup": "Bengaluru Jatre runs across the city until 13 December. You stop at a busy café near one of the venues, phone and laptop out, your bag hanging on the chair back or sitting open at your feet. Someone walks past, pauses nearby, maybe asks a question or drops something. You are looking at your screen. Nothing feels wrong.",
+  "tell": "If your wallet or phone is in a pocket or bag you cannot see or feel, it is available to anyone who walks past.",
+  "move": [
+   "Keep the bag zipped, on your lap or looped through your leg or chair, with the opening facing you, never hanging behind you.",
+   "Carry the wallet in a front pocket or an inner zip pocket rather than the top of a bag, and keep only the cards you need that day.",
+   "If something is taken, block your cards and UPI from your bank's app straight away, then report it to the police and ask the café for its CCTV before the footage is overwritten."
+  ],
+  "why": "Opportunistic theft needs only a few seconds and a moment of your attention elsewhere. The thief is not beating a lock; they are exploiting the gap between where your valuables are and where you are looking. Close that gap and the theft stops being easy, which is usually enough to send it elsewhere.",
+  "variants": "Same shape: phones on café tables, bags on the floor of a restaurant, wallets in back pockets on a crowded bus, laptops left 'just for a minute' at a coworking space."
+ },
+ "lens": {
+  "id": "bottleneck",
+  "name": "The bottleneck",
+  "one_line": "A system moves only as fast as its slowest step, so improving any other step changes almost nothing.",
+  "detail": "Every journey, process or project is a chain, and one link sets the pace for the whole. Speed up a step that isn't the constraint and you get queues in front of the real one, not a faster result. The useful question is never 'what got better?' but 'what is still the slowest part, and did this touch it?'",
+  "elsewhere": [
+   "A faster laptop that doesn't help because the wait is on approvals, not computing.",
+   "A wider road that ends at the same junction signal.",
+   "A quick online application followed by a three-week document verification."
+  ],
+  "test": "Find the single slowest step. If a change doesn't touch it, expect little to change.",
+  "today": "Namma Metro has added 8 extra trips for Bengaluru Jatre, yet Deccan Herald reports the Jatre rush has brought CBD traffic to a crawl. More trains help only if the trains were the slow step; for anyone driving in, the constraint is road space and parking around the venues, which extra trips don't touch. So fix your own slowest step: pick venues you can walk to from a station, and don't drive to the edge of the crawl."
+ },
+ "moved": [
+  {
+   "tag": "Commute",
+   "what": "The Bengaluru Jatre rush has brought CBD traffic to a crawl, Deccan Herald reports. The festival runs across the city until 13 December, and Namma Metro has added 8 extra trips.",
+   "so_what": "Until 13 December, don't drive into the CBD in the evening. If you're going to a Jatre venue there, take the metro; if you're only passing through, route around the centre."
+  },
+  {
+   "tag": "Worth booking",
+   "what": "The Bengaluru–Mumbai Vande Bharat sleeper ran at 122% occupancy in its first month, the highest in the country, The Times of India reports.",
+   "so_what": "With flight fares up sharply this year, this train is the obvious alternative for a Mumbai trip over Christmas or New Year, and it is already overbooked. If you're considering it, book as soon as your date opens; don't assume a seat will be there next week."
+  },
+  {
+   "tag": "Civic",
+   "what": "Bengaluru's Declutter app has logged 12,605 requests for bulky waste pickup, and 77% have been resolved, The Times of India reports.",
+   "so_what": "For an old mattress, sofa or broken appliance, the app is a working route, not a gamble. Note your request number: roughly one in four is still open, so follow up if yours stalls instead of paying someone to dump it."
+  },
+  {
+   "tag": "Your record",
+   "what": "A photojournalist whose car was stolen tracked it down six months later in a scrapyard in Bengaluru, The Hindu reports.",
+   "so_what": "A stolen car can end up as parts rather than on the road. If yours goes, file the police complaint the same day and keep the FIR copy; your insurance claim and any recovery depend on that record."
+  }
+ ],
+ "carry_over": {
+  "id": "deadline-verification",
+  "prompt": "A message says your ration card e-KYC is due today, shares a link and asks for a small processing fee or an OTP to complete verification. What is the tell?",
+  "answer": "A real deadline, delivered through a channel you did not open yourself, asking for money or an OTP."
+ },
+ "quiz": [
+  {
+   "question": "You're at a busy café near a Jatre venue. Where is your phone or wallet most exposed?",
+   "options": [
+    "On the table in front of you",
+    "In a bag hanging on the chair behind you",
+    "In a zipped bag on your lap",
+    "In a front trouser pocket"
+   ],
+   "answer": 1,
+   "why": "If it's somewhere you can't see or feel, it's available to anyone walking past."
+  },
+  {
+   "question": "According to Deccan Herald, what has the Jatre rush done to the CBD?",
+   "options": [
+    "Closed it to cars",
+    "Brought traffic to a crawl",
+    "Cleared the roads as people take the metro",
+    "Stopped buses running"
+   ],
+   "answer": 1,
+   "why": "Deccan Herald reports the Jatre rush has brought CBD traffic to a crawl."
+  },
+  {
+   "question": "What occupancy did the Bengaluru–Mumbai Vande Bharat sleeper record in its first month?",
+   "options": [
+    "82%",
+    "100%",
+    "122%",
+    "142%"
+   ],
+   "answer": 2,
+   "why": "The Times of India reports 122%, topping occupancy charts."
+  },
+  {
+   "question": "What share of the Declutter app's 12,605 bulky waste pickup requests have been resolved?",
+   "options": [
+    "47%",
+    "57%",
+    "67%",
+    "77%"
+   ],
+   "answer": 3,
+   "why": "The Times of India reports 77% resolved."
+  },
+  {
+   "question": "Until what date does Bengaluru Jatre run?",
+   "options": [
+    "6 December",
+    "10 December",
+    "13 December",
+    "20 December"
+   ],
+   "answer": 2,
+   "why": "Public TV reports the 10-day Jatre runs across the city until 13 December."
+  }
+ ]
+}
