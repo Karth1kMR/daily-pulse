@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-06",
+ "edition": "evening",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-06T19:33:14+05:30",
+ "read_seconds": 80,
+ "weather": {
+  "now_c": 23.6,
+  "condition": "Clear",
+  "high_c": 27.7,
+  "low_c": 18.0,
+  "rain_chance_pct": 0,
+  "tip": "Clear and dry with no rain expected, about 24°C now and down to 18°C overnight. A good evening for a Jatre venue, but CBD roads are still crawling with the festival rush, so take the metro in and carry a layer for the late ride home."
+ },
+ "edge": {
+  "id": "parcel-customs",
+  "category": "Pressure play",
+  "title": "The parcel you never sent",
+  "setup": "With Christmas and New Year orders and gifts on the move, a call or SMS says a courier in your name is held: contraband, expired documents, or customs duty unpaid. There's a small fee to release it, or a case will be filed. Sometimes the caller knows your address, because it leaked from a delivery app.",
+  "tell": "An unexpected problem whose solution is a small immediate payment to a stranger.",
+  "move": [
+   "No courier or customs process is ever resolved by phone to a UPI ID. Hang up.",
+   "If you genuinely expect a parcel, check the tracking number on the courier's own website — never via a link sent to you.",
+   "Report at cybercrime.gov.in; don't engage to 'find out more'."
+  ],
+  "why": "Small-fee scams work on expected value: ₹1,500 is below your threshold for serious scrutiny but above zero, and sent at scale. Noticing the shape — unexpected problem, immediate small payment, stranger's account — immunises you against the whole family at once.",
+  "variants": "Same shape: fake traffic-challan links, electricity bill disconnection SMS, 'your KYC will lapse' payments."
+ },
+ "lens": {
+  "id": "bill-not-announcement",
+  "name": "Check the bill, not the announcement",
+  "one_line": "A decision changes nothing until it reaches the system that actually sends the bill, so the announcement is not the proof.",
+  "detail": "A waiver, refund or rule change is decided in one place and executed in another: a billing system, a utility, a bank's software, a clerk's ledger. Until someone changes that second system, it keeps doing what it did before, and the decision exists only on paper. The gap can last months, and whoever is on the receiving end usually pays first and argues later.",
+  "elsewhere": [
+   "A bank says a fee is waived for your account type, and the debit still appears every quarter.",
+   "A society votes to cut maintenance, and the next invoice comes at the old rate.",
+   "A service is cancelled on the phone, and the auto-debit runs the following month anyway."
+  ],
+  "test": "After any waiver or change in your favour, look at the next bill or statement. If it hasn't changed, the decision hasn't reached you yet.",
+  "today": "The Hindu reports that Bengaluru government schools are still receiving power and water bills despite a waiver announced for 2023-24. The decision was made; the utilities' billing hasn't caught up, and the schools are left holding the invoices. The same gap applies to any waiver you're promised: until your bill shows it, assume it hasn't happened."
+ },
+ "moved": [
+  {
+   "tag": "Worth booking",
+   "what": "New Year airfares across the metros, Bengaluru included, are following the Diwali pattern: 31 December is the cheapest day at ₹6,510, while 28 December peaks at ₹7,790, a 20% gap, The Times of India reports.",
+   "so_what": "If you're flying out for New Year and your dates can move, compare the 31st against the 28th before booking. The peak days are the ones everyone picks, and that's where the extra ₹1,000-plus per ticket goes."
+  },
+  {
+   "tag": "Your record",
+   "what": "A Bengaluru woman whose second relocation to Pune arrived with 15 household items damaged, including cracked beds and a broken tricycle, has won ₹1 lakh in compensation from Allied Movers and Packers, The Times of India reports.",
+   "so_what": "If you're moving this season, photograph your goods and get the packer's item list signed before the truck leaves. Damage claims are won on what you can show was there and in what condition."
+  },
+  {
+   "tag": "Money",
+   "what": "The US has launched an audit of its H-1B visa and PERM labour-certification programmes to weed out fraud, The Hindu reports.",
+   "so_what": "If you or someone in your family is on an H-1B or in a green-card process, make sure the role, duties and pay you actually have match what your employer filed. An audit compares the paperwork with the job."
+  },
+  {
+   "tag": "Commute",
+   "what": "Trial runs have begun on the Pink Line's 13.76-km underground stretch. The full 21.26-km corridor is expected to open to commuters in about seven to eight months, around mid-2027.",
+   "so_what": "Don't pick a flat or office move this year on the promise of an underground Pink Line station nearby. Treat mid-2027 as the earliest date, not a firm one."
+  }
+ ],
+ "carry_over": {
+  "id": "cafe-bag-theft",
+  "prompt": "At a busy café near a Jatre venue, your bag hangs on the chair behind you while you look at your screen. What is the tell?",
+  "answer": "If your wallet or phone is in a pocket or bag you cannot see or feel, it is available to anyone who walks past."
+ },
+ "quiz": [
+  {
+   "question": "A caller says a parcel in your name is held at customs and needs a ₹1,500 fee by UPI to release it. What's the safest move?",
+   "options": [
+    "Pay it; it's a small amount",
+    "Ask the caller for a tracking number",
+    "Hang up, and check any parcel you expect on the courier's own website",
+    "Share an OTP so they can verify you"
+   ],
+   "answer": 2,
+   "why": "No courier or customs process is resolved by phone to a UPI ID. An unexpected problem fixed by a small immediate payment to a stranger is the tell."
+  },
+  {
+   "question": "According to The Times of India, which is the cheapest day to fly for New Year?",
+   "options": [
+    "26 December",
+    "28 December",
+    "30 December",
+    "31 December"
+   ],
+   "answer": 3,
+   "why": "31 December is cheapest at ₹6,510; 28 December peaks at ₹7,790."
+  },
+  {
+   "question": "How much was Allied Movers and Packers ordered to pay a Bengaluru woman whose goods arrived damaged?",
+   "options": [
+    "₹25,000",
+    "₹50,000",
+    "₹1 lakh",
+    "₹2 lakh"
+   ],
+   "answer": 2,
+   "why": "The Times of India reports the firm was ordered to pay ₹1 lakh after 15 items were damaged."
+  },
+  {
+   "question": "Bengaluru government schools are still getting power and water bills despite a waiver. What's the lesson for your own waivers?",
+   "options": [
+    "Waivers are always cancelled later",
+    "Check the next bill: the decision hasn't reached you until the bill changes",
+    "Stop paying the bill straight away",
+    "Waivers only apply to government bodies"
+   ],
+   "answer": 1,
+   "why": "A decision changes nothing until it reaches the system that sends the bill."
+  },
+  {
+   "question": "When is the full Pink Line corridor expected to open to commuters?",
+   "options": [
+    "This month",
+    "Early 2027",
+    "Around mid-2027",
+    "2028"
+   ],
+   "answer": 2,
+   "why": "Trials have begun on the underground stretch, with the corridor expected in about seven to eight months, around mid-2027."
+  }
+ ]
+}

@@ -516,6 +516,18 @@
         "An exit load or surrender charge matters only on the day you want out."
       ],
       "test": "Before paying in, ask: on the day they owe me, what will they check, and do I have it in writing?"
+    },
+    {
+      "id": "bill-not-announcement",
+      "name": "Check the bill, not the announcement",
+      "one_line": "A decision changes nothing until it reaches the system that actually sends the bill, so the announcement is not the proof.",
+      "detail": "A waiver, refund or rule change is decided in one place and executed in another: a billing system, a utility, a bank's software, a clerk's ledger. Until someone changes that second system, it keeps doing what it did before, and the decision exists only on paper. The gap can last months, and whoever is on the receiving end usually pays first and argues later.",
+      "elsewhere": [
+        "A bank says a fee is waived for your account type, and the debit still appears every quarter.",
+        "A society votes to cut maintenance, and the next invoice comes at the old rate.",
+        "A service is cancelled on the phone, and the auto-debit runs the following month anyway."
+      ],
+      "test": "After any waiver or change in your favour, look at the next bill or statement. If it hasn't changed, the decision hasn't reached you yet."
     }
   ]
 }

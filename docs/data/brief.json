@@ -1,126 +1,126 @@
 {
  "date": "2026-12-06",
- "edition": "morning",
+ "edition": "evening",
  "city": "Bengaluru",
- "generated_at": "2026-12-06T07:33:05+05:30",
+ "generated_at": "2026-12-06T19:33:14+05:30",
  "read_seconds": 80,
  "weather": {
-  "now_c": 19.1,
-  "condition": "Overcast",
-  "high_c": 28.1,
-  "low_c": 18.1,
+  "now_c": 23.6,
+  "condition": "Clear",
+  "high_c": 27.7,
+  "low_c": 18.0,
   "rain_chance_pct": 0,
-  "tip": "Overcast and dry, about 19°C now and 28°C by afternoon, with no rain expected: good weather for walking from a metro station to a Jatre venue, which is the way to get there while CBD roads are crawling."
+  "tip": "Clear and dry with no rain expected, about 24°C now and down to 18°C overnight. A good evening for a Jatre venue, but CBD roads are still crawling with the festival rush, so take the metro in and carry a layer for the late ride home."
  },
  "edge": {
-  "id": "cafe-bag-theft",
-  "category": "Safety trap",
-  "title": "The bag you can't see",
-  "setup": "Bengaluru Jatre runs across the city until 13 December. You stop at a busy café near one of the venues, phone and laptop out, your bag hanging on the chair back or sitting open at your feet. Someone walks past, pauses nearby, maybe asks a question or drops something. You are looking at your screen. Nothing feels wrong.",
-  "tell": "If your wallet or phone is in a pocket or bag you cannot see or feel, it is available to anyone who walks past.",
+  "id": "parcel-customs",
+  "category": "Pressure play",
+  "title": "The parcel you never sent",
+  "setup": "With Christmas and New Year orders and gifts on the move, a call or SMS says a courier in your name is held: contraband, expired documents, or customs duty unpaid. There's a small fee to release it, or a case will be filed. Sometimes the caller knows your address, because it leaked from a delivery app.",
+  "tell": "An unexpected problem whose solution is a small immediate payment to a stranger.",
   "move": [
-   "Keep the bag zipped, on your lap or looped through your leg or chair, with the opening facing you, never hanging behind you.",
-   "Carry the wallet in a front pocket or an inner zip pocket rather than the top of a bag, and keep only the cards you need that day.",
-   "If something is taken, block your cards and UPI from your bank's app straight away, then report it to the police and ask the café for its CCTV before the footage is overwritten."
+   "No courier or customs process is ever resolved by phone to a UPI ID. Hang up.",
+   "If you genuinely expect a parcel, check the tracking number on the courier's own website — never via a link sent to you.",
+   "Report at cybercrime.gov.in; don't engage to 'find out more'."
   ],
-  "why": "Opportunistic theft needs only a few seconds and a moment of your attention elsewhere. The thief is not beating a lock; they are exploiting the gap between where your valuables are and where you are looking. Close that gap and the theft stops being easy, which is usually enough to send it elsewhere.",
-  "variants": "Same shape: phones on café tables, bags on the floor of a restaurant, wallets in back pockets on a crowded bus, laptops left 'just for a minute' at a coworking space."
+  "why": "Small-fee scams work on expected value: ₹1,500 is below your threshold for serious scrutiny but above zero, and sent at scale. Noticing the shape — unexpected problem, immediate small payment, stranger's account — immunises you against the whole family at once.",
+  "variants": "Same shape: fake traffic-challan links, electricity bill disconnection SMS, 'your KYC will lapse' payments."
  },
  "lens": {
-  "id": "bottleneck",
-  "name": "The bottleneck",
-  "one_line": "A system moves only as fast as its slowest step, so improving any other step changes almost nothing.",
-  "detail": "Every journey, process or project is a chain, and one link sets the pace for the whole. Speed up a step that isn't the constraint and you get queues in front of the real one, not a faster result. The useful question is never 'what got better?' but 'what is still the slowest part, and did this touch it?'",
+  "id": "bill-not-announcement",
+  "name": "Check the bill, not the announcement",
+  "one_line": "A decision changes nothing until it reaches the system that actually sends the bill, so the announcement is not the proof.",
+  "detail": "A waiver, refund or rule change is decided in one place and executed in another: a billing system, a utility, a bank's software, a clerk's ledger. Until someone changes that second system, it keeps doing what it did before, and the decision exists only on paper. The gap can last months, and whoever is on the receiving end usually pays first and argues later.",
   "elsewhere": [
-   "A faster laptop that doesn't help because the wait is on approvals, not computing.",
-   "A wider road that ends at the same junction signal.",
-   "A quick online application followed by a three-week document verification."
+   "A bank says a fee is waived for your account type, and the debit still appears every quarter.",
+   "A society votes to cut maintenance, and the next invoice comes at the old rate.",
+   "A service is cancelled on the phone, and the auto-debit runs the following month anyway."
   ],
-  "test": "Find the single slowest step. If a change doesn't touch it, expect little to change.",
-  "today": "Namma Metro has added 8 extra trips for Bengaluru Jatre, yet Deccan Herald reports the Jatre rush has brought CBD traffic to a crawl. More trains help only if the trains were the slow step; for anyone driving in, the constraint is road space and parking around the venues, which extra trips don't touch. So fix your own slowest step: pick venues you can walk to from a station, and don't drive to the edge of the crawl."
+  "test": "After any waiver or change in your favour, look at the next bill or statement. If it hasn't changed, the decision hasn't reached you yet.",
+  "today": "The Hindu reports that Bengaluru government schools are still receiving power and water bills despite a waiver announced for 2023-24. The decision was made; the utilities' billing hasn't caught up, and the schools are left holding the invoices. The same gap applies to any waiver you're promised: until your bill shows it, assume it hasn't happened."
  },
  "moved": [
   {
-   "tag": "Commute",
-   "what": "The Bengaluru Jatre rush has brought CBD traffic to a crawl, Deccan Herald reports. The festival runs across the city until 13 December, and Namma Metro has added 8 extra trips.",
-   "so_what": "Until 13 December, don't drive into the CBD in the evening. If you're going to a Jatre venue there, take the metro; if you're only passing through, route around the centre."
-  },
-  {
    "tag": "Worth booking",
-   "what": "The Bengaluru–Mumbai Vande Bharat sleeper ran at 122% occupancy in its first month, the highest in the country, The Times of India reports.",
-   "so_what": "With flight fares up sharply this year, this train is the obvious alternative for a Mumbai trip over Christmas or New Year, and it is already overbooked. If you're considering it, book as soon as your date opens; don't assume a seat will be there next week."
-  },
-  {
-   "tag": "Civic",
-   "what": "Bengaluru's Declutter app has logged 12,605 requests for bulky waste pickup, and 77% have been resolved, The Times of India reports.",
-   "so_what": "For an old mattress, sofa or broken appliance, the app is a working route, not a gamble. Note your request number: roughly one in four is still open, so follow up if yours stalls instead of paying someone to dump it."
+   "what": "New Year airfares across the metros, Bengaluru included, are following the Diwali pattern: 31 December is the cheapest day at ₹6,510, while 28 December peaks at ₹7,790, a 20% gap, The Times of India reports.",
+   "so_what": "If you're flying out for New Year and your dates can move, compare the 31st against the 28th before booking. The peak days are the ones everyone picks, and that's where the extra ₹1,000-plus per ticket goes."
   },
   {
    "tag": "Your record",
-   "what": "A photojournalist whose car was stolen tracked it down six months later in a scrapyard in Bengaluru, The Hindu reports.",
-   "so_what": "A stolen car can end up as parts rather than on the road. If yours goes, file the police complaint the same day and keep the FIR copy; your insurance claim and any recovery depend on that record."
+   "what": "A Bengaluru woman whose second relocation to Pune arrived with 15 household items damaged, including cracked beds and a broken tricycle, has won ₹1 lakh in compensation from Allied Movers and Packers, The Times of India reports.",
+   "so_what": "If you're moving this season, photograph your goods and get the packer's item list signed before the truck leaves. Damage claims are won on what you can show was there and in what condition."
+  },
+  {
+   "tag": "Money",
+   "what": "The US has launched an audit of its H-1B visa and PERM labour-certification programmes to weed out fraud, The Hindu reports.",
+   "so_what": "If you or someone in your family is on an H-1B or in a green-card process, make sure the role, duties and pay you actually have match what your employer filed. An audit compares the paperwork with the job."
+  },
+  {
+   "tag": "Commute",
+   "what": "Trial runs have begun on the Pink Line's 13.76-km underground stretch. The full 21.26-km corridor is expected to open to commuters in about seven to eight months, around mid-2027.",
+   "so_what": "Don't pick a flat or office move this year on the promise of an underground Pink Line station nearby. Treat mid-2027 as the earliest date, not a firm one."
   }
  ],
  "carry_over": {
-  "id": "deadline-verification",
-  "prompt": "A message says your ration card e-KYC is due today, shares a link and asks for a small processing fee or an OTP to complete verification. What is the tell?",
-  "answer": "A real deadline, delivered through a channel you did not open yourself, asking for money or an OTP."
+  "id": "cafe-bag-theft",
+  "prompt": "At a busy café near a Jatre venue, your bag hangs on the chair behind you while you look at your screen. What is the tell?",
+  "answer": "If your wallet or phone is in a pocket or bag you cannot see or feel, it is available to anyone who walks past."
  },
  "quiz": [
   {
-   "question": "You're at a busy café near a Jatre venue. Where is your phone or wallet most exposed?",
+   "question": "A caller says a parcel in your name is held at customs and needs a ₹1,500 fee by UPI to release it. What's the safest move?",
    "options": [
-    "On the table in front of you",
-    "In a bag hanging on the chair behind you",
-    "In a zipped bag on your lap",
-    "In a front trouser pocket"
-   ],
-   "answer": 1,
-   "why": "If it's somewhere you can't see or feel, it's available to anyone walking past."
-  },
-  {
-   "question": "According to Deccan Herald, what has the Jatre rush done to the CBD?",
-   "options": [
-    "Closed it to cars",
-    "Brought traffic to a crawl",
-    "Cleared the roads as people take the metro",
-    "Stopped buses running"
-   ],
-   "answer": 1,
-   "why": "Deccan Herald reports the Jatre rush has brought CBD traffic to a crawl."
-  },
-  {
-   "question": "What occupancy did the Bengaluru–Mumbai Vande Bharat sleeper record in its first month?",
-   "options": [
-    "82%",
-    "100%",
-    "122%",
-    "142%"
+    "Pay it; it's a small amount",
+    "Ask the caller for a tracking number",
+    "Hang up, and check any parcel you expect on the courier's own website",
+    "Share an OTP so they can verify you"
    ],
    "answer": 2,
-   "why": "The Times of India reports 122%, topping occupancy charts."
+   "why": "No courier or customs process is resolved by phone to a UPI ID. An unexpected problem fixed by a small immediate payment to a stranger is the tell."
   },
   {
-   "question": "What share of the Declutter app's 12,605 bulky waste pickup requests have been resolved?",
+   "question": "According to The Times of India, which is the cheapest day to fly for New Year?",
    "options": [
-    "47%",
-    "57%",
-    "67%",
-    "77%"
+    "26 December",
+    "28 December",
+    "30 December",
+    "31 December"
    ],
    "answer": 3,
-   "why": "The Times of India reports 77% resolved."
+   "why": "31 December is cheapest at ₹6,510; 28 December peaks at ₹7,790."
   },
   {
-   "question": "Until what date does Bengaluru Jatre run?",
+   "question": "How much was Allied Movers and Packers ordered to pay a Bengaluru woman whose goods arrived damaged?",
    "options": [
-    "6 December",
-    "10 December",
-    "13 December",
-    "20 December"
+    "₹25,000",
+    "₹50,000",
+    "₹1 lakh",
+    "₹2 lakh"
    ],
    "answer": 2,
-   "why": "Public TV reports the 10-day Jatre runs across the city until 13 December."
+   "why": "The Times of India reports the firm was ordered to pay ₹1 lakh after 15 items were damaged."
+  },
+  {
+   "question": "Bengaluru government schools are still getting power and water bills despite a waiver. What's the lesson for your own waivers?",
+   "options": [
+    "Waivers are always cancelled later",
+    "Check the next bill: the decision hasn't reached you until the bill changes",
+    "Stop paying the bill straight away",
+    "Waivers only apply to government bodies"
+   ],
+   "answer": 1,
+   "why": "A decision changes nothing until it reaches the system that sends the bill."
+  },
+  {
+   "question": "When is the full Pink Line corridor expected to open to commuters?",
+   "options": [
+    "This month",
+    "Early 2027",
+    "Around mid-2027",
+    "2028"
+   ],
+   "answer": 2,
+   "why": "Trials have begun on the underground stretch, with the corridor expected in about seven to eight months, around mid-2027."
   }
  ]
 }
