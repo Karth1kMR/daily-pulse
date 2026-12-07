@@ -1,126 +1,127 @@
 {
- "date": "2026-12-06",
- "edition": "evening",
+ "date": "2026-12-07",
+ "edition": "morning",
  "city": "Bengaluru",
- "generated_at": "2026-12-06T19:33:14+05:30",
+ "generated_at": "2026-12-07T07:32:59+05:30",
  "read_seconds": 80,
  "weather": {
-  "now_c": 23.6,
+  "now_c": 17.6,
   "condition": "Clear",
-  "high_c": 27.7,
-  "low_c": 18.0,
+  "high_c": 28.2,
+  "low_c": 16.7,
   "rain_chance_pct": 0,
-  "tip": "Clear and dry with no rain expected, about 24°C now and down to 18°C overnight. A good evening for a Jatre venue, but CBD roads are still crawling with the festival rush, so take the metro in and carry a layer for the late ride home."
+  "tip": "A cool, clear 18°C now, warming to 28°C with no rain expected and dropping to 17°C overnight. If you're taking one of the extra Jatre metro trips this evening, carry a layer for the ride home."
  },
  "edge": {
-  "id": "parcel-customs",
-  "category": "Pressure play",
-  "title": "The parcel you never sent",
-  "setup": "With Christmas and New Year orders and gifts on the move, a call or SMS says a courier in your name is held: contraband, expired documents, or customs duty unpaid. There's a small fee to release it, or a case will be filed. Sometimes the caller knows your address, because it leaked from a delivery app.",
-  "tell": "An unexpected problem whose solution is a small immediate payment to a stranger.",
+  "id": "bulk-order-credit",
+  "category": "Money trap",
+  "title": "The big order with no money yet",
+  "setup": "Year-end is when bulk orders pick up. A buyer you have never dealt with asks for a large lot at a good rate. They want delivery first and promise payment later: a cheque, a transfer 'by evening', or 'once we sell it on'. Perhaps a small earlier order was paid on time, which is why this one feels safe.",
+  "tell": "A new buyer who wants the goods first and the money later is asking you to be their lender.",
   "move": [
-   "No courier or customs process is ever resolved by phone to a UPI ID. Hang up.",
-   "If you genuinely expect a parcel, check the tracking number on the courier's own website — never via a link sent to you.",
-   "Report at cybercrime.gov.in; don't engage to 'find out more'."
+   "Release goods only against money that has cleared in your own account, not a screenshot, a cheque or a promise.",
+   "Keep first deals small and split large lots into instalments, each released after the previous one is paid.",
+   "Check the firm through an independent source, and call the number you find yourself rather than the one they gave you.",
+   "If it goes wrong, file a police complaint quickly with the chats, invoices and vehicle details."
   ],
-  "why": "Small-fee scams work on expected value: ₹1,500 is below your threshold for serious scrutiny but above zero, and sent at scale. Noticing the shape — unexpected problem, immediate small payment, stranger's account — immunises you against the whole family at once.",
-  "variants": "Same shape: fake traffic-challan links, electricity bill disconnection SMS, 'your KYC will lapse' payments."
+  "why": "Credit fraud works because the seller's wish for volume overrides the ordinary question of whether this stranger is good for the money. A small early order paid on time buys trust cheaply, and the large one is where the fraudster collects. The defence is to treat every unpaid delivery as a loan and decide whether you would lend that much to that person.",
+  "variants": "Same shape: a freelancer asked to deliver the full work before any advance, a shop asked to hand over stock on 'consignment', a landlord handing over keys against a promised deposit."
  },
  "lens": {
-  "id": "bill-not-announcement",
-  "name": "Check the bill, not the announcement",
-  "one_line": "A decision changes nothing until it reaches the system that actually sends the bill, so the announcement is not the proof.",
-  "detail": "A waiver, refund or rule change is decided in one place and executed in another: a billing system, a utility, a bank's software, a clerk's ledger. Until someone changes that second system, it keeps doing what it did before, and the decision exists only on paper. The gap can last months, and whoever is on the receiving end usually pays first and argues later.",
+  "id": "availability-heuristic",
+  "name": "The availability heuristic",
+  "one_line": "You judge how likely something is by how easily an example comes to mind.",
+  "detail": "Ease of recall is driven by how recent, vivid and emotionally charged an event was — not its frequency. News selects for exactly those properties, so consuming more news systematically distorts your risk sense rather than sharpening it. This is the single strongest argument for reading less news and understanding more structure.",
   "elsewhere": [
-   "A bank says a fee is waived for your account type, and the debit still appears every quarter.",
-   "A society votes to cut maintenance, and the next invoice comes at the old rate.",
-   "A service is cancelled on the phone, and the auto-debit runs the following month anyway."
+   "Fearing a kidnapping while texting at the wheel.",
+   "Overrating lottery odds after a winner is interviewed.",
+   "Believing an industry is collapsing because layoffs are covered and hiring isn't."
   ],
-  "test": "After any waiver or change in your favour, look at the next bill or statement. If it hasn't changed, the decision hasn't reached you yet.",
-  "today": "The Hindu reports that Bengaluru government schools are still receiving power and water bills despite a waiver announced for 2023-24. The decision was made; the utilities' billing hasn't caught up, and the schools are left holding the invoices. The same gap applies to any waiver you're promised: until your bill shows it, assume it hasn't happened."
+  "test": "Am I estimating this from data, or from how easily a story came to mind?",
+  "today": "On Sunday, NDTV, The Hindu, Deccan Herald and The Times of India all ran the Banashankari scooter carrying eight or nine youths for a reel; Deccan Herald's report that traffic blackspots are on the rise in Bengaluru ran once. The reel is what you'll remember, but the blackspot list is what tells you where you are actually likely to get hurt on your commute. Judge road risk from the second kind of story, not the first."
  },
  "moved": [
   {
-   "tag": "Worth booking",
-   "what": "New Year airfares across the metros, Bengaluru included, are following the Diwali pattern: 31 December is the cheapest day at ₹6,510, while 28 December peaks at ₹7,790, a 20% gap, The Times of India reports.",
-   "so_what": "If you're flying out for New Year and your dates can move, compare the 31st against the 28th before booking. The peak days are the ones everyone picks, and that's where the extra ₹1,000-plus per ticket goes."
+   "tag": "Commute",
+   "what": "Namma Metro has added eight extra trips for Bengaluru Jatre to handle festival crowds, Metro Rail News reports.",
+   "so_what": "If you're heading to a Jatre venue this week, go by metro rather than cab, and check BMRCL's last-train time before you set out so you aren't hunting for a ride at a crowded exit."
   },
   {
    "tag": "Your record",
-   "what": "A Bengaluru woman whose second relocation to Pune arrived with 15 household items damaged, including cracked beds and a broken tricycle, has won ₹1 lakh in compensation from Allied Movers and Packers, The Times of India reports.",
-   "so_what": "If you're moving this season, photograph your goods and get the packer's item list signed before the truck leaves. Damage claims are won on what you can show was there and in what condition."
+   "what": "Karnataka preschools that flout the new rules are being served notices, some telling parents in effect 'do not admit your child here', The Times of India reports.",
+   "so_what": "If you're choosing a preschool for next year, ask to see its registration and confirm it hasn't been served a notice before you pay any admission fee or deposit."
   },
   {
    "tag": "Money",
-   "what": "The US has launched an audit of its H-1B visa and PERM labour-certification programmes to weed out fraud, The Hindu reports.",
-   "so_what": "If you or someone in your family is on an H-1B or in a green-card process, make sure the role, duties and pay you actually have match what your employer filed. An audit compares the paperwork with the job."
+   "what": "A landowner paid ₹2.56 crore by Bengaluru Metro for his land ended up before the Income Tax Appellate Tribunal over a ₹4.74 lakh component of that payment, Upstox reports.",
+   "so_what": "If land or a setback of yours is ever acquired, keep the award's line-by-line breakdown and have a CA read it before you file. Different parts of a compensation award can be taxed differently, and the dispute is over the part nobody checked."
   },
   {
-   "tag": "Commute",
-   "what": "Trial runs have begun on the Pink Line's 13.76-km underground stretch. The full 21.26-km corridor is expected to open to commuters in about seven to eight months, around mid-2027.",
-   "so_what": "Don't pick a flat or office move this year on the promise of an underground Pink Line station nearby. Treat mid-2027 as the earliest date, not a firm one."
+   "tag": "Worth booking",
+   "what": "SpiceJet's auditor has flagged four major accounting irregularities in the airline's FY26 results, Business Standard reports.",
+   "so_what": "If you're booking New Year travel on SpiceJet, pay by credit card rather than UPI or debit card, so you have a chargeback route if a flight is cancelled and a refund is slow."
   }
  ],
  "carry_over": {
-  "id": "cafe-bag-theft",
-  "prompt": "At a busy café near a Jatre venue, your bag hangs on the chair behind you while you look at your screen. What is the tell?",
-  "answer": "If your wallet or phone is in a pocket or bag you cannot see or feel, it is available to anyone who walks past."
+  "id": "parcel-customs",
+  "prompt": "A caller says a parcel in your name is held at customs and a small fee by UPI will release it. What is the tell?",
+  "answer": "An unexpected problem whose solution is a small immediate payment to a stranger."
  },
  "quiz": [
   {
-   "question": "A caller says a parcel in your name is held at customs and needs a ₹1,500 fee by UPI to release it. What's the safest move?",
+   "question": "A new buyer wants a large lot delivered today and promises to pay by evening. A small earlier order was paid on time. What's the safest move?",
    "options": [
-    "Pay it; it's a small amount",
-    "Ask the caller for a tracking number",
-    "Hang up, and check any parcel you expect on the courier's own website",
-    "Share an OTP so they can verify you"
+    "Deliver; they've paid before",
+    "Accept a payment screenshot and deliver",
+    "Release goods only against money cleared in your own account",
+    "Take a post-dated cheque"
    ],
    "answer": 2,
-   "why": "No courier or customs process is resolved by phone to a UPI ID. An unexpected problem fixed by a small immediate payment to a stranger is the tell."
+   "why": "A new buyer who wants the goods first and the money later is asking you to be their lender. The small paid order is how trust is bought cheaply."
   },
   {
-   "question": "According to The Times of India, which is the cheapest day to fly for New Year?",
+   "question": "How many extra trips has Namma Metro added for Bengaluru Jatre?",
    "options": [
-    "26 December",
-    "28 December",
-    "30 December",
-    "31 December"
-   ],
-   "answer": 3,
-   "why": "31 December is cheapest at ₹6,510; 28 December peaks at ₹7,790."
-  },
-  {
-   "question": "How much was Allied Movers and Packers ordered to pay a Bengaluru woman whose goods arrived damaged?",
-   "options": [
-    "₹25,000",
-    "₹50,000",
-    "₹1 lakh",
-    "₹2 lakh"
+    "Four",
+    "Six",
+    "Eight",
+    "Twelve"
    ],
    "answer": 2,
-   "why": "The Times of India reports the firm was ordered to pay ₹1 lakh after 15 items were damaged."
+   "why": "Metro Rail News reports eight extra trips for festival crowds."
   },
   {
-   "question": "Bengaluru government schools are still getting power and water bills despite a waiver. What's the lesson for your own waivers?",
+   "question": "Several outlets covered a scooter reel; one covered rising traffic blackspots. Which should shape how you judge your commute risk?",
    "options": [
-    "Waivers are always cancelled later",
-    "Check the next bill: the decision hasn't reached you until the bill changes",
-    "Stop paying the bill straight away",
-    "Waivers only apply to government bodies"
+    "The reel, because it was everywhere",
+    "The blackspot report, because it reflects where crashes keep happening",
+    "Neither",
+    "Whichever you saw last"
    ],
    "answer": 1,
-   "why": "A decision changes nothing until it reaches the system that sends the bill."
+   "why": "The availability heuristic: vivid stories are easy to recall, but frequency data is what tells you the real risk."
   },
   {
-   "question": "When is the full Pink Line corridor expected to open to commuters?",
+   "question": "Bengaluru Metro paid a landowner ₹2.56 crore. How large was the component that led to a tax dispute before the ITAT?",
    "options": [
-    "This month",
-    "Early 2027",
-    "Around mid-2027",
-    "2028"
+    "₹47,400",
+    "₹4.74 lakh",
+    "₹25.6 lakh",
+    "₹2.56 crore"
    ],
-   "answer": 2,
-   "why": "Trials have begun on the underground stretch, with the corridor expected in about seven to eight months, around mid-2027."
+   "answer": 1,
+   "why": "Upstox reports the dispute was over a ₹4.74 lakh component of the payment."
+  },
+  {
+   "question": "SpiceJet's auditor has flagged accounting irregularities. If you're booking a flight with them for New Year, what's the sensible precaution?",
+   "options": [
+    "Pay by UPI for speed",
+    "Pay by credit card for a chargeback route",
+    "Book as early as possible regardless",
+    "Avoid travel insurance"
+   ],
+   "answer": 1,
+   "why": "A credit card gives you a chargeback route if a flight is cancelled and the refund is slow."
   }
  ]
 }
