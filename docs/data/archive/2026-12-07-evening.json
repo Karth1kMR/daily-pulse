@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-07",
+ "edition": "evening",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-07T19:35:23+05:30",
+ "read_seconds": 75,
+ "weather": null,
+ "edge": {
+  "id": "fake-challan",
+  "category": "Money trap",
+  "title": "The fine that arrives as a link",
+  "setup": "An SMS or WhatsApp message says a traffic challan is pending on your vehicle, with a small amount and a link or an app file to 'pay now before it doubles'. The vehicle number may be correct, the page looks official, and the deadline is tonight.",
+  "tell": "A fine that comes with a link, an app to install, and a deadline of hours.",
+  "move": [
+   "Do not tap the link or install any file sent in the message, even if the vehicle number is correct.",
+   "Check for challans yourself: type echallan.parivahan.gov.in into the browser, or use the traffic police's own app, and search by your vehicle number.",
+   "If you paid or entered card or UPI details, call your bank at once to block the card, then report on 1930 or cybercrime.gov.in."
+  ],
+  "why": "Vehicle numbers are visible to everyone, so a correct number proves nothing. The message borrows the authority of the traffic police and the fear of a growing penalty so you act before checking. A real fine can be looked up on the official site without any link from a stranger.",
+  "variants": "Same shape: 'FASTag KYC expired', 'electricity connection will be cut tonight', 'RC or licence suspended, click to update', any pending-dues message with an APK attached."
+ },
+ "lens": {
+  "id": "regulatory-capture",
+  "name": "Regulatory capture",
+  "one_line": "Over time, regulators tend to serve the industry they regulate rather than the public.",
+  "detail": "The industry is concentrated, well-funded and intensely interested; the public is diffuse and distracted. Expertise flows from industry, careers move between the two, and 'reasonable' rules drift toward whatever incumbents can comply with and newcomers can't. Watch what a rule does to barriers to entry — that's often its real function.",
+  "elsewhere": [
+   "Licensing rules that protect existing practitioners more than customers.",
+   "Safety standards written around one firm's existing process.",
+   "Compliance burdens that only large players can absorb."
+  ],
+  "test": "Does this rule make it harder to become a competitor, or safer to be a customer?",
+  "today": "This morning The Times of India reported Karnataka preschools being served notices for flouting new rules, some in effect told to warn parents not to admit children. The headline doesn't say which rules were broken, so apply the test before you react: does the rule in question (trained staff, safe premises, child-to-teacher ratio) make your child safer, or does it mostly add paperwork that only large chains can absorb? Ask the school which rule it breached; the answer tells you whether the notice is about your child or about the form."
+ },
+ "moved": [
+  {
+   "tag": "Your record",
+   "what": "A Bengaluru man who paid ₹2.67 lakh for a holiday membership on promises of four- and five-star stays and a zero-interest EMI has been awarded a ₹1.67 lakh refund with 6% interest and ₹40,000 compensation by a consumer commission after the company failed to deliver, The Times of India reports.",
+   "so_what": "If you bought a membership, package or plan on a sales pitch, save the brochure, the WhatsApp messages and the EMI terms now. Consumer commissions rule on what was promised in writing, and that paper is what turns a bad deal into a refund."
+  },
+  {
+   "tag": "Money",
+   "what": "The Karnataka Cabinet has approved the ₹19,101 crore Bengaluru–Tumakuru metro in principle, and Construction World reports the Centre may approve the Red Line in January.",
+   "so_what": "If a builder or broker sells you a plot or flat on 'metro coming', remember that in-principle and Cabinet approvals come years before trains. Price the property on today's commute, not the announced one."
+  },
+  {
+   "tag": "Commute",
+   "what": "Bengaluru spent ₹6,028 crore on roads over three years and roadworks spending doubled in a year, yet potholes persist, NDTV and Deccan Herald report, while residents tell The News Minute of repeated excavations and poor repairs.",
+   "so_what": "More money has not meant smoother roads, so don't assume a freshly laid stretch stays that way. On a two-wheeler, treat trenched or patched sections as hazards, especially after dark."
+  },
+  {
+   "tag": "Prices",
+   "what": "Indian Railways wants Vande Bharat passengers to pay for meals they may not eat, NDTV reports.",
+   "so_what": "When you next book a Vande Bharat ticket, look at the fare breakdown for the catering charge before you pay. If opting out goes away, the real fare has gone up even if the base fare hasn't."
+  }
+ ],
+ "carry_over": {
+  "id": "bulk-order-credit",
+  "prompt": "A new buyer wants a large lot delivered today and promises to pay by evening, having paid a small earlier order on time. What is the tell?",
+  "answer": "A new buyer who wants the goods first and the money later is asking you to be their lender."
+ },
+ "quiz": [
+  {
+   "question": "An SMS says a challan is pending on your vehicle, gives your correct number, and links to 'pay before it doubles tonight'. What's the safest move?",
+   "options": [
+    "Pay through the link; the number is correct",
+    "Install the app in the message to check",
+    "Type echallan.parivahan.gov.in yourself and search by vehicle number",
+    "Reply to the SMS asking for proof"
+   ],
+   "answer": 2,
+   "why": "A fine that comes with a link, an app to install, and a deadline of hours is the tell. Vehicle numbers are public, so a correct one proves nothing."
+  },
+  {
+   "question": "In the holiday membership case, what did the consumer commission order on a ₹2.67 lakh purchase?",
+   "options": [
+    "Nothing; he signed the contract",
+    "Full ₹2.67 lakh refund only",
+    "₹1.67 lakh refund with 6% interest and ₹40,000 compensation",
+    "₹40,000 compensation only"
+   ],
+   "answer": 2,
+   "why": "The Times of India reports a ₹1.67 lakh refund with 6% interest and ₹40,000 compensation after promised benefits weren't delivered."
+  },
+  {
+   "question": "Preschools are served notices for breaking new rules. Which question tells you whether the rule protects your child?",
+   "options": [
+    "Is the school large or small?",
+    "Does this rule make it safer to be a customer, or harder to be a competitor?",
+    "How many schools got notices?",
+    "Is the rule new?"
+   ],
+   "answer": 1,
+   "why": "Regulatory capture: rules can drift toward what incumbents can comply with. The test separates safety from barriers to entry."
+  },
+  {
+   "question": "The Bengaluru–Tumakuru metro has received in-principle Cabinet approval. How should that affect a property decision today?",
+   "options": [
+    "Buy now before prices rise",
+    "Treat it as years away and price on today's commute",
+    "Assume trains within a year",
+    "Ignore metro plans entirely"
+   ],
+   "answer": 1,
+   "why": "In-principle approval is an early step; trains come years later."
+  },
+  {
+   "question": "How much has Bengaluru spent on roads over three years, according to NDTV, with potholes still persisting?",
+   "options": [
+    "₹602 crore",
+    "₹1,500 crore",
+    "₹6,028 crore",
+    "₹19,101 crore"
+   ],
+   "answer": 2,
+   "why": "NDTV reports ₹6,028 crore in three years. ₹19,101 crore is the Tumakuru metro."
+  }
+ ]
+}

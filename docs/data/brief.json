@@ -1,127 +1,119 @@
 {
  "date": "2026-12-07",
- "edition": "morning",
+ "edition": "evening",
  "city": "Bengaluru",
- "generated_at": "2026-12-07T07:32:59+05:30",
- "read_seconds": 80,
- "weather": {
-  "now_c": 17.6,
-  "condition": "Clear",
-  "high_c": 28.2,
-  "low_c": 16.7,
-  "rain_chance_pct": 0,
-  "tip": "A cool, clear 18°C now, warming to 28°C with no rain expected and dropping to 17°C overnight. If you're taking one of the extra Jatre metro trips this evening, carry a layer for the ride home."
- },
+ "generated_at": "2026-12-07T19:35:23+05:30",
+ "read_seconds": 75,
+ "weather": null,
  "edge": {
-  "id": "bulk-order-credit",
+  "id": "fake-challan",
   "category": "Money trap",
-  "title": "The big order with no money yet",
-  "setup": "Year-end is when bulk orders pick up. A buyer you have never dealt with asks for a large lot at a good rate. They want delivery first and promise payment later: a cheque, a transfer 'by evening', or 'once we sell it on'. Perhaps a small earlier order was paid on time, which is why this one feels safe.",
-  "tell": "A new buyer who wants the goods first and the money later is asking you to be their lender.",
+  "title": "The fine that arrives as a link",
+  "setup": "An SMS or WhatsApp message says a traffic challan is pending on your vehicle, with a small amount and a link or an app file to 'pay now before it doubles'. The vehicle number may be correct, the page looks official, and the deadline is tonight.",
+  "tell": "A fine that comes with a link, an app to install, and a deadline of hours.",
   "move": [
-   "Release goods only against money that has cleared in your own account, not a screenshot, a cheque or a promise.",
-   "Keep first deals small and split large lots into instalments, each released after the previous one is paid.",
-   "Check the firm through an independent source, and call the number you find yourself rather than the one they gave you.",
-   "If it goes wrong, file a police complaint quickly with the chats, invoices and vehicle details."
+   "Do not tap the link or install any file sent in the message, even if the vehicle number is correct.",
+   "Check for challans yourself: type echallan.parivahan.gov.in into the browser, or use the traffic police's own app, and search by your vehicle number.",
+   "If you paid or entered card or UPI details, call your bank at once to block the card, then report on 1930 or cybercrime.gov.in."
   ],
-  "why": "Credit fraud works because the seller's wish for volume overrides the ordinary question of whether this stranger is good for the money. A small early order paid on time buys trust cheaply, and the large one is where the fraudster collects. The defence is to treat every unpaid delivery as a loan and decide whether you would lend that much to that person.",
-  "variants": "Same shape: a freelancer asked to deliver the full work before any advance, a shop asked to hand over stock on 'consignment', a landlord handing over keys against a promised deposit."
+  "why": "Vehicle numbers are visible to everyone, so a correct number proves nothing. The message borrows the authority of the traffic police and the fear of a growing penalty so you act before checking. A real fine can be looked up on the official site without any link from a stranger.",
+  "variants": "Same shape: 'FASTag KYC expired', 'electricity connection will be cut tonight', 'RC or licence suspended, click to update', any pending-dues message with an APK attached."
  },
  "lens": {
-  "id": "availability-heuristic",
-  "name": "The availability heuristic",
-  "one_line": "You judge how likely something is by how easily an example comes to mind.",
-  "detail": "Ease of recall is driven by how recent, vivid and emotionally charged an event was — not its frequency. News selects for exactly those properties, so consuming more news systematically distorts your risk sense rather than sharpening it. This is the single strongest argument for reading less news and understanding more structure.",
+  "id": "regulatory-capture",
+  "name": "Regulatory capture",
+  "one_line": "Over time, regulators tend to serve the industry they regulate rather than the public.",
+  "detail": "The industry is concentrated, well-funded and intensely interested; the public is diffuse and distracted. Expertise flows from industry, careers move between the two, and 'reasonable' rules drift toward whatever incumbents can comply with and newcomers can't. Watch what a rule does to barriers to entry — that's often its real function.",
   "elsewhere": [
-   "Fearing a kidnapping while texting at the wheel.",
-   "Overrating lottery odds after a winner is interviewed.",
-   "Believing an industry is collapsing because layoffs are covered and hiring isn't."
+   "Licensing rules that protect existing practitioners more than customers.",
+   "Safety standards written around one firm's existing process.",
+   "Compliance burdens that only large players can absorb."
   ],
-  "test": "Am I estimating this from data, or from how easily a story came to mind?",
-  "today": "On Sunday, NDTV, The Hindu, Deccan Herald and The Times of India all ran the Banashankari scooter carrying eight or nine youths for a reel; Deccan Herald's report that traffic blackspots are on the rise in Bengaluru ran once. The reel is what you'll remember, but the blackspot list is what tells you where you are actually likely to get hurt on your commute. Judge road risk from the second kind of story, not the first."
+  "test": "Does this rule make it harder to become a competitor, or safer to be a customer?",
+  "today": "This morning The Times of India reported Karnataka preschools being served notices for flouting new rules, some in effect told to warn parents not to admit children. The headline doesn't say which rules were broken, so apply the test before you react: does the rule in question (trained staff, safe premises, child-to-teacher ratio) make your child safer, or does it mostly add paperwork that only large chains can absorb? Ask the school which rule it breached; the answer tells you whether the notice is about your child or about the form."
  },
  "moved": [
   {
-   "tag": "Commute",
-   "what": "Namma Metro has added eight extra trips for Bengaluru Jatre to handle festival crowds, Metro Rail News reports.",
-   "so_what": "If you're heading to a Jatre venue this week, go by metro rather than cab, and check BMRCL's last-train time before you set out so you aren't hunting for a ride at a crowded exit."
-  },
-  {
    "tag": "Your record",
-   "what": "Karnataka preschools that flout the new rules are being served notices, some telling parents in effect 'do not admit your child here', The Times of India reports.",
-   "so_what": "If you're choosing a preschool for next year, ask to see its registration and confirm it hasn't been served a notice before you pay any admission fee or deposit."
+   "what": "A Bengaluru man who paid ₹2.67 lakh for a holiday membership on promises of four- and five-star stays and a zero-interest EMI has been awarded a ₹1.67 lakh refund with 6% interest and ₹40,000 compensation by a consumer commission after the company failed to deliver, The Times of India reports.",
+   "so_what": "If you bought a membership, package or plan on a sales pitch, save the brochure, the WhatsApp messages and the EMI terms now. Consumer commissions rule on what was promised in writing, and that paper is what turns a bad deal into a refund."
   },
   {
    "tag": "Money",
-   "what": "A landowner paid ₹2.56 crore by Bengaluru Metro for his land ended up before the Income Tax Appellate Tribunal over a ₹4.74 lakh component of that payment, Upstox reports.",
-   "so_what": "If land or a setback of yours is ever acquired, keep the award's line-by-line breakdown and have a CA read it before you file. Different parts of a compensation award can be taxed differently, and the dispute is over the part nobody checked."
+   "what": "The Karnataka Cabinet has approved the ₹19,101 crore Bengaluru–Tumakuru metro in principle, and Construction World reports the Centre may approve the Red Line in January.",
+   "so_what": "If a builder or broker sells you a plot or flat on 'metro coming', remember that in-principle and Cabinet approvals come years before trains. Price the property on today's commute, not the announced one."
   },
   {
-   "tag": "Worth booking",
-   "what": "SpiceJet's auditor has flagged four major accounting irregularities in the airline's FY26 results, Business Standard reports.",
-   "so_what": "If you're booking New Year travel on SpiceJet, pay by credit card rather than UPI or debit card, so you have a chargeback route if a flight is cancelled and a refund is slow."
+   "tag": "Commute",
+   "what": "Bengaluru spent ₹6,028 crore on roads over three years and roadworks spending doubled in a year, yet potholes persist, NDTV and Deccan Herald report, while residents tell The News Minute of repeated excavations and poor repairs.",
+   "so_what": "More money has not meant smoother roads, so don't assume a freshly laid stretch stays that way. On a two-wheeler, treat trenched or patched sections as hazards, especially after dark."
+  },
+  {
+   "tag": "Prices",
+   "what": "Indian Railways wants Vande Bharat passengers to pay for meals they may not eat, NDTV reports.",
+   "so_what": "When you next book a Vande Bharat ticket, look at the fare breakdown for the catering charge before you pay. If opting out goes away, the real fare has gone up even if the base fare hasn't."
   }
  ],
  "carry_over": {
-  "id": "parcel-customs",
-  "prompt": "A caller says a parcel in your name is held at customs and a small fee by UPI will release it. What is the tell?",
-  "answer": "An unexpected problem whose solution is a small immediate payment to a stranger."
+  "id": "bulk-order-credit",
+  "prompt": "A new buyer wants a large lot delivered today and promises to pay by evening, having paid a small earlier order on time. What is the tell?",
+  "answer": "A new buyer who wants the goods first and the money later is asking you to be their lender."
  },
  "quiz": [
   {
-   "question": "A new buyer wants a large lot delivered today and promises to pay by evening. A small earlier order was paid on time. What's the safest move?",
+   "question": "An SMS says a challan is pending on your vehicle, gives your correct number, and links to 'pay before it doubles tonight'. What's the safest move?",
    "options": [
-    "Deliver; they've paid before",
-    "Accept a payment screenshot and deliver",
-    "Release goods only against money cleared in your own account",
-    "Take a post-dated cheque"
+    "Pay through the link; the number is correct",
+    "Install the app in the message to check",
+    "Type echallan.parivahan.gov.in yourself and search by vehicle number",
+    "Reply to the SMS asking for proof"
    ],
    "answer": 2,
-   "why": "A new buyer who wants the goods first and the money later is asking you to be their lender. The small paid order is how trust is bought cheaply."
+   "why": "A fine that comes with a link, an app to install, and a deadline of hours is the tell. Vehicle numbers are public, so a correct one proves nothing."
   },
   {
-   "question": "How many extra trips has Namma Metro added for Bengaluru Jatre?",
+   "question": "In the holiday membership case, what did the consumer commission order on a ₹2.67 lakh purchase?",
    "options": [
-    "Four",
-    "Six",
-    "Eight",
-    "Twelve"
+    "Nothing; he signed the contract",
+    "Full ₹2.67 lakh refund only",
+    "₹1.67 lakh refund with 6% interest and ₹40,000 compensation",
+    "₹40,000 compensation only"
    ],
    "answer": 2,
-   "why": "Metro Rail News reports eight extra trips for festival crowds."
+   "why": "The Times of India reports a ₹1.67 lakh refund with 6% interest and ₹40,000 compensation after promised benefits weren't delivered."
   },
   {
-   "question": "Several outlets covered a scooter reel; one covered rising traffic blackspots. Which should shape how you judge your commute risk?",
+   "question": "Preschools are served notices for breaking new rules. Which question tells you whether the rule protects your child?",
    "options": [
-    "The reel, because it was everywhere",
-    "The blackspot report, because it reflects where crashes keep happening",
-    "Neither",
-    "Whichever you saw last"
+    "Is the school large or small?",
+    "Does this rule make it safer to be a customer, or harder to be a competitor?",
+    "How many schools got notices?",
+    "Is the rule new?"
    ],
    "answer": 1,
-   "why": "The availability heuristic: vivid stories are easy to recall, but frequency data is what tells you the real risk."
+   "why": "Regulatory capture: rules can drift toward what incumbents can comply with. The test separates safety from barriers to entry."
   },
   {
-   "question": "Bengaluru Metro paid a landowner ₹2.56 crore. How large was the component that led to a tax dispute before the ITAT?",
+   "question": "The Bengaluru–Tumakuru metro has received in-principle Cabinet approval. How should that affect a property decision today?",
    "options": [
-    "₹47,400",
-    "₹4.74 lakh",
-    "₹25.6 lakh",
-    "₹2.56 crore"
+    "Buy now before prices rise",
+    "Treat it as years away and price on today's commute",
+    "Assume trains within a year",
+    "Ignore metro plans entirely"
    ],
    "answer": 1,
-   "why": "Upstox reports the dispute was over a ₹4.74 lakh component of the payment."
+   "why": "In-principle approval is an early step; trains come years later."
   },
   {
-   "question": "SpiceJet's auditor has flagged accounting irregularities. If you're booking a flight with them for New Year, what's the sensible precaution?",
+   "question": "How much has Bengaluru spent on roads over three years, according to NDTV, with potholes still persisting?",
    "options": [
-    "Pay by UPI for speed",
-    "Pay by credit card for a chargeback route",
-    "Book as early as possible regardless",
-    "Avoid travel insurance"
+    "₹602 crore",
+    "₹1,500 crore",
+    "₹6,028 crore",
+    "₹19,101 crore"
    ],
-   "answer": 1,
-   "why": "A credit card gives you a chargeback route if a flight is cancelled and the refund is slow."
+   "answer": 2,
+   "why": "NDTV reports ₹6,028 crore in three years. ₹19,101 crore is the Tumakuru metro."
   }
  ]
 }
