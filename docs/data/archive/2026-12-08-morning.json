@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-08",
+ "edition": "morning",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-08T07:33:24+05:30",
+ "read_seconds": 75,
+ "weather": null,
+ "edge": {
+  "id": "lost-item-ransom",
+  "category": "Street tactic",
+  "title": "The phone held for ransom",
+  "setup": "You step out of a cab or auto and realise your phone is still on the back seat. You call it; the driver answers, agrees to return it, then names a price: 'petrol, time, risk', ₹3,000 or more, cash, now.",
+  "tell": "Someone returning your property who sets the price after you have shown you are desperate.",
+  "move": [
+   "Stay calm and do not agree a figure; the driver's leverage is your panic, so do not show it.",
+   "Report the lost item through the ride app's support first and note the trip details, so the booking itself is the record.",
+   "If the demand stands, call 112 or go to the nearest police station with the trip details; do not hand over cash for something that is yours."
+  ],
+  "why": "The holder has a monopoly on one object that is worth far more to you than to them, so any price below 'give up' feels reasonable. Framing it as a favour makes refusing feel rude. Bringing a third party with a record of the trip, the app or the police, removes the monopoly and the pressure together.",
+  "variants": "Same shape: a 'finder' of a lost wallet asking for a reward first, a towing or parking man holding your vehicle until you pay an unofficial fee, a repair shop holding your device until an inflated bill is paid."
+ },
+ "lens": {
+  "id": "opportunity-cost",
+  "name": "Opportunity cost",
+  "one_line": "The true price of anything is the best thing you gave up to get it.",
+  "detail": "₹5 lakh in a fixed deposit isn't 'safe' in isolation — its real cost is whatever that money would have done elsewhere, against inflation. Two hours commuting costs whatever those two hours were worth. This is also the honest way to evaluate any 'free' thing: free tends to be paid in time, attention or optionality.",
+  "elsewhere": [
+   "A cheap flat 25 km out, priced in hours of your life per year.",
+   "Studying one more degree versus the earnings and experience forgone.",
+   "A free app paid for with attention and data."
+  ],
+  "test": "Not 'can I afford this?' but 'what is the best thing I'm giving up to have it?'",
+  "today": "The Bengaluru Jatre has sparked a debate over its reported ₹20-crore expenditure, NEWSTRAIL reports, in the same week NDTV reported ₹6,028 crore spent on roads in three years with potholes still everywhere. 'Is ₹20 crore a lot?' is the wrong question; ask what the best alternative use of that ₹20 crore was, and whether the festival beats it. Use the same test on your own spending this month: not 'can I afford it?' but 'what is it pushing out?'"
+ },
+ "moved": [
+  {
+   "tag": "Commute",
+   "what": "The transport department says white-board bikes, privately registered two-wheelers, cannot be used as taxis, The Times of India reports.",
+   "so_what": "Before you hop on a bike taxi, glance at the number plate. A white plate means the department says that ride is not allowed, which leaves you in a weak spot if there is an accident or a dispute."
+  },
+  {
+   "tag": "Money",
+   "what": "The chief of Karnataka's minimum wages advisory panel says neither the High Court nor the finance department issued a stay on the government's minimum wage order, The Times of India reports.",
+   "so_what": "If you pay a driver, cook or helper, or are paid on the minimum wage schedule yourself, 'it has been stayed' is not a reason to skip the revision. Ask to see the stay order in writing; per the panel chief, there isn't one."
+  },
+  {
+   "tag": "Worth booking",
+   "what": "Karnataka's forest minister has refused to ease night travel restrictions through the Bandipur Tiger Reserve, citing cases pending in the Supreme Court, The Times of India reports.",
+   "so_what": "Driving to Ooty or Kerala via Bandipur this season? Plan to cross in daylight and leave Bengaluru early enough; the night restriction is staying."
+  },
+  {
+   "tag": "Commute",
+   "what": "The metro is set to connect Kempegowda airport's Terminal 2 directly, with a foot overbridge planned for Terminal 1, The Times of India reports.",
+   "so_what": "Useful later, not now. Until a date is announced, keep budgeting for a cab or the airport bus, and don't pay extra for a flat on the promise of airport metro access."
+  }
+ ],
+ "carry_over": {
+  "id": "fake-challan",
+  "prompt": "An SMS gives your correct vehicle number, says a challan is pending and links to 'pay now before it doubles tonight'. What is the tell?",
+  "answer": "A fine that comes with a link, an app to install, and a deadline of hours."
+ },
+ "quiz": [
+  {
+   "question": "You left your phone in a cab. The driver answers, agrees to return it, then asks for ₹3,000 cash 'for petrol and time'. What's the best move?",
+   "options": [
+    "Pay quickly before he changes his mind",
+    "Haggle him down to ₹1,500",
+    "Don't agree a figure; report it through the ride app and call 112 if the demand stands",
+    "Block the phone and buy a new one"
+   ],
+   "answer": 2,
+   "why": "The trap is negotiating at all: once you name a price, you've accepted his monopoly. The app's trip record and the police remove that leverage."
+  },
+  {
+   "question": "A bike taxi arrives with a white number plate. What does today's transport department statement say about it?",
+   "options": [
+    "It's fine if booked through an app",
+    "White-board bikes can't be used as taxis",
+    "Only allowed at night",
+    "Allowed within city limits"
+   ],
+   "answer": 1,
+   "why": "The Times of India reports the department says white-board (private) bikes can't be used as taxis."
+  },
+  {
+   "question": "Your employer says the minimum wage revision has been stayed. Per the advisory panel chief, what's the position?",
+   "options": [
+    "Stayed by the High Court",
+    "Stayed by the finance department",
+    "Neither the High Court nor the finance department issued a stay",
+    "Withdrawn by the government"
+   ],
+   "answer": 2,
+   "why": "The panel chief told The Times of India no stay was issued by either."
+  },
+  {
+   "question": "The Bengaluru Jatre's ₹20-crore spend is being debated. What's the opportunity-cost question?",
+   "options": [
+    "Is ₹20 crore a big number?",
+    "Did people enjoy the festival?",
+    "What is the best alternative use of that ₹20 crore, and does the festival beat it?",
+    "Was the budget approved?"
+   ],
+   "answer": 2,
+   "why": "The true price of anything is the best thing given up to get it."
+  },
+  {
+   "question": "Planning a night drive to Ooty through Bandipur this month?",
+   "options": [
+    "Fine, restrictions were eased",
+    "Plan to cross in daylight; the night restriction stays",
+    "Only cars are restricted",
+    "Restrictions apply only on weekends"
+   ],
+   "answer": 1,
+   "why": "The forest minister refused to ease night travel restrictions, citing pending Supreme Court cases."
+  }
+ ]
+}
