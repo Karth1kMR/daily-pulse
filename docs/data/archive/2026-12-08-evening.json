@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-08",
+ "edition": "evening",
+ "city": "Bengaluru",
+ "generated_at": "2026-12-08T19:45:00+05:30",
+ "read_seconds": 80,
+ "weather": {
+  "now_c": 24.4,
+  "condition": "Overcast",
+  "high_c": 29.8,
+  "low_c": 16.1,
+  "rain_chance_pct": 0,
+  "tip": "Overcast at 24°C now, dry, dropping to 16°C overnight. If you're driving south via Bandipur this week, the night restriction stays, so a daylight crossing means a cold pre-dawn start from Bengaluru; pack a layer."
+ },
+ "edge": {
+  "id": "pay-ahead-of-work",
+  "category": "Money trap",
+  "title": "The installer who wants it all up front",
+  "setup": "You book a rooftop solar system, a modular kitchen or a home renovation. The vendor is friendly, the quote looks fair, and they ask for most or all of the money before work starts, to 'order material' or 'lock the price'. Weeks later a few fittings appear and the follow-up calls stop being answered.",
+  "tell": "A vendor who wants most of the money before most of the work can be seen.",
+  "move": [
+   "Get the full scope in writing before paying: components, brand, capacity or size, and the completion date.",
+   "Pay in stages tied to work you can see installed, and keep the last instalment for after it works.",
+   "Pay by a traceable method and keep the invoice, quote and messages; if the vendor doesn't deliver, that record is what a consumer commission complaint stands on."
+  ],
+  "why": "Every rupee paid ahead of delivery moves leverage from you to the vendor. With all the money in hand, finishing your job competes with every customer who hasn't paid yet, and walking away costs the vendor nothing. Staged payments keep the vendor's reward ahead of them instead of behind them, so finishing stays their best option.",
+  "variants": "Same shape: a builder's booking amount against a price 'range', an interior designer's 70% advance, a coaching centre's full-year fee, a wedding vendor's non-refundable deposit.",
+  "anchor": "A Bengaluru man paid ₹2.05 lakh for a rooftop solar installation and got only a few fittings and a switchboard; a consumer commission has ordered Sunsol Energy to refund it with 6% interest and pay ₹50,000 compensation, The Times of India reports.",
+  "scenario": {
+   "question": "A solar installer quotes ₹2 lakh for your rooftop system and asks for the full amount now so they can 'order the panels'. What do you do?",
+   "choices": [
+    {
+     "text": "Ask for an itemised written scope and offer to pay in stages: a part now, more on installation, the rest once it's working.",
+     "verdict": "best"
+    },
+    {
+     "text": "Pay the full amount now; the quote is fair and the vendor seems reliable.",
+     "verdict": "trap"
+    },
+    {
+     "text": "Pay half now in cash and settle the rest when they finish.",
+     "verdict": "ok"
+    }
+   ]
+  }
+ },
+ "lens": {
+  "id": "peak-load",
+  "name": "Peak load",
+  "one_line": "A shared system is sized for its busiest hour, so moving demand off the peak is often cheaper than adding capacity.",
+  "detail": "Roads, power grids, metro trains and servers are not overwhelmed by the daily total; they are overwhelmed by everyone arriving in the same short window. Capacity built for that window sits idle the rest of the day. Spreading the same demand across more hours frees up room without building anything, which is why staggered timings, off-peak pricing and flexible slots keep reappearing as fixes.",
+  "elsewhere": [
+   "Electricity tariffs that cost more in the evening than at night.",
+   "Airfares and hotel rates that jump on long weekends.",
+   "A bank branch that is empty at 15:00 and full at 10:30."
+  ],
+  "test": "Is the problem the total, or everyone wanting it at the same time? If it is the timing, ask who could move.",
+  "today": "Nothing in today's feeds is a clean peak-load story, so take the one you live: Bengaluru's roads and metro aren't overwhelmed by the day's total trips, they're overwhelmed by everyone leaving between roughly 08:30 and 10:00. If you have any flexibility, shifting your start by 45 minutes either side often saves more time than any route change. The same logic applies to Bandipur, where the night restriction staying in place, The Times of India reports, squeezes all through traffic into daylight hours."
+ },
+ "moved": [
+  {
+   "tag": "Money",
+   "what": "A consumer commission ordered a rooftop solar firm to refund ₹2.05 lakh with 6% interest and pay ₹50,000 compensation after a Bengaluru customer received only a few fittings and a switchboard, The Times of India reports.",
+   "so_what": "If you're getting solar, a kitchen or interiors done, don't pay in full up front. Pay in stages against visible work and keep the quote and invoice; the commission route works, but only on a paper trail."
+  },
+  {
+   "tag": "Money",
+   "what": "A Bengaluru man paid a builder ₹59,000 on a promise of a house for ₹23–27 lakh, then got a quote of nearly ₹47 lakh; a consumer commission ordered a refund with 6% interest plus ₹60,000 compensation, The Times of India reports.",
+   "so_what": "A price range is not a price. Before paying any booking amount, get the final figure and what it includes in writing, and a written refund condition if the price changes."
+  },
+  {
+   "tag": "Prices",
+   "what": "The Railway Board has picked 39 Vande Bharat trains, including six Bengaluru routes, for a two-year trial in which onboard meals may become compulsory, The Times of India reports; the move has triggered protests.",
+   "so_what": "If you use Vande Bharat out of Bengaluru, check the fare breakdown when you next book; the ticket may soon include food you didn't choose. It is a trial plan, not yet a confirmed fare change."
+  },
+  {
+   "tag": "Civic",
+   "what": "The Karnataka cabinet has cleared a Bill to regulate meetings in public spaces and proposed up to three years in jail for damaging cultural icons, The Times of India reports.",
+   "so_what": "If your residents' association or group uses parks or public grounds for meetings, the rules may change, but only once the Bill is passed and notified. Nothing changes for now; watch for the final text."
+  }
+ ],
+ "carry_over": {
+  "id": "lost-item-ransom",
+  "prompt": "You left your phone in a cab; the driver answers, agrees to return it, then asks for ₹3,000 cash 'for petrol and time'. What is the tell?",
+  "answer": "Someone returning your property who sets the price after you have shown you are desperate."
+ },
+ "quiz": [
+  {
+   "question": "A solar installer asks for the full ₹2 lakh before installing anything, to 'order panels'. What's the best move?",
+   "options": [
+    "Pay it all; it's a fair quote",
+    "Get an itemised written scope and pay in stages against visible work",
+    "Pay half in cash with no receipt",
+    "Cancel and never install solar"
+   ],
+   "answer": 1,
+   "why": "Paying ahead of the work hands the vendor all the leverage. Staged payments against visible work keep finishing in their interest."
+  },
+  {
+   "question": "What did the consumer commission order in today's rooftop solar case?",
+   "options": [
+    "Nothing; the case was dismissed",
+    "Refund of ₹2.05 lakh with 6% interest plus ₹50,000 compensation",
+    "Installation to be completed within a month",
+    "A fine paid to the state"
+   ],
+   "answer": 1,
+   "why": "Per The Times of India, the commission ordered a refund with 6% interest and ₹50,000 compensation."
+  },
+  {
+   "question": "A builder takes a ₹59,000 booking against a '₹23–27 lakh' house, then quotes ₹47 lakh. What's the lesson?",
+   "options": [
+    "Booking amounts are always non-refundable",
+    "A price range is not a price; get the final figure in writing before paying",
+    "Always pay the booking quickly to lock the price",
+    "Builders can't change prices"
+   ],
+   "answer": 1,
+   "why": "The commission ordered a refund, but the cheaper fix is a written final price before any money moves."
+  },
+  {
+   "question": "What's proposed for six Vande Bharat routes from Bengaluru?",
+   "options": [
+    "Fare cuts",
+    "A two-year trial where onboard meals may be compulsory",
+    "Extra coaches",
+    "Discontinuing the trains"
+   ],
+   "answer": 1,
+   "why": "The Railway Board picked 39 trains for a two-year compulsory-catering trial, The Times of India reports."
+  },
+  {
+   "question": "Peak load: a road jams at 09:30 but is empty at 11:00. Which question does the model ask?",
+   "options": [
+    "How many more lanes do we need?",
+    "Is the problem the total, or everyone wanting it at once, and who could move?",
+    "Should the road be tolled all day?",
+    "Is the road too old?"
+   ],
+   "answer": 1,
+   "why": "Shared systems are sized for their busiest hour; moving demand off the peak is often cheaper than adding capacity."
+  }
+ ]
+}

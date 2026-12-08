@@ -746,6 +746,37 @@
       ],
       "why": "Payment is your only leverage over someone delivering a service over time. Once all of it is paid, the provider's incentive to deliver the remaining sessions well — or at all — drops, and you become an unsecured lender to their business. Staged payment keeps the incentive alive until the last delivery. Upfront discounts are priced to buy exactly that leverage from you.",
       "variants": "Same shape: annual gym memberships, prepaid coaching fees, wedding vendors paid in full a year ahead, builder flats paid ahead of construction milestones, pre-orders from small online sellers, multi-year AMC contracts."
+    },
+    {
+      "id": "pay-ahead-of-work",
+      "category": "Money trap",
+      "title": "The installer who wants it all up front",
+      "setup": "You book a rooftop solar system, a modular kitchen or a home renovation. The vendor is friendly, the quote looks fair, and they ask for most or all of the money before work starts, to 'order material' or 'lock the price'. Weeks later a few fittings appear and the follow-up calls stop being answered.",
+      "tell": "A vendor who wants most of the money before most of the work can be seen.",
+      "move": [
+        "Get the full scope in writing before paying: components, brand, capacity or size, and the completion date.",
+        "Pay in stages tied to work you can see installed, and keep the last instalment for after it works.",
+        "Pay by a traceable method and keep the invoice, quote and messages; if the vendor doesn't deliver, that record is what a consumer commission complaint stands on."
+      ],
+      "why": "Every rupee paid ahead of delivery moves leverage from you to the vendor. With all the money in hand, finishing your job competes with every customer who hasn't paid yet, and walking away costs the vendor nothing. Staged payments keep the vendor's reward ahead of them instead of behind them, so finishing stays their best option.",
+      "variants": "Same shape: a builder's booking amount against a price 'range', an interior designer's 70% advance, a coaching centre's full-year fee, a wedding vendor's non-refundable deposit.",
+      "scenario": {
+        "question": "A solar installer quotes ₹2 lakh for your rooftop system and asks for the full amount now so they can 'order the panels'. What do you do?",
+        "choices": [
+          {
+            "text": "Ask for an itemised written scope and offer to pay in stages: a part now, more on installation, the rest once it's working.",
+            "verdict": "best"
+          },
+          {
+            "text": "Pay the full amount now; the quote is fair and the vendor seems reliable.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Pay half now in cash and settle the rest when they finish.",
+            "verdict": "ok"
+          }
+        ]
+      }
     }
   ]
 }
