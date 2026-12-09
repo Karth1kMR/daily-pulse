@@ -1,144 +1,149 @@
 {
- "date": "2026-12-08",
- "edition": "evening",
- "city": "Bengaluru",
- "generated_at": "2026-12-08T19:45:00+05:30",
- "read_seconds": 80,
- "weather": {
-  "now_c": 24.4,
-  "condition": "Overcast",
-  "high_c": 29.8,
-  "low_c": 16.1,
-  "rain_chance_pct": 0,
-  "tip": "Overcast at 24°C now, dry, dropping to 16°C overnight. If you're driving south via Bandipur this week, the night restriction stays, so a daylight crossing means a cold pre-dawn start from Bengaluru; pack a layer."
- },
- "edge": {
-  "id": "pay-ahead-of-work",
-  "category": "Money trap",
-  "title": "The installer who wants it all up front",
-  "setup": "You book a rooftop solar system, a modular kitchen or a home renovation. The vendor is friendly, the quote looks fair, and they ask for most or all of the money before work starts, to 'order material' or 'lock the price'. Weeks later a few fittings appear and the follow-up calls stop being answered.",
-  "tell": "A vendor who wants most of the money before most of the work can be seen.",
-  "move": [
-   "Get the full scope in writing before paying: components, brand, capacity or size, and the completion date.",
-   "Pay in stages tied to work you can see installed, and keep the last instalment for after it works.",
-   "Pay by a traceable method and keep the invoice, quote and messages; if the vendor doesn't deliver, that record is what a consumer commission complaint stands on."
-  ],
-  "why": "Every rupee paid ahead of delivery moves leverage from you to the vendor. With all the money in hand, finishing your job competes with every customer who hasn't paid yet, and walking away costs the vendor nothing. Staged payments keep the vendor's reward ahead of them instead of behind them, so finishing stays their best option.",
-  "variants": "Same shape: a builder's booking amount against a price 'range', an interior designer's 70% advance, a coaching centre's full-year fee, a wedding vendor's non-refundable deposit.",
-  "anchor": "A Bengaluru man paid ₹2.05 lakh for a rooftop solar installation and got only a few fittings and a switchboard; a consumer commission has ordered Sunsol Energy to refund it with 6% interest and pay ₹50,000 compensation, The Times of India reports.",
-  "scenario": {
-   "question": "A solar installer quotes ₹2 lakh for your rooftop system and asks for the full amount now so they can 'order the panels'. What do you do?",
-   "choices": [
-    {
-     "text": "Ask for an itemised written scope and offer to pay in stages: a part now, more on installation, the rest once it's working.",
-     "verdict": "best"
-    },
-    {
-     "text": "Pay the full amount now; the quote is fair and the vendor seems reliable.",
-     "verdict": "trap"
-    },
-    {
-     "text": "Pay half now in cash and settle the rest when they finish.",
-     "verdict": "ok"
+  "date": "2026-12-09",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-09T07:33:29+05:30",
+  "read_seconds": 80,
+  "weather": {
+    "now_c": 17.0,
+    "condition": "Overcast",
+    "high_c": 29.4,
+    "low_c": 16.0,
+    "rain_chance_pct": 0,
+    "tip": "17°C and overcast now, warming to 29°C, no rain expected. A dry spell is when hosing down the car or the garden feels harmless; with the water board now fining ₹5,000 for misuse, a bucket is the cheaper habit."
+  },
+  "edge": {
+    "id": "ai-blast-video",
+    "category": "Pressure play",
+    "title": "The video that begs to be forwarded",
+    "setup": "On a busy news morning, airport Metro plans, a flyover put on hold, bike taxis being seized, a clip lands in a family or office group: smoke, a loud bang, a landmark you know. The caption says 'share before it is deleted' and 'media is hiding this'. Your thumb is already over the forward button.",
+    "tell": "A shocking clip with no named source, no outlet reporting it, and a caption telling you to spread it fast.",
+    "move": [
+      "Stop before forwarding; a real blast in a city of this size is on several news sites and police handles within minutes.",
+      "Check one of: police or city police posts, or two established outlets. If neither carries it, treat it as fake.",
+      "Do not forward it even 'to warn people'; the person who shares it is on the record, and in October Bengaluru police arrested the maker of an AI-generated Vidhana Soudha blast video.",
+      "Tell the sender in the group that it is unverified and ask them to delete it."
+    ],
+    "why": "Fear makes the clip feel urgent, and urgency is what the maker is after: every forward is free distribution. AI tools now make convincing footage cheap, so 'it looks real' proves nothing. The reliable check is not the picture but whether independent sources you already trust carry it. Forwarding also puts your name on it.",
+    "variants": "Same shape: a fake 'bridge collapse' or 'riot' clip, a voice note claiming a water or fuel shortage tomorrow, a forwarded 'government order' about a bank or app shutting down.",
+    "scenario": {
+      "question": "A video arrives in your office WhatsApp group showing smoke at Kempegowda airport, captioned 'Explosion at T2, media hiding it, share fast'. Your cousin flies out tonight. Nothing about it is on the news sites you open. What do you do?",
+      "choices": [
+        {
+          "text": "Don't forward it. Check the city police handle and two established outlets; if none carry it, tell the group it is unverified and ask the sender to delete it.",
+          "verdict": "best"
+        },
+        {
+          "text": "Forward it to family with 'not sure if true, but stay safe', since a warning can't hurt.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Believe it because the smoke and sound look completely real, and tell your cousin to cancel the flight.",
+          "verdict": "trap"
+        }
+      ]
     }
-   ]
-  }
- },
- "lens": {
-  "id": "peak-load",
-  "name": "Peak load",
-  "one_line": "A shared system is sized for its busiest hour, so moving demand off the peak is often cheaper than adding capacity.",
-  "detail": "Roads, power grids, metro trains and servers are not overwhelmed by the daily total; they are overwhelmed by everyone arriving in the same short window. Capacity built for that window sits idle the rest of the day. Spreading the same demand across more hours frees up room without building anything, which is why staggered timings, off-peak pricing and flexible slots keep reappearing as fixes.",
-  "elsewhere": [
-   "Electricity tariffs that cost more in the evening than at night.",
-   "Airfares and hotel rates that jump on long weekends.",
-   "A bank branch that is empty at 15:00 and full at 10:30."
+  },
+  "lens": {
+    "id": "network-effects",
+    "name": "Network effects",
+    "one_line": "A line, app or network gets most of its value from what it connects to, so the first piece of it usually disappoints.",
+    "detail": "A single metro stretch, a payments app with few merchants or a phone exchange with ten subscribers is useful only for the few trips or transactions that start and end inside it. Each new link adds value to every existing one, so usefulness grows much faster than size. That is why early pieces look underused and then usage jumps when they join the rest of the system, and why judging a network on its first section is usually a mistake.",
+    "elsewhere": [
+      "UPI was a curiosity until enough shops accepted it, then it became the default.",
+      "A gated community's WhatsApp group is noise until most flats join, then it is where water and power updates appear first.",
+      "A credit card is worth little if the shops you use do not take it."
+    ],
+    "test": "Am I judging this by what it connects today, or by what it will connect once the missing link is built? And when is that link actually due?",
+    "today": "The Times of India reports the Metro Blue Line will connect directly to KIA Terminal 2, with a foot-over bridge planned for Terminal 1 and baggage drop and check-in facilities planned at the station. That single link is what turns a long suburban line into the default airport trip, and the same logic is why the government has put the Varthur flyover on hold while it weighs Metro plans there. The test still applies: these are plans, so don't move house or drop the cab habit until there is an opening date."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "The transport department seized around 120 bike taxis as it stepped up enforcement, The Hindu reports; riders are seeking interim relief to keep running white-board vehicles ahead of a yellow-plate mandate, Deccan Herald reports.",
+      "so_what": "If a bike taxi is your default for the last mile or a time-critical trip, keep a backup (Metro, auto or cab) ready this week; rides may be harder to find or cut short while the crackdown runs."
+    },
+    {
+      "tag": "Money",
+      "what": "Bengaluru's water authority is cracking down on misuse such as washing cars and watering gardens, with a ₹5,000 fine, The Times of India reports.",
+      "so_what": "If you, your driver or your building's car cleaner washes vehicles with a running hose, switch to a bucket now; the fine lands on the connection holder, which may be you."
+    },
+    {
+      "tag": "Commute",
+      "what": "The Varthur flyover has been put on hold while the government weighs Metro plans, though road-widening work will continue, The Times of India reports. Separately, work has begun on a ₹436-crore four-lane flyover at IOC Junction, The New Indian Express reports.",
+      "so_what": "Varthur commuters should not plan around flyover relief any time soon, and widening work means the slowdowns stay. Near IOC Junction, expect construction slowdowns for the long haul; check traffic police advisories for diversions."
+    },
+    {
+      "tag": "Your record",
+      "what": "Under the Karnataka Apartment Act 2026, the government has made Greater Bengaluru Authority revenue officials the appellate authorities, and residents fear delays, The Times of India reports.",
+      "so_what": "If your association has a running dispute over maintenance, accounts or elections, settle what you can inside the building; an appeal now goes to busy revenue officials, and minutes, receipts and written notices will be what it turns on."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "IIM Bangalore will host 'Bengaluru Jatre 2026' on December 11–12, Deccan Herald reports; the event has drawn debate over its ₹20-crore cost, NewsTrail reports.",
+      "so_what": "If you want to go, it's this Friday and Saturday; check the official listing for timings and entry before setting out."
+    }
   ],
-  "test": "Is the problem the total, or everyone wanting it at the same time? If it is the timing, ask who could move.",
-  "today": "Nothing in today's feeds is a clean peak-load story, so take the one you live: Bengaluru's roads and metro aren't overwhelmed by the day's total trips, they're overwhelmed by everyone leaving between roughly 08:30 and 10:00. If you have any flexibility, shifting your start by 45 minutes either side often saves more time than any route change. The same logic applies to Bandipur, where the night restriction staying in place, The Times of India reports, squeezes all through traffic into daylight hours."
- },
- "moved": [
-  {
-   "tag": "Money",
-   "what": "A consumer commission ordered a rooftop solar firm to refund ₹2.05 lakh with 6% interest and pay ₹50,000 compensation after a Bengaluru customer received only a few fittings and a switchboard, The Times of India reports.",
-   "so_what": "If you're getting solar, a kitchen or interiors done, don't pay in full up front. Pay in stages against visible work and keep the quote and invoice; the commission route works, but only on a paper trail."
+  "carry_over": {
+    "id": "pay-ahead-of-work",
+    "prompt": "A rooftop solar installer with a fair-looking quote asks for the full amount now to 'order the panels'. What is the tell?",
+    "answer": "A vendor who wants most of the money before most of the work can be seen."
   },
-  {
-   "tag": "Money",
-   "what": "A Bengaluru man paid a builder ₹59,000 on a promise of a house for ₹23–27 lakh, then got a quote of nearly ₹47 lakh; a consumer commission ordered a refund with 6% interest plus ₹60,000 compensation, The Times of India reports.",
-   "so_what": "A price range is not a price. Before paying any booking amount, get the final figure and what it includes in writing, and a written refund condition if the price changes."
-  },
-  {
-   "tag": "Prices",
-   "what": "The Railway Board has picked 39 Vande Bharat trains, including six Bengaluru routes, for a two-year trial in which onboard meals may become compulsory, The Times of India reports; the move has triggered protests.",
-   "so_what": "If you use Vande Bharat out of Bengaluru, check the fare breakdown when you next book; the ticket may soon include food you didn't choose. It is a trial plan, not yet a confirmed fare change."
-  },
-  {
-   "tag": "Civic",
-   "what": "The Karnataka cabinet has cleared a Bill to regulate meetings in public spaces and proposed up to three years in jail for damaging cultural icons, The Times of India reports.",
-   "so_what": "If your residents' association or group uses parks or public grounds for meetings, the rules may change, but only once the Bill is passed and notified. Nothing changes for now; watch for the final text."
-  }
- ],
- "carry_over": {
-  "id": "lost-item-ransom",
-  "prompt": "You left your phone in a cab; the driver answers, agrees to return it, then asks for ₹3,000 cash 'for petrol and time'. What is the tell?",
-  "answer": "Someone returning your property who sets the price after you have shown you are desperate."
- },
- "quiz": [
-  {
-   "question": "A solar installer asks for the full ₹2 lakh before installing anything, to 'order panels'. What's the best move?",
-   "options": [
-    "Pay it all; it's a fair quote",
-    "Get an itemised written scope and pay in stages against visible work",
-    "Pay half in cash with no receipt",
-    "Cancel and never install solar"
-   ],
-   "answer": 1,
-   "why": "Paying ahead of the work hands the vendor all the leverage. Staged payments against visible work keep finishing in their interest."
-  },
-  {
-   "question": "What did the consumer commission order in today's rooftop solar case?",
-   "options": [
-    "Nothing; the case was dismissed",
-    "Refund of ₹2.05 lakh with 6% interest plus ₹50,000 compensation",
-    "Installation to be completed within a month",
-    "A fine paid to the state"
-   ],
-   "answer": 1,
-   "why": "Per The Times of India, the commission ordered a refund with 6% interest and ₹50,000 compensation."
-  },
-  {
-   "question": "A builder takes a ₹59,000 booking against a '₹23–27 lakh' house, then quotes ₹47 lakh. What's the lesson?",
-   "options": [
-    "Booking amounts are always non-refundable",
-    "A price range is not a price; get the final figure in writing before paying",
-    "Always pay the booking quickly to lock the price",
-    "Builders can't change prices"
-   ],
-   "answer": 1,
-   "why": "The commission ordered a refund, but the cheaper fix is a written final price before any money moves."
-  },
-  {
-   "question": "What's proposed for six Vande Bharat routes from Bengaluru?",
-   "options": [
-    "Fare cuts",
-    "A two-year trial where onboard meals may be compulsory",
-    "Extra coaches",
-    "Discontinuing the trains"
-   ],
-   "answer": 1,
-   "why": "The Railway Board picked 39 trains for a two-year compulsory-catering trial, The Times of India reports."
-  },
-  {
-   "question": "Peak load: a road jams at 09:30 but is empty at 11:00. Which question does the model ask?",
-   "options": [
-    "How many more lanes do we need?",
-    "Is the problem the total, or everyone wanting it at once, and who could move?",
-    "Should the road be tolled all day?",
-    "Is the road too old?"
-   ],
-   "answer": 1,
-   "why": "Shared systems are sized for their busiest hour; moving demand off the peak is often cheaper than adding capacity."
-  }
- ]
+  "quiz": [
+    {
+      "question": "A clip of smoke at a landmark arrives with 'share fast, media is hiding it'. No outlet carries it. What's the move?",
+      "options": [
+        "Forward it with 'not sure if true'",
+        "Don't forward; check police posts and two established outlets, then ask the sender to delete it",
+        "Trust it if the footage looks real",
+        "Post it on your own social media to warn people"
+      ],
+      "answer": 1,
+      "why": "Urgency is the maker's goal; every forward is free distribution. Independent trusted sources, not how real it looks, are the check."
+    },
+    {
+      "question": "What does the Bengaluru water authority's crackdown fine people for misusing water, such as washing cars?",
+      "options": [
+        "₹500",
+        "₹1,000",
+        "₹5,000",
+        "₹50,000"
+      ],
+      "answer": 2,
+      "why": "The Times of India reports a ₹5,000 fine for misuse like washing cars and watering gardens."
+    },
+    {
+      "question": "Why has the Varthur flyover been put on hold?",
+      "options": [
+        "Funds ran out",
+        "The government is weighing Metro plans for the area",
+        "Residents went to court",
+        "It was already finished"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports it is on hold as the government weighs Metro plans; road-widening continues."
+    },
+    {
+      "question": "Network effects: why does a new Metro line often look underused at first?",
+      "options": [
+        "Fares are too high",
+        "It's useful only for trips inside it until it joins the rest of the network",
+        "People dislike metros",
+        "Stations are badly designed"
+      ],
+      "answer": 1,
+      "why": "Each new link adds value to every existing one, so usage jumps when a missing connection, like a direct airport link, opens."
+    },
+    {
+      "question": "Under the Karnataka Apartment Act 2026, who has been named the appellate authority?",
+      "options": [
+        "The High Court",
+        "BWSSB engineers",
+        "Greater Bengaluru Authority revenue officials",
+        "The apartment association president"
+      ],
+      "answer": 2,
+      "why": "The government assigned GBA revenue officials as appellate authorities; residents fear delays, The Times of India reports."
+    }
+  ]
 }
