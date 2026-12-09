@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-09",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-09T19:33:39+05:30",
+  "read_seconds": 85,
+  "weather": null,
+  "edge": {
+    "id": "sim-box-local-number",
+    "category": "Caller trick",
+    "title": "The local number that isn't local",
+    "setup": "Your phone rings from an ordinary-looking Indian mobile number, even a Bengaluru-looking one. The caller sounds professional, quotes your bank or courier, and says your account or parcel has a problem that needs fixing on this call. Because the number looks local, you assume the call is real.",
+    "tell": "You are being asked to act on a call you did not start, and the number on your screen is the only proof of who it is.",
+    "move": [
+      "Do not share an OTP, PIN, card number or app screen, whatever the caller already knows about you.",
+      "Hang up and call back on the number printed on your card, statement or the official app, never on the number that called you.",
+      "If money has already moved, report it at once on the national cyber crime helpline 1930 and tell your bank.",
+      "Treat urgency ('within 10 minutes') as part of the script, not a reason to hurry."
+    ],
+    "why": "A phone number used to be hard to fake, so it worked as proof of identity. Equipment like a SIM box lets a caller located anywhere present as an ordinary local mobile number, so the number now proves nothing. What a fraudster cannot fake is you initiating the contact through a channel you already trust. Calling back on a number you looked up yourself restores that.",
+    "variants": "Same shape: a 'delivery agent' texting from a mobile number, a 'KYC update' call from a landline-looking number, a 'relative in trouble' call from an unknown local number.",
+    "scenario": {
+      "question": "Your phone rings from a normal-looking +91 mobile number. The caller names your bank, knows your last four card digits, and says a ₹38,000 charge will go through in ten minutes unless you read out the OTP he is about to send to 'block' it. What do you do?",
+      "choices": [
+        {
+          "text": "Hang up, open your bank app or call the number on the back of your card, and check the account there.",
+          "verdict": "best"
+        },
+        {
+          "text": "Read out the OTP, since the number looks Indian and he already knows your card details.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask him to prove he is from the bank by telling you your branch, then share the OTP if he gets it right.",
+          "verdict": "trap"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "chestertons-fence",
+    "name": "Chesterton's fence",
+    "one_line": "Before removing something that looks pointless, find out why it was put there.",
+    "detail": "A rule, a process or a fence in a field that serves no visible purpose may be solving a problem you can't see precisely because it's being solved. The discipline isn't conservatism — it's the requirement to understand the original reason first, after which you may well still remove it, but now knowing the cost.",
+    "elsewhere": [
+      "A weird approval step that quietly prevents a rare, expensive error.",
+      "Legacy code nobody dares delete, for reasons occasionally excellent.",
+      "A family practice that looks superstitious and encodes something practical."
+    ],
+    "test": "Do I understand why this exists? If not, I'm not yet qualified to remove it.",
+    "today": "The Times of India reports the Karnataka High Court has ruled that long service alone cannot justify regularising appointments made without due process or the prescribed qualifications. The selection procedure can look like red tape when someone has done the job for years, but it is the fence that stops jobs being handed out through the back door. The court's point is Chesterton's: know what the rule was protecting before waving it away."
+  },
+  "moved": [
+    {
+      "tag": "Worth booking",
+      "what": "Indian airfares are climbing as December approaches, with tickets costing 36% more on the day of departure than a month earlier, The Times of India reports.",
+      "so_what": "If you are flying home or away over Christmas or New Year, book this week rather than waiting for a dip; the trend is running against late bookers."
+    },
+    {
+      "tag": "Commute",
+      "what": "The old structure at IOC Junction is being razed for a ₹436-crore four-lane flyover, and motorists heading towards Indiranagar, Fraser Town and Kammanahalli are bracing for two years of disruption, The Times of India reports.",
+      "so_what": "If that junction is on your daily route, test an alternative this week and budget extra time for the long haul, not just the first few days."
+    },
+    {
+      "tag": "Commute",
+      "what": "The Electronics City and Attibele toll plazas are set for barrierless tolling as the Centre prioritises high-traffic routes, The Times of India reports.",
+      "so_what": "If you use the Hosur Road stretch, check now that your FASTag is active, linked to the right vehicle and funded; with no barrier to stop at, a problem tag is noticed only after you have driven through."
+    },
+    {
+      "tag": "Your record",
+      "what": "A Bengaluru consumer commission ordered an aircraft employees' housing society to register a plot or refund the ₹10 lakh paid for it, with 9% interest and ₹60,000 compensation, after the buyer waited nearly 10 years for a sale deed, The Times of India reports.",
+      "so_what": "If a society or builder is sitting on your sale deed, the consumer commission is a real route; keep every receipt, allotment letter and written reminder, because those are what it rules on."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "IIM Bangalore will host 'Bengaluru Jatre 2026' on 11 and 12 December, Deccan Herald reports.",
+      "so_what": "If you want an outing at the end of the week, it is this Friday and Saturday; check timings and entry details on the official listing before you go."
+    }
+  ],
+  "carry_over": {
+    "id": "ai-blast-video",
+    "prompt": "A clip of smoke at a landmark you know lands in your WhatsApp group, captioned 'media is hiding this, share before it is deleted'. What is the tell?",
+    "answer": "A shocking clip with no named source, no outlet reporting it, and a caption telling you to spread it fast."
+  },
+  "quiz": [
+    {
+      "question": "A caller from a normal +91 mobile number says he is from your bank and asks for an OTP to 'block' a charge. What does the local-looking number prove?",
+      "options": [
+        "That he is in India",
+        "That he is from your bank",
+        "Nothing; SIM boxes let callers anywhere show an ordinary local number",
+        "That the call is recorded"
+      ],
+      "answer": 2,
+      "why": "Equipment like SIM boxes makes a number look local, so it is no proof of identity. Hang up and call back on a number you looked up yourself."
+    },
+    {
+      "question": "How much more do Indian flight tickets cost on the departure day than a month earlier this December, per The Times of India?",
+      "options": [
+        "6%",
+        "16%",
+        "36%",
+        "66%"
+      ],
+      "answer": 2,
+      "why": "The Times of India reports departure-day tickets cost 36% more than a month earlier."
+    },
+    {
+      "question": "Which two toll plazas near Bengaluru are set for barrierless tolling?",
+      "options": [
+        "Nelamangala and Devanahalli",
+        "Electronics City and Attibele",
+        "Hoskote and Kengeri",
+        "Tumakuru Road and Bidadi"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports Electronics City and Attibele are set for barrierless tolling to cut queues."
+    },
+    {
+      "question": "Chesterton's fence: what should you do before removing a rule that looks pointless?",
+      "options": [
+        "Remove it and see what breaks",
+        "Find out why it was put there",
+        "Keep it forever",
+        "Ask whoever complains most"
+      ],
+      "answer": 1,
+      "why": "A rule may be solving a problem you cannot see because it is being solved. Understand the reason first; then you can still remove it, knowing the cost."
+    },
+    {
+      "question": "A buyer waited nearly 10 years for a plot's sale deed. What did the consumer commission order the housing society to do?",
+      "options": [
+        "Nothing; it was a civil matter",
+        "Register the plot or refund ₹10 lakh with 9% interest, plus ₹60,000 compensation",
+        "Pay a ₹1,000 fine",
+        "Return the money without interest"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports the commission ordered registration or a refund with 9% interest and ₹60,000 compensation."
+    }
+  ]
+}

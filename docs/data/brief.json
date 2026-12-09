@@ -1,149 +1,142 @@
 {
   "date": "2026-12-09",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-09T07:33:29+05:30",
-  "read_seconds": 80,
-  "weather": {
-    "now_c": 17.0,
-    "condition": "Overcast",
-    "high_c": 29.4,
-    "low_c": 16.0,
-    "rain_chance_pct": 0,
-    "tip": "17°C and overcast now, warming to 29°C, no rain expected. A dry spell is when hosing down the car or the garden feels harmless; with the water board now fining ₹5,000 for misuse, a bucket is the cheaper habit."
-  },
+  "generated_at": "2026-12-09T19:33:39+05:30",
+  "read_seconds": 85,
+  "weather": null,
   "edge": {
-    "id": "ai-blast-video",
-    "category": "Pressure play",
-    "title": "The video that begs to be forwarded",
-    "setup": "On a busy news morning, airport Metro plans, a flyover put on hold, bike taxis being seized, a clip lands in a family or office group: smoke, a loud bang, a landmark you know. The caption says 'share before it is deleted' and 'media is hiding this'. Your thumb is already over the forward button.",
-    "tell": "A shocking clip with no named source, no outlet reporting it, and a caption telling you to spread it fast.",
+    "id": "sim-box-local-number",
+    "category": "Caller trick",
+    "title": "The local number that isn't local",
+    "setup": "Your phone rings from an ordinary-looking Indian mobile number, even a Bengaluru-looking one. The caller sounds professional, quotes your bank or courier, and says your account or parcel has a problem that needs fixing on this call. Because the number looks local, you assume the call is real.",
+    "tell": "You are being asked to act on a call you did not start, and the number on your screen is the only proof of who it is.",
     "move": [
-      "Stop before forwarding; a real blast in a city of this size is on several news sites and police handles within minutes.",
-      "Check one of: police or city police posts, or two established outlets. If neither carries it, treat it as fake.",
-      "Do not forward it even 'to warn people'; the person who shares it is on the record, and in October Bengaluru police arrested the maker of an AI-generated Vidhana Soudha blast video.",
-      "Tell the sender in the group that it is unverified and ask them to delete it."
+      "Do not share an OTP, PIN, card number or app screen, whatever the caller already knows about you.",
+      "Hang up and call back on the number printed on your card, statement or the official app, never on the number that called you.",
+      "If money has already moved, report it at once on the national cyber crime helpline 1930 and tell your bank.",
+      "Treat urgency ('within 10 minutes') as part of the script, not a reason to hurry."
     ],
-    "why": "Fear makes the clip feel urgent, and urgency is what the maker is after: every forward is free distribution. AI tools now make convincing footage cheap, so 'it looks real' proves nothing. The reliable check is not the picture but whether independent sources you already trust carry it. Forwarding also puts your name on it.",
-    "variants": "Same shape: a fake 'bridge collapse' or 'riot' clip, a voice note claiming a water or fuel shortage tomorrow, a forwarded 'government order' about a bank or app shutting down.",
+    "why": "A phone number used to be hard to fake, so it worked as proof of identity. Equipment like a SIM box lets a caller located anywhere present as an ordinary local mobile number, so the number now proves nothing. What a fraudster cannot fake is you initiating the contact through a channel you already trust. Calling back on a number you looked up yourself restores that.",
+    "variants": "Same shape: a 'delivery agent' texting from a mobile number, a 'KYC update' call from a landline-looking number, a 'relative in trouble' call from an unknown local number.",
     "scenario": {
-      "question": "A video arrives in your office WhatsApp group showing smoke at Kempegowda airport, captioned 'Explosion at T2, media hiding it, share fast'. Your cousin flies out tonight. Nothing about it is on the news sites you open. What do you do?",
+      "question": "Your phone rings from a normal-looking +91 mobile number. The caller names your bank, knows your last four card digits, and says a ₹38,000 charge will go through in ten minutes unless you read out the OTP he is about to send to 'block' it. What do you do?",
       "choices": [
         {
-          "text": "Don't forward it. Check the city police handle and two established outlets; if none carry it, tell the group it is unverified and ask the sender to delete it.",
+          "text": "Hang up, open your bank app or call the number on the back of your card, and check the account there.",
           "verdict": "best"
         },
         {
-          "text": "Forward it to family with 'not sure if true, but stay safe', since a warning can't hurt.",
+          "text": "Read out the OTP, since the number looks Indian and he already knows your card details.",
           "verdict": "trap"
         },
         {
-          "text": "Believe it because the smoke and sound look completely real, and tell your cousin to cancel the flight.",
+          "text": "Ask him to prove he is from the bank by telling you your branch, then share the OTP if he gets it right.",
           "verdict": "trap"
         }
       ]
     }
   },
   "lens": {
-    "id": "network-effects",
-    "name": "Network effects",
-    "one_line": "A line, app or network gets most of its value from what it connects to, so the first piece of it usually disappoints.",
-    "detail": "A single metro stretch, a payments app with few merchants or a phone exchange with ten subscribers is useful only for the few trips or transactions that start and end inside it. Each new link adds value to every existing one, so usefulness grows much faster than size. That is why early pieces look underused and then usage jumps when they join the rest of the system, and why judging a network on its first section is usually a mistake.",
+    "id": "chestertons-fence",
+    "name": "Chesterton's fence",
+    "one_line": "Before removing something that looks pointless, find out why it was put there.",
+    "detail": "A rule, a process or a fence in a field that serves no visible purpose may be solving a problem you can't see precisely because it's being solved. The discipline isn't conservatism — it's the requirement to understand the original reason first, after which you may well still remove it, but now knowing the cost.",
     "elsewhere": [
-      "UPI was a curiosity until enough shops accepted it, then it became the default.",
-      "A gated community's WhatsApp group is noise until most flats join, then it is where water and power updates appear first.",
-      "A credit card is worth little if the shops you use do not take it."
+      "A weird approval step that quietly prevents a rare, expensive error.",
+      "Legacy code nobody dares delete, for reasons occasionally excellent.",
+      "A family practice that looks superstitious and encodes something practical."
     ],
-    "test": "Am I judging this by what it connects today, or by what it will connect once the missing link is built? And when is that link actually due?",
-    "today": "The Times of India reports the Metro Blue Line will connect directly to KIA Terminal 2, with a foot-over bridge planned for Terminal 1 and baggage drop and check-in facilities planned at the station. That single link is what turns a long suburban line into the default airport trip, and the same logic is why the government has put the Varthur flyover on hold while it weighs Metro plans there. The test still applies: these are plans, so don't move house or drop the cab habit until there is an opening date."
+    "test": "Do I understand why this exists? If not, I'm not yet qualified to remove it.",
+    "today": "The Times of India reports the Karnataka High Court has ruled that long service alone cannot justify regularising appointments made without due process or the prescribed qualifications. The selection procedure can look like red tape when someone has done the job for years, but it is the fence that stops jobs being handed out through the back door. The court's point is Chesterton's: know what the rule was protecting before waving it away."
   },
   "moved": [
     {
-      "tag": "Commute",
-      "what": "The transport department seized around 120 bike taxis as it stepped up enforcement, The Hindu reports; riders are seeking interim relief to keep running white-board vehicles ahead of a yellow-plate mandate, Deccan Herald reports.",
-      "so_what": "If a bike taxi is your default for the last mile or a time-critical trip, keep a backup (Metro, auto or cab) ready this week; rides may be harder to find or cut short while the crackdown runs."
-    },
-    {
-      "tag": "Money",
-      "what": "Bengaluru's water authority is cracking down on misuse such as washing cars and watering gardens, with a ₹5,000 fine, The Times of India reports.",
-      "so_what": "If you, your driver or your building's car cleaner washes vehicles with a running hose, switch to a bucket now; the fine lands on the connection holder, which may be you."
+      "tag": "Worth booking",
+      "what": "Indian airfares are climbing as December approaches, with tickets costing 36% more on the day of departure than a month earlier, The Times of India reports.",
+      "so_what": "If you are flying home or away over Christmas or New Year, book this week rather than waiting for a dip; the trend is running against late bookers."
     },
     {
       "tag": "Commute",
-      "what": "The Varthur flyover has been put on hold while the government weighs Metro plans, though road-widening work will continue, The Times of India reports. Separately, work has begun on a ₹436-crore four-lane flyover at IOC Junction, The New Indian Express reports.",
-      "so_what": "Varthur commuters should not plan around flyover relief any time soon, and widening work means the slowdowns stay. Near IOC Junction, expect construction slowdowns for the long haul; check traffic police advisories for diversions."
+      "what": "The old structure at IOC Junction is being razed for a ₹436-crore four-lane flyover, and motorists heading towards Indiranagar, Fraser Town and Kammanahalli are bracing for two years of disruption, The Times of India reports.",
+      "so_what": "If that junction is on your daily route, test an alternative this week and budget extra time for the long haul, not just the first few days."
+    },
+    {
+      "tag": "Commute",
+      "what": "The Electronics City and Attibele toll plazas are set for barrierless tolling as the Centre prioritises high-traffic routes, The Times of India reports.",
+      "so_what": "If you use the Hosur Road stretch, check now that your FASTag is active, linked to the right vehicle and funded; with no barrier to stop at, a problem tag is noticed only after you have driven through."
     },
     {
       "tag": "Your record",
-      "what": "Under the Karnataka Apartment Act 2026, the government has made Greater Bengaluru Authority revenue officials the appellate authorities, and residents fear delays, The Times of India reports.",
-      "so_what": "If your association has a running dispute over maintenance, accounts or elections, settle what you can inside the building; an appeal now goes to busy revenue officials, and minutes, receipts and written notices will be what it turns on."
+      "what": "A Bengaluru consumer commission ordered an aircraft employees' housing society to register a plot or refund the ₹10 lakh paid for it, with 9% interest and ₹60,000 compensation, after the buyer waited nearly 10 years for a sale deed, The Times of India reports.",
+      "so_what": "If a society or builder is sitting on your sale deed, the consumer commission is a real route; keep every receipt, allotment letter and written reminder, because those are what it rules on."
     },
     {
       "tag": "Worth booking",
-      "what": "IIM Bangalore will host 'Bengaluru Jatre 2026' on December 11–12, Deccan Herald reports; the event has drawn debate over its ₹20-crore cost, NewsTrail reports.",
-      "so_what": "If you want to go, it's this Friday and Saturday; check the official listing for timings and entry before setting out."
+      "what": "IIM Bangalore will host 'Bengaluru Jatre 2026' on 11 and 12 December, Deccan Herald reports.",
+      "so_what": "If you want an outing at the end of the week, it is this Friday and Saturday; check timings and entry details on the official listing before you go."
     }
   ],
   "carry_over": {
-    "id": "pay-ahead-of-work",
-    "prompt": "A rooftop solar installer with a fair-looking quote asks for the full amount now to 'order the panels'. What is the tell?",
-    "answer": "A vendor who wants most of the money before most of the work can be seen."
+    "id": "ai-blast-video",
+    "prompt": "A clip of smoke at a landmark you know lands in your WhatsApp group, captioned 'media is hiding this, share before it is deleted'. What is the tell?",
+    "answer": "A shocking clip with no named source, no outlet reporting it, and a caption telling you to spread it fast."
   },
   "quiz": [
     {
-      "question": "A clip of smoke at a landmark arrives with 'share fast, media is hiding it'. No outlet carries it. What's the move?",
+      "question": "A caller from a normal +91 mobile number says he is from your bank and asks for an OTP to 'block' a charge. What does the local-looking number prove?",
       "options": [
-        "Forward it with 'not sure if true'",
-        "Don't forward; check police posts and two established outlets, then ask the sender to delete it",
-        "Trust it if the footage looks real",
-        "Post it on your own social media to warn people"
-      ],
-      "answer": 1,
-      "why": "Urgency is the maker's goal; every forward is free distribution. Independent trusted sources, not how real it looks, are the check."
-    },
-    {
-      "question": "What does the Bengaluru water authority's crackdown fine people for misusing water, such as washing cars?",
-      "options": [
-        "₹500",
-        "₹1,000",
-        "₹5,000",
-        "₹50,000"
+        "That he is in India",
+        "That he is from your bank",
+        "Nothing; SIM boxes let callers anywhere show an ordinary local number",
+        "That the call is recorded"
       ],
       "answer": 2,
-      "why": "The Times of India reports a ₹5,000 fine for misuse like washing cars and watering gardens."
+      "why": "Equipment like SIM boxes makes a number look local, so it is no proof of identity. Hang up and call back on a number you looked up yourself."
     },
     {
-      "question": "Why has the Varthur flyover been put on hold?",
+      "question": "How much more do Indian flight tickets cost on the departure day than a month earlier this December, per The Times of India?",
       "options": [
-        "Funds ran out",
-        "The government is weighing Metro plans for the area",
-        "Residents went to court",
-        "It was already finished"
-      ],
-      "answer": 1,
-      "why": "The Times of India reports it is on hold as the government weighs Metro plans; road-widening continues."
-    },
-    {
-      "question": "Network effects: why does a new Metro line often look underused at first?",
-      "options": [
-        "Fares are too high",
-        "It's useful only for trips inside it until it joins the rest of the network",
-        "People dislike metros",
-        "Stations are badly designed"
-      ],
-      "answer": 1,
-      "why": "Each new link adds value to every existing one, so usage jumps when a missing connection, like a direct airport link, opens."
-    },
-    {
-      "question": "Under the Karnataka Apartment Act 2026, who has been named the appellate authority?",
-      "options": [
-        "The High Court",
-        "BWSSB engineers",
-        "Greater Bengaluru Authority revenue officials",
-        "The apartment association president"
+        "6%",
+        "16%",
+        "36%",
+        "66%"
       ],
       "answer": 2,
-      "why": "The government assigned GBA revenue officials as appellate authorities; residents fear delays, The Times of India reports."
+      "why": "The Times of India reports departure-day tickets cost 36% more than a month earlier."
+    },
+    {
+      "question": "Which two toll plazas near Bengaluru are set for barrierless tolling?",
+      "options": [
+        "Nelamangala and Devanahalli",
+        "Electronics City and Attibele",
+        "Hoskote and Kengeri",
+        "Tumakuru Road and Bidadi"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports Electronics City and Attibele are set for barrierless tolling to cut queues."
+    },
+    {
+      "question": "Chesterton's fence: what should you do before removing a rule that looks pointless?",
+      "options": [
+        "Remove it and see what breaks",
+        "Find out why it was put there",
+        "Keep it forever",
+        "Ask whoever complains most"
+      ],
+      "answer": 1,
+      "why": "A rule may be solving a problem you cannot see because it is being solved. Understand the reason first; then you can still remove it, knowing the cost."
+    },
+    {
+      "question": "A buyer waited nearly 10 years for a plot's sale deed. What did the consumer commission order the housing society to do?",
+      "options": [
+        "Nothing; it was a civil matter",
+        "Register the plot or refund ₹10 lakh with 9% interest, plus ₹60,000 compensation",
+        "Pay a ₹1,000 fine",
+        "Return the money without interest"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports the commission ordered registration or a refund with 9% interest and ₹60,000 compensation."
     }
   ]
 }
