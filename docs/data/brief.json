@@ -1,142 +1,144 @@
 {
-  "date": "2026-12-09",
-  "edition": "evening",
+  "date": "2026-12-10",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-09T19:33:39+05:30",
+  "generated_at": "2026-12-10T07:32:41+05:30",
   "read_seconds": 85,
-  "weather": null,
+  "weather": {
+    "now_c": 16.3,
+    "condition": "Overcast",
+    "high_c": 29.3,
+    "low_c": 15.8,
+    "rain_chance_pct": 0,
+    "tip": "A cold 16°C overcast start rising to 29°C, with no rain expected. If the bike-taxi crackdown pushes you onto a bus or the metro this morning, the dry day makes the walk to the stop easy; a light layer for the early leg is enough."
+  },
   "edge": {
-    "id": "sim-box-local-number",
-    "category": "Caller trick",
-    "title": "The local number that isn't local",
-    "setup": "Your phone rings from an ordinary-looking Indian mobile number, even a Bengaluru-looking one. The caller sounds professional, quotes your bank or courier, and says your account or parcel has a problem that needs fixing on this call. Because the number looks local, you assume the call is real.",
-    "tell": "You are being asked to act on a call you did not start, and the number on your screen is the only proof of who it is.",
+    "id": "guaranteed-returns-scheme",
+    "category": "Money trap",
+    "title": "The scheme that always pays on time",
+    "anchor": "The Times of India reports a Bengaluru businessman and a friend lost ₹2.3 crore in a fake stock market scheme; they had signed agreements, then found the office vacated.",
+    "setup": "A neighbour or relative shows you the payouts: interest credited on the dot every month, a bond certificate, a friendly local agent who earns a commission for bringing you in. The return is a few points above anything a bank or mutual fund offers, and it is described as safe because it is 'asset-backed' or 'land-backed'.",
+    "tell": "A return that is higher than the market and also guaranteed, paid out to you by recruiting more people like you.",
     "move": [
-      "Do not share an OTP, PIN, card number or app screen, whatever the caller already knows about you.",
-      "Hang up and call back on the number printed on your card, statement or the official app, never on the number that called you.",
-      "If money has already moved, report it at once on the national cyber crime helpline 1930 and tell your bank.",
-      "Treat urgency ('within 10 minutes') as part of the script, not a reason to hurry."
+      "Ask who regulates it. A deposit or investment scheme should be traceable to a registered regulator such as SEBI or RBI, or be a bank product; a certificate alone proves nothing.",
+      "Do not judge it by the payouts you have seen. Early payouts are what the scheme spends to look real.",
+      "If money is already in, stop adding more and do not recruit anyone. Report to the police or the state CID economic offences unit and keep every receipt and bond."
     ],
-    "why": "A phone number used to be hard to fake, so it worked as proof of identity. Equipment like a SIM box lets a caller located anywhere present as an ordinary local mobile number, so the number now proves nothing. What a fraudster cannot fake is you initiating the contact through a channel you already trust. Calling back on a number you looked up yourself restores that.",
-    "variants": "Same shape: a 'delivery agent' texting from a mobile number, a 'KYC update' call from a landline-looking number, a 'relative in trouble' call from an unknown local number.",
+    "why": "Guaranteed high returns cannot be earned honestly, so the money paying old investors can only be coming from new investors. The people you meet are the ones who were paid, so the evidence always looks good, and agents who earn commission believe it too. It collapses when new money slows, and by then the people still inside hold the loss.",
+    "variants": "Same shape: chit-fund and 'land bond' schemes, crypto or forex 'doubling' groups, multi-level marketing where the real product is the next recruit.",
     "scenario": {
-      "question": "Your phone rings from a normal-looking +91 mobile number. The caller names your bank, knows your last four card digits, and says a ₹38,000 charge will go through in ten minutes unless you read out the OTP he is about to send to 'block' it. What do you do?",
+      "question": "A friend shows you six months of on-time monthly credits from a 'stock market desk' that promises a fixed 4% a month, with a signed agreement and an office you can visit. He says the desk is closing new entries on Friday. What do you do?",
       "choices": [
         {
-          "text": "Hang up, open your bank app or call the number on the back of your card, and check the account there.",
+          "text": "Ask which SEBI-registered entity runs it, look that registration up yourself on SEBI's site, and put nothing in until it checks out.",
           "verdict": "best"
         },
         {
-          "text": "Read out the OTP, since the number looks Indian and he already knows your card details.",
+          "text": "Put in a small amount first and scale up if the payouts keep arriving.",
           "verdict": "trap"
         },
         {
-          "text": "Ask him to prove he is from the bank by telling you your branch, then share the OTP if he gets it right.",
+          "text": "Visit the office and read the agreement; a physical office and signed paper mean it is real.",
           "verdict": "trap"
         }
       ]
     }
   },
   "lens": {
-    "id": "chestertons-fence",
-    "name": "Chesterton's fence",
-    "one_line": "Before removing something that looks pointless, find out why it was put there.",
-    "detail": "A rule, a process or a fence in a field that serves no visible purpose may be solving a problem you can't see precisely because it's being solved. The discipline isn't conservatism — it's the requirement to understand the original reason first, after which you may well still remove it, but now knowing the cost.",
+    "id": "planning-fallacy",
+    "name": "Planning fallacy",
+    "one_line": "We estimate time and cost from the best-case plan, so projects almost always run late and over budget.",
+    "detail": "People picture the plan going smoothly and forget the delays that hit every real project: approvals, weather, supply, rework. Asking 'how long did similar projects actually take?' gives a far better estimate than asking 'how long should this take?'. It is the base rate applied to schedules.",
     "elsewhere": [
-      "A weird approval step that quietly prevents a rare, expensive error.",
-      "Legacy code nobody dares delete, for reasons occasionally excellent.",
-      "A family practice that looks superstitious and encodes something practical."
+      "Home renovations finishing weeks after the contractor's date.",
+      "Your own 'it will take ten minutes' tasks.",
+      "Possession dates promised by builders."
     ],
-    "test": "Do I understand why this exists? If not, I'm not yet qualified to remove it.",
-    "today": "The Times of India reports the Karnataka High Court has ruled that long service alone cannot justify regularising appointments made without due process or the prescribed qualifications. The selection procedure can look like red tape when someone has done the job for years, but it is the fence that stops jobs being handed out through the back door. The court's point is Chesterton's: know what the rule was protecting before waving it away."
+    "test": "What did the last three similar things actually take, and why would this one be different?",
+    "today": "The Times of India reports Karnataka's previous textile policy delivered just 19% of its employment target, and the new policy aims for 5 lakh jobs. A target set from the best-case plan is the planning fallacy at state scale. Before taking any big promised number seriously, ask what the last similar promise actually delivered."
   },
   "moved": [
     {
-      "tag": "Worth booking",
-      "what": "Indian airfares are climbing as December approaches, with tickets costing 36% more on the day of departure than a month earlier, The Times of India reports.",
-      "so_what": "If you are flying home or away over Christmas or New Year, book this week rather than waiting for a dip; the trend is running against late bookers."
-    },
-    {
       "tag": "Commute",
-      "what": "The old structure at IOC Junction is being razed for a ₹436-crore four-lane flyover, and motorists heading towards Indiranagar, Fraser Town and Kammanahalli are bracing for two years of disruption, The Times of India reports.",
-      "so_what": "If that junction is on your daily route, test an alternative this week and budget extra time for the long haul, not just the first few days."
+      "what": "The transport department has seized around 120 bike taxis in Bengaluru as it steps up enforcement, The Hindu reports, while riders seek interim relief to keep running white-board vehicles ahead of a yellow-plate mandate, per Deccan Herald.",
+      "so_what": "If a bike taxi is your daily first or last mile, keep a fallback ready this week (metro, bus or auto) and leave a few minutes early; rides may be scarcer or cancelled while the crackdown runs."
     },
     {
-      "tag": "Commute",
-      "what": "The Electronics City and Attibele toll plazas are set for barrierless tolling as the Centre prioritises high-traffic routes, The Times of India reports.",
-      "so_what": "If you use the Hosur Road stretch, check now that your FASTag is active, linked to the right vehicle and funded; with no barrier to stop at, a problem tag is noticed only after you have driven through."
+      "tag": "Safety",
+      "what": "Karnataka's health department is on alert after a Nipah outbreak in Telangana, The Times of India reports.",
+      "so_what": "If you have travel to Telangana planned, follow the official health advisories there; if you develop a fever after such a trip, see a doctor and say where you have been."
     },
     {
-      "tag": "Your record",
-      "what": "A Bengaluru consumer commission ordered an aircraft employees' housing society to register a plot or refund the ₹10 lakh paid for it, with 9% interest and ₹60,000 compensation, after the buyer waited nearly 10 years for a sale deed, The Times of India reports.",
-      "so_what": "If a society or builder is sitting on your sale deed, the consumer commission is a real route; keep every receipt, allotment letter and written reminder, because those are what it rules on."
+      "tag": "Money",
+      "what": "Bengaluru home prices are likely to moderate in 2027 as unsold stock rises, Deccan Herald reports.",
+      "so_what": "If you are shopping for a flat, rising unsold inventory gives you room to negotiate and to wait; do not let a 'prices only go up' pitch rush a booking."
     },
     {
-      "tag": "Worth booking",
-      "what": "IIM Bangalore will host 'Bengaluru Jatre 2026' on 11 and 12 December, Deccan Herald reports.",
-      "so_what": "If you want an outing at the end of the week, it is this Friday and Saturday; check timings and entry details on the official listing before you go."
+      "tag": "Money",
+      "what": "A Bengaluru businessman and a friend lost ₹2.3 crore in a fake stock market scheme after signing agreements and later finding the office vacated, The Times of India reports.",
+      "so_what": "Paperwork and a physical office are cheap to fake. Before putting money into any trading or investment offer, check the firm's SEBI registration yourself, not through the person selling it."
     }
   ],
   "carry_over": {
-    "id": "ai-blast-video",
-    "prompt": "A clip of smoke at a landmark you know lands in your WhatsApp group, captioned 'media is hiding this, share before it is deleted'. What is the tell?",
-    "answer": "A shocking clip with no named source, no outlet reporting it, and a caption telling you to spread it fast."
+    "id": "sim-box-local-number",
+    "prompt": "A call from an ordinary local-looking mobile number says your bank account or parcel has a problem that must be fixed on this call. What is the tell?",
+    "answer": "You are being asked to act on a call you did not start, and the number on your screen is the only proof of who it is."
   },
   "quiz": [
     {
-      "question": "A caller from a normal +91 mobile number says he is from your bank and asks for an OTP to 'block' a charge. What does the local-looking number prove?",
+      "question": "A scheme pays a fixed, above-market return every month on time. What is the tell?",
       "options": [
-        "That he is in India",
-        "That he is from your bank",
-        "Nothing; SIM boxes let callers anywhere show an ordinary local number",
-        "That the call is recorded"
-      ],
-      "answer": 2,
-      "why": "Equipment like SIM boxes makes a number look local, so it is no proof of identity. Hang up and call back on a number you looked up yourself."
-    },
-    {
-      "question": "How much more do Indian flight tickets cost on the departure day than a month earlier this December, per The Times of India?",
-      "options": [
-        "6%",
-        "16%",
-        "36%",
-        "66%"
-      ],
-      "answer": 2,
-      "why": "The Times of India reports departure-day tickets cost 36% more than a month earlier."
-    },
-    {
-      "question": "Which two toll plazas near Bengaluru are set for barrierless tolling?",
-      "options": [
-        "Nelamangala and Devanahalli",
-        "Electronics City and Attibele",
-        "Hoskote and Kengeri",
-        "Tumakuru Road and Bidadi"
+        "The payouts are on time",
+        "A return higher than the market and also guaranteed",
+        "It has a signed agreement",
+        "A friend recommended it"
       ],
       "answer": 1,
-      "why": "The Times of India reports Electronics City and Attibele are set for barrierless tolling to cut queues."
+      "why": "Guaranteed high returns cannot be earned honestly, so old investors are paid with new investors' money until it collapses."
     },
     {
-      "question": "Chesterton's fence: what should you do before removing a rule that looks pointless?",
+      "question": "How much did the Bengaluru businessman and his friend lose in the fake stock market scheme, per The Times of India?",
       "options": [
-        "Remove it and see what breaks",
-        "Find out why it was put there",
-        "Keep it forever",
-        "Ask whoever complains most"
+        "₹23 lakh",
+        "₹2.3 crore",
+        "₹23 crore",
+        "₹2.3 lakh"
       ],
       "answer": 1,
-      "why": "A rule may be solving a problem you cannot see because it is being solved. Understand the reason first; then you can still remove it, knowing the cost."
+      "why": "The Times of India reports they lost ₹2.3 crore and found the office vacated after signing agreements."
     },
     {
-      "question": "A buyer waited nearly 10 years for a plot's sale deed. What did the consumer commission order the housing society to do?",
+      "question": "Around how many bike taxis did the transport department seize in Bengaluru in its latest enforcement drive, per The Hindu?",
       "options": [
-        "Nothing; it was a civil matter",
-        "Register the plot or refund ₹10 lakh with 9% interest, plus ₹60,000 compensation",
-        "Pay a ₹1,000 fine",
-        "Return the money without interest"
+        "About 20",
+        "About 120",
+        "About 1,200",
+        "About 12,000"
       ],
       "answer": 1,
-      "why": "The Times of India reports the commission ordered registration or a refund with 9% interest and ₹60,000 compensation."
+      "why": "The Hindu reports around 120 bike taxis were seized as the department stepped up enforcement."
+    },
+    {
+      "question": "Karnataka's previous textile policy delivered what share of its employment target, per The Times of India?",
+      "options": [
+        "19%",
+        "49%",
+        "79%",
+        "119%"
+      ],
+      "answer": 0,
+      "why": "Just 19%. The planning fallacy: targets built from the best-case plan, not from what similar plans actually delivered."
+    },
+    {
+      "question": "Why are Bengaluru home prices likely to moderate in 2027, according to Deccan Herald?",
+      "options": [
+        "Interest rates are falling",
+        "Unsold stock is rising",
+        "Stamp duty is being cut",
+        "The metro is delayed"
+      ],
+      "answer": 1,
+      "why": "Deccan Herald reports rising unsold inventory, which gives buyers more room to negotiate."
     }
   ]
 }

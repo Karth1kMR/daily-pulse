@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-10",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-10T07:32:41+05:30",
+  "read_seconds": 85,
+  "weather": {
+    "now_c": 16.3,
+    "condition": "Overcast",
+    "high_c": 29.3,
+    "low_c": 15.8,
+    "rain_chance_pct": 0,
+    "tip": "A cold 16°C overcast start rising to 29°C, with no rain expected. If the bike-taxi crackdown pushes you onto a bus or the metro this morning, the dry day makes the walk to the stop easy; a light layer for the early leg is enough."
+  },
+  "edge": {
+    "id": "guaranteed-returns-scheme",
+    "category": "Money trap",
+    "title": "The scheme that always pays on time",
+    "anchor": "The Times of India reports a Bengaluru businessman and a friend lost ₹2.3 crore in a fake stock market scheme; they had signed agreements, then found the office vacated.",
+    "setup": "A neighbour or relative shows you the payouts: interest credited on the dot every month, a bond certificate, a friendly local agent who earns a commission for bringing you in. The return is a few points above anything a bank or mutual fund offers, and it is described as safe because it is 'asset-backed' or 'land-backed'.",
+    "tell": "A return that is higher than the market and also guaranteed, paid out to you by recruiting more people like you.",
+    "move": [
+      "Ask who regulates it. A deposit or investment scheme should be traceable to a registered regulator such as SEBI or RBI, or be a bank product; a certificate alone proves nothing.",
+      "Do not judge it by the payouts you have seen. Early payouts are what the scheme spends to look real.",
+      "If money is already in, stop adding more and do not recruit anyone. Report to the police or the state CID economic offences unit and keep every receipt and bond."
+    ],
+    "why": "Guaranteed high returns cannot be earned honestly, so the money paying old investors can only be coming from new investors. The people you meet are the ones who were paid, so the evidence always looks good, and agents who earn commission believe it too. It collapses when new money slows, and by then the people still inside hold the loss.",
+    "variants": "Same shape: chit-fund and 'land bond' schemes, crypto or forex 'doubling' groups, multi-level marketing where the real product is the next recruit.",
+    "scenario": {
+      "question": "A friend shows you six months of on-time monthly credits from a 'stock market desk' that promises a fixed 4% a month, with a signed agreement and an office you can visit. He says the desk is closing new entries on Friday. What do you do?",
+      "choices": [
+        {
+          "text": "Ask which SEBI-registered entity runs it, look that registration up yourself on SEBI's site, and put nothing in until it checks out.",
+          "verdict": "best"
+        },
+        {
+          "text": "Put in a small amount first and scale up if the payouts keep arriving.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Visit the office and read the agreement; a physical office and signed paper mean it is real.",
+          "verdict": "trap"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "planning-fallacy",
+    "name": "Planning fallacy",
+    "one_line": "We estimate time and cost from the best-case plan, so projects almost always run late and over budget.",
+    "detail": "People picture the plan going smoothly and forget the delays that hit every real project: approvals, weather, supply, rework. Asking 'how long did similar projects actually take?' gives a far better estimate than asking 'how long should this take?'. It is the base rate applied to schedules.",
+    "elsewhere": [
+      "Home renovations finishing weeks after the contractor's date.",
+      "Your own 'it will take ten minutes' tasks.",
+      "Possession dates promised by builders."
+    ],
+    "test": "What did the last three similar things actually take, and why would this one be different?",
+    "today": "The Times of India reports Karnataka's previous textile policy delivered just 19% of its employment target, and the new policy aims for 5 lakh jobs. A target set from the best-case plan is the planning fallacy at state scale. Before taking any big promised number seriously, ask what the last similar promise actually delivered."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "The transport department has seized around 120 bike taxis in Bengaluru as it steps up enforcement, The Hindu reports, while riders seek interim relief to keep running white-board vehicles ahead of a yellow-plate mandate, per Deccan Herald.",
+      "so_what": "If a bike taxi is your daily first or last mile, keep a fallback ready this week (metro, bus or auto) and leave a few minutes early; rides may be scarcer or cancelled while the crackdown runs."
+    },
+    {
+      "tag": "Safety",
+      "what": "Karnataka's health department is on alert after a Nipah outbreak in Telangana, The Times of India reports.",
+      "so_what": "If you have travel to Telangana planned, follow the official health advisories there; if you develop a fever after such a trip, see a doctor and say where you have been."
+    },
+    {
+      "tag": "Money",
+      "what": "Bengaluru home prices are likely to moderate in 2027 as unsold stock rises, Deccan Herald reports.",
+      "so_what": "If you are shopping for a flat, rising unsold inventory gives you room to negotiate and to wait; do not let a 'prices only go up' pitch rush a booking."
+    },
+    {
+      "tag": "Money",
+      "what": "A Bengaluru businessman and a friend lost ₹2.3 crore in a fake stock market scheme after signing agreements and later finding the office vacated, The Times of India reports.",
+      "so_what": "Paperwork and a physical office are cheap to fake. Before putting money into any trading or investment offer, check the firm's SEBI registration yourself, not through the person selling it."
+    }
+  ],
+  "carry_over": {
+    "id": "sim-box-local-number",
+    "prompt": "A call from an ordinary local-looking mobile number says your bank account or parcel has a problem that must be fixed on this call. What is the tell?",
+    "answer": "You are being asked to act on a call you did not start, and the number on your screen is the only proof of who it is."
+  },
+  "quiz": [
+    {
+      "question": "A scheme pays a fixed, above-market return every month on time. What is the tell?",
+      "options": [
+        "The payouts are on time",
+        "A return higher than the market and also guaranteed",
+        "It has a signed agreement",
+        "A friend recommended it"
+      ],
+      "answer": 1,
+      "why": "Guaranteed high returns cannot be earned honestly, so old investors are paid with new investors' money until it collapses."
+    },
+    {
+      "question": "How much did the Bengaluru businessman and his friend lose in the fake stock market scheme, per The Times of India?",
+      "options": [
+        "₹23 lakh",
+        "₹2.3 crore",
+        "₹23 crore",
+        "₹2.3 lakh"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports they lost ₹2.3 crore and found the office vacated after signing agreements."
+    },
+    {
+      "question": "Around how many bike taxis did the transport department seize in Bengaluru in its latest enforcement drive, per The Hindu?",
+      "options": [
+        "About 20",
+        "About 120",
+        "About 1,200",
+        "About 12,000"
+      ],
+      "answer": 1,
+      "why": "The Hindu reports around 120 bike taxis were seized as the department stepped up enforcement."
+    },
+    {
+      "question": "Karnataka's previous textile policy delivered what share of its employment target, per The Times of India?",
+      "options": [
+        "19%",
+        "49%",
+        "79%",
+        "119%"
+      ],
+      "answer": 0,
+      "why": "Just 19%. The planning fallacy: targets built from the best-case plan, not from what similar plans actually delivered."
+    },
+    {
+      "question": "Why are Bengaluru home prices likely to moderate in 2027, according to Deccan Herald?",
+      "options": [
+        "Interest rates are falling",
+        "Unsold stock is rising",
+        "Stamp duty is being cut",
+        "The metro is delayed"
+      ],
+      "answer": 1,
+      "why": "Deccan Herald reports rising unsold inventory, which gives buyers more room to negotiate."
+    }
+  ]
+}
