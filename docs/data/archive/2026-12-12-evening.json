@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-12",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-12T19:40:18+05:30",
+  "read_seconds": 80,
+  "weather": null,
+  "edge": {
+    "id": "repair-estimate-lump-sum",
+    "category": "Leverage",
+    "title": "The repair bill you can't check",
+    "setup": "After a crash in the rain, your car is towed to the nearest authorised workshop. By evening you get a single figure by phone, a very large one, with the advice that it is the only way to restore the car. The garage knows what is broken. You do not, and the car is already on its lift.",
+    "tell": "One total figure, no itemised list, and nobody else has been allowed to look at the damage.",
+    "move": [
+      "Ask for the estimate in writing, itemised by part and labour, and keep photos of the damage yourself.",
+      "If the car is insured, inform the insurer before repairs begin so its surveyor can assess the damage; do not authorise work on the strength of a phone figure.",
+      "Get a second estimate from another workshop for the same itemised list. The gap between two quotes is the information.",
+      "Do not sign a blank or lump-sum work authorisation, and ask for replaced parts back."
+    ],
+    "why": "The workshop knows the true cost and you know only what it tells you, so a single unverifiable number can be as high as your fear allows. Itemising and a second pair of eyes turn a claim into something checkable. When you can't judge the price, you can still force the seller to make it comparable.",
+    "variants": "Same shape: a hospital package quoted as one figure, a flat-renovation contractor's lump sum, an appliance 'beyond repair' verdict from the only service centre you called.",
+    "scenario": {
+      "question": "Your scooter is towed to the only service centre nearby after a skid. That evening the advisor calls: '₹38,000, the whole front assembly has to go, shall we start tonight so you get it by Monday?' You have not seen the damage and have no written estimate. What do you do?",
+      "choices": [
+        {
+          "text": "Ask for an itemised written estimate by part and labour with photos, tell your insurer before any work starts, and get a second quote on the same list.",
+          "verdict": "best"
+        },
+        {
+          "text": "Say yes on the phone so it is ready by Monday; an authorised centre would not overcharge.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Haggle the total down to ₹30,000 over the phone and approve it.",
+          "verdict": "trap"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "asymmetric-information",
+    "name": "Asymmetric information",
+    "one_line": "When one side knows much more than the other, the market degrades toward the worse goods.",
+    "detail": "If buyers can't tell good used cars from bad, they offer an average price. Owners of genuinely good cars refuse to sell at that price and leave the market, so the average quality drops, so the price drops further. Quality collapses — not from dishonesty, but from unverifiability. Every real fix is a verification mechanism: warranties, certification, inspection, reputation.",
+    "elsewhere": [
+      "Freelance marketplaces race to the bottom without reviews.",
+      "Insurance pools get sicker when only the sick buy in.",
+      "A degree works partly as a costly signal of something an employer can't directly see."
+    ],
+    "test": "What can the other side see that I can't — and what would make it visible?",
+    "today": "The Times of India reports a Bengaluru woman put ₹9.07 lakh into a WhatsApp 'daily commission' scheme using Meesho's name; the platform showed her ₹16.34 lakh in returns but blocked withdrawals, and a consumer commission has ordered a refund with 9% interest. The balance on screen was the only thing she could see, and the operator controlled it completely. The test is simple: the only number that counts is money that has actually reached your bank account."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Dense fog delayed 75 flights and forced one diversion at Bengaluru airport, The Times of India reports, the second straight day of disruption after 53 flights were hit earlier, per The Hindu.",
+      "so_what": "If you are flying out early tomorrow, check your flight status before you leave home and keep your airline's app notifications on; early-morning slots are the ones fog hits, so don't book a tight onward connection off them this week."
+    },
+    {
+      "tag": "Worth knowing",
+      "what": "Bengaluru airport begins its Terminal 2 expansion and simultaneous runway operations on 15 December, Deccan Herald reports.",
+      "so_what": "If you fly after Tuesday, recheck which terminal your airline departs from on the day and allow a little extra time for the first days of the changeover."
+    },
+    {
+      "tag": "Money",
+      "what": "A Bengaluru woman lost ₹9.07 lakh to WhatsApp messages promising daily commissions through the Meesho app; the dashboard showed ₹16.34 lakh but withdrawals were blocked. A consumer commission has ordered a refund with 9% interest, The Times of India reports.",
+      "so_what": "Any message paying you commission for 'tasks' or orders is the scam, whatever brand it uses. If you have already lost money this way, file at the cyber helpline 1930 and keep every chat and payment record; this ruling shows the consumer commission is a route worth trying."
+    },
+    {
+      "tag": "Money",
+      "what": "The US has raised the wage floors for H-1B visas, The Economic Times reports, so sponsoring a foreign worker will cost employers more.",
+      "so_what": "If a US move is in your plan, a higher floor makes junior and mid-level sponsorships harder to justify. Ask your manager or recruiter now how the new floor affects your level before you count on a transfer."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "The Bangalore Literature Festival has expanded to a three-day showcase and opened on Friday, per The New Indian Express and The Hindu.",
+      "so_what": "If you meant to go, the weekend is the window; check the festival schedule tonight and pick the sessions before you set out."
+    }
+  ],
+  "carry_over": {
+    "id": "guaranteed-returns-scheme",
+    "prompt": "A friend shows you months of on-time payouts from a scheme with a fixed, above-market monthly return and a signed agreement. What is the tell?",
+    "answer": "A return that is higher than the market and also guaranteed, paid out to you by recruiting more people like you."
+  },
+  "quiz": [
+    {
+      "question": "A workshop phones you a single large repair figure for your car, with no itemised list. What is the tell?",
+      "options": [
+        "The workshop is authorised",
+        "One total figure, no itemised list, and nobody else has been allowed to look at the damage",
+        "The repair will take several days",
+        "The figure is high"
+      ],
+      "answer": 1,
+      "why": "A single unverifiable number can be as high as your fear allows; itemising and a second estimate make it checkable."
+    },
+    {
+      "question": "If your car is insured and needs repairs after a crash, when should you inform the insurer?",
+      "options": [
+        "After the repair is finished",
+        "Only if the bill is above ₹50,000",
+        "Before repairs begin, so its surveyor can assess the damage",
+        "Never; the workshop handles it"
+      ],
+      "answer": 2,
+      "why": "Telling the insurer before work starts lets its surveyor assess the damage; do not authorise work on a phone figure."
+    },
+    {
+      "question": "In the Meesho-branded WhatsApp scheme reported by The Times of India, what returns did the platform display?",
+      "options": [
+        "₹9.07 lakh",
+        "₹16.34 lakh",
+        "₹1.63 lakh",
+        "₹90.7 lakh"
+      ],
+      "answer": 1,
+      "why": "It showed ₹16.34 lakh against ₹9.07 lakh invested, but blocked withdrawals. A number only the operator controls is not money."
+    },
+    {
+      "question": "How many flights were delayed at Bengaluru airport as fog continued, per The Times of India?",
+      "options": [
+        "15",
+        "35",
+        "75",
+        "150"
+      ],
+      "answer": 2,
+      "why": "75 flights were delayed and one diverted, the second day of fog disruption."
+    },
+    {
+      "question": "Asymmetric information: what is the test question?",
+      "options": [
+        "Is this cheaper than last time?",
+        "What can the other side see that I can't, and what would make it visible?",
+        "Who recommended it?",
+        "How many people have already bought it?"
+      ],
+      "answer": 1,
+      "why": "Every real fix is a verification mechanism: an itemised estimate, an inspection, a withdrawal that actually reaches your bank."
+    }
+  ]
+}
