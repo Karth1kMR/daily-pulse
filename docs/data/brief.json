@@ -1,148 +1,141 @@
 {
   "date": "2026-12-13",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-13T07:33:16+05:30",
+  "generated_at": "2026-12-13T19:45:00+05:30",
   "read_seconds": 80,
-  "weather": {
-    "now_c": 16.6,
-    "condition": "Foggy",
-    "high_c": 30.6,
-    "low_c": 16.1,
-    "rain_chance_pct": 0,
-    "tip": "Foggy and 17°C this morning, a dry 31°C by afternoon. Fog delays hit the early flights, so check status before leaving; from 14:00 the Jatre closures take over the CBD, and the clear, rain-free night is the one to look up for the Geminids."
-  },
+  "weather": null,
   "edge": {
-    "id": "digital-arrest",
-    "category": "Pressure play",
-    "title": "The police do not hold you on video",
-    "setup": "A call: a parcel in your name held at Mumbai customs, contents illegal. Transferred to a 'CBI officer' in uniform on video, a station behind him, a case number, your real PAN read back. You are told it's a sealed probe — tell no one, stay on camera, and 'verify' your funds in a government escrow account while they clear your name.",
-    "tell": "Any demand to stay on the line, stay on camera, or tell nobody is the attack itself.",
+    "id": "branded-carry-bag",
+    "category": "Money trap",
+    "title": "The bag that advertises the shop",
+    "setup": "At the billing counter a line appears on the bill: carry bag, ₹20. Nobody offered it or asked you. The bag has the store's name and logo printed across it, so you walk home as their advertisement and pay for the privilege. It feels too small to argue about in a queue.",
+    "tell": "A small charge that appears on the bill without being offered first is counting on you not checking.",
     "move": [
-      "Hang up. Nothing lawful ever requires your continuous presence on a video call.",
-      "Call 1930 (cyber-fraud) or report at cybercrime.gov.in from a different phone.",
-      "Tell one family member immediately — isolation is the only thing making this work."
+      "Read the bill before you pay, not after, and ask for any line you did not agree to be removed.",
+      "Carry your own bag, or decline theirs before billing starts.",
+      "If it goes wrong, keep the bill and a photo of the bag, send a written complaint to the store first, and then approach the consumer commission."
     ],
-    "why": "There is no such thing as a digital arrest in Indian law. Police act with physical summons and paperwork. The entire scam is an isolation engine: uniform supplies authority, secrecy removes anyone who'd say 'that isn't a thing', and the clock removes your ability to check.",
-    "variants": "Same shape: 'your SIM is being used in a crime', fake TRAI disconnection calls, 'your son is in custody' ransom calls.",
+    "why": "Small add-ons work because objecting costs more than the charge: time, the queue behind you, the fear of looking petty. So almost nobody objects, and across thousands of bills it is real money. A bag printed with the store's logo is also advertising for the store, which is why charging the customer for it can be challenged. The rule carries over to any line that arrives on a bill without being offered.",
+    "variants": "Same shape: a service charge added to a restaurant bill without asking, convenience fees that appear only at checkout, packaging or handling charges on takeaway and delivery.",
     "scenario": {
-      "question": "Sunday afternoon, a video call: a man in police uniform says a parcel in your name with illegal contents was seized, reads out your real PAN, and says you are under 'digital arrest'. You must stay on camera, tell no one, and move your savings to a 'verification account' until you are cleared. What do you do?",
+      "question": "Weekend shopping, a long queue behind you. The cashier has already rung up a ₹20 carry bag printed with the store's logo; nobody offered it or asked. What do you do?",
       "choices": [
         {
-          "text": "End the call, tell a family member straight away, and report it on 1930 or cybercrime.gov.in from another phone.",
+          "text": "Read the bill before paying, ask for the bag line to be removed, and use your own bag or carry the items. If they refuse, keep the bill and a photo of the bag for a written complaint.",
           "verdict": "best"
         },
         {
-          "text": "Stay on the call and transfer the money; they knew your PAN, so the case must be real, and you will get it back once cleared.",
+          "text": "Pay it. It is only ₹20 and the queue is waiting.",
           "verdict": "trap"
         },
         {
-          "text": "Stay on camera but refuse to pay, and keep arguing until they let you go.",
+          "text": "Pay now and plan to complain later, without keeping the bill.",
           "verdict": "trap"
         }
       ]
     }
   },
   "lens": {
-    "id": "induced-demand",
-    "name": "Induced demand",
-    "one_line": "Adding road capacity creates new trips that fill it, so congestion returns at a higher throughput.",
-    "detail": "People who had given up on a route — shifted their timing, taken transit, moved closer — return once it gets easier. The new lane doesn't serve the old traffic; it reveals suppressed demand that was always there. Measured honestly, travel time often lands back where it started within a few years, now with more vehicles.",
+    "id": "the-record-wins",
+    "name": "The record wins",
+    "one_line": "A dispute is usually decided not by who is right but by who can show it.",
+    "detail": "Courts, consumer commissions, banks and insurers do not see what happened; they see what each side can put on paper. The side with the photo, the bill, the written complaint or the footage gets to tell the story, and a claim the other side cannot back up tends to fall away. That cuts both ways: an organisation that controls the records usually wins, unless it fails to produce them. So the cheapest protection in any dealing is to create your own record at the moment things go wrong, while it is still easy.",
     "elsewhere": [
-      "Build more parking and more people drive in.",
-      "Add engineers to a late project and the scope expands to absorb them.",
-      "Widen a hospital's OPD and the waiting room refills."
+      "A deposit dispute with a landlord that turns on whether you photographed the flat on the day you moved in.",
+      "An insurance claim that depends on the discharge summary and itemised bills, not on what the doctor told you.",
+      "A UPI fraud report where the time of your complaint to the bank decides how much you can recover."
     ],
-    "test": "When someone promises more capacity will fix congestion, ask: what was suppressed, and what happens when it comes back?",
-    "today": "The Times of India reports that objections to the Greater Bengaluru Authority's plan for roads through lakes and parks closed with an extension unlikely. Induced demand says the new links will not mainly carry today's traffic; they will draw trips people currently avoid, and the congestion returns with more vehicles, while the lake or park does not come back. The useful question for any such plan is what suppressed demand it releases, and what it permanently gives up to do so."
+    "test": "If this goes wrong, what record will I be able to show, and who holds it?",
+    "today": "The Times of India reports that a Bengaluru consumer commission ordered Nibav to refund ₹3.02 lakh with 8% interest and ₹10,000 in costs to a man who had paid a ₹4.53 lakh advance on a ₹15.1 lakh home lift, then cancelled when a technician asked for ₹2 lakh of structural changes. Disputes like this are decided on paper: what was quoted, what was paid, and when the new demand arrived. Before any large advance, get the site requirements in writing, so a condition added after you pay shows up as a change in the record."
   },
   "moved": [
     {
-      "tag": "Commute",
-      "what": "The Bengaluru Jatre finale brings traffic restrictions on central business district roads from 14:00 to 22:00 today, with K.R. Road closed and a parking ban, per Deccan Herald and The Bengaluru Live. Kiran Mazumdar-Shaw has already flagged chaos from the closures, Vartha Bharati reports.",
-      "so_what": "If you need to cross the CBD this afternoon or evening, take the metro or plan a route round it; do not plan to drive and park in the centre between 14:00 and 22:00."
-    },
-    {
-      "tag": "Commute",
-      "what": "Low visibility delayed 73 flights at Kempegowda International Airport on Saturday, Deccan Herald reports, after The New Indian Express called Thursday's fog that delayed 58 flights 'unprecedented'. It is foggy again this morning.",
-      "so_what": "If you fly this week on an early slot, check your flight status before leaving home and avoid a tight onward connection; the morning departures are the ones taking the hit."
-    },
-    {
-      "tag": "Your record",
-      "what": "India has tightened SIM-binding rules for messaging apps such as WhatsApp, Reuters reports, tying an account more closely to the SIM it is registered on.",
-      "so_what": "Keep the SIM your WhatsApp is registered on active and in your phone. Any message asking you to share a verification code to 'comply with the new rule' is a takeover attempt, not a compliance step."
-    },
-    {
       "tag": "Worth booking",
-      "what": "The Geminid meteor shower is lighting up Bengaluru's night sky, The Times of India reports, and tonight's forecast shows no rain.",
-      "so_what": "Tonight is worth twenty minutes somewhere away from streetlights, after 22:00 when the Jatre crowds clear; give your eyes time to adjust and skip the phone screen."
+      "what": "Republic Day long-weekend flights are cheaper than an ordinary January day when checked three months ahead, The Times of India reports: ₹6,674 on the 26th against ₹7,764 on the 17th. Christmas week costs 7.2% more.",
+      "so_what": "If you want to travel over the 26 January weekend, book now while it is cheaper than a normal weekday. If you can choose between Christmas and Republic Day, January is the cheaper trip."
     },
     {
-      "tag": "Worth booking",
-      "what": "The Bangalore Literature Festival opened on Friday, The Hindu reports, and sessions were running through Saturday, per Deccan Herald and The Times of India.",
-      "so_what": "If you meant to go, check whether there are sessions today and go in the morning, before the 14:00 Jatre closures make the centre hard to cross."
+      "tag": "Money",
+      "what": "A consumer commission ordered a ₹3.02 lakh refund with 8% interest and ₹10,000 in costs for a Bengaluru man who paid ₹4.53 lakh advance on a ₹15.1 lakh Nibav home lift, then cancelled after a technician asked for ₹2 lakh of structural changes, The Times of India reports.",
+      "so_what": "Before you pay an advance for any home installation (lift, modular kitchen, solar), get the site survey and any structural work in writing first. If new conditions appear after you have paid, the consumer commission is a working route, not a formality."
+    },
+    {
+      "tag": "Commute",
+      "what": "Barrier-free tolling is being introduced at three plazas on the Hyderabad–Bengaluru highway, Hyderabad Mail reports.",
+      "so_what": "With no barrier and no booth to stop at, your FASTag is the only way you pay. Before a road trip on NH44, check that the tag is active and topped up."
+    },
+    {
+      "tag": "Civic",
+      "what": "The cash-strapped Bengaluru West City Corporation is seeking ₹440 crore to meet routine expenses and plans a big revenue push, The Times of India reports.",
+      "so_what": "If you own property in the West corporation's area, expect closer checks on dues. Make sure this year's property tax is paid and the receipt is saved where you can find it."
+    },
+    {
+      "tag": "Commute",
+      "what": "BMRCL has commissioned the DRDO traction and auxiliary substation on the 19.75 km Phase 2A of the Namma Metro Blue Line, Deccan Herald and Metro Rail News report.",
+      "so_what": "This is power infrastructure, a step towards opening the line. No opening date was given, so if a rent or move decision depends on this line, count it as progress, not a date."
     }
   ],
   "carry_over": {
-    "id": "repair-estimate-lump-sum",
-    "prompt": "Your car is towed after a crash and the workshop phones you one large repair figure, no list, saying work must start tonight. What is the tell?",
-    "answer": "One total figure, no itemised list, and nobody else has been allowed to look at the damage."
+    "id": "digital-arrest",
+    "prompt": "A uniformed 'officer' on a video call says a parcel in your name was seized, reads out your PAN, and tells you to stay on camera, tell no one and move your savings to a 'verification account'. What is the tell?",
+    "answer": "Any demand to stay on the line, stay on camera, or tell nobody is the attack itself."
   },
   "quiz": [
     {
-      "question": "A 'CBI officer' on a video call says you are under digital arrest and must stay on camera and tell no one. What is the tell?",
+      "question": "A ₹20 logo-printed carry bag appears on your bill without anyone offering it. What is the tell?",
       "options": [
-        "He knows your PAN number",
-        "He is in uniform with a station behind him",
-        "Any demand to stay on the line, stay on camera, or tell nobody is the attack itself",
-        "The case number sounds official"
-      ],
-      "answer": 2,
-      "why": "There is no digital arrest in Indian law. Isolation is the engine of the scam; breaking it ends it."
-    },
-    {
-      "question": "Which number do you call to report a cyber-fraud like a fake digital arrest?",
-      "options": [
-        "100",
-        "1930",
-        "112",
-        "1098"
+        "The bag is good quality",
+        "A small charge that appears on the bill without being offered first is counting on you not checking",
+        "The store is busy",
+        "The amount is under ₹50"
       ],
       "answer": 1,
-      "why": "1930 is the cyber-fraud helpline; you can also report at cybercrime.gov.in, ideally from a different phone."
+      "why": "Small add-ons rely on objecting feeling costlier than the charge. Read the bill before you pay."
     },
     {
-      "question": "What are the Bengaluru Jatre finale traffic restriction hours on CBD roads today, per Deccan Herald?",
+      "question": "Per The Times of India, what did a Republic Day (26 January) flight cost compared with 17 January when checked three months ahead?",
       "options": [
-        "06:00 to 10:00",
-        "10:00 to 14:00",
-        "14:00 to 22:00",
-        "All day"
+        "₹6,674 against ₹7,764",
+        "₹7,764 against ₹6,674",
+        "The same price",
+        "₹10,000 against ₹6,674"
+      ],
+      "answer": 0,
+      "why": "The long-weekend date was cheaper than an ordinary January day; Christmas week costs 7.2% more."
+    },
+    {
+      "question": "In the Nibav home lift case, what did the consumer commission order?",
+      "options": [
+        "No refund, since the buyer cancelled",
+        "Full ₹15.1 lakh refund",
+        "₹3.02 lakh refund with 8% interest and ₹10,000 costs",
+        "Installation without structural changes"
       ],
       "answer": 2,
-      "why": "Restrictions run 14:00 to 22:00, with K.R. Road closed and a parking ban."
+      "why": "The buyer had paid ₹4.53 lakh advance and cancelled after a ₹2 lakh structural-change demand."
     },
     {
-      "question": "How many flights were delayed at Bengaluru airport on Saturday due to low visibility, per Deccan Herald?",
+      "question": "Barrier-free tolling is coming to three plazas on the Hyderabad–Bengaluru highway. What should you check before driving it?",
       "options": [
-        "23",
-        "58",
-        "73",
-        "130"
-      ],
-      "answer": 2,
-      "why": "73 flights were delayed on Saturday, after 58 on Thursday. Early slots are the ones fog hits."
-    },
-    {
-      "question": "Induced demand: what happens when a road is widened to fix congestion?",
-      "options": [
-        "Congestion falls permanently",
-        "New trips appear and fill the capacity, so congestion returns with more vehicles",
-        "Public transport use rises",
-        "Traffic shifts to other cities"
+        "Carry exact cash for the booth",
+        "That your FASTag is active and topped up",
+        "Your driving licence renewal date",
+        "Nothing changes"
       ],
       "answer": 1,
-      "why": "Suppressed demand returns once a route gets easier. Ask what was suppressed and what happens when it comes back."
+      "why": "With no barrier or booth, the tag is how you pay."
+    },
+    {
+      "question": "'The record wins': what is the test to ask in any dealing?",
+      "options": [
+        "Who is morally right?",
+        "Who has the bigger lawyer?",
+        "If this goes wrong, what record will I be able to show, and who holds it?",
+        "How fast can I complain?"
+      ],
+      "answer": 2,
+      "why": "Commissions, banks and insurers decide on what each side can show, so create your own record while it is easy."
     }
   ]
 }
