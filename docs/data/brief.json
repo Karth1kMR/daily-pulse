@@ -1,142 +1,148 @@
 {
-  "date": "2026-12-12",
-  "edition": "evening",
+  "date": "2026-12-13",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-12T19:40:18+05:30",
+  "generated_at": "2026-12-13T07:33:16+05:30",
   "read_seconds": 80,
-  "weather": null,
+  "weather": {
+    "now_c": 16.6,
+    "condition": "Foggy",
+    "high_c": 30.6,
+    "low_c": 16.1,
+    "rain_chance_pct": 0,
+    "tip": "Foggy and 17°C this morning, a dry 31°C by afternoon. Fog delays hit the early flights, so check status before leaving; from 14:00 the Jatre closures take over the CBD, and the clear, rain-free night is the one to look up for the Geminids."
+  },
   "edge": {
-    "id": "repair-estimate-lump-sum",
-    "category": "Leverage",
-    "title": "The repair bill you can't check",
-    "setup": "After a crash in the rain, your car is towed to the nearest authorised workshop. By evening you get a single figure by phone, a very large one, with the advice that it is the only way to restore the car. The garage knows what is broken. You do not, and the car is already on its lift.",
-    "tell": "One total figure, no itemised list, and nobody else has been allowed to look at the damage.",
+    "id": "digital-arrest",
+    "category": "Pressure play",
+    "title": "The police do not hold you on video",
+    "setup": "A call: a parcel in your name held at Mumbai customs, contents illegal. Transferred to a 'CBI officer' in uniform on video, a station behind him, a case number, your real PAN read back. You are told it's a sealed probe — tell no one, stay on camera, and 'verify' your funds in a government escrow account while they clear your name.",
+    "tell": "Any demand to stay on the line, stay on camera, or tell nobody is the attack itself.",
     "move": [
-      "Ask for the estimate in writing, itemised by part and labour, and keep photos of the damage yourself.",
-      "If the car is insured, inform the insurer before repairs begin so its surveyor can assess the damage; do not authorise work on the strength of a phone figure.",
-      "Get a second estimate from another workshop for the same itemised list. The gap between two quotes is the information.",
-      "Do not sign a blank or lump-sum work authorisation, and ask for replaced parts back."
+      "Hang up. Nothing lawful ever requires your continuous presence on a video call.",
+      "Call 1930 (cyber-fraud) or report at cybercrime.gov.in from a different phone.",
+      "Tell one family member immediately — isolation is the only thing making this work."
     ],
-    "why": "The workshop knows the true cost and you know only what it tells you, so a single unverifiable number can be as high as your fear allows. Itemising and a second pair of eyes turn a claim into something checkable. When you can't judge the price, you can still force the seller to make it comparable.",
-    "variants": "Same shape: a hospital package quoted as one figure, a flat-renovation contractor's lump sum, an appliance 'beyond repair' verdict from the only service centre you called.",
+    "why": "There is no such thing as a digital arrest in Indian law. Police act with physical summons and paperwork. The entire scam is an isolation engine: uniform supplies authority, secrecy removes anyone who'd say 'that isn't a thing', and the clock removes your ability to check.",
+    "variants": "Same shape: 'your SIM is being used in a crime', fake TRAI disconnection calls, 'your son is in custody' ransom calls.",
     "scenario": {
-      "question": "Your scooter is towed to the only service centre nearby after a skid. That evening the advisor calls: '₹38,000, the whole front assembly has to go, shall we start tonight so you get it by Monday?' You have not seen the damage and have no written estimate. What do you do?",
+      "question": "Sunday afternoon, a video call: a man in police uniform says a parcel in your name with illegal contents was seized, reads out your real PAN, and says you are under 'digital arrest'. You must stay on camera, tell no one, and move your savings to a 'verification account' until you are cleared. What do you do?",
       "choices": [
         {
-          "text": "Ask for an itemised written estimate by part and labour with photos, tell your insurer before any work starts, and get a second quote on the same list.",
+          "text": "End the call, tell a family member straight away, and report it on 1930 or cybercrime.gov.in from another phone.",
           "verdict": "best"
         },
         {
-          "text": "Say yes on the phone so it is ready by Monday; an authorised centre would not overcharge.",
+          "text": "Stay on the call and transfer the money; they knew your PAN, so the case must be real, and you will get it back once cleared.",
           "verdict": "trap"
         },
         {
-          "text": "Haggle the total down to ₹30,000 over the phone and approve it.",
+          "text": "Stay on camera but refuse to pay, and keep arguing until they let you go.",
           "verdict": "trap"
         }
       ]
     }
   },
   "lens": {
-    "id": "asymmetric-information",
-    "name": "Asymmetric information",
-    "one_line": "When one side knows much more than the other, the market degrades toward the worse goods.",
-    "detail": "If buyers can't tell good used cars from bad, they offer an average price. Owners of genuinely good cars refuse to sell at that price and leave the market, so the average quality drops, so the price drops further. Quality collapses — not from dishonesty, but from unverifiability. Every real fix is a verification mechanism: warranties, certification, inspection, reputation.",
+    "id": "induced-demand",
+    "name": "Induced demand",
+    "one_line": "Adding road capacity creates new trips that fill it, so congestion returns at a higher throughput.",
+    "detail": "People who had given up on a route — shifted their timing, taken transit, moved closer — return once it gets easier. The new lane doesn't serve the old traffic; it reveals suppressed demand that was always there. Measured honestly, travel time often lands back where it started within a few years, now with more vehicles.",
     "elsewhere": [
-      "Freelance marketplaces race to the bottom without reviews.",
-      "Insurance pools get sicker when only the sick buy in.",
-      "A degree works partly as a costly signal of something an employer can't directly see."
+      "Build more parking and more people drive in.",
+      "Add engineers to a late project and the scope expands to absorb them.",
+      "Widen a hospital's OPD and the waiting room refills."
     ],
-    "test": "What can the other side see that I can't — and what would make it visible?",
-    "today": "The Times of India reports a Bengaluru woman put ₹9.07 lakh into a WhatsApp 'daily commission' scheme using Meesho's name; the platform showed her ₹16.34 lakh in returns but blocked withdrawals, and a consumer commission has ordered a refund with 9% interest. The balance on screen was the only thing she could see, and the operator controlled it completely. The test is simple: the only number that counts is money that has actually reached your bank account."
+    "test": "When someone promises more capacity will fix congestion, ask: what was suppressed, and what happens when it comes back?",
+    "today": "The Times of India reports that objections to the Greater Bengaluru Authority's plan for roads through lakes and parks closed with an extension unlikely. Induced demand says the new links will not mainly carry today's traffic; they will draw trips people currently avoid, and the congestion returns with more vehicles, while the lake or park does not come back. The useful question for any such plan is what suppressed demand it releases, and what it permanently gives up to do so."
   },
   "moved": [
     {
       "tag": "Commute",
-      "what": "Dense fog delayed 75 flights and forced one diversion at Bengaluru airport, The Times of India reports, the second straight day of disruption after 53 flights were hit earlier, per The Hindu.",
-      "so_what": "If you are flying out early tomorrow, check your flight status before you leave home and keep your airline's app notifications on; early-morning slots are the ones fog hits, so don't book a tight onward connection off them this week."
+      "what": "The Bengaluru Jatre finale brings traffic restrictions on central business district roads from 14:00 to 22:00 today, with K.R. Road closed and a parking ban, per Deccan Herald and The Bengaluru Live. Kiran Mazumdar-Shaw has already flagged chaos from the closures, Vartha Bharati reports.",
+      "so_what": "If you need to cross the CBD this afternoon or evening, take the metro or plan a route round it; do not plan to drive and park in the centre between 14:00 and 22:00."
     },
     {
-      "tag": "Worth knowing",
-      "what": "Bengaluru airport begins its Terminal 2 expansion and simultaneous runway operations on 15 December, Deccan Herald reports.",
-      "so_what": "If you fly after Tuesday, recheck which terminal your airline departs from on the day and allow a little extra time for the first days of the changeover."
+      "tag": "Commute",
+      "what": "Low visibility delayed 73 flights at Kempegowda International Airport on Saturday, Deccan Herald reports, after The New Indian Express called Thursday's fog that delayed 58 flights 'unprecedented'. It is foggy again this morning.",
+      "so_what": "If you fly this week on an early slot, check your flight status before leaving home and avoid a tight onward connection; the morning departures are the ones taking the hit."
     },
     {
-      "tag": "Money",
-      "what": "A Bengaluru woman lost ₹9.07 lakh to WhatsApp messages promising daily commissions through the Meesho app; the dashboard showed ₹16.34 lakh but withdrawals were blocked. A consumer commission has ordered a refund with 9% interest, The Times of India reports.",
-      "so_what": "Any message paying you commission for 'tasks' or orders is the scam, whatever brand it uses. If you have already lost money this way, file at the cyber helpline 1930 and keep every chat and payment record; this ruling shows the consumer commission is a route worth trying."
-    },
-    {
-      "tag": "Money",
-      "what": "The US has raised the wage floors for H-1B visas, The Economic Times reports, so sponsoring a foreign worker will cost employers more.",
-      "so_what": "If a US move is in your plan, a higher floor makes junior and mid-level sponsorships harder to justify. Ask your manager or recruiter now how the new floor affects your level before you count on a transfer."
+      "tag": "Your record",
+      "what": "India has tightened SIM-binding rules for messaging apps such as WhatsApp, Reuters reports, tying an account more closely to the SIM it is registered on.",
+      "so_what": "Keep the SIM your WhatsApp is registered on active and in your phone. Any message asking you to share a verification code to 'comply with the new rule' is a takeover attempt, not a compliance step."
     },
     {
       "tag": "Worth booking",
-      "what": "The Bangalore Literature Festival has expanded to a three-day showcase and opened on Friday, per The New Indian Express and The Hindu.",
-      "so_what": "If you meant to go, the weekend is the window; check the festival schedule tonight and pick the sessions before you set out."
+      "what": "The Geminid meteor shower is lighting up Bengaluru's night sky, The Times of India reports, and tonight's forecast shows no rain.",
+      "so_what": "Tonight is worth twenty minutes somewhere away from streetlights, after 22:00 when the Jatre crowds clear; give your eyes time to adjust and skip the phone screen."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "The Bangalore Literature Festival opened on Friday, The Hindu reports, and sessions were running through Saturday, per Deccan Herald and The Times of India.",
+      "so_what": "If you meant to go, check whether there are sessions today and go in the morning, before the 14:00 Jatre closures make the centre hard to cross."
     }
   ],
   "carry_over": {
-    "id": "guaranteed-returns-scheme",
-    "prompt": "A friend shows you months of on-time payouts from a scheme with a fixed, above-market monthly return and a signed agreement. What is the tell?",
-    "answer": "A return that is higher than the market and also guaranteed, paid out to you by recruiting more people like you."
+    "id": "repair-estimate-lump-sum",
+    "prompt": "Your car is towed after a crash and the workshop phones you one large repair figure, no list, saying work must start tonight. What is the tell?",
+    "answer": "One total figure, no itemised list, and nobody else has been allowed to look at the damage."
   },
   "quiz": [
     {
-      "question": "A workshop phones you a single large repair figure for your car, with no itemised list. What is the tell?",
+      "question": "A 'CBI officer' on a video call says you are under digital arrest and must stay on camera and tell no one. What is the tell?",
       "options": [
-        "The workshop is authorised",
-        "One total figure, no itemised list, and nobody else has been allowed to look at the damage",
-        "The repair will take several days",
-        "The figure is high"
-      ],
-      "answer": 1,
-      "why": "A single unverifiable number can be as high as your fear allows; itemising and a second estimate make it checkable."
-    },
-    {
-      "question": "If your car is insured and needs repairs after a crash, when should you inform the insurer?",
-      "options": [
-        "After the repair is finished",
-        "Only if the bill is above ₹50,000",
-        "Before repairs begin, so its surveyor can assess the damage",
-        "Never; the workshop handles it"
+        "He knows your PAN number",
+        "He is in uniform with a station behind him",
+        "Any demand to stay on the line, stay on camera, or tell nobody is the attack itself",
+        "The case number sounds official"
       ],
       "answer": 2,
-      "why": "Telling the insurer before work starts lets its surveyor assess the damage; do not authorise work on a phone figure."
+      "why": "There is no digital arrest in Indian law. Isolation is the engine of the scam; breaking it ends it."
     },
     {
-      "question": "In the Meesho-branded WhatsApp scheme reported by The Times of India, what returns did the platform display?",
+      "question": "Which number do you call to report a cyber-fraud like a fake digital arrest?",
       "options": [
-        "₹9.07 lakh",
-        "₹16.34 lakh",
-        "₹1.63 lakh",
-        "₹90.7 lakh"
+        "100",
+        "1930",
+        "112",
+        "1098"
       ],
       "answer": 1,
-      "why": "It showed ₹16.34 lakh against ₹9.07 lakh invested, but blocked withdrawals. A number only the operator controls is not money."
+      "why": "1930 is the cyber-fraud helpline; you can also report at cybercrime.gov.in, ideally from a different phone."
     },
     {
-      "question": "How many flights were delayed at Bengaluru airport as fog continued, per The Times of India?",
+      "question": "What are the Bengaluru Jatre finale traffic restriction hours on CBD roads today, per Deccan Herald?",
       "options": [
-        "15",
-        "35",
-        "75",
-        "150"
+        "06:00 to 10:00",
+        "10:00 to 14:00",
+        "14:00 to 22:00",
+        "All day"
       ],
       "answer": 2,
-      "why": "75 flights were delayed and one diverted, the second day of fog disruption."
+      "why": "Restrictions run 14:00 to 22:00, with K.R. Road closed and a parking ban."
     },
     {
-      "question": "Asymmetric information: what is the test question?",
+      "question": "How many flights were delayed at Bengaluru airport on Saturday due to low visibility, per Deccan Herald?",
       "options": [
-        "Is this cheaper than last time?",
-        "What can the other side see that I can't, and what would make it visible?",
-        "Who recommended it?",
-        "How many people have already bought it?"
+        "23",
+        "58",
+        "73",
+        "130"
+      ],
+      "answer": 2,
+      "why": "73 flights were delayed on Saturday, after 58 on Thursday. Early slots are the ones fog hits."
+    },
+    {
+      "question": "Induced demand: what happens when a road is widened to fix congestion?",
+      "options": [
+        "Congestion falls permanently",
+        "New trips appear and fill the capacity, so congestion returns with more vehicles",
+        "Public transport use rises",
+        "Traffic shifts to other cities"
       ],
       "answer": 1,
-      "why": "Every real fix is a verification mechanism: an itemised estimate, an inspection, a withdrawal that actually reaches your bank."
+      "why": "Suppressed demand returns once a route gets easier. Ask what was suppressed and what happens when it comes back."
     }
   ]
 }

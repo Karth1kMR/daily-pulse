@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-13",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-13T07:33:16+05:30",
+  "read_seconds": 80,
+  "weather": {
+    "now_c": 16.6,
+    "condition": "Foggy",
+    "high_c": 30.6,
+    "low_c": 16.1,
+    "rain_chance_pct": 0,
+    "tip": "Foggy and 17°C this morning, a dry 31°C by afternoon. Fog delays hit the early flights, so check status before leaving; from 14:00 the Jatre closures take over the CBD, and the clear, rain-free night is the one to look up for the Geminids."
+  },
+  "edge": {
+    "id": "digital-arrest",
+    "category": "Pressure play",
+    "title": "The police do not hold you on video",
+    "setup": "A call: a parcel in your name held at Mumbai customs, contents illegal. Transferred to a 'CBI officer' in uniform on video, a station behind him, a case number, your real PAN read back. You are told it's a sealed probe — tell no one, stay on camera, and 'verify' your funds in a government escrow account while they clear your name.",
+    "tell": "Any demand to stay on the line, stay on camera, or tell nobody is the attack itself.",
+    "move": [
+      "Hang up. Nothing lawful ever requires your continuous presence on a video call.",
+      "Call 1930 (cyber-fraud) or report at cybercrime.gov.in from a different phone.",
+      "Tell one family member immediately — isolation is the only thing making this work."
+    ],
+    "why": "There is no such thing as a digital arrest in Indian law. Police act with physical summons and paperwork. The entire scam is an isolation engine: uniform supplies authority, secrecy removes anyone who'd say 'that isn't a thing', and the clock removes your ability to check.",
+    "variants": "Same shape: 'your SIM is being used in a crime', fake TRAI disconnection calls, 'your son is in custody' ransom calls.",
+    "scenario": {
+      "question": "Sunday afternoon, a video call: a man in police uniform says a parcel in your name with illegal contents was seized, reads out your real PAN, and says you are under 'digital arrest'. You must stay on camera, tell no one, and move your savings to a 'verification account' until you are cleared. What do you do?",
+      "choices": [
+        {
+          "text": "End the call, tell a family member straight away, and report it on 1930 or cybercrime.gov.in from another phone.",
+          "verdict": "best"
+        },
+        {
+          "text": "Stay on the call and transfer the money; they knew your PAN, so the case must be real, and you will get it back once cleared.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Stay on camera but refuse to pay, and keep arguing until they let you go.",
+          "verdict": "trap"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "induced-demand",
+    "name": "Induced demand",
+    "one_line": "Adding road capacity creates new trips that fill it, so congestion returns at a higher throughput.",
+    "detail": "People who had given up on a route — shifted their timing, taken transit, moved closer — return once it gets easier. The new lane doesn't serve the old traffic; it reveals suppressed demand that was always there. Measured honestly, travel time often lands back where it started within a few years, now with more vehicles.",
+    "elsewhere": [
+      "Build more parking and more people drive in.",
+      "Add engineers to a late project and the scope expands to absorb them.",
+      "Widen a hospital's OPD and the waiting room refills."
+    ],
+    "test": "When someone promises more capacity will fix congestion, ask: what was suppressed, and what happens when it comes back?",
+    "today": "The Times of India reports that objections to the Greater Bengaluru Authority's plan for roads through lakes and parks closed with an extension unlikely. Induced demand says the new links will not mainly carry today's traffic; they will draw trips people currently avoid, and the congestion returns with more vehicles, while the lake or park does not come back. The useful question for any such plan is what suppressed demand it releases, and what it permanently gives up to do so."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "The Bengaluru Jatre finale brings traffic restrictions on central business district roads from 14:00 to 22:00 today, with K.R. Road closed and a parking ban, per Deccan Herald and The Bengaluru Live. Kiran Mazumdar-Shaw has already flagged chaos from the closures, Vartha Bharati reports.",
+      "so_what": "If you need to cross the CBD this afternoon or evening, take the metro or plan a route round it; do not plan to drive and park in the centre between 14:00 and 22:00."
+    },
+    {
+      "tag": "Commute",
+      "what": "Low visibility delayed 73 flights at Kempegowda International Airport on Saturday, Deccan Herald reports, after The New Indian Express called Thursday's fog that delayed 58 flights 'unprecedented'. It is foggy again this morning.",
+      "so_what": "If you fly this week on an early slot, check your flight status before leaving home and avoid a tight onward connection; the morning departures are the ones taking the hit."
+    },
+    {
+      "tag": "Your record",
+      "what": "India has tightened SIM-binding rules for messaging apps such as WhatsApp, Reuters reports, tying an account more closely to the SIM it is registered on.",
+      "so_what": "Keep the SIM your WhatsApp is registered on active and in your phone. Any message asking you to share a verification code to 'comply with the new rule' is a takeover attempt, not a compliance step."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "The Geminid meteor shower is lighting up Bengaluru's night sky, The Times of India reports, and tonight's forecast shows no rain.",
+      "so_what": "Tonight is worth twenty minutes somewhere away from streetlights, after 22:00 when the Jatre crowds clear; give your eyes time to adjust and skip the phone screen."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "The Bangalore Literature Festival opened on Friday, The Hindu reports, and sessions were running through Saturday, per Deccan Herald and The Times of India.",
+      "so_what": "If you meant to go, check whether there are sessions today and go in the morning, before the 14:00 Jatre closures make the centre hard to cross."
+    }
+  ],
+  "carry_over": {
+    "id": "repair-estimate-lump-sum",
+    "prompt": "Your car is towed after a crash and the workshop phones you one large repair figure, no list, saying work must start tonight. What is the tell?",
+    "answer": "One total figure, no itemised list, and nobody else has been allowed to look at the damage."
+  },
+  "quiz": [
+    {
+      "question": "A 'CBI officer' on a video call says you are under digital arrest and must stay on camera and tell no one. What is the tell?",
+      "options": [
+        "He knows your PAN number",
+        "He is in uniform with a station behind him",
+        "Any demand to stay on the line, stay on camera, or tell nobody is the attack itself",
+        "The case number sounds official"
+      ],
+      "answer": 2,
+      "why": "There is no digital arrest in Indian law. Isolation is the engine of the scam; breaking it ends it."
+    },
+    {
+      "question": "Which number do you call to report a cyber-fraud like a fake digital arrest?",
+      "options": [
+        "100",
+        "1930",
+        "112",
+        "1098"
+      ],
+      "answer": 1,
+      "why": "1930 is the cyber-fraud helpline; you can also report at cybercrime.gov.in, ideally from a different phone."
+    },
+    {
+      "question": "What are the Bengaluru Jatre finale traffic restriction hours on CBD roads today, per Deccan Herald?",
+      "options": [
+        "06:00 to 10:00",
+        "10:00 to 14:00",
+        "14:00 to 22:00",
+        "All day"
+      ],
+      "answer": 2,
+      "why": "Restrictions run 14:00 to 22:00, with K.R. Road closed and a parking ban."
+    },
+    {
+      "question": "How many flights were delayed at Bengaluru airport on Saturday due to low visibility, per Deccan Herald?",
+      "options": [
+        "23",
+        "58",
+        "73",
+        "130"
+      ],
+      "answer": 2,
+      "why": "73 flights were delayed on Saturday, after 58 on Thursday. Early slots are the ones fog hits."
+    },
+    {
+      "question": "Induced demand: what happens when a road is widened to fix congestion?",
+      "options": [
+        "Congestion falls permanently",
+        "New trips appear and fill the capacity, so congestion returns with more vehicles",
+        "Public transport use rises",
+        "Traffic shifts to other cities"
+      ],
+      "answer": 1,
+      "why": "Suppressed demand returns once a route gets easier. Ask what was suppressed and what happens when it comes back."
+    }
+  ]
+}
