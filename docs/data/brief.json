@@ -1,144 +1,148 @@
 {
   "date": "2026-12-14",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-14T07:40:00+05:30",
-  "read_seconds": 80,
+  "generated_at": "2026-12-14T19:40:00+05:30",
+  "read_seconds": 85,
   "weather": {
-    "now_c": 19.1,
-    "condition": "Foggy",
-    "high_c": 31.4,
+    "now_c": 27.3,
+    "condition": "Overcast",
+    "high_c": 31.1,
     "low_c": 18.8,
     "rain_chance_pct": 0,
-    "tip": "Foggy at 19°C now, clearing to a dry 31°C. Fog has delayed dozens of flights at the airport on recent mornings, and IndiGo has cancellations from the Microsoft outage, so check your flight in the app before you leave."
+    "tip": "Overcast and dry at 27°C, dropping to about 19°C overnight, the same low as this morning's fog. If you fly early tomorrow, check the flight in the airline's app before leaving, and handle any cancellation there rather than with a caller."
   },
   "edge": {
-    "id": "fake-refund-link",
+    "id": "coop-society-fd",
     "category": "Money trap",
-    "title": "The refund that costs you",
-    "setup": "A flight is cancelled, a delivery arrives damaged, or an order goes wrong. Within minutes someone calls or messages, sounding like customer care, and offers an instant refund. To process it, they ask you to scan a QR, tap a link, approve a request, or install an app so they can 'see the problem'. Mass cancellations, like IndiGo's this morning, give this script a ready-made audience.",
-    "tell": "A refund asked you to do something with your PIN, your OTP, a QR or your screen. Money coming in never needs any of these.",
+    "title": "The deposit that isn't in a bank",
+    "anchor": "A Bengaluru woman put ₹4 lakh into five FDs with a co-operative society, which repaid ₹3 lakh and withheld the rest citing a cash crunch; the consumer commission has ordered ₹1.12 lakh with 12% interest and ₹20,000 compensation, The Times of India reports.",
+    "setup": "A neighbour recommends a 'co-operative' that pays about a point more than bank FDs, with a neat receipt, a friendly office near the market and a name that sounds like a bank. You can open the FD in ten minutes with a cheque. Nothing about it looks different from the branch you already use.",
+    "tell": "The name on the receipt says 'society' or 'credit co-operative', not a bank licensed by the RBI.",
     "move": [
-      "Hang up and go to the app or website yourself. Refunds appear in your original payment method without you approving anything.",
-      "Never enter your UPI PIN or an OTP to 'receive' money. A PIN screen means money is leaving your account.",
-      "Never install a screen-sharing or 'support' app at a caller's request; it shows them your banking screens and OTPs.",
-      "If money has gone, call your bank immediately and report on 1930 or cybercrime.gov.in the same day."
+      "Before depositing, check that the institution is a licensed bank, not a society. Look it up on the RBI's list of banks.",
+      "If it is a society, treat the money as unprotected by the bank deposit insurance and put in only what you could wait years to recover.",
+      "Keep the receipt and pay by cheque or transfer. If maturity is refused, complain in writing early and ask where a consumer or co-operative registrar complaint can be filed."
     ],
-    "why": "The scammer needs you to authorise the payment, because only you can. So the con reframes sending as receiving and puts a plausible reason, a damaged parcel, in front of a moment when you are already annoyed. The detection rule works for any version: receiving never needs your action on a payment screen.",
-    "variants": "Same shape: cashback links, wrong-delivery refunds, 'excess payment' return requests, KYC-update refunds.",
+    "why": "A higher rate is the price of weaker protection, but the receipt looks the same either way, so the risk is invisible until maturity. The check is about what the institution is, not how it looks or how many neighbours use it. It works on any deposit scheme.",
+    "variants": "Same shape: the chit fund with a registered-sounding name, the 'nidhi' that offers monthly interest, the builder's 'deposit scheme' sold as an FD.",
     "scenario": {
-      "question": "Your IndiGo flight was among those cancelled after the Microsoft outage. Ten minutes later a 'refund desk' calls, knows your route, and sends a QR to scan so the fare can be credited instantly. What do you do?",
+      "question": "A friendly 'credit co-operative' near the market offers about a point more than your bank FD. The receipt looks like a bank's and you could open a deposit with a cheque in ten minutes. What do you do?",
       "choices": [
         {
-          "text": "Hang up, open the airline's own app or website, and choose refund or rescheduling there. The refund goes back to the original payment method without you approving anything.",
+          "text": "Read the name on the receipt first. If it says 'society' or 'credit co-operative' rather than a bank on the RBI's list, skip it or put in only money you could wait years to recover, and pay by cheque or transfer.",
           "verdict": "best"
         },
         {
-          "text": "Scan the QR and enter your UPI PIN; they already know your route, so it must be the airline.",
+          "text": "Move your whole FD across for the extra point; neighbours have banked there for years.",
           "verdict": "trap"
         },
         {
-          "text": "Install the 'support' app they suggest so they can process it faster.",
+          "text": "Pay in cash to keep it simple; the receipt is proof enough.",
           "verdict": "trap"
+        },
+        {
+          "text": "Put in a small amount for a year to test it before deciding.",
+          "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "base-rates",
-    "name": "Base rates",
-    "one_line": "How common something is in general tells you more than how vivid this particular case is.",
-    "detail": "A horrifying story about one crime says nothing about whether crime rose. Your sense of risk is built almost entirely from stories, and stories are selected for how striking they are, not how typical. The corrective is boring and effective: before reacting, ask what the denominator is.",
+    "id": "seams",
+    "name": "Problems live at the seams",
+    "one_line": "When one system is split into several, the work that falls between the pieces is the work most likely to go undone.",
+    "detail": "Inside each unit, someone owns the job. At the boundary between units, everyone can reasonably say it belongs to the other side, and handovers are where files, calls and responsibility get dropped. Splitting a big organisation usually makes each piece easier to run and the joins harder to manage. So the question about any reorganisation is not whether the pieces are better, but who owns the cases that cross them.",
     "elsewhere": [
-      "A startup founder's biography is a sample of one from a pool with a 90% failure rate.",
-      "A rare drug side-effect reported in the news, against how many prescriptions.",
-      "Plane crash coverage versus the per-kilometre fatality rate."
+      "A road dug up by one utility and left unrepaired because resurfacing belongs to another.",
+      "A complaint bounced between a building's developer, its association and the civic body.",
+      "A hospital bill disputed between the insurer and the TPA, each pointing at the other."
     ],
-    "test": "Out of how many? If you can't name the denominator, you don't yet have information — you have an anecdote.",
-    "today": "The New Indian Express reports that Bengaluru trails only Delhi in road accident deaths, a day after four Bengaluru dental college students were killed when their car hit a bus in Tumakuru district, The Hindu reports. The ranking is a raw count, and both cities are among the largest in India, so before reading it as Bengaluru's roads being uniquely deadly, ask deaths per how many people, vehicles or kilometres. The denominator does not make any death smaller; it tells you where the risk actually concentrates, and so what to change on your own trips."
+    "test": "If this goes wrong, which two offices will each say it belongs to the other?",
+    "today": "The Hindu reports 74 flights at Bengaluru were affected by the Microsoft outage and bad weather, and The New Indian Express counts 27 IndiGo cancellations here. The failure sat at the seam between an airline and its cloud provider, but your ticket is a contract with the airline alone, so the refund or rebooking is the airline's to give whoever's system broke. The same seam shows up in today's consumer rulings, where buyers paid for 'Dr Fixit' waterproofing and 'Samsung' lights: the brand was on the pitch, but the commission held the people who took the money to account."
   },
   "moved": [
     {
-      "tag": "Commute",
-      "what": "IndiGo cancelled over 230 flights after a global Microsoft outage hit its operations, and is offering refunds and rescheduling, The Times of India reports.",
-      "so_what": "If you fly IndiGo today, check your flight status in the app before leaving for the airport, and take any refund or rebooking only through the app or website. Ignore anyone who calls to 'process' it for you."
+      "tag": "Prices",
+      "what": "Picking the cheapest day of the week saves about ₹1,187 on a typical route for last-minute flyers but only ₹105 for those booking three months ahead, The Times of India reports.",
+      "so_what": "If you are still booking Christmas or New Year flights, date flexibility is now worth real money. Check fares a day either side before you pay."
     },
     {
-      "tag": "Commute",
-      "what": "Low visibility delayed 73 flights at Kempegowda International Airport on Saturday, Deccan Herald reports, after 58 were delayed by what The New Indian Express called 'unprecedented' fog on Thursday. It is foggy again this morning.",
-      "so_what": "Early-morning departures are the ones fog hits. If you fly before mid-morning this week, check status before you set out and leave room for a late departure in any onward plan."
+      "tag": "Your record",
+      "what": "Bengaluru consumer commissions ordered refunds with interest and compensation in two cases The Times of India reports: ₹59,200 paid to a waterproofing contractor whose workers abandoned the job, and ₹56,000 for an LED signboard with a 3-year warranty whose letters peeled within two months.",
+      "so_what": "For home repairs and fittings, keep the invoice, the warranty card and every complaint in writing. That paper is what turned these losses into refunds."
     },
     {
-      "tag": "Money",
-      "what": "Two-wheelers are to be exempted from toll charges at the Electronics City flyover, Deccan Herald reports.",
-      "so_what": "If you ride the flyover daily, this is a recurring saving. The report does not give a start date here, so check the next toll receipt or the FASTag debit before assuming it has started."
+      "tag": "Civic",
+      "what": "The Supreme Court pulled up the Karnataka State Election Commission over delayed Bengaluru civic polls, seeking a schedule by 16 December and an undertaking to hold them by February, per Telegraph India and Deccan Herald.",
+      "so_what": "Elections for your ward could come within weeks of the schedule. Check now that your name is on the voter list at your current address; fixing it late is harder."
     },
     {
-      "tag": "Worth booking",
-      "what": "South Central Railway will run Christmas special trains between Charlapalli (Hyderabad) and Bengaluru Cantonment, Deccan Chronicle reports.",
-      "so_what": "If you are travelling to Hyderabad over Christmas and regular trains are waitlisted, search for the specials on IRCTC now; special-train berths fill fast once listed."
+      "tag": "Safety",
+      "what": "Bengaluru recorded 999 road deaths in 2025, with over-speeding linked to 904 of them, The Hindu reports.",
+      "so_what": "Speed, not potholes, is the factor in nine of ten deaths. On late-night cab or bike-taxi rides on fast stretches, asking the driver to slow down is the request most likely to matter."
     }
   ],
   "carry_over": {
-    "id": "branded-carry-bag",
-    "prompt": "At a busy billing counter, a ₹20 carry bag printed with the store's logo appears on your bill though nobody offered it. What is the tell?",
-    "answer": "A small charge that appears on the bill without being offered first is counting on you not checking."
+    "id": "fake-refund-link",
+    "prompt": "Your flight is cancelled and minutes later a 'refund desk' calls, knows your route, and asks you to scan a QR to get your money back. What is the tell?",
+    "answer": "A refund asked you to do something with your PIN, your OTP, a QR or your screen. Money coming in never needs any of these."
   },
   "quiz": [
     {
-      "question": "A caller offers to refund your cancelled flight and asks you to scan a QR. What is the tell?",
+      "question": "A co-operative offers a point more than your bank FD. What is the tell?",
       "options": [
-        "They know your route",
-        "A refund asked you to do something with your PIN, your OTP, a QR or your screen. Money coming in never needs any of these.",
-        "They called quickly",
-        "The amount is correct"
+        "The office looks small",
+        "The name on the receipt says 'society' or 'credit co-operative', not a bank licensed by the RBI.",
+        "The rate is under 10%",
+        "Neighbours use it"
       ],
       "answer": 1,
-      "why": "Only you can authorise a payment out, so the con reframes sending as receiving."
+      "why": "A higher rate buys weaker protection, and the receipt looks the same either way."
     },
     {
-      "question": "Per The Times of India, how many IndiGo flights were cancelled after the global Microsoft outage?",
+      "question": "Per The Times of India, how much does the cheapest weekday save a last-minute flyer on a typical route?",
       "options": [
-        "About 50",
-        "Over 230",
-        "Over 1,000",
-        "None; only delays"
-      ],
-      "answer": 1,
-      "why": "Over 230 cancellations, with refunds and rescheduling offered."
-    },
-    {
-      "question": "How many flights did low visibility delay at Bengaluru airport on Saturday, per Deccan Herald?",
-      "options": [
-        "23",
-        "58",
-        "73",
-        "130"
+        "₹105",
+        "₹500",
+        "₹1,187",
+        "₹3,000"
       ],
       "answer": 2,
-      "why": "73 on Saturday, after 58 on Thursday."
+      "why": "About ₹1,187 close to departure, versus only ₹105 when booking three months ahead."
     },
     {
-      "question": "Which vehicles are to be exempted from toll at the Electronics City flyover?",
+      "question": "By when has the Supreme Court sought a Bengaluru civic poll schedule from the State Election Commission?",
       "options": [
-        "Cars",
-        "Two-wheelers",
-        "Buses",
-        "Electric vehicles only"
+        "16 December",
+        "31 December",
+        "1 February",
+        "No date set"
       ],
-      "answer": 1,
-      "why": "Deccan Herald reports the exemption is for two-wheelers."
+      "answer": 0,
+      "why": "Telegraph India reports a schedule is sought by 16 December, with polls by February."
     },
     {
-      "question": "'Base rates': Bengaluru trails only Delhi in road accident deaths. What should you ask first?",
+      "question": "Of Bengaluru's 999 road deaths in 2025, how many were linked to over-speeding?",
       "options": [
-        "Who is to blame?",
-        "Out of how many people, vehicles or kilometres?",
-        "Which road was worst last week?",
-        "Is it worse than last year's headline?"
+        "about 300",
+        "about 500",
+        "904",
+        "all 999"
+      ],
+      "answer": 2,
+      "why": "The Hindu reports over-speeding was linked to 904 deaths."
+    },
+    {
+      "question": "'Problems live at the seams': IndiGo flights are cancelled because a cloud provider failed. Who owes you the refund?",
+      "options": [
+        "Microsoft",
+        "The airline you bought the ticket from",
+        "The airport",
+        "Nobody, it was an outage"
       ],
       "answer": 1,
-      "why": "Without the denominator, a ranking of raw counts mostly tells you which cities are biggest."
+      "why": "Your contract is with the airline, whoever's system broke."
     }
   ]
 }
