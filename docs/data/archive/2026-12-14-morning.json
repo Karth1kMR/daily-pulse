@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-14",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-14T07:40:00+05:30",
+  "read_seconds": 80,
+  "weather": {
+    "now_c": 19.1,
+    "condition": "Foggy",
+    "high_c": 31.4,
+    "low_c": 18.8,
+    "rain_chance_pct": 0,
+    "tip": "Foggy at 19°C now, clearing to a dry 31°C. Fog has delayed dozens of flights at the airport on recent mornings, and IndiGo has cancellations from the Microsoft outage, so check your flight in the app before you leave."
+  },
+  "edge": {
+    "id": "fake-refund-link",
+    "category": "Money trap",
+    "title": "The refund that costs you",
+    "setup": "A flight is cancelled, a delivery arrives damaged, or an order goes wrong. Within minutes someone calls or messages, sounding like customer care, and offers an instant refund. To process it, they ask you to scan a QR, tap a link, approve a request, or install an app so they can 'see the problem'. Mass cancellations, like IndiGo's this morning, give this script a ready-made audience.",
+    "tell": "A refund asked you to do something with your PIN, your OTP, a QR or your screen. Money coming in never needs any of these.",
+    "move": [
+      "Hang up and go to the app or website yourself. Refunds appear in your original payment method without you approving anything.",
+      "Never enter your UPI PIN or an OTP to 'receive' money. A PIN screen means money is leaving your account.",
+      "Never install a screen-sharing or 'support' app at a caller's request; it shows them your banking screens and OTPs.",
+      "If money has gone, call your bank immediately and report on 1930 or cybercrime.gov.in the same day."
+    ],
+    "why": "The scammer needs you to authorise the payment, because only you can. So the con reframes sending as receiving and puts a plausible reason, a damaged parcel, in front of a moment when you are already annoyed. The detection rule works for any version: receiving never needs your action on a payment screen.",
+    "variants": "Same shape: cashback links, wrong-delivery refunds, 'excess payment' return requests, KYC-update refunds.",
+    "scenario": {
+      "question": "Your IndiGo flight was among those cancelled after the Microsoft outage. Ten minutes later a 'refund desk' calls, knows your route, and sends a QR to scan so the fare can be credited instantly. What do you do?",
+      "choices": [
+        {
+          "text": "Hang up, open the airline's own app or website, and choose refund or rescheduling there. The refund goes back to the original payment method without you approving anything.",
+          "verdict": "best"
+        },
+        {
+          "text": "Scan the QR and enter your UPI PIN; they already know your route, so it must be the airline.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Install the 'support' app they suggest so they can process it faster.",
+          "verdict": "trap"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "base-rates",
+    "name": "Base rates",
+    "one_line": "How common something is in general tells you more than how vivid this particular case is.",
+    "detail": "A horrifying story about one crime says nothing about whether crime rose. Your sense of risk is built almost entirely from stories, and stories are selected for how striking they are, not how typical. The corrective is boring and effective: before reacting, ask what the denominator is.",
+    "elsewhere": [
+      "A startup founder's biography is a sample of one from a pool with a 90% failure rate.",
+      "A rare drug side-effect reported in the news, against how many prescriptions.",
+      "Plane crash coverage versus the per-kilometre fatality rate."
+    ],
+    "test": "Out of how many? If you can't name the denominator, you don't yet have information — you have an anecdote.",
+    "today": "The New Indian Express reports that Bengaluru trails only Delhi in road accident deaths, a day after four Bengaluru dental college students were killed when their car hit a bus in Tumakuru district, The Hindu reports. The ranking is a raw count, and both cities are among the largest in India, so before reading it as Bengaluru's roads being uniquely deadly, ask deaths per how many people, vehicles or kilometres. The denominator does not make any death smaller; it tells you where the risk actually concentrates, and so what to change on your own trips."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "IndiGo cancelled over 230 flights after a global Microsoft outage hit its operations, and is offering refunds and rescheduling, The Times of India reports.",
+      "so_what": "If you fly IndiGo today, check your flight status in the app before leaving for the airport, and take any refund or rebooking only through the app or website. Ignore anyone who calls to 'process' it for you."
+    },
+    {
+      "tag": "Commute",
+      "what": "Low visibility delayed 73 flights at Kempegowda International Airport on Saturday, Deccan Herald reports, after 58 were delayed by what The New Indian Express called 'unprecedented' fog on Thursday. It is foggy again this morning.",
+      "so_what": "Early-morning departures are the ones fog hits. If you fly before mid-morning this week, check status before you set out and leave room for a late departure in any onward plan."
+    },
+    {
+      "tag": "Money",
+      "what": "Two-wheelers are to be exempted from toll charges at the Electronics City flyover, Deccan Herald reports.",
+      "so_what": "If you ride the flyover daily, this is a recurring saving. The report does not give a start date here, so check the next toll receipt or the FASTag debit before assuming it has started."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "South Central Railway will run Christmas special trains between Charlapalli (Hyderabad) and Bengaluru Cantonment, Deccan Chronicle reports.",
+      "so_what": "If you are travelling to Hyderabad over Christmas and regular trains are waitlisted, search for the specials on IRCTC now; special-train berths fill fast once listed."
+    }
+  ],
+  "carry_over": {
+    "id": "branded-carry-bag",
+    "prompt": "At a busy billing counter, a ₹20 carry bag printed with the store's logo appears on your bill though nobody offered it. What is the tell?",
+    "answer": "A small charge that appears on the bill without being offered first is counting on you not checking."
+  },
+  "quiz": [
+    {
+      "question": "A caller offers to refund your cancelled flight and asks you to scan a QR. What is the tell?",
+      "options": [
+        "They know your route",
+        "A refund asked you to do something with your PIN, your OTP, a QR or your screen. Money coming in never needs any of these.",
+        "They called quickly",
+        "The amount is correct"
+      ],
+      "answer": 1,
+      "why": "Only you can authorise a payment out, so the con reframes sending as receiving."
+    },
+    {
+      "question": "Per The Times of India, how many IndiGo flights were cancelled after the global Microsoft outage?",
+      "options": [
+        "About 50",
+        "Over 230",
+        "Over 1,000",
+        "None; only delays"
+      ],
+      "answer": 1,
+      "why": "Over 230 cancellations, with refunds and rescheduling offered."
+    },
+    {
+      "question": "How many flights did low visibility delay at Bengaluru airport on Saturday, per Deccan Herald?",
+      "options": [
+        "23",
+        "58",
+        "73",
+        "130"
+      ],
+      "answer": 2,
+      "why": "73 on Saturday, after 58 on Thursday."
+    },
+    {
+      "question": "Which vehicles are to be exempted from toll at the Electronics City flyover?",
+      "options": [
+        "Cars",
+        "Two-wheelers",
+        "Buses",
+        "Electric vehicles only"
+      ],
+      "answer": 1,
+      "why": "Deccan Herald reports the exemption is for two-wheelers."
+    },
+    {
+      "question": "'Base rates': Bengaluru trails only Delhi in road accident deaths. What should you ask first?",
+      "options": [
+        "Who is to blame?",
+        "Out of how many people, vehicles or kilometres?",
+        "Which road was worst last week?",
+        "Is it worse than last year's headline?"
+      ],
+      "answer": 1,
+      "why": "Without the denominator, a ranking of raw counts mostly tells you which cities are biggest."
+    }
+  ]
+}
