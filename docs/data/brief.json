@@ -1,141 +1,137 @@
 {
   "date": "2026-12-15",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-15T07:33:04+05:30",
-  "read_seconds": 80,
+  "generated_at": "2026-12-15T19:35:00+05:30",
+  "read_seconds": 75,
   "weather": null,
   "edge": {
-    "id": "fare-dispute-walk-away",
-    "category": "Street safety",
-    "title": "The fare argument you can lose and still win",
-    "setup": "The meter and the driver's demand differ, you are tired, and the driver is getting louder. You are right, it is your money, and every instinct says to stand your ground at the roadside.",
-    "tell": "If a dispute is about a few hundred rupees and the other person is angry, being right is not worth staying in range.",
+    "id": "favour-carry",
+    "category": "Safety trap",
+    "title": "The favour in your luggage",
+    "anchor": "ThePrint reports a passenger arriving from Sharjah was held at Bengaluru airport with gold worth ₹53.86 lakh.",
+    "setup": "Someone you barely know, a friend of a friend or a new acquaintance at the gate, asks you to carry a small sealed packet, gift or pair of shoes on your trip, just to hand over at the other end. It feels like a favour, and refusing feels rude.",
+    "tell": "You are being asked to answer for contents you cannot verify, for a person who will not be there if it goes wrong.",
     "move": [
-      "Step out and put distance between you and the vehicle before you argue further; pay what you consider fair or walk away, whichever ends the contact sooner.",
-      "Photograph the number plate and note the time and place, so you can complain afterwards from a safe spot.",
-      "Report it to the Bengaluru traffic police or the app's support afterwards; the complaint works the same an hour later, and you will be there to file it."
+      "Say no to anything sealed that you did not pack yourself, however small or friendly the request. A courier exists for exactly this.",
+      "If you must carry something for someone you trust, open it, look through it and pack it yourself.",
+      "If an item turns up in your bag that you did not pack, tell airport staff before screening, not after."
     ],
-    "why": "Fare fights escalate because both sides feel the principle matters more than the amount. The amount is small and recoverable, while a confrontation with an angry person is not. Ending physical contact first and complaining later keeps the principle and removes the risk.",
-    "variants": "Same shape: parking disputes, road rage after a minor scrape, delivery or cab-cancellation arguments, a noisy neighbour at your door.",
+    "why": "At a checkpoint the bag in your hand is treated as yours. The sender's convenience becomes your problem, and the sender is the one party who knows what is inside. Refusing costs a moment of awkwardness; the downside of agreeing has no ceiling.",
+    "variants": "Same shape: 'just hold this bag while I step out', delivering a parcel for a tenant, carrying cash or medicine across a border for a stranger.",
     "scenario": {
-      "question": "An auto driver demands ₹150 more than the meter and starts shouting as you step out. What do you do?",
+      "question": "At the departure gate, a man you met in the queue asks you to carry a sealed gift box to his cousin, who will meet you on arrival. What do you do?",
       "choices": [
         {
-          "text": "Move away, note the plate number, and complain to the traffic police later.",
+          "text": "Politely refuse; he can send it by courier.",
           "verdict": "best"
         },
         {
-          "text": "Stay and argue until he accepts the meter fare; it is a matter of principle.",
+          "text": "Take it; he seems decent and it is only a small box.",
           "verdict": "trap"
         },
         {
-          "text": "Pay the extra ₹150 with no record and leave without noting anything.",
+          "text": "Agree, but only after opening it and repacking it yourself.",
           "verdict": "ok"
         }
       ]
     }
   },
   "lens": {
-    "id": "paper-not-the-thing",
-    "name": "Checking the paper, not the thing",
-    "one_line": "A check that only looks at documents can be passed by documents, so whoever can produce the right paper gets through every time.",
-    "detail": "Most approvals are made at a desk: a bill, a delivery note, a signature, a stamp. Each one is checked against the others, so if all the paper agrees, the payment goes through, whether or not the goods, the work or the person behind it ever existed. A fraud aimed at such a system does not need to fool anyone about reality, only to produce consistent paper. The defence is to make at least one check touch the physical thing, by someone who does not also sign the bill.",
+    "id": "cost-incidence",
+    "name": "Cost incidence",
+    "one_line": "Whoever writes the cheque is rarely who ends up paying.",
+    "detail": "A cost lands first on whoever is billed, then moves to whoever can't get out of the way: tenants, commuters, customers, taxpayers. Arguments about who 'pays' usually describe the first step only. To know what a cost means for you, follow it until it reaches someone with no alternative.",
     "elsewhere": [
-      "A contractor's bill for waterproofing that nobody climbed onto the terrace to see.",
-      "A housing society's maintenance spend approved from invoices, with no one counting the items delivered.",
-      "An insurance or reimbursement claim settled because the documents matched, not because the treatment happened."
+      "A property-tax rise that shows up months later in your rent.",
+      "'Free delivery' that is built into the menu price.",
+      "A fee charged to the shop that turns into a surcharge on your bill."
     ],
-    "test": "Has anyone who isn't paid by this bill actually seen the thing it says was delivered?",
-    "today": "The Times of India reports 14 Bangalore Development Authority housing projects were marked complete on paper while works are still pending on the ground, and that the Ragigudda double-decker flyover developed a damaged expansion joint eight months after opening. A completion certificate is a statement about documents; if you are buying or being allotted a flat, walk the site and check water, power and access yourself before you accept possession or sign off."
+    "test": "If this cost went up tomorrow, whose price, fare or tax would change? That person is the one paying.",
+    "today": "Howl.Link reports the Greater Bengaluru Authority has set conditions on the sale of Garuda Mall over ₹31.58 crore in unpaid property tax. The bill was the seller's, but the sale is where it gets collected, so it moves into the price and terms whoever buys must accept. Before you buy any flat or plot, ask for the property tax receipts up to the current year; arrears left behind become your negotiation or your bill."
   },
   "moved": [
     {
       "tag": "Prices",
-      "what": "With IndiGo disrupted by the Microsoft Azure outage, NDTV Profit reports spot fares from Bengaluru hitting ₹58,000; The New Indian Express counted 27 IndiGo cancellations here.",
-      "so_what": "If your flight is cancelled, take the airline's free rebooking or refund in its app first. Buying a fresh ticket today means paying the panic price."
+      "what": "Fares checked two months ahead fall on 45 of 54 routes once the New Year rush ends, The Times of India reports; Ahmedabad–Pune drops from ₹6,243 over the holidays to ₹3,792 in January, 39.3% lower.",
+      "so_what": "If a trip can slip past the first week of January, price the January dates before booking holiday ones; the same seat can cost a third less."
     },
     {
       "tag": "Commute",
-      "what": "Two-wheelers are to be exempted from toll at the Electronics City flyover, Deccan Herald reports.",
-      "so_what": "If you ride that way, the flyover may soon cost nothing. Check the start date at the plaza or in local reports before you skip the FASTag top-up."
-    },
-    {
-      "tag": "Safety",
-      "what": "Police recovered 35 stolen phones from a Mumbai trio who followed Diljit Dosanjh concerts to target fans, The Times of India reports.",
-      "so_what": "Big gigs draw travelling pickpockets. Keep the phone in a zipped front pocket in crowds, and save your IMEI number now so you can block it fast if it goes."
-    },
-    {
-      "tag": "Civic",
-      "what": "The Supreme Court has sought a schedule from the State Election Commission for Bengaluru civic polls, with elections likely by the end of February, The New Indian Express reports.",
-      "so_what": "Check that your name is on the voter list at your current address this month; corrections take longer once a schedule is announced."
+      "what": "SpiceJet has extended the cancellation of its scheduled flights till 31 December amid its financial crisis, The Times of India reports.",
+      "so_what": "If you hold a SpiceJet ticket for this month, ask for the refund now and rebook elsewhere early; holiday fares only rise as the date nears."
     },
     {
       "tag": "Your record",
-      "what": "A Bengaluru consumer commission ordered a company to refund ₹3.1 lakh with 8% interest in a home lift booking dispute, The Times of India reports.",
-      "so_what": "For big home purchases paid in advance, keep the booking receipt, the promised delivery date and every follow-up in writing; that file is what wins a refund."
+      "what": "Bengaluru's peri-urban owners filed 1.4 lakh of Karnataka's 3.8 lakh e-Swathu applications, but only 5,836 Form 11B cases are cleared and layout approval is still needed, The Times of India reports.",
+      "so_what": "If you are buying or lending against a peri-urban plot, an application receipt is not a cleared record. Ask to see the issued Form 11B before money moves."
+    },
+    {
+      "tag": "Safety",
+      "what": "A report links speeding to 904 of Bengaluru's 999 road deaths in 2025, NYOOOZ reports.",
+      "so_what": "Nine in ten fatal crashes here involved speed, not bad luck. The one setting on your commute fully in your control is also the one that matters most."
     }
   ],
   "carry_over": {
-    "id": "coop-society-fd",
-    "prompt": "A friendly 'co-operative' near the market offers a point more than your bank FD, with a receipt that looks just like a bank's. What is the tell?",
-    "answer": "The name on the receipt says 'society' or 'credit co-operative', not a bank licensed by the RBI."
+    "id": "fare-dispute-walk-away",
+    "prompt": "An auto driver demands more than the meter and is getting louder at the roadside, and you know you are right. What is the tell?",
+    "answer": "If a dispute is about a few hundred rupees and the other person is angry, being right is not worth staying in range."
   },
   "quiz": [
     {
-      "question": "An auto driver is shouting over ₹150 above the meter. What is the tell?",
+      "question": "A near-stranger asks you to carry a sealed packet on your flight. What is the tell?",
       "options": [
-        "He refuses to show the meter",
-        "If a dispute is about a few hundred rupees and the other person is angry, being right is not worth staying in range.",
-        "It is late at night",
-        "Other drivers are watching"
+        "The packet is heavier than it looks",
+        "You are being asked to answer for contents you cannot verify, for a person who will not be there if it goes wrong.",
+        "He offers to pay you for it",
+        "The flight is international"
       ],
       "answer": 1,
-      "why": "The amount is small and recoverable; a confrontation is not. Leave, note the plate, complain later."
+      "why": "At a checkpoint the bag in your hand is treated as yours. Refuse anything sealed you did not pack."
     },
     {
-      "question": "Per NDTV Profit, how high did spot fares from Bengaluru go amid the IndiGo disruption?",
+      "question": "Per The Times of India, on how many of 54 routes do fares fall once the New Year rush is over?",
       "options": [
-        "₹8,000",
-        "₹18,000",
-        "₹38,000",
-        "₹58,000"
+        "9",
+        "24",
+        "45",
+        "54"
+      ],
+      "answer": 2,
+      "why": "45 of 54 routes get cheaper in January, in fares checked two months ahead."
+    },
+    {
+      "question": "Till when has SpiceJet extended the cancellation of its scheduled flights?",
+      "options": [
+        "20 December",
+        "25 December",
+        "31 December",
+        "15 January"
+      ],
+      "answer": 2,
+      "why": "The Times of India reports cancellations extended till 31 December."
+    },
+    {
+      "question": "Of Bengaluru's 999 road deaths in 2025, how many does the report link to speeding?",
+      "options": [
+        "204",
+        "504",
+        "704",
+        "904"
       ],
       "answer": 3,
-      "why": "NDTV Profit reports Bengaluru fares hitting ₹58,000."
+      "why": "NYOOOZ reports speeding was linked to 904 of 999 deaths."
     },
     {
-      "question": "Which vehicles are to be exempt from toll at the Electronics City flyover?",
+      "question": "'Cost incidence': the GBA has set conditions on Garuda Mall's sale over ₹31.58 crore in tax dues. What protects a buyer of any property?",
       "options": [
-        "Cars",
-        "Two-wheelers",
-        "Autos",
-        "Electric vehicles"
+        "The seller's verbal assurance",
+        "Seeing property tax receipts up to the current year before paying",
+        "The sale deed alone",
+        "The property's market value"
       ],
       "answer": 1,
-      "why": "Deccan Herald reports two-wheelers will be exempted."
-    },
-    {
-      "question": "How many stolen phones were recovered from the trio who followed Diljit Dosanjh concerts?",
-      "options": [
-        "5",
-        "15",
-        "35",
-        "135"
-      ],
-      "answer": 2,
-      "why": "The Times of India reports 35 phones recovered."
-    },
-    {
-      "question": "'Checking the paper, not the thing': 14 BDA housing projects are marked complete but works are pending. What protects a buyer?",
-      "options": [
-        "The completion certificate",
-        "The BDA's website listing",
-        "Walking the site and checking water, power and access before taking possession",
-        "The allotment letter"
-      ],
-      "answer": 2,
-      "why": "A certificate can be passed by paper; only a check that touches the building tells you it is finished."
+      "why": "Unpaid dues get collected at the sale; checking receipts first keeps them from becoming your bill."
     }
   ]
 }
