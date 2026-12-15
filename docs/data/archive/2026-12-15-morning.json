@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-15",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-15T07:33:04+05:30",
+  "read_seconds": 80,
+  "weather": null,
+  "edge": {
+    "id": "fare-dispute-walk-away",
+    "category": "Street safety",
+    "title": "The fare argument you can lose and still win",
+    "setup": "The meter and the driver's demand differ, you are tired, and the driver is getting louder. You are right, it is your money, and every instinct says to stand your ground at the roadside.",
+    "tell": "If a dispute is about a few hundred rupees and the other person is angry, being right is not worth staying in range.",
+    "move": [
+      "Step out and put distance between you and the vehicle before you argue further; pay what you consider fair or walk away, whichever ends the contact sooner.",
+      "Photograph the number plate and note the time and place, so you can complain afterwards from a safe spot.",
+      "Report it to the Bengaluru traffic police or the app's support afterwards; the complaint works the same an hour later, and you will be there to file it."
+    ],
+    "why": "Fare fights escalate because both sides feel the principle matters more than the amount. The amount is small and recoverable, while a confrontation with an angry person is not. Ending physical contact first and complaining later keeps the principle and removes the risk.",
+    "variants": "Same shape: parking disputes, road rage after a minor scrape, delivery or cab-cancellation arguments, a noisy neighbour at your door.",
+    "scenario": {
+      "question": "An auto driver demands ₹150 more than the meter and starts shouting as you step out. What do you do?",
+      "choices": [
+        {
+          "text": "Move away, note the plate number, and complain to the traffic police later.",
+          "verdict": "best"
+        },
+        {
+          "text": "Stay and argue until he accepts the meter fare; it is a matter of principle.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay the extra ₹150 with no record and leave without noting anything.",
+          "verdict": "ok"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "paper-not-the-thing",
+    "name": "Checking the paper, not the thing",
+    "one_line": "A check that only looks at documents can be passed by documents, so whoever can produce the right paper gets through every time.",
+    "detail": "Most approvals are made at a desk: a bill, a delivery note, a signature, a stamp. Each one is checked against the others, so if all the paper agrees, the payment goes through, whether or not the goods, the work or the person behind it ever existed. A fraud aimed at such a system does not need to fool anyone about reality, only to produce consistent paper. The defence is to make at least one check touch the physical thing, by someone who does not also sign the bill.",
+    "elsewhere": [
+      "A contractor's bill for waterproofing that nobody climbed onto the terrace to see.",
+      "A housing society's maintenance spend approved from invoices, with no one counting the items delivered.",
+      "An insurance or reimbursement claim settled because the documents matched, not because the treatment happened."
+    ],
+    "test": "Has anyone who isn't paid by this bill actually seen the thing it says was delivered?",
+    "today": "The Times of India reports 14 Bangalore Development Authority housing projects were marked complete on paper while works are still pending on the ground, and that the Ragigudda double-decker flyover developed a damaged expansion joint eight months after opening. A completion certificate is a statement about documents; if you are buying or being allotted a flat, walk the site and check water, power and access yourself before you accept possession or sign off."
+  },
+  "moved": [
+    {
+      "tag": "Prices",
+      "what": "With IndiGo disrupted by the Microsoft Azure outage, NDTV Profit reports spot fares from Bengaluru hitting ₹58,000; The New Indian Express counted 27 IndiGo cancellations here.",
+      "so_what": "If your flight is cancelled, take the airline's free rebooking or refund in its app first. Buying a fresh ticket today means paying the panic price."
+    },
+    {
+      "tag": "Commute",
+      "what": "Two-wheelers are to be exempted from toll at the Electronics City flyover, Deccan Herald reports.",
+      "so_what": "If you ride that way, the flyover may soon cost nothing. Check the start date at the plaza or in local reports before you skip the FASTag top-up."
+    },
+    {
+      "tag": "Safety",
+      "what": "Police recovered 35 stolen phones from a Mumbai trio who followed Diljit Dosanjh concerts to target fans, The Times of India reports.",
+      "so_what": "Big gigs draw travelling pickpockets. Keep the phone in a zipped front pocket in crowds, and save your IMEI number now so you can block it fast if it goes."
+    },
+    {
+      "tag": "Civic",
+      "what": "The Supreme Court has sought a schedule from the State Election Commission for Bengaluru civic polls, with elections likely by the end of February, The New Indian Express reports.",
+      "so_what": "Check that your name is on the voter list at your current address this month; corrections take longer once a schedule is announced."
+    },
+    {
+      "tag": "Your record",
+      "what": "A Bengaluru consumer commission ordered a company to refund ₹3.1 lakh with 8% interest in a home lift booking dispute, The Times of India reports.",
+      "so_what": "For big home purchases paid in advance, keep the booking receipt, the promised delivery date and every follow-up in writing; that file is what wins a refund."
+    }
+  ],
+  "carry_over": {
+    "id": "coop-society-fd",
+    "prompt": "A friendly 'co-operative' near the market offers a point more than your bank FD, with a receipt that looks just like a bank's. What is the tell?",
+    "answer": "The name on the receipt says 'society' or 'credit co-operative', not a bank licensed by the RBI."
+  },
+  "quiz": [
+    {
+      "question": "An auto driver is shouting over ₹150 above the meter. What is the tell?",
+      "options": [
+        "He refuses to show the meter",
+        "If a dispute is about a few hundred rupees and the other person is angry, being right is not worth staying in range.",
+        "It is late at night",
+        "Other drivers are watching"
+      ],
+      "answer": 1,
+      "why": "The amount is small and recoverable; a confrontation is not. Leave, note the plate, complain later."
+    },
+    {
+      "question": "Per NDTV Profit, how high did spot fares from Bengaluru go amid the IndiGo disruption?",
+      "options": [
+        "₹8,000",
+        "₹18,000",
+        "₹38,000",
+        "₹58,000"
+      ],
+      "answer": 3,
+      "why": "NDTV Profit reports Bengaluru fares hitting ₹58,000."
+    },
+    {
+      "question": "Which vehicles are to be exempt from toll at the Electronics City flyover?",
+      "options": [
+        "Cars",
+        "Two-wheelers",
+        "Autos",
+        "Electric vehicles"
+      ],
+      "answer": 1,
+      "why": "Deccan Herald reports two-wheelers will be exempted."
+    },
+    {
+      "question": "How many stolen phones were recovered from the trio who followed Diljit Dosanjh concerts?",
+      "options": [
+        "5",
+        "15",
+        "35",
+        "135"
+      ],
+      "answer": 2,
+      "why": "The Times of India reports 35 phones recovered."
+    },
+    {
+      "question": "'Checking the paper, not the thing': 14 BDA housing projects are marked complete but works are pending. What protects a buyer?",
+      "options": [
+        "The completion certificate",
+        "The BDA's website listing",
+        "Walking the site and checking water, power and access before taking possession",
+        "The allotment letter"
+      ],
+      "answer": 2,
+      "why": "A certificate can be passed by paper; only a check that touches the building tells you it is finished."
+    }
+  ]
+}

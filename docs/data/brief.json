@@ -1,148 +1,141 @@
 {
-  "date": "2026-12-14",
-  "edition": "evening",
+  "date": "2026-12-15",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-14T19:40:00+05:30",
-  "read_seconds": 85,
-  "weather": {
-    "now_c": 27.3,
-    "condition": "Overcast",
-    "high_c": 31.1,
-    "low_c": 18.8,
-    "rain_chance_pct": 0,
-    "tip": "Overcast and dry at 27°C, dropping to about 19°C overnight, the same low as this morning's fog. If you fly early tomorrow, check the flight in the airline's app before leaving, and handle any cancellation there rather than with a caller."
-  },
+  "generated_at": "2026-12-15T07:33:04+05:30",
+  "read_seconds": 80,
+  "weather": null,
   "edge": {
-    "id": "coop-society-fd",
-    "category": "Money trap",
-    "title": "The deposit that isn't in a bank",
-    "anchor": "A Bengaluru woman put ₹4 lakh into five FDs with a co-operative society, which repaid ₹3 lakh and withheld the rest citing a cash crunch; the consumer commission has ordered ₹1.12 lakh with 12% interest and ₹20,000 compensation, The Times of India reports.",
-    "setup": "A neighbour recommends a 'co-operative' that pays about a point more than bank FDs, with a neat receipt, a friendly office near the market and a name that sounds like a bank. You can open the FD in ten minutes with a cheque. Nothing about it looks different from the branch you already use.",
-    "tell": "The name on the receipt says 'society' or 'credit co-operative', not a bank licensed by the RBI.",
+    "id": "fare-dispute-walk-away",
+    "category": "Street safety",
+    "title": "The fare argument you can lose and still win",
+    "setup": "The meter and the driver's demand differ, you are tired, and the driver is getting louder. You are right, it is your money, and every instinct says to stand your ground at the roadside.",
+    "tell": "If a dispute is about a few hundred rupees and the other person is angry, being right is not worth staying in range.",
     "move": [
-      "Before depositing, check that the institution is a licensed bank, not a society. Look it up on the RBI's list of banks.",
-      "If it is a society, treat the money as unprotected by the bank deposit insurance and put in only what you could wait years to recover.",
-      "Keep the receipt and pay by cheque or transfer. If maturity is refused, complain in writing early and ask where a consumer or co-operative registrar complaint can be filed."
+      "Step out and put distance between you and the vehicle before you argue further; pay what you consider fair or walk away, whichever ends the contact sooner.",
+      "Photograph the number plate and note the time and place, so you can complain afterwards from a safe spot.",
+      "Report it to the Bengaluru traffic police or the app's support afterwards; the complaint works the same an hour later, and you will be there to file it."
     ],
-    "why": "A higher rate is the price of weaker protection, but the receipt looks the same either way, so the risk is invisible until maturity. The check is about what the institution is, not how it looks or how many neighbours use it. It works on any deposit scheme.",
-    "variants": "Same shape: the chit fund with a registered-sounding name, the 'nidhi' that offers monthly interest, the builder's 'deposit scheme' sold as an FD.",
+    "why": "Fare fights escalate because both sides feel the principle matters more than the amount. The amount is small and recoverable, while a confrontation with an angry person is not. Ending physical contact first and complaining later keeps the principle and removes the risk.",
+    "variants": "Same shape: parking disputes, road rage after a minor scrape, delivery or cab-cancellation arguments, a noisy neighbour at your door.",
     "scenario": {
-      "question": "A friendly 'credit co-operative' near the market offers about a point more than your bank FD. The receipt looks like a bank's and you could open a deposit with a cheque in ten minutes. What do you do?",
+      "question": "An auto driver demands ₹150 more than the meter and starts shouting as you step out. What do you do?",
       "choices": [
         {
-          "text": "Read the name on the receipt first. If it says 'society' or 'credit co-operative' rather than a bank on the RBI's list, skip it or put in only money you could wait years to recover, and pay by cheque or transfer.",
+          "text": "Move away, note the plate number, and complain to the traffic police later.",
           "verdict": "best"
         },
         {
-          "text": "Move your whole FD across for the extra point; neighbours have banked there for years.",
+          "text": "Stay and argue until he accepts the meter fare; it is a matter of principle.",
           "verdict": "trap"
         },
         {
-          "text": "Pay in cash to keep it simple; the receipt is proof enough.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Put in a small amount for a year to test it before deciding.",
-          "verdict": "risky"
+          "text": "Pay the extra ₹150 with no record and leave without noting anything.",
+          "verdict": "ok"
         }
       ]
     }
   },
   "lens": {
-    "id": "seams",
-    "name": "Problems live at the seams",
-    "one_line": "When one system is split into several, the work that falls between the pieces is the work most likely to go undone.",
-    "detail": "Inside each unit, someone owns the job. At the boundary between units, everyone can reasonably say it belongs to the other side, and handovers are where files, calls and responsibility get dropped. Splitting a big organisation usually makes each piece easier to run and the joins harder to manage. So the question about any reorganisation is not whether the pieces are better, but who owns the cases that cross them.",
+    "id": "paper-not-the-thing",
+    "name": "Checking the paper, not the thing",
+    "one_line": "A check that only looks at documents can be passed by documents, so whoever can produce the right paper gets through every time.",
+    "detail": "Most approvals are made at a desk: a bill, a delivery note, a signature, a stamp. Each one is checked against the others, so if all the paper agrees, the payment goes through, whether or not the goods, the work or the person behind it ever existed. A fraud aimed at such a system does not need to fool anyone about reality, only to produce consistent paper. The defence is to make at least one check touch the physical thing, by someone who does not also sign the bill.",
     "elsewhere": [
-      "A road dug up by one utility and left unrepaired because resurfacing belongs to another.",
-      "A complaint bounced between a building's developer, its association and the civic body.",
-      "A hospital bill disputed between the insurer and the TPA, each pointing at the other."
+      "A contractor's bill for waterproofing that nobody climbed onto the terrace to see.",
+      "A housing society's maintenance spend approved from invoices, with no one counting the items delivered.",
+      "An insurance or reimbursement claim settled because the documents matched, not because the treatment happened."
     ],
-    "test": "If this goes wrong, which two offices will each say it belongs to the other?",
-    "today": "The Hindu reports 74 flights at Bengaluru were affected by the Microsoft outage and bad weather, and The New Indian Express counts 27 IndiGo cancellations here. The failure sat at the seam between an airline and its cloud provider, but your ticket is a contract with the airline alone, so the refund or rebooking is the airline's to give whoever's system broke. The same seam shows up in today's consumer rulings, where buyers paid for 'Dr Fixit' waterproofing and 'Samsung' lights: the brand was on the pitch, but the commission held the people who took the money to account."
+    "test": "Has anyone who isn't paid by this bill actually seen the thing it says was delivered?",
+    "today": "The Times of India reports 14 Bangalore Development Authority housing projects were marked complete on paper while works are still pending on the ground, and that the Ragigudda double-decker flyover developed a damaged expansion joint eight months after opening. A completion certificate is a statement about documents; if you are buying or being allotted a flat, walk the site and check water, power and access yourself before you accept possession or sign off."
   },
   "moved": [
     {
       "tag": "Prices",
-      "what": "Picking the cheapest day of the week saves about ₹1,187 on a typical route for last-minute flyers but only ₹105 for those booking three months ahead, The Times of India reports.",
-      "so_what": "If you are still booking Christmas or New Year flights, date flexibility is now worth real money. Check fares a day either side before you pay."
+      "what": "With IndiGo disrupted by the Microsoft Azure outage, NDTV Profit reports spot fares from Bengaluru hitting ₹58,000; The New Indian Express counted 27 IndiGo cancellations here.",
+      "so_what": "If your flight is cancelled, take the airline's free rebooking or refund in its app first. Buying a fresh ticket today means paying the panic price."
     },
     {
-      "tag": "Your record",
-      "what": "Bengaluru consumer commissions ordered refunds with interest and compensation in two cases The Times of India reports: ₹59,200 paid to a waterproofing contractor whose workers abandoned the job, and ₹56,000 for an LED signboard with a 3-year warranty whose letters peeled within two months.",
-      "so_what": "For home repairs and fittings, keep the invoice, the warranty card and every complaint in writing. That paper is what turned these losses into refunds."
-    },
-    {
-      "tag": "Civic",
-      "what": "The Supreme Court pulled up the Karnataka State Election Commission over delayed Bengaluru civic polls, seeking a schedule by 16 December and an undertaking to hold them by February, per Telegraph India and Deccan Herald.",
-      "so_what": "Elections for your ward could come within weeks of the schedule. Check now that your name is on the voter list at your current address; fixing it late is harder."
+      "tag": "Commute",
+      "what": "Two-wheelers are to be exempted from toll at the Electronics City flyover, Deccan Herald reports.",
+      "so_what": "If you ride that way, the flyover may soon cost nothing. Check the start date at the plaza or in local reports before you skip the FASTag top-up."
     },
     {
       "tag": "Safety",
-      "what": "Bengaluru recorded 999 road deaths in 2025, with over-speeding linked to 904 of them, The Hindu reports.",
-      "so_what": "Speed, not potholes, is the factor in nine of ten deaths. On late-night cab or bike-taxi rides on fast stretches, asking the driver to slow down is the request most likely to matter."
+      "what": "Police recovered 35 stolen phones from a Mumbai trio who followed Diljit Dosanjh concerts to target fans, The Times of India reports.",
+      "so_what": "Big gigs draw travelling pickpockets. Keep the phone in a zipped front pocket in crowds, and save your IMEI number now so you can block it fast if it goes."
+    },
+    {
+      "tag": "Civic",
+      "what": "The Supreme Court has sought a schedule from the State Election Commission for Bengaluru civic polls, with elections likely by the end of February, The New Indian Express reports.",
+      "so_what": "Check that your name is on the voter list at your current address this month; corrections take longer once a schedule is announced."
+    },
+    {
+      "tag": "Your record",
+      "what": "A Bengaluru consumer commission ordered a company to refund ₹3.1 lakh with 8% interest in a home lift booking dispute, The Times of India reports.",
+      "so_what": "For big home purchases paid in advance, keep the booking receipt, the promised delivery date and every follow-up in writing; that file is what wins a refund."
     }
   ],
   "carry_over": {
-    "id": "fake-refund-link",
-    "prompt": "Your flight is cancelled and minutes later a 'refund desk' calls, knows your route, and asks you to scan a QR to get your money back. What is the tell?",
-    "answer": "A refund asked you to do something with your PIN, your OTP, a QR or your screen. Money coming in never needs any of these."
+    "id": "coop-society-fd",
+    "prompt": "A friendly 'co-operative' near the market offers a point more than your bank FD, with a receipt that looks just like a bank's. What is the tell?",
+    "answer": "The name on the receipt says 'society' or 'credit co-operative', not a bank licensed by the RBI."
   },
   "quiz": [
     {
-      "question": "A co-operative offers a point more than your bank FD. What is the tell?",
+      "question": "An auto driver is shouting over ₹150 above the meter. What is the tell?",
       "options": [
-        "The office looks small",
-        "The name on the receipt says 'society' or 'credit co-operative', not a bank licensed by the RBI.",
-        "The rate is under 10%",
-        "Neighbours use it"
+        "He refuses to show the meter",
+        "If a dispute is about a few hundred rupees and the other person is angry, being right is not worth staying in range.",
+        "It is late at night",
+        "Other drivers are watching"
       ],
       "answer": 1,
-      "why": "A higher rate buys weaker protection, and the receipt looks the same either way."
+      "why": "The amount is small and recoverable; a confrontation is not. Leave, note the plate, complain later."
     },
     {
-      "question": "Per The Times of India, how much does the cheapest weekday save a last-minute flyer on a typical route?",
+      "question": "Per NDTV Profit, how high did spot fares from Bengaluru go amid the IndiGo disruption?",
       "options": [
-        "₹105",
-        "₹500",
-        "₹1,187",
-        "₹3,000"
+        "₹8,000",
+        "₹18,000",
+        "₹38,000",
+        "₹58,000"
       ],
-      "answer": 2,
-      "why": "About ₹1,187 close to departure, versus only ₹105 when booking three months ahead."
+      "answer": 3,
+      "why": "NDTV Profit reports Bengaluru fares hitting ₹58,000."
     },
     {
-      "question": "By when has the Supreme Court sought a Bengaluru civic poll schedule from the State Election Commission?",
+      "question": "Which vehicles are to be exempt from toll at the Electronics City flyover?",
       "options": [
-        "16 December",
-        "31 December",
-        "1 February",
-        "No date set"
-      ],
-      "answer": 0,
-      "why": "Telegraph India reports a schedule is sought by 16 December, with polls by February."
-    },
-    {
-      "question": "Of Bengaluru's 999 road deaths in 2025, how many were linked to over-speeding?",
-      "options": [
-        "about 300",
-        "about 500",
-        "904",
-        "all 999"
-      ],
-      "answer": 2,
-      "why": "The Hindu reports over-speeding was linked to 904 deaths."
-    },
-    {
-      "question": "'Problems live at the seams': IndiGo flights are cancelled because a cloud provider failed. Who owes you the refund?",
-      "options": [
-        "Microsoft",
-        "The airline you bought the ticket from",
-        "The airport",
-        "Nobody, it was an outage"
+        "Cars",
+        "Two-wheelers",
+        "Autos",
+        "Electric vehicles"
       ],
       "answer": 1,
-      "why": "Your contract is with the airline, whoever's system broke."
+      "why": "Deccan Herald reports two-wheelers will be exempted."
+    },
+    {
+      "question": "How many stolen phones were recovered from the trio who followed Diljit Dosanjh concerts?",
+      "options": [
+        "5",
+        "15",
+        "35",
+        "135"
+      ],
+      "answer": 2,
+      "why": "The Times of India reports 35 phones recovered."
+    },
+    {
+      "question": "'Checking the paper, not the thing': 14 BDA housing projects are marked complete but works are pending. What protects a buyer?",
+      "options": [
+        "The completion certificate",
+        "The BDA's website listing",
+        "Walking the site and checking water, power and access before taking possession",
+        "The allotment letter"
+      ],
+      "answer": 2,
+      "why": "A certificate can be passed by paper; only a check that touches the building tells you it is finished."
     }
   ]
 }
