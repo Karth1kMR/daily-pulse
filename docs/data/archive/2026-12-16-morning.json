@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-16",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-16T07:45:00+05:30",
+  "read_seconds": 80,
+  "weather": {
+    "now_c": 19.9,
+    "condition": "Overcast",
+    "high_c": 29.0,
+    "low_c": 19.6,
+    "rain_chance_pct": 0,
+    "tip": "Dry all day and up to 29°C after an overcast start. If you are heading to Chinnaswamy, the metro and a short walk beat hunting for parking that won't be there."
+  },
+  "edge": {
+    "id": "hospital-estimate",
+    "category": "Leverage",
+    "title": "The estimate that grows",
+    "setup": "An admission with a quoted package. By discharge the bill has grown — consumables, a consultant visit you don't remember, a room upgrade 'because nothing else was free'. Insurance covers part; the cash difference is yours, and you're being asked to settle before discharge while someone is still in a bed.",
+    "tell": "You're being asked to agree to money at the exact moment you are least able to walk away.",
+    "move": [
+      "Ask for the itemised bill, not the summary — and ask on day one, not at discharge. Daily interim bills are your right and they stop surprises compounding.",
+      "Get the insurer's pre-authorisation in writing before a planned procedure, with the package explicitly named.",
+      "Question room-category upgrades: most policies cap room rent, and exceeding it can proportionally cut your entire claim, not just the room charge.",
+      "Unresolved: the hospital's grievance cell, then the insurance ombudsman — free, and genuinely effective on billing disputes."
+    ],
+    "why": "The leverage asymmetry is total — the other party controls information, time and someone you love. The only workable counter is to move every decision earlier, to a moment when you can still ask questions. Pre-authorisation and daily bills are both just ways of buying back time.",
+    "variants": "Same shape: mechanics calling mid-repair, vets at the consultation, any quote where work has already begun.",
+    "scenario": {
+      "question": "Your mother is admitted for a planned procedure on a quoted package. At discharge the desk hands you a bill ₹45,000 over the quote, including a room upgrade you never asked for, and says it must be cleared before she can leave. What do you do?",
+      "choices": [
+        {
+          "text": "Ask for the itemised bill, check each line against the package and the insurer's pre-authorisation, and take the disputed items to the hospital's grievance cell.",
+          "verdict": "best"
+        },
+        {
+          "text": "Pay the whole amount now so she can go home, and plan to argue about it later.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay the undisputed part and get the disputed lines noted in writing before you settle.",
+          "verdict": "ok"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "principal-agent",
+    "name": "Principal–agent problem",
+    "one_line": "The person acting for you is paid for something subtly different from what you want.",
+    "detail": "A broker is paid when a deal closes, not when you choose well. An insurance agent is paid on commission, which differs by product. A contractor is paid for the job, not for the job lasting. None of this requires bad intent — the incentive is enough. Knowing the pay structure predicts the advice better than knowing the person.",
+    "elsewhere": [
+      "Fund managers judged quarterly take risks that look fine quarterly.",
+      "A politician's horizon is the next election; infrastructure's horizon is thirty years.",
+      "A mechanic paid per part replaced finds more parts to replace."
+    ],
+    "test": "Before weighing advice, ask: what exactly triggers this person getting paid?",
+    "today": "The Times of India reports the Greater Bengaluru Authority has launched a digital platform to track road digging and restoration, under the line 'no more passing the buck'. Whoever digs a road is paid for laying the cable or pipe, not for the road you drive on afterwards, so restoration is the part nobody's pay depends on. Tracking who dug and whether they restored is an attempt to tie that missing incentive back to a name."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Bengaluru Police have announced traffic curbs and parking restrictions around Chinnaswamy Stadium for today's India–Sri Lanka ODI, Deccan Herald reports.",
+      "so_what": "If you are going to the match or have to pass through the central business district today, plan on the metro and not on parking near the stadium; driving through there is the slow option."
+    },
+    {
+      "tag": "Safety",
+      "what": "Three men from Mumbai were held after booking last-minute tickets to Diljit Dosanjh's Bengaluru concert in order to steal phones there, The Indian Express and News18 report.",
+      "so_what": "Big crowds attract thieves who buy tickets to work them. At today's match or a festival this weekend, keep your phone in a zipped front pocket, and know how to block your SIM before you leave home."
+    },
+    {
+      "tag": "Your record",
+      "what": "The Karnataka government is gearing up for Greater Bengaluru Authority polls and has flagged a concern about the voter list, The Times of India reports.",
+      "so_what": "If you moved house or have never voted here, check now that your name is on the roll at your current address. A missing name gets fixed weeks before polling day, not on it."
+    },
+    {
+      "tag": "Money",
+      "what": "The Karnataka High Court has ruled that Canara Bank cannot forfeit the gratuity of an employee it fired four days before retirement unless it proves an actual financial loss, The Times of India reports.",
+      "so_what": "Gratuity cannot be held back on an employer's say-so alone. If yours is ever withheld, ask in writing what loss they say they have proved."
+    },
+    {
+      "tag": "Money",
+      "what": "A consumer commission has told a waterproofing contractor to refund a senior citizen in Bengaluru, calling the work 'gross negligence', The Times of India reports.",
+      "so_what": "For any home repair, keep the written quote, the payment proof and dated photos. That paper trail is what makes a consumer complaint winnable."
+    }
+  ],
+  "carry_over": {
+    "id": "favour-carry",
+    "prompt": "A near-stranger at the gate asks you to carry a small sealed gift on your flight and hand it over on arrival. What is the tell?",
+    "answer": "You are being asked to answer for contents you cannot verify, for a person who will not be there if it goes wrong."
+  },
+  "quiz": [
+    {
+      "question": "You are asked to clear a hospital bill much higher than the quoted package before discharge. What is the tell?",
+      "options": [
+        "The hospital is a private one",
+        "You're being asked to agree to money at the exact moment you are least able to walk away.",
+        "The bill is printed, not handwritten",
+        "Insurance covers part of it"
+      ],
+      "answer": 1,
+      "why": "The fix is to move every decision earlier: daily itemised bills and written pre-authorisation."
+    },
+    {
+      "question": "Why does going over your policy's room-rent cap matter more than it seems?",
+      "options": [
+        "It voids the policy",
+        "It can cut your entire claim in proportion, not just the room charge",
+        "It only affects the next year's premium",
+        "It does not matter if the hospital approves"
+      ],
+      "answer": 1,
+      "why": "Most policies cap room rent, and going over can reduce the whole claim proportionally."
+    },
+    {
+      "question": "What did the Karnataka High Court say a bank must prove before forfeiting a fired employee's gratuity?",
+      "options": [
+        "That he had a credit card",
+        "An actual financial loss",
+        "That he was fired before retirement",
+        "Nothing; forfeiture is automatic"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports the HC ruled forfeiture needs proof of actual financial loss."
+    },
+    {
+      "question": "How did the three men held over the Diljit concert phone thefts get in?",
+      "options": [
+        "They forged passes",
+        "They booked last-minute tickets",
+        "They posed as staff",
+        "They entered through a back gate"
+      ],
+      "answer": 1,
+      "why": "They booked tickets specifically to work the crowd, reports say."
+    },
+    {
+      "question": "Principal–agent: what does the GBA's new road-digging platform try to fix?",
+      "options": [
+        "Whoever digs is paid for the cable or pipe, not for restoring the road",
+        "Roads are dug too rarely",
+        "Contractors are paid too little",
+        "Citizens dig roads themselves"
+      ],
+      "answer": 0,
+      "why": "Tracking who dug and whether they restored ties the missing incentive back to a name."
+    }
+  ]
+}

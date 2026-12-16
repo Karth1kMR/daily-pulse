@@ -1,137 +1,149 @@
 {
-  "date": "2026-12-15",
-  "edition": "evening",
+  "date": "2026-12-16",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-15T19:35:00+05:30",
-  "read_seconds": 75,
-  "weather": null,
+  "generated_at": "2026-12-16T07:45:00+05:30",
+  "read_seconds": 80,
+  "weather": {
+    "now_c": 19.9,
+    "condition": "Overcast",
+    "high_c": 29.0,
+    "low_c": 19.6,
+    "rain_chance_pct": 0,
+    "tip": "Dry all day and up to 29°C after an overcast start. If you are heading to Chinnaswamy, the metro and a short walk beat hunting for parking that won't be there."
+  },
   "edge": {
-    "id": "favour-carry",
-    "category": "Safety trap",
-    "title": "The favour in your luggage",
-    "anchor": "ThePrint reports a passenger arriving from Sharjah was held at Bengaluru airport with gold worth ₹53.86 lakh.",
-    "setup": "Someone you barely know, a friend of a friend or a new acquaintance at the gate, asks you to carry a small sealed packet, gift or pair of shoes on your trip, just to hand over at the other end. It feels like a favour, and refusing feels rude.",
-    "tell": "You are being asked to answer for contents you cannot verify, for a person who will not be there if it goes wrong.",
+    "id": "hospital-estimate",
+    "category": "Leverage",
+    "title": "The estimate that grows",
+    "setup": "An admission with a quoted package. By discharge the bill has grown — consumables, a consultant visit you don't remember, a room upgrade 'because nothing else was free'. Insurance covers part; the cash difference is yours, and you're being asked to settle before discharge while someone is still in a bed.",
+    "tell": "You're being asked to agree to money at the exact moment you are least able to walk away.",
     "move": [
-      "Say no to anything sealed that you did not pack yourself, however small or friendly the request. A courier exists for exactly this.",
-      "If you must carry something for someone you trust, open it, look through it and pack it yourself.",
-      "If an item turns up in your bag that you did not pack, tell airport staff before screening, not after."
+      "Ask for the itemised bill, not the summary — and ask on day one, not at discharge. Daily interim bills are your right and they stop surprises compounding.",
+      "Get the insurer's pre-authorisation in writing before a planned procedure, with the package explicitly named.",
+      "Question room-category upgrades: most policies cap room rent, and exceeding it can proportionally cut your entire claim, not just the room charge.",
+      "Unresolved: the hospital's grievance cell, then the insurance ombudsman — free, and genuinely effective on billing disputes."
     ],
-    "why": "At a checkpoint the bag in your hand is treated as yours. The sender's convenience becomes your problem, and the sender is the one party who knows what is inside. Refusing costs a moment of awkwardness; the downside of agreeing has no ceiling.",
-    "variants": "Same shape: 'just hold this bag while I step out', delivering a parcel for a tenant, carrying cash or medicine across a border for a stranger.",
+    "why": "The leverage asymmetry is total — the other party controls information, time and someone you love. The only workable counter is to move every decision earlier, to a moment when you can still ask questions. Pre-authorisation and daily bills are both just ways of buying back time.",
+    "variants": "Same shape: mechanics calling mid-repair, vets at the consultation, any quote where work has already begun.",
     "scenario": {
-      "question": "At the departure gate, a man you met in the queue asks you to carry a sealed gift box to his cousin, who will meet you on arrival. What do you do?",
+      "question": "Your mother is admitted for a planned procedure on a quoted package. At discharge the desk hands you a bill ₹45,000 over the quote, including a room upgrade you never asked for, and says it must be cleared before she can leave. What do you do?",
       "choices": [
         {
-          "text": "Politely refuse; he can send it by courier.",
+          "text": "Ask for the itemised bill, check each line against the package and the insurer's pre-authorisation, and take the disputed items to the hospital's grievance cell.",
           "verdict": "best"
         },
         {
-          "text": "Take it; he seems decent and it is only a small box.",
+          "text": "Pay the whole amount now so she can go home, and plan to argue about it later.",
           "verdict": "trap"
         },
         {
-          "text": "Agree, but only after opening it and repacking it yourself.",
+          "text": "Pay the undisputed part and get the disputed lines noted in writing before you settle.",
           "verdict": "ok"
         }
       ]
     }
   },
   "lens": {
-    "id": "cost-incidence",
-    "name": "Cost incidence",
-    "one_line": "Whoever writes the cheque is rarely who ends up paying.",
-    "detail": "A cost lands first on whoever is billed, then moves to whoever can't get out of the way: tenants, commuters, customers, taxpayers. Arguments about who 'pays' usually describe the first step only. To know what a cost means for you, follow it until it reaches someone with no alternative.",
+    "id": "principal-agent",
+    "name": "Principal–agent problem",
+    "one_line": "The person acting for you is paid for something subtly different from what you want.",
+    "detail": "A broker is paid when a deal closes, not when you choose well. An insurance agent is paid on commission, which differs by product. A contractor is paid for the job, not for the job lasting. None of this requires bad intent — the incentive is enough. Knowing the pay structure predicts the advice better than knowing the person.",
     "elsewhere": [
-      "A property-tax rise that shows up months later in your rent.",
-      "'Free delivery' that is built into the menu price.",
-      "A fee charged to the shop that turns into a surcharge on your bill."
+      "Fund managers judged quarterly take risks that look fine quarterly.",
+      "A politician's horizon is the next election; infrastructure's horizon is thirty years.",
+      "A mechanic paid per part replaced finds more parts to replace."
     ],
-    "test": "If this cost went up tomorrow, whose price, fare or tax would change? That person is the one paying.",
-    "today": "Howl.Link reports the Greater Bengaluru Authority has set conditions on the sale of Garuda Mall over ₹31.58 crore in unpaid property tax. The bill was the seller's, but the sale is where it gets collected, so it moves into the price and terms whoever buys must accept. Before you buy any flat or plot, ask for the property tax receipts up to the current year; arrears left behind become your negotiation or your bill."
+    "test": "Before weighing advice, ask: what exactly triggers this person getting paid?",
+    "today": "The Times of India reports the Greater Bengaluru Authority has launched a digital platform to track road digging and restoration, under the line 'no more passing the buck'. Whoever digs a road is paid for laying the cable or pipe, not for the road you drive on afterwards, so restoration is the part nobody's pay depends on. Tracking who dug and whether they restored is an attempt to tie that missing incentive back to a name."
   },
   "moved": [
     {
-      "tag": "Prices",
-      "what": "Fares checked two months ahead fall on 45 of 54 routes once the New Year rush ends, The Times of India reports; Ahmedabad–Pune drops from ₹6,243 over the holidays to ₹3,792 in January, 39.3% lower.",
-      "so_what": "If a trip can slip past the first week of January, price the January dates before booking holiday ones; the same seat can cost a third less."
-    },
-    {
       "tag": "Commute",
-      "what": "SpiceJet has extended the cancellation of its scheduled flights till 31 December amid its financial crisis, The Times of India reports.",
-      "so_what": "If you hold a SpiceJet ticket for this month, ask for the refund now and rebook elsewhere early; holiday fares only rise as the date nears."
-    },
-    {
-      "tag": "Your record",
-      "what": "Bengaluru's peri-urban owners filed 1.4 lakh of Karnataka's 3.8 lakh e-Swathu applications, but only 5,836 Form 11B cases are cleared and layout approval is still needed, The Times of India reports.",
-      "so_what": "If you are buying or lending against a peri-urban plot, an application receipt is not a cleared record. Ask to see the issued Form 11B before money moves."
+      "what": "Bengaluru Police have announced traffic curbs and parking restrictions around Chinnaswamy Stadium for today's India–Sri Lanka ODI, Deccan Herald reports.",
+      "so_what": "If you are going to the match or have to pass through the central business district today, plan on the metro and not on parking near the stadium; driving through there is the slow option."
     },
     {
       "tag": "Safety",
-      "what": "A report links speeding to 904 of Bengaluru's 999 road deaths in 2025, NYOOOZ reports.",
-      "so_what": "Nine in ten fatal crashes here involved speed, not bad luck. The one setting on your commute fully in your control is also the one that matters most."
+      "what": "Three men from Mumbai were held after booking last-minute tickets to Diljit Dosanjh's Bengaluru concert in order to steal phones there, The Indian Express and News18 report.",
+      "so_what": "Big crowds attract thieves who buy tickets to work them. At today's match or a festival this weekend, keep your phone in a zipped front pocket, and know how to block your SIM before you leave home."
+    },
+    {
+      "tag": "Your record",
+      "what": "The Karnataka government is gearing up for Greater Bengaluru Authority polls and has flagged a concern about the voter list, The Times of India reports.",
+      "so_what": "If you moved house or have never voted here, check now that your name is on the roll at your current address. A missing name gets fixed weeks before polling day, not on it."
+    },
+    {
+      "tag": "Money",
+      "what": "The Karnataka High Court has ruled that Canara Bank cannot forfeit the gratuity of an employee it fired four days before retirement unless it proves an actual financial loss, The Times of India reports.",
+      "so_what": "Gratuity cannot be held back on an employer's say-so alone. If yours is ever withheld, ask in writing what loss they say they have proved."
+    },
+    {
+      "tag": "Money",
+      "what": "A consumer commission has told a waterproofing contractor to refund a senior citizen in Bengaluru, calling the work 'gross negligence', The Times of India reports.",
+      "so_what": "For any home repair, keep the written quote, the payment proof and dated photos. That paper trail is what makes a consumer complaint winnable."
     }
   ],
   "carry_over": {
-    "id": "fare-dispute-walk-away",
-    "prompt": "An auto driver demands more than the meter and is getting louder at the roadside, and you know you are right. What is the tell?",
-    "answer": "If a dispute is about a few hundred rupees and the other person is angry, being right is not worth staying in range."
+    "id": "favour-carry",
+    "prompt": "A near-stranger at the gate asks you to carry a small sealed gift on your flight and hand it over on arrival. What is the tell?",
+    "answer": "You are being asked to answer for contents you cannot verify, for a person who will not be there if it goes wrong."
   },
   "quiz": [
     {
-      "question": "A near-stranger asks you to carry a sealed packet on your flight. What is the tell?",
+      "question": "You are asked to clear a hospital bill much higher than the quoted package before discharge. What is the tell?",
       "options": [
-        "The packet is heavier than it looks",
-        "You are being asked to answer for contents you cannot verify, for a person who will not be there if it goes wrong.",
-        "He offers to pay you for it",
-        "The flight is international"
+        "The hospital is a private one",
+        "You're being asked to agree to money at the exact moment you are least able to walk away.",
+        "The bill is printed, not handwritten",
+        "Insurance covers part of it"
       ],
       "answer": 1,
-      "why": "At a checkpoint the bag in your hand is treated as yours. Refuse anything sealed you did not pack."
+      "why": "The fix is to move every decision earlier: daily itemised bills and written pre-authorisation."
     },
     {
-      "question": "Per The Times of India, on how many of 54 routes do fares fall once the New Year rush is over?",
+      "question": "Why does going over your policy's room-rent cap matter more than it seems?",
       "options": [
-        "9",
-        "24",
-        "45",
-        "54"
-      ],
-      "answer": 2,
-      "why": "45 of 54 routes get cheaper in January, in fares checked two months ahead."
-    },
-    {
-      "question": "Till when has SpiceJet extended the cancellation of its scheduled flights?",
-      "options": [
-        "20 December",
-        "25 December",
-        "31 December",
-        "15 January"
-      ],
-      "answer": 2,
-      "why": "The Times of India reports cancellations extended till 31 December."
-    },
-    {
-      "question": "Of Bengaluru's 999 road deaths in 2025, how many does the report link to speeding?",
-      "options": [
-        "204",
-        "504",
-        "704",
-        "904"
-      ],
-      "answer": 3,
-      "why": "NYOOOZ reports speeding was linked to 904 of 999 deaths."
-    },
-    {
-      "question": "'Cost incidence': the GBA has set conditions on Garuda Mall's sale over ₹31.58 crore in tax dues. What protects a buyer of any property?",
-      "options": [
-        "The seller's verbal assurance",
-        "Seeing property tax receipts up to the current year before paying",
-        "The sale deed alone",
-        "The property's market value"
+        "It voids the policy",
+        "It can cut your entire claim in proportion, not just the room charge",
+        "It only affects the next year's premium",
+        "It does not matter if the hospital approves"
       ],
       "answer": 1,
-      "why": "Unpaid dues get collected at the sale; checking receipts first keeps them from becoming your bill."
+      "why": "Most policies cap room rent, and going over can reduce the whole claim proportionally."
+    },
+    {
+      "question": "What did the Karnataka High Court say a bank must prove before forfeiting a fired employee's gratuity?",
+      "options": [
+        "That he had a credit card",
+        "An actual financial loss",
+        "That he was fired before retirement",
+        "Nothing; forfeiture is automatic"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports the HC ruled forfeiture needs proof of actual financial loss."
+    },
+    {
+      "question": "How did the three men held over the Diljit concert phone thefts get in?",
+      "options": [
+        "They forged passes",
+        "They booked last-minute tickets",
+        "They posed as staff",
+        "They entered through a back gate"
+      ],
+      "answer": 1,
+      "why": "They booked tickets specifically to work the crowd, reports say."
+    },
+    {
+      "question": "Principal–agent: what does the GBA's new road-digging platform try to fix?",
+      "options": [
+        "Whoever digs is paid for the cable or pipe, not for restoring the road",
+        "Roads are dug too rarely",
+        "Contractors are paid too little",
+        "Citizens dig roads themselves"
+      ],
+      "answer": 0,
+      "why": "Tracking who dug and whether they restored ties the missing incentive back to a name."
     }
   ]
 }
