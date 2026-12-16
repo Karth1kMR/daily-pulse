@@ -1,149 +1,149 @@
 {
   "date": "2026-12-16",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-16T07:45:00+05:30",
-  "read_seconds": 80,
+  "generated_at": "2026-12-16T19:33:15+05:30",
+  "read_seconds": 85,
   "weather": {
-    "now_c": 19.9,
-    "condition": "Overcast",
-    "high_c": 29.0,
-    "low_c": 19.6,
+    "now_c": 25.0,
+    "condition": "Clear",
+    "high_c": 28.4,
+    "low_c": 19.9,
     "rain_chance_pct": 0,
-    "tip": "Dry all day and up to 29°C after an overcast start. If you are heading to Chinnaswamy, the metro and a short walk beat hunting for parking that won't be there."
+    "tip": "Clear and dry tonight, easing towards 20°C. If you're coming back late from the India–Sri Lanka ODI at Chinnaswamy, the metro beats queueing out of the designated parking sites, and a light layer helps on the walk."
   },
   "edge": {
-    "id": "hospital-estimate",
-    "category": "Leverage",
-    "title": "The estimate that grows",
-    "setup": "An admission with a quoted package. By discharge the bill has grown — consumables, a consultant visit you don't remember, a room upgrade 'because nothing else was free'. Insurance covers part; the cash difference is yours, and you're being asked to settle before discharge while someone is still in a bed.",
-    "tell": "You're being asked to agree to money at the exact moment you are least able to walk away.",
+    "id": "used-vehicle",
+    "category": "Money trap",
+    "title": "The 40,000 km that were 90,000",
+    "setup": "A used car or two-wheeler, priced fairly, looks clean, owner seems decent. Odometer readings are trivially rolled back on digital clusters. The real history sits in records the seller hopes you won't pull.",
+    "tell": "Every claim is from the seller's mouth; none is from a record you fetched yourself.",
     "move": [
-      "Ask for the itemised bill, not the summary — and ask on day one, not at discharge. Daily interim bills are your right and they stop surprises compounding.",
-      "Get the insurer's pre-authorisation in writing before a planned procedure, with the package explicitly named.",
-      "Question room-category upgrades: most policies cap room rent, and exceeding it can proportionally cut your entire claim, not just the room charge.",
-      "Unresolved: the hospital's grievance cell, then the insurance ombudsman — free, and genuinely effective on billing disputes."
+      "Pull the service history from the manufacturer's network using the VIN — it carries true mileage at each service.",
+      "Check vahan.parivahan.gov.in for ownership count, insurance, and any hypothecation still live. A loan not closed means the bank, not the seller, effectively holds the papers.",
+      "Pay a trusted mechanic for a pre-purchase inspection. It's the highest-return ₹1,000 in the entire transaction.",
+      "Complete RC transfer within 14 days — until then, every challan and accident is legally yours."
     ],
-    "why": "The leverage asymmetry is total — the other party controls information, time and someone you love. The only workable counter is to move every decision earlier, to a moment when you can still ask questions. Pre-authorisation and daily bills are both just ways of buying back time.",
-    "variants": "Same shape: mechanics calling mid-repair, vets at the consultation, any quote where work has already begun.",
+    "why": "This is the market for lemons: the seller knows the car's history and you don't, so good cars get underpriced and bad ones oversold. Every fix works by converting the seller's private knowledge into a public record you can check yourself.",
+    "variants": "Same shape: refurbished phones with swapped batteries, 'single-owner' furniture, rental agreements hiding a pending dispute.",
     "scenario": {
-      "question": "Your mother is admitted for a planned procedure on a quoted package. At discharge the desk hands you a bill ₹45,000 over the quote, including a room upgrade you never asked for, and says it must be cleared before she can leave. What do you do?",
+      "question": "A colleague is selling his two-year-old scooter for a fair price. The odometer reads 9,000 km, he says it was serviced on time and has no loan on it, and he wants to close today because another buyer is coming. What do you do?",
       "choices": [
         {
-          "text": "Ask for the itemised bill, check each line against the package and the insurer's pre-authorisation, and take the disputed items to the hospital's grievance cell.",
+          "text": "Ask for the registration number, check ownership, insurance and any live hypothecation on Vahan, pull the service history, and have a mechanic look at it before paying.",
           "verdict": "best"
         },
         {
-          "text": "Pay the whole amount now so she can go home, and plan to argue about it later.",
+          "text": "He is a colleague and the price is fair, so pay today and sort out the RC transfer whenever he has time.",
           "verdict": "trap"
         },
         {
-          "text": "Pay the undisputed part and get the disputed lines noted in writing before you settle.",
+          "text": "Pay a small token to hold it, and complete the purchase only after the Vahan check and an inspection.",
           "verdict": "ok"
         }
       ]
     }
   },
   "lens": {
-    "id": "principal-agent",
-    "name": "Principal–agent problem",
-    "one_line": "The person acting for you is paid for something subtly different from what you want.",
-    "detail": "A broker is paid when a deal closes, not when you choose well. An insurance agent is paid on commission, which differs by product. A contractor is paid for the job, not for the job lasting. None of this requires bad intent — the incentive is enough. Knowing the pay structure predicts the advice better than knowing the person.",
+    "id": "refutation-gap",
+    "name": "Cheap to claim, costly to check",
+    "one_line": "A claim that takes seconds to make can take hours or days to disprove, so whoever makes it controls everyone else's time.",
+    "detail": "Sending a threat, a rumour or an accusation costs almost nothing; checking it properly costs real people, money and attention, and it has to be done because the rare true one is too expensive to ignore. That gap is why hoaxes, viral complaints and fake alerts keep coming: the sender pays nothing and the checker pays everything. As a reader, the useful habit is to notice which side of the gap you are on, and not to pass a claim along before the costly check has been done.",
     "elsewhere": [
-      "Fund managers judged quarterly take risks that look fine quarterly.",
-      "A politician's horizon is the next election; infrastructure's horizon is thirty years.",
-      "A mechanic paid per part replaced finds more parts to replace."
+      "A forwarded message saying a brand of water or medicine is unsafe, which the company then spends days denying.",
+      "A one-line negative review that a small shop cannot answer without a long public explanation.",
+      "A false complaint to a housing society or employer that takes weeks of meetings to clear."
     ],
-    "test": "Before weighing advice, ask: what exactly triggers this person getting paid?",
-    "today": "The Times of India reports the Greater Bengaluru Authority has launched a digital platform to track road digging and restoration, under the line 'no more passing the buck'. Whoever digs a road is paid for laying the cable or pipe, not for the road you drive on afterwards, so restoration is the part nobody's pay depends on. Tracking who dug and whether they restored is an attempt to tie that missing incentive back to a name."
+    "test": "Before I believe or forward this, who has actually done the slow check, and what did they find?",
+    "today": "The Hindu reports Bengaluru police cracking down on a man who used AI-made content to pose as a rowdy-sheeter. A fearsome reputation used to take years to build; with AI it takes an evening to fake, while anyone it is aimed at still has to treat it as real until the police check. When a threat or a 'connection' arrives as a slick video or a forward, the useful question is who has actually checked it."
   },
   "moved": [
     {
+      "tag": "Money",
+      "what": "A Bengaluru optician who repaid a business loan in full found ₹49,702 had been collected in excess by two finance firms; a consumer commission has ordered a refund, The Times of India reports.",
+      "so_what": "When you close any loan, ask for the final statement and the no-dues letter, and add up what you actually paid against what was owed. Overcollection is found by whoever reconciles, and the consumer commission is the route if the lender won't refund."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "For flights on 19–21 December, the typical fare rose 23% between 30 days and one week before travel, The Times of India reports.",
+      "so_what": "If you still have Christmas or New Year flights to book, waiting for a dip has been the losing bet this season. Book now rather than next week."
+    },
+    {
       "tag": "Commute",
-      "what": "Bengaluru Police have announced traffic curbs and parking restrictions around Chinnaswamy Stadium for today's India–Sri Lanka ODI, Deccan Herald reports.",
-      "so_what": "If you are going to the match or have to pass through the central business district today, plan on the metro and not on parking near the stadium; driving through there is the slow option."
+      "what": "A 24-hour no-parking order is now in force on the Bagalur–REVA stretch, NammaWard reports.",
+      "so_what": "If you drive to REVA University or through Bagalur, plan on parking off that road entirely, at any hour; a car left on the stretch is the one that gets fined."
+    },
+    {
+      "tag": "Commute",
+      "what": "Pink Line metro underground trial runs have been extended from Shivajinagar to Pottery Town, The Hindu and Deccan Herald report. No opening date is given.",
+      "so_what": "Trial runs come before safety clearance, not after it. If a broker is selling you a South or East Bengaluru flat on 'the metro is about to open', price it on today's commute until a date is announced."
     },
     {
       "tag": "Safety",
-      "what": "Three men from Mumbai were held after booking last-minute tickets to Diljit Dosanjh's Bengaluru concert in order to steal phones there, The Indian Express and News18 report.",
-      "so_what": "Big crowds attract thieves who buy tickets to work them. At today's match or a festival this weekend, keep your phone in a zipped front pocket, and know how to block your SIM before you leave home."
-    },
-    {
-      "tag": "Your record",
-      "what": "The Karnataka government is gearing up for Greater Bengaluru Authority polls and has flagged a concern about the voter list, The Times of India reports.",
-      "so_what": "If you moved house or have never voted here, check now that your name is on the roll at your current address. A missing name gets fixed weeks before polling day, not on it."
-    },
-    {
-      "tag": "Money",
-      "what": "The Karnataka High Court has ruled that Canara Bank cannot forfeit the gratuity of an employee it fired four days before retirement unless it proves an actual financial loss, The Times of India reports.",
-      "so_what": "Gratuity cannot be held back on an employer's say-so alone. If yours is ever withheld, ask in writing what loss they say they have proved."
-    },
-    {
-      "tag": "Money",
-      "what": "A consumer commission has told a waterproofing contractor to refund a senior citizen in Bengaluru, calling the work 'gross negligence', The Times of India reports.",
-      "so_what": "For any home repair, keep the written quote, the payment proof and dated photos. That paper trail is what makes a consumer complaint winnable."
+      "what": "Three men have been arrested after a TCS employee was attacked with a stone and an iron rod for asking an auto driver to make way, Deccan Herald, The Hindu and The Times of India report.",
+      "so_what": "A road argument can turn violent over almost nothing. If someone is squaring up, stay in the vehicle with the doors locked, don't argue, note the registration number and call 112."
     }
   ],
   "carry_over": {
-    "id": "favour-carry",
-    "prompt": "A near-stranger at the gate asks you to carry a small sealed gift on your flight and hand it over on arrival. What is the tell?",
-    "answer": "You are being asked to answer for contents you cannot verify, for a person who will not be there if it goes wrong."
+    "id": "hospital-estimate",
+    "prompt": "At discharge the hospital bill is ₹45,000 over the quoted package and must be cleared before your mother can leave. What is the tell?",
+    "answer": "You're being asked to agree to money at the exact moment you are least able to walk away."
   },
   "quiz": [
     {
-      "question": "You are asked to clear a hospital bill much higher than the quoted package before discharge. What is the tell?",
+      "question": "You are buying a used car from a pleasant seller with a clean-looking vehicle. What is the tell?",
       "options": [
-        "The hospital is a private one",
-        "You're being asked to agree to money at the exact moment you are least able to walk away.",
-        "The bill is printed, not handwritten",
-        "Insurance covers part of it"
+        "The price is slightly below market",
+        "Every claim is from the seller's mouth; none is from a record you fetched yourself.",
+        "The car has been recently washed",
+        "The seller wants cash"
       ],
       "answer": 1,
-      "why": "The fix is to move every decision earlier: daily itemised bills and written pre-authorisation."
+      "why": "The fix is to turn the seller's private knowledge into records you pull yourself: Vahan, service history, an inspection."
     },
     {
-      "question": "Why does going over your policy's room-rent cap matter more than it seems?",
+      "question": "If a used vehicle still shows live hypothecation on Vahan, what does that mean?",
       "options": [
-        "It voids the policy",
-        "It can cut your entire claim in proportion, not just the room charge",
-        "It only affects the next year's premium",
-        "It does not matter if the hospital approves"
+        "It has an unpaid challan",
+        "A loan on it is not closed, so the bank effectively holds the papers",
+        "It has had more than one owner",
+        "Its insurance has lapsed"
       ],
       "answer": 1,
-      "why": "Most policies cap room rent, and going over can reduce the whole claim proportionally."
+      "why": "Until the loan is closed and the hypothecation removed, the seller cannot cleanly pass on ownership."
     },
     {
-      "question": "What did the Karnataka High Court say a bank must prove before forfeiting a fired employee's gratuity?",
+      "question": "What did the Bengaluru optician find after repaying his business loan in full?",
       "options": [
-        "That he had a credit card",
-        "An actual financial loss",
-        "That he was fired before retirement",
-        "Nothing; forfeiture is automatic"
+        "The loan had never been disbursed",
+        "₹49,702 had been collected in excess by two finance firms",
+        "His credit score had dropped",
+        "The interest rate had been changed"
       ],
       "answer": 1,
-      "why": "The Times of India reports the HC ruled forfeiture needs proof of actual financial loss."
+      "why": "A consumer commission ordered a refund, The Times of India reports. The overcharge was found by reconciling."
     },
     {
-      "question": "How did the three men held over the Diljit concert phone thefts get in?",
+      "question": "For flights on 19–21 December, what happened to the typical fare between 30 days and one week before travel?",
       "options": [
-        "They forged passes",
-        "They booked last-minute tickets",
-        "They posed as staff",
-        "They entered through a back gate"
+        "It fell 10%",
+        "It stayed flat",
+        "It rose 23%",
+        "It doubled"
+      ],
+      "answer": 2,
+      "why": "Waiting for a lower fare backfired, The Times of India reports."
+    },
+    {
+      "question": "Cheap to claim, costly to check: why is an AI-made 'rowdy-sheeter' persona effective?",
+      "options": [
+        "AI content is always illegal",
+        "Faking the reputation takes an evening, but the target must treat it as real until someone checks",
+        "Police cannot act on online content",
+        "People trust videos less than text"
       ],
       "answer": 1,
-      "why": "They booked tickets specifically to work the crowd, reports say."
-    },
-    {
-      "question": "Principal–agent: what does the GBA's new road-digging platform try to fix?",
-      "options": [
-        "Whoever digs is paid for the cable or pipe, not for restoring the road",
-        "Roads are dug too rarely",
-        "Contractors are paid too little",
-        "Citizens dig roads themselves"
-      ],
-      "answer": 0,
-      "why": "Tracking who dug and whether they restored ties the missing incentive back to a name."
+      "why": "The sender pays almost nothing; everyone else pays the cost of checking."
     }
   ]
 }

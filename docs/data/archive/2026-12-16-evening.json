@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-16",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-16T19:33:15+05:30",
+  "read_seconds": 85,
+  "weather": {
+    "now_c": 25.0,
+    "condition": "Clear",
+    "high_c": 28.4,
+    "low_c": 19.9,
+    "rain_chance_pct": 0,
+    "tip": "Clear and dry tonight, easing towards 20°C. If you're coming back late from the India–Sri Lanka ODI at Chinnaswamy, the metro beats queueing out of the designated parking sites, and a light layer helps on the walk."
+  },
+  "edge": {
+    "id": "used-vehicle",
+    "category": "Money trap",
+    "title": "The 40,000 km that were 90,000",
+    "setup": "A used car or two-wheeler, priced fairly, looks clean, owner seems decent. Odometer readings are trivially rolled back on digital clusters. The real history sits in records the seller hopes you won't pull.",
+    "tell": "Every claim is from the seller's mouth; none is from a record you fetched yourself.",
+    "move": [
+      "Pull the service history from the manufacturer's network using the VIN — it carries true mileage at each service.",
+      "Check vahan.parivahan.gov.in for ownership count, insurance, and any hypothecation still live. A loan not closed means the bank, not the seller, effectively holds the papers.",
+      "Pay a trusted mechanic for a pre-purchase inspection. It's the highest-return ₹1,000 in the entire transaction.",
+      "Complete RC transfer within 14 days — until then, every challan and accident is legally yours."
+    ],
+    "why": "This is the market for lemons: the seller knows the car's history and you don't, so good cars get underpriced and bad ones oversold. Every fix works by converting the seller's private knowledge into a public record you can check yourself.",
+    "variants": "Same shape: refurbished phones with swapped batteries, 'single-owner' furniture, rental agreements hiding a pending dispute.",
+    "scenario": {
+      "question": "A colleague is selling his two-year-old scooter for a fair price. The odometer reads 9,000 km, he says it was serviced on time and has no loan on it, and he wants to close today because another buyer is coming. What do you do?",
+      "choices": [
+        {
+          "text": "Ask for the registration number, check ownership, insurance and any live hypothecation on Vahan, pull the service history, and have a mechanic look at it before paying.",
+          "verdict": "best"
+        },
+        {
+          "text": "He is a colleague and the price is fair, so pay today and sort out the RC transfer whenever he has time.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay a small token to hold it, and complete the purchase only after the Vahan check and an inspection.",
+          "verdict": "ok"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "refutation-gap",
+    "name": "Cheap to claim, costly to check",
+    "one_line": "A claim that takes seconds to make can take hours or days to disprove, so whoever makes it controls everyone else's time.",
+    "detail": "Sending a threat, a rumour or an accusation costs almost nothing; checking it properly costs real people, money and attention, and it has to be done because the rare true one is too expensive to ignore. That gap is why hoaxes, viral complaints and fake alerts keep coming: the sender pays nothing and the checker pays everything. As a reader, the useful habit is to notice which side of the gap you are on, and not to pass a claim along before the costly check has been done.",
+    "elsewhere": [
+      "A forwarded message saying a brand of water or medicine is unsafe, which the company then spends days denying.",
+      "A one-line negative review that a small shop cannot answer without a long public explanation.",
+      "A false complaint to a housing society or employer that takes weeks of meetings to clear."
+    ],
+    "test": "Before I believe or forward this, who has actually done the slow check, and what did they find?",
+    "today": "The Hindu reports Bengaluru police cracking down on a man who used AI-made content to pose as a rowdy-sheeter. A fearsome reputation used to take years to build; with AI it takes an evening to fake, while anyone it is aimed at still has to treat it as real until the police check. When a threat or a 'connection' arrives as a slick video or a forward, the useful question is who has actually checked it."
+  },
+  "moved": [
+    {
+      "tag": "Money",
+      "what": "A Bengaluru optician who repaid a business loan in full found ₹49,702 had been collected in excess by two finance firms; a consumer commission has ordered a refund, The Times of India reports.",
+      "so_what": "When you close any loan, ask for the final statement and the no-dues letter, and add up what you actually paid against what was owed. Overcollection is found by whoever reconciles, and the consumer commission is the route if the lender won't refund."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "For flights on 19–21 December, the typical fare rose 23% between 30 days and one week before travel, The Times of India reports.",
+      "so_what": "If you still have Christmas or New Year flights to book, waiting for a dip has been the losing bet this season. Book now rather than next week."
+    },
+    {
+      "tag": "Commute",
+      "what": "A 24-hour no-parking order is now in force on the Bagalur–REVA stretch, NammaWard reports.",
+      "so_what": "If you drive to REVA University or through Bagalur, plan on parking off that road entirely, at any hour; a car left on the stretch is the one that gets fined."
+    },
+    {
+      "tag": "Commute",
+      "what": "Pink Line metro underground trial runs have been extended from Shivajinagar to Pottery Town, The Hindu and Deccan Herald report. No opening date is given.",
+      "so_what": "Trial runs come before safety clearance, not after it. If a broker is selling you a South or East Bengaluru flat on 'the metro is about to open', price it on today's commute until a date is announced."
+    },
+    {
+      "tag": "Safety",
+      "what": "Three men have been arrested after a TCS employee was attacked with a stone and an iron rod for asking an auto driver to make way, Deccan Herald, The Hindu and The Times of India report.",
+      "so_what": "A road argument can turn violent over almost nothing. If someone is squaring up, stay in the vehicle with the doors locked, don't argue, note the registration number and call 112."
+    }
+  ],
+  "carry_over": {
+    "id": "hospital-estimate",
+    "prompt": "At discharge the hospital bill is ₹45,000 over the quoted package and must be cleared before your mother can leave. What is the tell?",
+    "answer": "You're being asked to agree to money at the exact moment you are least able to walk away."
+  },
+  "quiz": [
+    {
+      "question": "You are buying a used car from a pleasant seller with a clean-looking vehicle. What is the tell?",
+      "options": [
+        "The price is slightly below market",
+        "Every claim is from the seller's mouth; none is from a record you fetched yourself.",
+        "The car has been recently washed",
+        "The seller wants cash"
+      ],
+      "answer": 1,
+      "why": "The fix is to turn the seller's private knowledge into records you pull yourself: Vahan, service history, an inspection."
+    },
+    {
+      "question": "If a used vehicle still shows live hypothecation on Vahan, what does that mean?",
+      "options": [
+        "It has an unpaid challan",
+        "A loan on it is not closed, so the bank effectively holds the papers",
+        "It has had more than one owner",
+        "Its insurance has lapsed"
+      ],
+      "answer": 1,
+      "why": "Until the loan is closed and the hypothecation removed, the seller cannot cleanly pass on ownership."
+    },
+    {
+      "question": "What did the Bengaluru optician find after repaying his business loan in full?",
+      "options": [
+        "The loan had never been disbursed",
+        "₹49,702 had been collected in excess by two finance firms",
+        "His credit score had dropped",
+        "The interest rate had been changed"
+      ],
+      "answer": 1,
+      "why": "A consumer commission ordered a refund, The Times of India reports. The overcharge was found by reconciling."
+    },
+    {
+      "question": "For flights on 19–21 December, what happened to the typical fare between 30 days and one week before travel?",
+      "options": [
+        "It fell 10%",
+        "It stayed flat",
+        "It rose 23%",
+        "It doubled"
+      ],
+      "answer": 2,
+      "why": "Waiting for a lower fare backfired, The Times of India reports."
+    },
+    {
+      "question": "Cheap to claim, costly to check: why is an AI-made 'rowdy-sheeter' persona effective?",
+      "options": [
+        "AI content is always illegal",
+        "Faking the reputation takes an evening, but the target must treat it as real until someone checks",
+        "Police cannot act on online content",
+        "People trust videos less than text"
+      ],
+      "answer": 1,
+      "why": "The sender pays almost nothing; everyone else pays the cost of checking."
+    }
+  ]
+}
