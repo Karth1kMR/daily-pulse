@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-17",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-17T19:45:00+05:30",
+  "read_seconds": 80,
+  "weather": null,
+  "edge": {
+    "id": "mrp-ceiling",
+    "category": "Money trap",
+    "title": "The price printed on the strip",
+    "setup": "At the chemist, or buying anything packaged, you pay the MRP without a thought. It is printed, official-looking and the same on every shelf, so it feels like the price. For a long-term medicine or supplement bought every month, the gap between that number and what the shop paid can be large.",
+    "tell": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay.",
+    "move": [
+      "Ask for the cheapest option with the same salt and strength, and compare the per-tablet price, not the brand.",
+      "For a medicine you buy monthly, price it at two or three chemists and a Jan Aushadhi Kendra before settling on one.",
+      "Take the bill every time, and treat a discount off MRP as normal to ask for, not a favour."
+    ],
+    "why": "The seller knows what the product cost; you see only a printed ceiling. When one side can see the cost and the other cannot, the ceiling quietly becomes the going price. Comparing on salt and strength puts back the information the label hides.",
+    "variants": "Same shape: 'MRP' on water and snacks at airports and venues, accessories sold at the full tag, 'sale' tags that cut from an inflated MRP.",
+    "scenario": {
+      "question": "A blood test shows your mother is anaemic and her doctor prescribes a daily iron tablet for several months. The chemist near home rings up the printed MRP on a branded strip without a word, and you will be buying it every month. What do you do?",
+      "choices": [
+        {
+          "text": "Ask for the same salt and strength from a cheaper maker, compare the per-tablet price, and check it at a second chemist and a Jan Aushadhi Kendra before deciding where to buy it each month.",
+          "verdict": "best"
+        },
+        {
+          "text": "Pay the MRP. It is printed on the strip, so it must be the fair price, and every shop charges the same.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Take the 'better' brand the pharmacist suggests, even though it costs more per tablet.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask this chemist for a discount but don't compare anywhere else.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "currency-mismatch",
+    "name": "Currency mismatch",
+    "one_line": "Owing money in a currency you don't earn turns every move in the exchange rate into a bill you never agreed to.",
+    "detail": "When your income is in rupees but a debt or a regular cost is in dollars or euros, a falling rupee raises what you owe without you borrowing a paisa more. The extra never shows up as a decision anyone made; it arrives through the exchange rate. That is why the risk stays invisible in calm years and then lands all at once. The defence is to match what you owe with what you earn, or to hold a buffer in the currency you will need.",
+    "elsewhere": [
+      "An overseas education loan or a child's fees abroad paid from a rupee salary.",
+      "A foreign trip or course priced in dollars and paid months after you budgeted for it.",
+      "A freelancer's software and cloud bills charged in dollars against income earned in rupees."
+    ],
+    "test": "If the rupee fell 10% tomorrow, which of my payments would go up?",
+    "today": "The Times of India reports that the ten-day holiday window is sending Bengalureans away, with Europe at the top of the wishlist. A Europe trip is a euro bill paid from a rupee salary, often booked now and paid in parts over the coming weeks, so the rupee cost is not fixed when you say yes. Before you book, ask which parts are locked in rupees today and which will be charged later in euros."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Reports differ on Namma Metro's journey time limit: The Times of India says it allows 120 minutes and charges ₹50 for overstaying, against 170 minutes and ₹10 in Delhi and Chennai, while The Bengaluru Live reports BMRCL saying the limit is 230 minutes. MP Tejasvi Surya has asked BMRCL for a longer limit and a lower penalty.",
+      "so_what": "Until BMRCL's rule is clear, don't use the paid area as a waiting room. If you're meeting someone at a station, wait outside the fare gates and tap in together."
+    },
+    {
+      "tag": "Health",
+      "what": "Bengaluru doctors are urging men with a family history of prostate cancer to consider a PSA test from 45, and every man over 50 to know his baseline, after the American Cancer Society revised its screening guidelines, The Times of India reports.",
+      "so_what": "If your father or a brother had prostate cancer, raise a PSA test at your next check-up rather than waiting for symptoms. Over 50, ask for a baseline reading so later results have something to compare against."
+    },
+    {
+      "tag": "Health",
+      "what": "Nearly half of women across age groups in Karnataka are anaemic, an ICMR-NIN survey finds, The Times of India reports, with doctors pointing to poor nutrition, chronic illness and nutrient deficiencies.",
+      "so_what": "A haemoglobin test is cheap and quick. If the women in your household haven't had one this year, book it; if iron tablets follow, today's Edge applies to buying them monthly."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "FilterCopy's UN40 festival returns to Bengaluru for Valentine's weekend, with Sunidhi Chauhan and Anuv Jain on the bill, EventFAQs and Indian Television Dot Com report.",
+      "so_what": "It is a dated February weekend with names that draw crowds. If you plan to go, buy only from the official ticketing link, and decide before resale prices set the market."
+    }
+  ],
+  "carry_over": {
+    "id": "holiday-membership-pitch",
+    "prompt": "After a 'free gift' lunch, a salesperson offers a multi-year holiday membership at a price valid only if you pay before you leave the room. What is the tell?",
+    "answer": "The price is valid only in the room, and the contract only after you've paid."
+  },
+  "quiz": [
+    {
+      "question": "What does the MRP printed on a strip of medicine actually mean?",
+      "options": [
+        "The price the shop paid",
+        "The fair market price",
+        "The most a seller may charge",
+        "A government-fixed price every shop must charge"
+      ],
+      "answer": 2,
+      "why": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay."
+    },
+    {
+      "question": "For a medicine you buy every month, what should you compare?",
+      "options": [
+        "Brand names",
+        "The per-tablet price for the same salt and strength",
+        "The size of the box",
+        "The pharmacist's recommendation"
+      ],
+      "answer": 1,
+      "why": "Comparing on salt and strength puts back the information the label hides."
+    },
+    {
+      "question": "Your salary is in rupees and your holiday is priced in euros, paid later. What is the risk?",
+      "options": [
+        "None, the price was quoted already",
+        "A falling rupee raises what you pay without you spending more",
+        "Euro prices always fall in winter",
+        "Only the airline fare can change"
+      ],
+      "answer": 1,
+      "why": "Currency mismatch: the extra cost arrives through the exchange rate, not through any decision you made."
+    },
+    {
+      "question": "According to The Times of India, what overstay charge does Namma Metro levy?",
+      "options": [
+        "₹10",
+        "₹20",
+        "₹50",
+        "₹100"
+      ],
+      "answer": 2,
+      "why": "TOI reports ₹50 in Bengaluru against ₹10 in Delhi and Chennai; BMRCL is reported to put the time limit at 230 minutes, not 120."
+    },
+    {
+      "question": "From what age are Bengaluru doctors urging men with a family history of prostate cancer to consider a PSA test?",
+      "options": [
+        "35",
+        "40",
+        "45",
+        "60"
+      ],
+      "answer": 2,
+      "why": "From 45 with a family history, and every man over 50 to know his baseline, The Times of India reports."
+    }
+  ]
+}

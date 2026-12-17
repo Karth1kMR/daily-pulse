@@ -1,148 +1,140 @@
 {
   "date": "2026-12-17",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-17T07:40:00+05:30",
-  "read_seconds": 85,
-  "weather": {
-    "now_c": 17.5,
-    "condition": "Overcast",
-    "high_c": 29.5,
-    "low_c": 17.0,
-    "rain_chance_pct": 0,
-    "tip": "A 12-degree swing today: 17°C and overcast now, close to 30°C by afternoon, no rain. Dress in a layer that comes off by noon, and book this weekend's theatre festival seats now rather than waiting to see how the weekend looks."
-  },
+  "generated_at": "2026-12-17T19:45:00+05:30",
+  "read_seconds": 80,
+  "weather": null,
   "edge": {
-    "id": "holiday-membership-pitch",
+    "id": "mrp-ceiling",
     "category": "Money trap",
-    "title": "The holiday you pay for before you take it",
-    "setup": "With a ten-day holiday window coming, a call says you have won a free stay or a gift voucher, and you only need to attend a short presentation with your spouse. Two hours in, after a nice lunch, the offer is a multi-year holiday membership at a 'today only' price, with an easy card swipe and a contract nobody has time to read.",
-    "tell": "The price is valid only in the room, and the contract only after you've paid.",
+    "title": "The price printed on the strip",
+    "setup": "At the chemist, or buying anything packaged, you pay the MRP without a thought. It is printed, official-looking and the same on every shelf, so it feels like the price. For a long-term medicine or supplement bought every month, the gap between that number and what the shop paid can be large.",
+    "tell": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay.",
     "move": [
-      "Never sign or pay at the presentation. Ask for the full contract, cancellation and refund terms to take home; a real offer survives a night.",
-      "Read the cancellation and 'no-refund' clauses before paying anything, and check reviews and consumer-forum cases against the company's name.",
-      "If you have paid and want out, cancel in writing at once and keep proof. A 'no-refund' clause does not automatically bind you: Indian consumer forums have called such reliance unfair.",
-      "For a complaint, start with the National Consumer Helpline (1915) or e-daakhil.nic.in before going to the district consumer commission."
+      "Ask for the cheapest option with the same salt and strength, and compare the per-tablet price, not the brand.",
+      "For a medicine you buy monthly, price it at two or three chemists and a Jan Aushadhi Kendra before settling on one.",
+      "Take the bill every time, and treat a discount off MRP as normal to ask for, not a favour."
     ],
-    "why": "The presentation is engineered so you decide while you're grateful for the free gift, tired, and told the price disappears at the door. Each pressure removes the one thing that protects you: time to compare. Anything that only works on a same-day decision is priced for people who did not compare.",
-    "variants": "Same shape: gym and club memberships sold on a 'founding member' price, 'free' skin or hair consultations that end in a package, timeshares, education courses with a 'scholarship' that expires tonight.",
+    "why": "The seller knows what the product cost; you see only a printed ceiling. When one side can see the cost and the other cannot, the ceiling quietly becomes the going price. Comparing on salt and strength puts back the information the label hides.",
+    "variants": "Same shape: 'MRP' on water and snacks at airports and venues, accessories sold at the full tag, 'sale' tags that cut from an inflated MRP.",
     "scenario": {
-      "question": "You and your spouse attend a 'free gift' presentation at a hotel. After lunch, the salesperson offers a ten-year holiday membership at ₹2.5 lakh, down from ₹4 lakh, valid only if you pay before you leave the room. The contract is 14 pages and they say it is standard. What do you do?",
+      "question": "A blood test shows your mother is anaemic and her doctor prescribes a daily iron tablet for several months. The chemist near home rings up the printed MRP on a branded strip without a word, and you will be buying it every month. What do you do?",
       "choices": [
         {
-          "text": "Decline to pay today, ask for the full contract with cancellation and refund terms to take home, and compare it against booking the same trips yourself.",
+          "text": "Ask for the same salt and strength from a cheaper maker, compare the per-tablet price, and check it at a second chemist and a Jan Aushadhi Kendra before deciding where to buy it each month.",
           "verdict": "best"
         },
         {
-          "text": "Swipe the card for the discounted price; you can always cancel later if the contract turns out to be bad.",
+          "text": "Pay the MRP. It is printed on the strip, so it must be the fair price, and every shop charges the same.",
           "verdict": "trap"
         },
         {
-          "text": "Pay a small 'blocking amount' so the discount doesn't lapse while you read the contract.",
+          "text": "Take the 'better' brand the pharmacist suggests, even though it costs more per tablet.",
           "verdict": "trap"
         },
         {
-          "text": "Walk out without the gift or any paperwork and forget about it.",
-          "verdict": "ok"
+          "text": "Ask this chemist for a discount but don't compare anywhere else.",
+          "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "concentrated-benefits",
-    "name": "Concentrated benefits, diffuse costs",
-    "one_line": "A small charge spread across many people survives because no single person loses enough to fight it, while the one collecting it gains a lot.",
-    "detail": "Fifteen rupees from one customer is not worth an afternoon; fifteen rupees from every customer is real money to the shop. Each victim does the sensible sum and lets it go, so the practice continues for everyone. The cost of objecting, not the size of the wrong, decides what persists. Fixes work by lowering that cost or pooling the losses: cheap complaint forums, penalties larger than the overcharge, published rulings others can cite.",
+    "id": "currency-mismatch",
+    "name": "Currency mismatch",
+    "one_line": "Owing money in a currency you don't earn turns every move in the exchange rate into a bill you never agreed to.",
+    "detail": "When your income is in rupees but a debt or a regular cost is in dollars or euros, a falling rupee raises what you owe without you borrowing a paisa more. The extra never shows up as a decision anyone made; it arrives through the exchange rate. That is why the risk stays invisible in calm years and then lands all at once. The defence is to match what you owe with what you earn, or to hold a buffer in the currency you will need.",
     "elsewhere": [
-      "Convenience fees added at the last step of an online booking.",
-      "A society maintenance line item nobody can explain but nobody questions.",
-      "Bank charges of a few rupees each that add up over a year."
+      "An overseas education loan or a child's fees abroad paid from a rupee salary.",
+      "A foreign trip or course priced in dollars and paid months after you budgeted for it.",
+      "A freelancer's software and cloud bills charged in dollars against income earned in rupees."
     ],
-    "test": "Is this too small for me to fight, and is that exactly why it is being charged?",
-    "today": "The Times of India, The Hindu and NDTV report that cab drivers near Bengaluru airport attacked and vandalised a Green SM e-taxi amid protests over the company's entry; police have registered an FIR. Keeping a new operator out is worth a lot to each incumbent driver, while the cost of fewer choices at the airport is spread thinly across thousands of passengers, none of whom will turn up to argue. That is why such fights are loud on one side and silent on the other, and why the outcome is usually settled by enforcement, not by the people paying."
+    "test": "If the rupee fell 10% tomorrow, which of my payments would go up?",
+    "today": "The Times of India reports that the ten-day holiday window is sending Bengalureans away, with Europe at the top of the wishlist. A Europe trip is a euro bill paid from a rupee salary, often booked now and paid in parts over the coming weeks, so the rupee cost is not fixed when you say yes. Before you book, ask which parts are locked in rupees today and which will be charged later in euros."
   },
   "moved": [
     {
       "tag": "Commute",
-      "what": "Skywalks in south Bengaluru will be closed from 22:00 on 31 December for New Year celebrations, The Times of India reports.",
-      "so_what": "If you are out in the south on New Year's Eve, you will be crossing busy roads at street level after 22:00. Fix a pickup point on your side of the road before you go, rather than planning to cross over late at night."
+      "what": "Reports differ on Namma Metro's journey time limit: The Times of India says it allows 120 minutes and charges ₹50 for overstaying, against 170 minutes and ₹10 in Delhi and Chennai, while The Bengaluru Live reports BMRCL saying the limit is 230 minutes. MP Tejasvi Surya has asked BMRCL for a longer limit and a lower penalty.",
+      "so_what": "Until BMRCL's rule is clear, don't use the paid area as a waiting room. If you're meeting someone at a station, wait outside the fare gates and tap in together."
+    },
+    {
+      "tag": "Health",
+      "what": "Bengaluru doctors are urging men with a family history of prostate cancer to consider a PSA test from 45, and every man over 50 to know his baseline, after the American Cancer Society revised its screening guidelines, The Times of India reports.",
+      "so_what": "If your father or a brother had prostate cancer, raise a PSA test at your next check-up rather than waiting for symptoms. Over 50, ask for a baseline reading so later results have something to compare against."
+    },
+    {
+      "tag": "Health",
+      "what": "Nearly half of women across age groups in Karnataka are anaemic, an ICMR-NIN survey finds, The Times of India reports, with doctors pointing to poor nutrition, chronic illness and nutrient deficiencies.",
+      "so_what": "A haemoglobin test is cheap and quick. If the women in your household haven't had one this year, book it; if iron tablets follow, today's Edge applies to buying them monthly."
     },
     {
       "tag": "Worth booking",
-      "what": "The Bengaluru Theatre Festival returns this weekend with Naseeruddin Shah, Shabana Azmi and other theatre names, Deccan Herald reports.",
-      "so_what": "Shows with names this size sell out early. If you want to go, book today rather than on the weekend."
-    },
-    {
-      "tag": "Prices",
-      "what": "A ten-day holiday window is sending Bengalureans away in large numbers, with Europe topping the travel wishlist, The Times of India reports.",
-      "so_what": "Everyone is buying the same ten days, so fares and stays will be at peak prices. If you haven't booked, compare dates just outside the window, and treat any 'today only' holiday deal that arrives this week with the rule in The Edge."
-    },
-    {
-      "tag": "Your record",
-      "what": "The US has proposed doubling the premium processing time for EB-1 green card petitions, which may affect Indian professionals, The Times of India reports.",
-      "so_what": "It is a proposal, not yet a rule. If you or your family have an EB-1 petition planned, ask your lawyer whether filing earlier keeps you on the current timeline."
+      "what": "FilterCopy's UN40 festival returns to Bengaluru for Valentine's weekend, with Sunidhi Chauhan and Anuv Jain on the bill, EventFAQs and Indian Television Dot Com report.",
+      "so_what": "It is a dated February weekend with names that draw crowds. If you plan to go, buy only from the official ticketing link, and decide before resale prices set the market."
     }
   ],
   "carry_over": {
-    "id": "used-vehicle",
-    "prompt": "A colleague is selling a used scooter at a fair price, says it was serviced on time and has no loan on it, and wants to close today. What is the tell?",
-    "answer": "Every claim is from the seller's mouth; none is from a record you fetched yourself."
+    "id": "holiday-membership-pitch",
+    "prompt": "After a 'free gift' lunch, a salesperson offers a multi-year holiday membership at a price valid only if you pay before you leave the room. What is the tell?",
+    "answer": "The price is valid only in the room, and the contract only after you've paid."
   },
   "quiz": [
     {
-      "question": "At a holiday membership presentation, what is the tell?",
+      "question": "What does the MRP printed on a strip of medicine actually mean?",
       "options": [
-        "The lunch is free",
-        "The price is valid only in the room, and the contract only after you've paid.",
-        "The membership lasts many years",
-        "Your spouse is asked to attend"
-      ],
-      "answer": 1,
-      "why": "A real offer survives a night. Pressure to decide in the room removes your time to compare."
-    },
-    {
-      "question": "You paid for a holiday membership and want out. What is the first move?",
-      "options": [
-        "Wait for the next statement",
-        "Cancel in writing at once and keep proof",
-        "Stop paying the card bill",
-        "Post a review online"
-      ],
-      "answer": 1,
-      "why": "Cancel in writing and keep proof. A 'no-refund' clause does not automatically bind you; the National Consumer Helpline is 1915."
-    },
-    {
-      "question": "Why do small charges spread across many people tend to survive?",
-      "options": [
-        "They are always legal",
-        "No single person loses enough to fight it, while the collector gains a lot",
-        "Regulators approve them in advance",
-        "Customers don't notice them at all"
-      ],
-      "answer": 1,
-      "why": "The cost of objecting, not the size of the wrong, decides what persists."
-    },
-    {
-      "question": "From what time on 31 December will south Bengaluru skywalks be closed?",
-      "options": [
-        "18:00",
-        "20:00",
-        "22:00",
-        "Midnight"
+        "The price the shop paid",
+        "The fair market price",
+        "The most a seller may charge",
+        "A government-fixed price every shop must charge"
       ],
       "answer": 2,
-      "why": "They close from 22:00 for New Year celebrations, The Times of India reports."
+      "why": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay."
     },
     {
-      "question": "What has the US proposed for EB-1 green card petitions?",
+      "question": "For a medicine you buy every month, what should you compare?",
       "options": [
-        "Scrapping premium processing",
-        "Doubling premium processing time",
-        "Halving the filing fee",
-        "A new interview requirement"
+        "Brand names",
+        "The per-tablet price for the same salt and strength",
+        "The size of the box",
+        "The pharmacist's recommendation"
       ],
       "answer": 1,
-      "why": "It is a proposal reported by The Times of India, not yet a final rule."
+      "why": "Comparing on salt and strength puts back the information the label hides."
+    },
+    {
+      "question": "Your salary is in rupees and your holiday is priced in euros, paid later. What is the risk?",
+      "options": [
+        "None, the price was quoted already",
+        "A falling rupee raises what you pay without you spending more",
+        "Euro prices always fall in winter",
+        "Only the airline fare can change"
+      ],
+      "answer": 1,
+      "why": "Currency mismatch: the extra cost arrives through the exchange rate, not through any decision you made."
+    },
+    {
+      "question": "According to The Times of India, what overstay charge does Namma Metro levy?",
+      "options": [
+        "₹10",
+        "₹20",
+        "₹50",
+        "₹100"
+      ],
+      "answer": 2,
+      "why": "TOI reports ₹50 in Bengaluru against ₹10 in Delhi and Chennai; BMRCL is reported to put the time limit at 230 minutes, not 120."
+    },
+    {
+      "question": "From what age are Bengaluru doctors urging men with a family history of prostate cancer to consider a PSA test?",
+      "options": [
+        "35",
+        "40",
+        "45",
+        "60"
+      ],
+      "answer": 2,
+      "why": "From 45 with a family history, and every man over 50 to know his baseline, The Times of India reports."
     }
   ]
 }
