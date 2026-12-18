@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-18",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-18T19:33:14+05:30",
+  "read_seconds": 75,
+  "weather": {
+    "now_c": 24.7,
+    "condition": "Overcast",
+    "high_c": 28.3,
+    "low_c": 17.1,
+    "rain_chance_pct": 0,
+    "tip": "Dry, about 25° now and down to 17° by dawn, then near 28° on Saturday afternoon. If a weekend drive to Chennai is on, the weather won't slow you; the unfinished Tamil Nadu stretch of the expressway still will, so plan on the old timings."
+  },
+  "edge": {
+    "id": "fake-payment-screenshot",
+    "category": "Street tactic",
+    "title": "The screenshot that isn't money",
+    "setup": "You're selling a phone, or you run a small counter. The buyer holds up a UPI success screen — right amount, right name, a reference number, 'bank server is slow, it'll reflect in an hour'. They're already walking away with the goods. There are apps whose only purpose is generating that screen.",
+    "tell": "Confirmation came from their screen, not from your bank.",
+    "move": [
+      "Only your own SMS, bank app balance, or payment-device voice alert counts. Nothing on their phone is evidence.",
+      "Say the sentence plainly: 'I'll hand it over when my bank confirms.' It is not rude; it's the norm.",
+      "For sales, meet inside a bank branch or a busy shop — not a parking lot."
+    ],
+    "why": "Trust normally travels with money. Screenshots break that link by making the proof forgeable and instant. Every defence restores the link: confirmation must arrive through a channel the other person cannot author.",
+    "variants": "Same shape: forged NEFT receipts, fake courier-dispatch proofs, 'payment initiated' emails from a lookalike domain.",
+    "scenario": {
+      "question": "You're selling your old phone to a buyer you met online. You meet outside a café at 19:00; he checks the phone, then shows you a UPI success screen with the right amount and your name, says the bank server is slow and it will reflect in an hour, and reaches for the box. Your bank app shows nothing yet. What do you do?",
+      "choices": [
+        {
+          "text": "Keep the phone and say plainly, 'I'll hand it over when my bank confirms.' Wait for your own SMS or app balance to show the credit; if he won't wait, the sale is off.",
+          "verdict": "best"
+        },
+        {
+          "text": "Hand it over: the screen has a reference number and your name, so the payment has clearly gone through.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Take a photo of his screen and his face as proof, then let him leave with the phone.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Let him keep the phone but hold on to the charger and box until the money shows up.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "complements",
+    "name": "Complements",
+    "one_line": "Some things are only worth as much as the thing they must be used with.",
+    "detail": "A good with a necessary partner delivers value only when both are present: a printer and ink, a phone and a network, a road and a way onto it. Improving one half while the other stays weak adds little, and the weak half quietly sets the real value of the whole. When judging any new asset or service, ask what it depends on and whether that partner exists yet.",
+    "elsewhere": [
+      "A flat near a new station that you cannot walk to safely, so you drive anyway.",
+      "An EV bought before there is a charging point at your building.",
+      "A fast fibre plan on a router that cannot carry the speed."
+    ],
+    "test": "What does this need alongside it to be useful, and does that exist yet?",
+    "today": "Seven firms have bid for ₹618 crore of pending construction on the Tamil Nadu side of the Bengaluru–Chennai Expressway, and work on the Arakkonam–Kancheepuram stretch is to resume soon, The Hindu and The Financial Express report. The promised three-hour saving belongs to the whole road: the finished Karnataka sections are only worth as much as the unfinished stretch they feed into. Until that stretch opens, judge the trip by its slowest piece, not its fastest."
+  },
+  "moved": [
+    {
+      "tag": "Your rights",
+      "what": "The Karnataka High Court has quashed proceedings against the Lalit Ashok, which had charged ₹354 for a 750ml water bottle with a ₹200 MRP, and held that hotels can charge above the printed MRP, The Times of India reports.",
+      "so_what": "The MRP ceiling still protects you at a shop counter, but at a hotel or restaurant table the court has said it doesn't bind. Ask the price of bottled water before it is opened, or ask for the menu; once it's on your bill, the printed MRP won't get it reduced."
+    },
+    {
+      "tag": "Civic",
+      "what": "After 11 years without an elected council, Bengaluru may vote for corporators in February or March, The Times of India reports.",
+      "so_what": "Check now that your name is on the voter roll at your current address; anyone who has moved flats since the last roll is most at risk of being left off. An elected corporator is the person you can actually press about your ward's roads and drains."
+    },
+    {
+      "tag": "Commute",
+      "what": "Seven firms have bid for ₹618 crore of pending works on the Tamil Nadu section of the Bengaluru–Chennai Expressway, and the Arakkonam–Kancheepuram stretch is to resume soon, The Hindu and The Financial Express report. The road is meant to cut the journey by three hours.",
+      "so_what": "No opening date has been given, so book Chennai trips on today's travel times. The saving arrives only when the last stretch does, not when the first sections open."
+    },
+    {
+      "tag": "Prices",
+      "what": "Mercedes-Benz has cut prices of its imported cars by up to ₹65 lakh following the India–EU trade agreement, The Hindu reports.",
+      "so_what": "If an imported car is on your list, any quote from before the agreement is out of date: get a fresh written one. 'Up to ₹65 lakh' is the cut on the costliest model; ask what it is on the one you want."
+    }
+  ],
+  "carry_over": {
+    "id": "directions-pretext",
+    "prompt": "On a quiet road, a group waves you down for directions and asks you to show them the way on your phone. What is the tell?",
+    "answer": "A stranger's question that needs you to stop, come closer, or let go of your keys or phone is not about the answer."
+  },
+  "quiz": [
+    {
+      "question": "A buyer shows a UPI success screen and says the bank server is slow. What counts as proof you've been paid?",
+      "options": [
+        "The reference number on his screen",
+        "Your own bank SMS or app balance",
+        "A photo of his screen",
+        "His promise to send it again"
+      ],
+      "answer": 1,
+      "why": "Confirmation must arrive through a channel the other person cannot author; anything on his phone can be generated."
+    },
+    {
+      "question": "Why does the fake payment screenshot work?",
+      "options": [
+        "Banks really are slow in the evenings",
+        "It breaks the link between handing over goods and receiving money",
+        "UPI has no reference numbers",
+        "Sellers never check their phones"
+      ],
+      "answer": 1,
+      "why": "Trust normally travels with money; a forgeable, instant screen separates them, and every defence restores the link."
+    },
+    {
+      "question": "What did the Karnataka High Court hold in the Lalit Ashok water bottle case?",
+      "options": [
+        "Hotels must refund anything above MRP",
+        "Hotels can charge above the printed MRP",
+        "MRP rules no longer apply anywhere",
+        "Bottled water must be free"
+      ],
+      "answer": 1,
+      "why": "The court quashed proceedings over a ₹354 charge on a ₹200-MRP bottle, holding that hotels can charge above MRP, The Times of India reports."
+    },
+    {
+      "question": "Bengaluru may elect corporators in February or March after how long without a council?",
+      "options": [
+        "3 years",
+        "5 years",
+        "8 years",
+        "11 years"
+      ],
+      "answer": 3,
+      "why": "It would be the first council election in 11 years; check your voter roll entry now."
+    },
+    {
+      "question": "The Bengaluru–Chennai Expressway's three-hour saving depends on what?",
+      "options": [
+        "The fastest finished stretch",
+        "The pending Tamil Nadu stretch being completed",
+        "How many firms bid",
+        "The toll rate"
+      ],
+      "answer": 1,
+      "why": "Complements: a road is only worth as much as its weakest necessary piece, and the Arakkonam–Kancheepuram works are still pending."
+    }
+  ]
+}

@@ -1,144 +1,147 @@
 {
   "date": "2026-12-18",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-18T07:33:52+05:30",
+  "generated_at": "2026-12-18T19:33:14+05:30",
   "read_seconds": 75,
   "weather": {
-    "now_c": 18.0,
+    "now_c": 24.7,
     "condition": "Overcast",
-    "high_c": 28.8,
-    "low_c": 17.3,
+    "high_c": 28.3,
+    "low_c": 17.1,
     "rain_chance_pct": 0,
-    "tip": "Dry all day, 17° at dawn and close to 29° by afternoon: a layer for the morning ride that fits in a bag. On the quieter stretches after dark, keep the engine running if anyone waves you down."
+    "tip": "Dry, about 25° now and down to 17° by dawn, then near 28° on Saturday afternoon. If a weekend drive to Chennai is on, the weather won't slow you; the unfinished Tamil Nadu stretch of the expressway still will, so plan on the old timings."
   },
   "edge": {
-    "id": "directions-pretext",
+    "id": "fake-payment-screenshot",
     "category": "Street tactic",
-    "title": "The question that makes you stop",
-    "anchor": "Four men stopped a man in Bengaluru to ask for directions and then fled with his bike, The Times of India reports.",
-    "setup": "You're on your bike, or walking back to it, on a quieter stretch. A small group waves you down: they're lost and need the way to some address. To help, you slow down, stop, maybe switch off the engine or take out your phone to show them the map. By the time you look up from the screen, they're standing on both sides of you.",
-    "tell": "A stranger's question that needs you to stop, come closer, or let go of your keys or phone is not about the answer.",
+    "title": "The screenshot that isn't money",
+    "setup": "You're selling a phone, or you run a small counter. The buyer holds up a UPI success screen — right amount, right name, a reference number, 'bank server is slow, it'll reflect in an hour'. They're already walking away with the goods. There are apps whose only purpose is generating that screen.",
+    "tell": "Confirmation came from their screen, not from your bank.",
     "move": [
-      "Answer from where you are, engine running and keys in the ignition or in your hand. Pointing is enough; you don't owe anyone your phone or your map.",
-      "On a quiet road, don't dismount or hand over your phone for a stranger, and be most careful when there is more than one of them.",
-      "If people start spreading out around you, leave mid-sentence. Seeming rude to a genuinely lost person costs nothing; the other mistake costs the bike.",
-      "If something is taken, call 112 and file a complaint, noting faces, vehicle numbers and direction of escape while they are fresh."
+      "Only your own SMS, bank app balance, or payment-device voice alert counts. Nothing on their phone is evidence.",
+      "Say the sentence plainly: 'I'll hand it over when my bank confirms.' It is not rude; it's the norm.",
+      "For sales, meet inside a bank branch or a busy shop — not a parking lot."
     ],
-    "why": "Theft needs three things: you stationary, your attention elsewhere, and the thieves close enough to act. A request for help delivers all three at once, and politeness makes you supply them yourself. A genuine question survives an answer given from a distance, with your engine on; a pretext does not, which is why it keeps trying to close the gap.",
-    "variants": "Same shape: 'can I use your phone to make one call', 'your tyre looks flat, stop and check', the person who drops something next to your parked bike, a staged minor collision that makes you get off to argue.",
+    "why": "Trust normally travels with money. Screenshots break that link by making the proof forgeable and instant. Every defence restores the link: confirmation must arrive through a channel the other person cannot author.",
+    "variants": "Same shape: forged NEFT receipts, fake courier-dispatch proofs, 'payment initiated' emails from a lookalike domain.",
     "scenario": {
-      "question": "It's 21:30 and you're riding home on a quiet road. Three men on the pavement wave you down and ask the way to a nearby apartment complex, and one of them asks if you can show it on your phone. What do you do?",
+      "question": "You're selling your old phone to a buyer you met online. You meet outside a café at 19:00; he checks the phone, then shows you a UPI success screen with the right amount and your name, says the bank server is slow and it will reflect in an hour, and reaches for the box. Your bank app shows nothing yet. What do you do?",
       "choices": [
         {
-          "text": "Slow down but stay on the bike with the engine running, point the way from where you are, and ride on. If they move to stand around you, leave without finishing the sentence.",
+          "text": "Keep the phone and say plainly, 'I'll hand it over when my bank confirms.' Wait for your own SMS or app balance to show the credit; if he won't wait, the sale is off.",
           "verdict": "best"
         },
         {
-          "text": "Pull over, switch off the engine and take out your phone to show them the map; they are only lost.",
+          "text": "Hand it over: the screen has a reference number and your name, so the payment has clearly gone through.",
           "verdict": "trap"
         },
         {
-          "text": "Hand your phone to one of them so he can see the route himself while you explain.",
+          "text": "Take a photo of his screen and his face as proof, then let him leave with the phone.",
           "verdict": "trap"
         },
         {
-          "text": "Stop with the engine running but get off the bike to talk to them more easily.",
+          "text": "Let him keep the phone but hold on to the charger and box until the money shows up.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "defaults",
-    "name": "Defaults decide",
-    "one_line": "Most people take whatever option is already in front of them, so whoever sets the default usually sets the outcome.",
-    "detail": "Choosing takes effort, and an option that is preselected, nearest or already filled in feels like the recommended one. So the auto-renew box, the insurance bundled with a loan, the lender sitting at the builder's stall and the app's suggested tip win far more often than their merits justify. The person who arranges the default is rarely neutral: they put there whatever pays them best. The defence is cheap: notice when an option arrived without you choosing it, and compare it against one alternative you found yourself.",
+    "id": "complements",
+    "name": "Complements",
+    "one_line": "Some things are only worth as much as the thing they must be used with.",
+    "detail": "A good with a necessary partner delivers value only when both are present: a printer and ink, a phone and a network, a road and a way onto it. Improving one half while the other stays weak adds little, and the weak half quietly sets the real value of the whole. When judging any new asset or service, ask what it depends on and whether that partner exists yet.",
     "elsewhere": [
-      "The insurance policy added to a personal loan by default, which you can ask to remove before signing.",
-      "The auto-renewing subscription whose cancellation takes more steps than signing up did.",
-      "The tax regime or payroll option that applies unless you tell your employer otherwise before the deadline."
+      "A flat near a new station that you cannot walk to safely, so you drive anyway.",
+      "An EV bought before there is a charging point at your building.",
+      "A fast fibre plan on a router that cannot carry the speed."
     ],
-    "test": "Did I choose this, or was it simply the option already in front of me?",
-    "today": "A Bengaluru consumer commission has ordered two lenders to refund ₹49,702 in excess loan foreclosure charges, The Times of India reports. When you close a loan early, the lender's closure statement arrives as the number to pay, and the default is simply to pay it. That figure was set by the side that benefits from it; checking it against your sanction letter is the one step that turns their default into your choice."
+    "test": "What does this need alongside it to be useful, and does that exist yet?",
+    "today": "Seven firms have bid for ₹618 crore of pending construction on the Tamil Nadu side of the Bengaluru–Chennai Expressway, and work on the Arakkonam–Kancheepuram stretch is to resume soon, The Hindu and The Financial Express report. The promised three-hour saving belongs to the whole road: the finished Karnataka sections are only worth as much as the unfinished stretch they feed into. Until that stretch opens, judge the trip by its slowest piece, not its fastest."
   },
   "moved": [
     {
+      "tag": "Your rights",
+      "what": "The Karnataka High Court has quashed proceedings against the Lalit Ashok, which had charged ₹354 for a 750ml water bottle with a ₹200 MRP, and held that hotels can charge above the printed MRP, The Times of India reports.",
+      "so_what": "The MRP ceiling still protects you at a shop counter, but at a hotel or restaurant table the court has said it doesn't bind. Ask the price of bottled water before it is opened, or ask for the menu; once it's on your bill, the printed MRP won't get it reduced."
+    },
+    {
+      "tag": "Civic",
+      "what": "After 11 years without an elected council, Bengaluru may vote for corporators in February or March, The Times of India reports.",
+      "so_what": "Check now that your name is on the voter roll at your current address; anyone who has moved flats since the last roll is most at risk of being left off. An elected corporator is the person you can actually press about your ward's roads and drains."
+    },
+    {
       "tag": "Commute",
-      "what": "BMRCL has clarified that Namma Metro already allows 230 minutes inside the paid area for a journey, not 120, Deccan Herald, The Hindu and The Times of India report. The clarification follows MP Tejasvi Surya's request for a longer limit and a lower overstay penalty.",
-      "so_what": "Yesterday's caution can go: waiting inside the gates for someone, or a long delay mid-journey, is well within the limit. Overstaying beyond 230 minutes still attracts a charge."
+      "what": "Seven firms have bid for ₹618 crore of pending works on the Tamil Nadu section of the Bengaluru–Chennai Expressway, and the Arakkonam–Kancheepuram stretch is to resume soon, The Hindu and The Financial Express report. The road is meant to cut the journey by three hours.",
+      "so_what": "No opening date has been given, so book Chennai trips on today's travel times. The saving arrives only when the last stretch does, not when the first sections open."
     },
     {
-      "tag": "Money",
-      "what": "A Bengaluru consumer commission has ordered two lenders to refund ₹49,702 they collected as excess loan foreclosure charges, The Times of India reports.",
-      "so_what": "If you have closed or are about to close a loan early, ask for the closure statement in writing with the clause each charge comes from, and match it to your sanction letter before paying. If you were overcharged, the consumer commission is a route that has worked."
-    },
-    {
-      "tag": "Opportunity",
-      "what": "Intake at the government tool training centre has been raised to 6,000 seats because of high demand, The Times of India reports.",
-      "so_what": "If someone in your family or circle is weighing a hands-on technical course over a degree, there are more government seats this cycle. Check admission dates now rather than after the seats fill."
+      "tag": "Prices",
+      "what": "Mercedes-Benz has cut prices of its imported cars by up to ₹65 lakh following the India–EU trade agreement, The Hindu reports.",
+      "so_what": "If an imported car is on your list, any quote from before the agreement is out of date: get a fresh written one. 'Up to ₹65 lakh' is the cut on the costliest model; ask what it is on the one you want."
     }
   ],
   "carry_over": {
-    "id": "mrp-ceiling",
-    "prompt": "At the chemist, a monthly medicine is rung up at the printed MRP as if that were simply its price. What is the tell?",
-    "answer": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay."
+    "id": "directions-pretext",
+    "prompt": "On a quiet road, a group waves you down for directions and asks you to show them the way on your phone. What is the tell?",
+    "answer": "A stranger's question that needs you to stop, come closer, or let go of your keys or phone is not about the answer."
   },
   "quiz": [
     {
-      "question": "A group on a quiet road asks you for directions and wants you to show the map on your phone. What is the safest response?",
+      "question": "A buyer shows a UPI success screen and says the bank server is slow. What counts as proof you've been paid?",
       "options": [
-        "Stop, switch off and show them the map",
-        "Hand them your phone",
-        "Point the way from your bike with the engine running",
-        "Get off and walk them to the corner"
+        "The reference number on his screen",
+        "Your own bank SMS or app balance",
+        "A photo of his screen",
+        "His promise to send it again"
       ],
-      "answer": 2,
-      "why": "A genuine question survives an answer given from a distance; a pretext keeps trying to close the gap."
+      "answer": 1,
+      "why": "Confirmation must arrive through a channel the other person cannot author; anything on his phone can be generated."
     },
     {
-      "question": "What three things does a 'can you help me' pretext give a thief?",
+      "question": "Why does the fake payment screenshot work?",
       "options": [
-        "You stationary, distracted and within reach",
-        "Your name, number and address",
-        "Your OTP, PIN and card",
-        "Time, money and an alibi"
+        "Banks really are slow in the evenings",
+        "It breaks the link between handing over goods and receiving money",
+        "UPI has no reference numbers",
+        "Sellers never check their phones"
       ],
-      "answer": 0,
-      "why": "Theft needs you stopped, your attention elsewhere and the thieves close enough to act; the request supplies all three."
+      "answer": 1,
+      "why": "Trust normally travels with money; a forgeable, instant screen separates them, and every defence restores the link."
     },
     {
-      "question": "What journey time limit has BMRCL confirmed for Namma Metro's paid area?",
+      "question": "What did the Karnataka High Court hold in the Lalit Ashok water bottle case?",
       "options": [
-        "120 minutes",
-        "170 minutes",
-        "200 minutes",
-        "230 minutes"
+        "Hotels must refund anything above MRP",
+        "Hotels can charge above the printed MRP",
+        "MRP rules no longer apply anywhere",
+        "Bottled water must be free"
+      ],
+      "answer": 1,
+      "why": "The court quashed proceedings over a ₹354 charge on a ₹200-MRP bottle, holding that hotels can charge above MRP, The Times of India reports."
+    },
+    {
+      "question": "Bengaluru may elect corporators in February or March after how long without a council?",
+      "options": [
+        "3 years",
+        "5 years",
+        "8 years",
+        "11 years"
       ],
       "answer": 3,
-      "why": "BMRCL clarified it is already 230 minutes, not 120, as several papers report."
+      "why": "It would be the first council election in 11 years; check your voter roll entry now."
     },
     {
-      "question": "Before paying a loan foreclosure charge, what should you check it against?",
+      "question": "The Bengaluru–Chennai Expressway's three-hour saving depends on what?",
       "options": [
-        "The lender's website banner",
-        "Your sanction letter's clauses",
-        "A friend's loan closure amount",
-        "Nothing, the statement is final"
+        "The fastest finished stretch",
+        "The pending Tamil Nadu stretch being completed",
+        "How many firms bid",
+        "The toll rate"
       ],
       "answer": 1,
-      "why": "A Bengaluru consumer commission ordered two lenders to refund ₹49,702 in excess foreclosure charges; the written terms are what the charge must match."
-    },
-    {
-      "question": "Which question tests whether a default is steering you?",
-      "options": [
-        "Is this the most popular option?",
-        "Did I choose this, or was it simply already in front of me?",
-        "Is it the cheapest today?",
-        "Does the salesperson seem honest?"
-      ],
-      "answer": 1,
-      "why": "Whoever sets the default usually sets the outcome, and they rarely set it neutrally."
+      "why": "Complements: a road is only worth as much as its weakest necessary piece, and the Arakkonam–Kancheepuram works are still pending."
     }
   ]
 }
