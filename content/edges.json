@@ -777,6 +777,42 @@
           }
         ]
       }
+    },
+    {
+      "id": "directions-pretext",
+      "category": "Street tactic",
+      "title": "The question that makes you stop",
+      "setup": "You're on your bike, or walking back to it, on a quieter stretch. A small group waves you down: they're lost and need the way to some address. To help, you slow down, stop, maybe switch off the engine or take out your phone to show them the map. By the time you look up from the screen, they're standing on both sides of you.",
+      "tell": "A stranger's question that needs you to stop, come closer, or let go of your keys or phone is not about the answer.",
+      "move": [
+        "Answer from where you are, engine running and keys in the ignition or in your hand. Pointing is enough; you don't owe anyone your phone or your map.",
+        "On a quiet road, don't dismount or hand over your phone for a stranger, and be most careful when there is more than one of them.",
+        "If people start spreading out around you, leave mid-sentence. Seeming rude to a genuinely lost person costs nothing; the other mistake costs the bike.",
+        "If something is taken, call 112 and file a complaint, noting faces, vehicle numbers and direction of escape while they are fresh."
+      ],
+      "why": "Theft needs three things: you stationary, your attention elsewhere, and the thieves close enough to act. A request for help delivers all three at once, and politeness makes you supply them yourself. A genuine question survives an answer given from a distance, with your engine on; a pretext does not, which is why it keeps trying to close the gap.",
+      "variants": "Same shape: 'can I use your phone to make one call', 'your tyre looks flat, stop and check', the person who drops something next to your parked bike, a staged minor collision that makes you get off to argue.",
+      "scenario": {
+        "question": "It's 21:30 and you're riding home on a quiet road. Three men on the pavement wave you down and ask the way to a nearby apartment complex, and one of them asks if you can show it on your phone. What do you do?",
+        "choices": [
+          {
+            "text": "Slow down but stay on the bike with the engine running, point the way from where you are, and ride on. If they move to stand around you, leave without finishing the sentence.",
+            "verdict": "best"
+          },
+          {
+            "text": "Pull over, switch off the engine and take out your phone to show them the map; they are only lost.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Hand your phone to one of them so he can see the route himself while you explain.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Stop with the engine running but get off the bike to talk to them more easily.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-18",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-18T07:33:52+05:30",
+  "read_seconds": 75,
+  "weather": {
+    "now_c": 18.0,
+    "condition": "Overcast",
+    "high_c": 28.8,
+    "low_c": 17.3,
+    "rain_chance_pct": 0,
+    "tip": "Dry all day, 17° at dawn and close to 29° by afternoon: a layer for the morning ride that fits in a bag. On the quieter stretches after dark, keep the engine running if anyone waves you down."
+  },
+  "edge": {
+    "id": "directions-pretext",
+    "category": "Street tactic",
+    "title": "The question that makes you stop",
+    "anchor": "Four men stopped a man in Bengaluru to ask for directions and then fled with his bike, The Times of India reports.",
+    "setup": "You're on your bike, or walking back to it, on a quieter stretch. A small group waves you down: they're lost and need the way to some address. To help, you slow down, stop, maybe switch off the engine or take out your phone to show them the map. By the time you look up from the screen, they're standing on both sides of you.",
+    "tell": "A stranger's question that needs you to stop, come closer, or let go of your keys or phone is not about the answer.",
+    "move": [
+      "Answer from where you are, engine running and keys in the ignition or in your hand. Pointing is enough; you don't owe anyone your phone or your map.",
+      "On a quiet road, don't dismount or hand over your phone for a stranger, and be most careful when there is more than one of them.",
+      "If people start spreading out around you, leave mid-sentence. Seeming rude to a genuinely lost person costs nothing; the other mistake costs the bike.",
+      "If something is taken, call 112 and file a complaint, noting faces, vehicle numbers and direction of escape while they are fresh."
+    ],
+    "why": "Theft needs three things: you stationary, your attention elsewhere, and the thieves close enough to act. A request for help delivers all three at once, and politeness makes you supply them yourself. A genuine question survives an answer given from a distance, with your engine on; a pretext does not, which is why it keeps trying to close the gap.",
+    "variants": "Same shape: 'can I use your phone to make one call', 'your tyre looks flat, stop and check', the person who drops something next to your parked bike, a staged minor collision that makes you get off to argue.",
+    "scenario": {
+      "question": "It's 21:30 and you're riding home on a quiet road. Three men on the pavement wave you down and ask the way to a nearby apartment complex, and one of them asks if you can show it on your phone. What do you do?",
+      "choices": [
+        {
+          "text": "Slow down but stay on the bike with the engine running, point the way from where you are, and ride on. If they move to stand around you, leave without finishing the sentence.",
+          "verdict": "best"
+        },
+        {
+          "text": "Pull over, switch off the engine and take out your phone to show them the map; they are only lost.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Hand your phone to one of them so he can see the route himself while you explain.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Stop with the engine running but get off the bike to talk to them more easily.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "defaults",
+    "name": "Defaults decide",
+    "one_line": "Most people take whatever option is already in front of them, so whoever sets the default usually sets the outcome.",
+    "detail": "Choosing takes effort, and an option that is preselected, nearest or already filled in feels like the recommended one. So the auto-renew box, the insurance bundled with a loan, the lender sitting at the builder's stall and the app's suggested tip win far more often than their merits justify. The person who arranges the default is rarely neutral: they put there whatever pays them best. The defence is cheap: notice when an option arrived without you choosing it, and compare it against one alternative you found yourself.",
+    "elsewhere": [
+      "The insurance policy added to a personal loan by default, which you can ask to remove before signing.",
+      "The auto-renewing subscription whose cancellation takes more steps than signing up did.",
+      "The tax regime or payroll option that applies unless you tell your employer otherwise before the deadline."
+    ],
+    "test": "Did I choose this, or was it simply the option already in front of me?",
+    "today": "A Bengaluru consumer commission has ordered two lenders to refund ₹49,702 in excess loan foreclosure charges, The Times of India reports. When you close a loan early, the lender's closure statement arrives as the number to pay, and the default is simply to pay it. That figure was set by the side that benefits from it; checking it against your sanction letter is the one step that turns their default into your choice."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "BMRCL has clarified that Namma Metro already allows 230 minutes inside the paid area for a journey, not 120, Deccan Herald, The Hindu and The Times of India report. The clarification follows MP Tejasvi Surya's request for a longer limit and a lower overstay penalty.",
+      "so_what": "Yesterday's caution can go: waiting inside the gates for someone, or a long delay mid-journey, is well within the limit. Overstaying beyond 230 minutes still attracts a charge."
+    },
+    {
+      "tag": "Money",
+      "what": "A Bengaluru consumer commission has ordered two lenders to refund ₹49,702 they collected as excess loan foreclosure charges, The Times of India reports.",
+      "so_what": "If you have closed or are about to close a loan early, ask for the closure statement in writing with the clause each charge comes from, and match it to your sanction letter before paying. If you were overcharged, the consumer commission is a route that has worked."
+    },
+    {
+      "tag": "Opportunity",
+      "what": "Intake at the government tool training centre has been raised to 6,000 seats because of high demand, The Times of India reports.",
+      "so_what": "If someone in your family or circle is weighing a hands-on technical course over a degree, there are more government seats this cycle. Check admission dates now rather than after the seats fill."
+    }
+  ],
+  "carry_over": {
+    "id": "mrp-ceiling",
+    "prompt": "At the chemist, a monthly medicine is rung up at the printed MRP as if that were simply its price. What is the tell?",
+    "answer": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay."
+  },
+  "quiz": [
+    {
+      "question": "A group on a quiet road asks you for directions and wants you to show the map on your phone. What is the safest response?",
+      "options": [
+        "Stop, switch off and show them the map",
+        "Hand them your phone",
+        "Point the way from your bike with the engine running",
+        "Get off and walk them to the corner"
+      ],
+      "answer": 2,
+      "why": "A genuine question survives an answer given from a distance; a pretext keeps trying to close the gap."
+    },
+    {
+      "question": "What three things does a 'can you help me' pretext give a thief?",
+      "options": [
+        "You stationary, distracted and within reach",
+        "Your name, number and address",
+        "Your OTP, PIN and card",
+        "Time, money and an alibi"
+      ],
+      "answer": 0,
+      "why": "Theft needs you stopped, your attention elsewhere and the thieves close enough to act; the request supplies all three."
+    },
+    {
+      "question": "What journey time limit has BMRCL confirmed for Namma Metro's paid area?",
+      "options": [
+        "120 minutes",
+        "170 minutes",
+        "200 minutes",
+        "230 minutes"
+      ],
+      "answer": 3,
+      "why": "BMRCL clarified it is already 230 minutes, not 120, as several papers report."
+    },
+    {
+      "question": "Before paying a loan foreclosure charge, what should you check it against?",
+      "options": [
+        "The lender's website banner",
+        "Your sanction letter's clauses",
+        "A friend's loan closure amount",
+        "Nothing, the statement is final"
+      ],
+      "answer": 1,
+      "why": "A Bengaluru consumer commission ordered two lenders to refund ₹49,702 in excess foreclosure charges; the written terms are what the charge must match."
+    },
+    {
+      "question": "Which question tests whether a default is steering you?",
+      "options": [
+        "Is this the most popular option?",
+        "Did I choose this, or was it simply already in front of me?",
+        "Is it the cheapest today?",
+        "Does the salesperson seem honest?"
+      ],
+      "answer": 1,
+      "why": "Whoever sets the default usually sets the outcome, and they rarely set it neutrally."
+    }
+  ]
+}

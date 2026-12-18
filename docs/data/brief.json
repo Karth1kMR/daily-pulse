@@ -1,140 +1,144 @@
 {
-  "date": "2026-12-17",
-  "edition": "evening",
+  "date": "2026-12-18",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-17T19:45:00+05:30",
-  "read_seconds": 80,
-  "weather": null,
+  "generated_at": "2026-12-18T07:33:52+05:30",
+  "read_seconds": 75,
+  "weather": {
+    "now_c": 18.0,
+    "condition": "Overcast",
+    "high_c": 28.8,
+    "low_c": 17.3,
+    "rain_chance_pct": 0,
+    "tip": "Dry all day, 17° at dawn and close to 29° by afternoon: a layer for the morning ride that fits in a bag. On the quieter stretches after dark, keep the engine running if anyone waves you down."
+  },
   "edge": {
-    "id": "mrp-ceiling",
-    "category": "Money trap",
-    "title": "The price printed on the strip",
-    "setup": "At the chemist, or buying anything packaged, you pay the MRP without a thought. It is printed, official-looking and the same on every shelf, so it feels like the price. For a long-term medicine or supplement bought every month, the gap between that number and what the shop paid can be large.",
-    "tell": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay.",
+    "id": "directions-pretext",
+    "category": "Street tactic",
+    "title": "The question that makes you stop",
+    "anchor": "Four men stopped a man in Bengaluru to ask for directions and then fled with his bike, The Times of India reports.",
+    "setup": "You're on your bike, or walking back to it, on a quieter stretch. A small group waves you down: they're lost and need the way to some address. To help, you slow down, stop, maybe switch off the engine or take out your phone to show them the map. By the time you look up from the screen, they're standing on both sides of you.",
+    "tell": "A stranger's question that needs you to stop, come closer, or let go of your keys or phone is not about the answer.",
     "move": [
-      "Ask for the cheapest option with the same salt and strength, and compare the per-tablet price, not the brand.",
-      "For a medicine you buy monthly, price it at two or three chemists and a Jan Aushadhi Kendra before settling on one.",
-      "Take the bill every time, and treat a discount off MRP as normal to ask for, not a favour."
+      "Answer from where you are, engine running and keys in the ignition or in your hand. Pointing is enough; you don't owe anyone your phone or your map.",
+      "On a quiet road, don't dismount or hand over your phone for a stranger, and be most careful when there is more than one of them.",
+      "If people start spreading out around you, leave mid-sentence. Seeming rude to a genuinely lost person costs nothing; the other mistake costs the bike.",
+      "If something is taken, call 112 and file a complaint, noting faces, vehicle numbers and direction of escape while they are fresh."
     ],
-    "why": "The seller knows what the product cost; you see only a printed ceiling. When one side can see the cost and the other cannot, the ceiling quietly becomes the going price. Comparing on salt and strength puts back the information the label hides.",
-    "variants": "Same shape: 'MRP' on water and snacks at airports and venues, accessories sold at the full tag, 'sale' tags that cut from an inflated MRP.",
+    "why": "Theft needs three things: you stationary, your attention elsewhere, and the thieves close enough to act. A request for help delivers all three at once, and politeness makes you supply them yourself. A genuine question survives an answer given from a distance, with your engine on; a pretext does not, which is why it keeps trying to close the gap.",
+    "variants": "Same shape: 'can I use your phone to make one call', 'your tyre looks flat, stop and check', the person who drops something next to your parked bike, a staged minor collision that makes you get off to argue.",
     "scenario": {
-      "question": "A blood test shows your mother is anaemic and her doctor prescribes a daily iron tablet for several months. The chemist near home rings up the printed MRP on a branded strip without a word, and you will be buying it every month. What do you do?",
+      "question": "It's 21:30 and you're riding home on a quiet road. Three men on the pavement wave you down and ask the way to a nearby apartment complex, and one of them asks if you can show it on your phone. What do you do?",
       "choices": [
         {
-          "text": "Ask for the same salt and strength from a cheaper maker, compare the per-tablet price, and check it at a second chemist and a Jan Aushadhi Kendra before deciding where to buy it each month.",
+          "text": "Slow down but stay on the bike with the engine running, point the way from where you are, and ride on. If they move to stand around you, leave without finishing the sentence.",
           "verdict": "best"
         },
         {
-          "text": "Pay the MRP. It is printed on the strip, so it must be the fair price, and every shop charges the same.",
+          "text": "Pull over, switch off the engine and take out your phone to show them the map; they are only lost.",
           "verdict": "trap"
         },
         {
-          "text": "Take the 'better' brand the pharmacist suggests, even though it costs more per tablet.",
+          "text": "Hand your phone to one of them so he can see the route himself while you explain.",
           "verdict": "trap"
         },
         {
-          "text": "Ask this chemist for a discount but don't compare anywhere else.",
+          "text": "Stop with the engine running but get off the bike to talk to them more easily.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "currency-mismatch",
-    "name": "Currency mismatch",
-    "one_line": "Owing money in a currency you don't earn turns every move in the exchange rate into a bill you never agreed to.",
-    "detail": "When your income is in rupees but a debt or a regular cost is in dollars or euros, a falling rupee raises what you owe without you borrowing a paisa more. The extra never shows up as a decision anyone made; it arrives through the exchange rate. That is why the risk stays invisible in calm years and then lands all at once. The defence is to match what you owe with what you earn, or to hold a buffer in the currency you will need.",
+    "id": "defaults",
+    "name": "Defaults decide",
+    "one_line": "Most people take whatever option is already in front of them, so whoever sets the default usually sets the outcome.",
+    "detail": "Choosing takes effort, and an option that is preselected, nearest or already filled in feels like the recommended one. So the auto-renew box, the insurance bundled with a loan, the lender sitting at the builder's stall and the app's suggested tip win far more often than their merits justify. The person who arranges the default is rarely neutral: they put there whatever pays them best. The defence is cheap: notice when an option arrived without you choosing it, and compare it against one alternative you found yourself.",
     "elsewhere": [
-      "An overseas education loan or a child's fees abroad paid from a rupee salary.",
-      "A foreign trip or course priced in dollars and paid months after you budgeted for it.",
-      "A freelancer's software and cloud bills charged in dollars against income earned in rupees."
+      "The insurance policy added to a personal loan by default, which you can ask to remove before signing.",
+      "The auto-renewing subscription whose cancellation takes more steps than signing up did.",
+      "The tax regime or payroll option that applies unless you tell your employer otherwise before the deadline."
     ],
-    "test": "If the rupee fell 10% tomorrow, which of my payments would go up?",
-    "today": "The Times of India reports that the ten-day holiday window is sending Bengalureans away, with Europe at the top of the wishlist. A Europe trip is a euro bill paid from a rupee salary, often booked now and paid in parts over the coming weeks, so the rupee cost is not fixed when you say yes. Before you book, ask which parts are locked in rupees today and which will be charged later in euros."
+    "test": "Did I choose this, or was it simply the option already in front of me?",
+    "today": "A Bengaluru consumer commission has ordered two lenders to refund ₹49,702 in excess loan foreclosure charges, The Times of India reports. When you close a loan early, the lender's closure statement arrives as the number to pay, and the default is simply to pay it. That figure was set by the side that benefits from it; checking it against your sanction letter is the one step that turns their default into your choice."
   },
   "moved": [
     {
       "tag": "Commute",
-      "what": "Reports differ on Namma Metro's journey time limit: The Times of India says it allows 120 minutes and charges ₹50 for overstaying, against 170 minutes and ₹10 in Delhi and Chennai, while The Bengaluru Live reports BMRCL saying the limit is 230 minutes. MP Tejasvi Surya has asked BMRCL for a longer limit and a lower penalty.",
-      "so_what": "Until BMRCL's rule is clear, don't use the paid area as a waiting room. If you're meeting someone at a station, wait outside the fare gates and tap in together."
+      "what": "BMRCL has clarified that Namma Metro already allows 230 minutes inside the paid area for a journey, not 120, Deccan Herald, The Hindu and The Times of India report. The clarification follows MP Tejasvi Surya's request for a longer limit and a lower overstay penalty.",
+      "so_what": "Yesterday's caution can go: waiting inside the gates for someone, or a long delay mid-journey, is well within the limit. Overstaying beyond 230 minutes still attracts a charge."
     },
     {
-      "tag": "Health",
-      "what": "Bengaluru doctors are urging men with a family history of prostate cancer to consider a PSA test from 45, and every man over 50 to know his baseline, after the American Cancer Society revised its screening guidelines, The Times of India reports.",
-      "so_what": "If your father or a brother had prostate cancer, raise a PSA test at your next check-up rather than waiting for symptoms. Over 50, ask for a baseline reading so later results have something to compare against."
+      "tag": "Money",
+      "what": "A Bengaluru consumer commission has ordered two lenders to refund ₹49,702 they collected as excess loan foreclosure charges, The Times of India reports.",
+      "so_what": "If you have closed or are about to close a loan early, ask for the closure statement in writing with the clause each charge comes from, and match it to your sanction letter before paying. If you were overcharged, the consumer commission is a route that has worked."
     },
     {
-      "tag": "Health",
-      "what": "Nearly half of women across age groups in Karnataka are anaemic, an ICMR-NIN survey finds, The Times of India reports, with doctors pointing to poor nutrition, chronic illness and nutrient deficiencies.",
-      "so_what": "A haemoglobin test is cheap and quick. If the women in your household haven't had one this year, book it; if iron tablets follow, today's Edge applies to buying them monthly."
-    },
-    {
-      "tag": "Worth booking",
-      "what": "FilterCopy's UN40 festival returns to Bengaluru for Valentine's weekend, with Sunidhi Chauhan and Anuv Jain on the bill, EventFAQs and Indian Television Dot Com report.",
-      "so_what": "It is a dated February weekend with names that draw crowds. If you plan to go, buy only from the official ticketing link, and decide before resale prices set the market."
+      "tag": "Opportunity",
+      "what": "Intake at the government tool training centre has been raised to 6,000 seats because of high demand, The Times of India reports.",
+      "so_what": "If someone in your family or circle is weighing a hands-on technical course over a degree, there are more government seats this cycle. Check admission dates now rather than after the seats fill."
     }
   ],
   "carry_over": {
-    "id": "holiday-membership-pitch",
-    "prompt": "After a 'free gift' lunch, a salesperson offers a multi-year holiday membership at a price valid only if you pay before you leave the room. What is the tell?",
-    "answer": "The price is valid only in the room, and the contract only after you've paid."
+    "id": "mrp-ceiling",
+    "prompt": "At the chemist, a monthly medicine is rung up at the printed MRP as if that were simply its price. What is the tell?",
+    "answer": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay."
   },
   "quiz": [
     {
-      "question": "What does the MRP printed on a strip of medicine actually mean?",
+      "question": "A group on a quiet road asks you for directions and wants you to show the map on your phone. What is the safest response?",
       "options": [
-        "The price the shop paid",
-        "The fair market price",
-        "The most a seller may charge",
-        "A government-fixed price every shop must charge"
+        "Stop, switch off and show them the map",
+        "Hand them your phone",
+        "Point the way from your bike with the engine running",
+        "Get off and walk them to the corner"
       ],
       "answer": 2,
-      "why": "MRP is the most a seller may charge, not what the product cost and not a price you have to pay."
+      "why": "A genuine question survives an answer given from a distance; a pretext keeps trying to close the gap."
     },
     {
-      "question": "For a medicine you buy every month, what should you compare?",
+      "question": "What three things does a 'can you help me' pretext give a thief?",
       "options": [
-        "Brand names",
-        "The per-tablet price for the same salt and strength",
-        "The size of the box",
-        "The pharmacist's recommendation"
+        "You stationary, distracted and within reach",
+        "Your name, number and address",
+        "Your OTP, PIN and card",
+        "Time, money and an alibi"
+      ],
+      "answer": 0,
+      "why": "Theft needs you stopped, your attention elsewhere and the thieves close enough to act; the request supplies all three."
+    },
+    {
+      "question": "What journey time limit has BMRCL confirmed for Namma Metro's paid area?",
+      "options": [
+        "120 minutes",
+        "170 minutes",
+        "200 minutes",
+        "230 minutes"
+      ],
+      "answer": 3,
+      "why": "BMRCL clarified it is already 230 minutes, not 120, as several papers report."
+    },
+    {
+      "question": "Before paying a loan foreclosure charge, what should you check it against?",
+      "options": [
+        "The lender's website banner",
+        "Your sanction letter's clauses",
+        "A friend's loan closure amount",
+        "Nothing, the statement is final"
       ],
       "answer": 1,
-      "why": "Comparing on salt and strength puts back the information the label hides."
+      "why": "A Bengaluru consumer commission ordered two lenders to refund ₹49,702 in excess foreclosure charges; the written terms are what the charge must match."
     },
     {
-      "question": "Your salary is in rupees and your holiday is priced in euros, paid later. What is the risk?",
+      "question": "Which question tests whether a default is steering you?",
       "options": [
-        "None, the price was quoted already",
-        "A falling rupee raises what you pay without you spending more",
-        "Euro prices always fall in winter",
-        "Only the airline fare can change"
+        "Is this the most popular option?",
+        "Did I choose this, or was it simply already in front of me?",
+        "Is it the cheapest today?",
+        "Does the salesperson seem honest?"
       ],
       "answer": 1,
-      "why": "Currency mismatch: the extra cost arrives through the exchange rate, not through any decision you made."
-    },
-    {
-      "question": "According to The Times of India, what overstay charge does Namma Metro levy?",
-      "options": [
-        "₹10",
-        "₹20",
-        "₹50",
-        "₹100"
-      ],
-      "answer": 2,
-      "why": "TOI reports ₹50 in Bengaluru against ₹10 in Delhi and Chennai; BMRCL is reported to put the time limit at 230 minutes, not 120."
-    },
-    {
-      "question": "From what age are Bengaluru doctors urging men with a family history of prostate cancer to consider a PSA test?",
-      "options": [
-        "35",
-        "40",
-        "45",
-        "60"
-      ],
-      "answer": 2,
-      "why": "From 45 with a family history, and every man over 50 to know his baseline, The Times of India reports."
+      "why": "Whoever sets the default usually sets the outcome, and they rarely set it neutrally."
     }
   ]
 }
