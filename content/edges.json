@@ -813,6 +813,42 @@
           }
         ]
       }
+    },
+    {
+      "id": "emergency-impersonation",
+      "category": "Caller trick",
+      "title": "The emergency from a familiar name",
+      "setup": "A WhatsApp message arrives under a friend's or relative's name and photo: there has been an accident, someone is in hospital, and money is needed now for treatment or to settle with the other party. They can't talk because they're in the ward or with the police, so it's text only, and the account to pay belongs to someone else. Every minute you spend checking feels like letting them down.",
+      "tell": "Urgent money, a familiar name, and a reason they can't talk: call the number you already have before a rupee moves.",
+      "move": [
+        "Don't ask your checking questions in the same chat; whoever holds that account will answer them. Call the person on the number saved in your phone, or someone who would be with them.",
+        "Treat 'send it to this other account' as a stop sign. A real hospital or family member can wait the two minutes a call takes.",
+        "A voice note or a call from a new number proves little; voices can be cloned. Only the person's own known number counts.",
+        "If you have already paid, call 1930 or report at cybercrime.gov.in at once, and tell your bank."
+      ],
+      "why": "The scam needs two things: your trust in a name, and no time to check it. A display name and photo cost nothing to copy, and the emergency supplies both the deadline and the excuse for not talking. Calling back on a number you already had restores the one thing the fraudster can't cheaply fake: the real person's own line.",
+      "variants": "Same shape: 'new number, save this one' messages from a relative, a boss's name asking for urgent gift cards, a cloned-voice call from an unknown number, a friend 'stuck abroad' needing a transfer.",
+      "scenario": {
+        "question": "It's 23:00. A WhatsApp message from your cousin's name and photo says he's had a bike accident, is in hospital and needs ₹40,000 now for treatment. He can't take calls in the ward and asks you to pay a hospital staffer's UPI ID. What do you do?",
+        "choices": [
+          {
+            "text": "Call your cousin on the number saved in your phone, or a family member who would know where he is. Send nothing until you've spoken to him or someone with him.",
+            "verdict": "best"
+          },
+          {
+            "text": "Pay the UPI ID straight away: it's his name and photo, and a hospital can't wait.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Reply in the same chat asking for his date of birth, and pay if he gets it right.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Ask him to send a voice note first, and pay if it sounds like him.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }

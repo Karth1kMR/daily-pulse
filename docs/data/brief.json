@@ -1,147 +1,154 @@
 {
-  "date": "2026-12-18",
-  "edition": "evening",
+  "date": "2026-12-19",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-18T19:33:14+05:30",
-  "read_seconds": 75,
+  "generated_at": "2026-12-19T07:33:04+05:30",
+  "read_seconds": 80,
   "weather": {
-    "now_c": 24.7,
-    "condition": "Overcast",
-    "high_c": 28.3,
-    "low_c": 17.1,
+    "now_c": 18.4,
+    "condition": "Partly cloudy",
+    "high_c": 28.7,
+    "low_c": 17.8,
     "rain_chance_pct": 0,
-    "tip": "Dry, about 25° now and down to 17° by dawn, then near 28° on Saturday afternoon. If a weekend drive to Chennai is on, the weather won't slow you; the unfinished Tamil Nadu stretch of the expressway still will, so plan on the old timings."
+    "tip": "Cool at 18° now, near 29° by afternoon, no rain expected. A dry Saturday suits a long Metro outing: trips between different stations get up to 230 minutes, but note your entry time in case a ₹50 overstay charge shows up anyway."
   },
   "edge": {
-    "id": "fake-payment-screenshot",
-    "category": "Street tactic",
-    "title": "The screenshot that isn't money",
-    "setup": "You're selling a phone, or you run a small counter. The buyer holds up a UPI success screen — right amount, right name, a reference number, 'bank server is slow, it'll reflect in an hour'. They're already walking away with the goods. There are apps whose only purpose is generating that screen.",
-    "tell": "Confirmation came from their screen, not from your bank.",
+    "id": "emergency-impersonation",
+    "category": "Caller trick",
+    "title": "The emergency from a familiar name",
+    "anchor": "A Bengaluru businessman lost ₹1.8 lakh to a WhatsApp impersonation scam built around a fake accident emergency, The Times of India reports.",
+    "setup": "A WhatsApp message arrives under a friend's or relative's name and photo: there has been an accident, someone is in hospital, and money is needed now for treatment or to settle with the other party. They can't talk because they're in the ward or with the police, so it's text only, and the account to pay belongs to someone else. Every minute you spend checking feels like letting them down.",
+    "tell": "Urgent money, a familiar name, and a reason they can't talk: call the number you already have before a rupee moves.",
     "move": [
-      "Only your own SMS, bank app balance, or payment-device voice alert counts. Nothing on their phone is evidence.",
-      "Say the sentence plainly: 'I'll hand it over when my bank confirms.' It is not rude; it's the norm.",
-      "For sales, meet inside a bank branch or a busy shop — not a parking lot."
+      "Don't ask your checking questions in the same chat; whoever holds that account will answer them. Call the person on the number saved in your phone, or someone who would be with them.",
+      "Treat 'send it to this other account' as a stop sign. A real hospital or family member can wait the two minutes a call takes.",
+      "A voice note or a call from a new number proves little; voices can be cloned. Only the person's own known number counts.",
+      "If you have already paid, call 1930 or report at cybercrime.gov.in at once, and tell your bank."
     ],
-    "why": "Trust normally travels with money. Screenshots break that link by making the proof forgeable and instant. Every defence restores the link: confirmation must arrive through a channel the other person cannot author.",
-    "variants": "Same shape: forged NEFT receipts, fake courier-dispatch proofs, 'payment initiated' emails from a lookalike domain.",
+    "why": "The scam needs two things: your trust in a name, and no time to check it. A display name and photo cost nothing to copy, and the emergency supplies both the deadline and the excuse for not talking. Calling back on a number you already had restores the one thing the fraudster can't cheaply fake: the real person's own line.",
+    "variants": "Same shape: 'new number, save this one' messages from a relative, a boss's name asking for urgent gift cards, a cloned-voice call from an unknown number, a friend 'stuck abroad' needing a transfer.",
     "scenario": {
-      "question": "You're selling your old phone to a buyer you met online. You meet outside a café at 19:00; he checks the phone, then shows you a UPI success screen with the right amount and your name, says the bank server is slow and it will reflect in an hour, and reaches for the box. Your bank app shows nothing yet. What do you do?",
+      "question": "It's 23:00. A WhatsApp message from your cousin's name and photo says he's had a bike accident, is in hospital and needs ₹40,000 now for treatment. He can't take calls in the ward and asks you to pay a hospital staffer's UPI ID. What do you do?",
       "choices": [
         {
-          "text": "Keep the phone and say plainly, 'I'll hand it over when my bank confirms.' Wait for your own SMS or app balance to show the credit; if he won't wait, the sale is off.",
+          "text": "Call your cousin on the number saved in your phone, or a family member who would know where he is. Send nothing until you've spoken to him or someone with him.",
           "verdict": "best"
         },
         {
-          "text": "Hand it over: the screen has a reference number and your name, so the payment has clearly gone through.",
+          "text": "Pay the UPI ID straight away: it's his name and photo, and a hospital can't wait.",
           "verdict": "trap"
         },
         {
-          "text": "Take a photo of his screen and his face as proof, then let him leave with the phone.",
+          "text": "Reply in the same chat asking for his date of birth, and pay if he gets it right.",
           "verdict": "trap"
         },
         {
-          "text": "Let him keep the phone but hold on to the charger and box until the money shows up.",
+          "text": "Ask him to send a voice note first, and pay if it sounds like him.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "complements",
-    "name": "Complements",
-    "one_line": "Some things are only worth as much as the thing they must be used with.",
-    "detail": "A good with a necessary partner delivers value only when both are present: a printer and ink, a phone and a network, a road and a way onto it. Improving one half while the other stays weak adds little, and the weak half quietly sets the real value of the whole. When judging any new asset or service, ask what it depends on and whether that partner exists yet.",
+    "id": "fixed-costs",
+    "name": "Fixed costs",
+    "one_line": "When most of the cost does not move with use, more use does not fix the books quickly.",
+    "detail": "Costs come in two kinds: those that rise with every unit sold (fuel, ingredients, a driver's shift) and those owed regardless (loan repayments, interest, rent, depreciation). When the second kind dominates, growth in customers helps only slowly, and anything that raises the fixed part, such as a rate rise or a weaker rupee on a foreign loan, can swamp it. Before concluding that more users will rescue something, ask where the money actually goes.",
     "elsewhere": [
-      "A flat near a new station that you cannot walk to safely, so you drive anyway.",
-      "An EV bought before there is a charging point at your building.",
-      "A fast fibre plan on a router that cannot carry the speed."
+      "A car whose EMI, insurance and parking cost the same whether you drive it twice a month or daily, so the real question is the cost per trip.",
+      "A restaurant full every night that still shuts because its rent was fixed at the peak.",
+      "A household where the home-loan EMI, not the grocery bill, decides how badly a pay cut hurts."
     ],
-    "test": "What does this need alongside it to be useful, and does that exist yet?",
-    "today": "Seven firms have bid for ₹618 crore of pending construction on the Tamil Nadu side of the Bengaluru–Chennai Expressway, and work on the Arakkonam–Kancheepuram stretch is to resume soon, The Hindu and The Financial Express report. The promised three-hour saving belongs to the whole road: the finished Karnataka sections are only worth as much as the unfinished stretch they feed into. Until that stretch opens, judge the trip by its slowest piece, not its fastest."
+    "test": "Which of these costs would still be owed if usage doubled, or halved?",
+    "today": "Tejasvi Surya has asked for a fresh fare panel and a review of the Namma Metro fare hike, flagging high costs for commuters, Deccan Herald and The Times of India report. A metro is a fixed-cost machine: the track, the loans and the staff are paid for whether trains run full or empty, which is why fares tend to move only through a formal fare-fixation process rather than falling as ridership grows. For you, the useful comparison is the other way round: your bike or car EMI and insurance are fixed too, so price your commute per trip before deciding the metro is the expensive option."
   },
   "moved": [
     {
-      "tag": "Your rights",
-      "what": "The Karnataka High Court has quashed proceedings against the Lalit Ashok, which had charged ₹354 for a 750ml water bottle with a ₹200 MRP, and held that hotels can charge above the printed MRP, The Times of India reports.",
-      "so_what": "The MRP ceiling still protects you at a shop counter, but at a hotel or restaurant table the court has said it doesn't bind. Ask the price of bottled water before it is opened, or ask for the menu; once it's on your bill, the printed MRP won't get it reduced."
+      "tag": "Commute",
+      "what": "Namma Metro has clarified that a journey between different stations may take up to 230 minutes before an overstay charge applies, after Tejasvi Surya asked BMRCL to ease the limit; Metro Rail News reports commuters still say they are being fined ₹50. Surya has also sought a fresh fare panel to review the fare hike.",
+      "so_what": "If you are charged ₹50 on a trip between two different stations well inside 230 minutes, raise it at the station counter before you leave, with your entry time. Fares stay as they are for now: a review request is not a cut."
     },
     {
-      "tag": "Civic",
-      "what": "After 11 years without an elected council, Bengaluru may vote for corporators in February or March, The Times of India reports.",
-      "so_what": "Check now that your name is on the voter roll at your current address; anyone who has moved flats since the last roll is most at risk of being left off. An elected corporator is the person you can actually press about your ward's roads and drains."
+      "tag": "Money",
+      "what": "Bengaluru's property tax collection is at 57% of its annual target, and Karnataka minister Krishna Byre Gowda has publicly criticised the shortfall, The Times of India reports.",
+      "so_what": "Expect a collection push: reminders, notices, possibly penalty warnings. If this year's tax is unpaid, pay it on the official portal you've used before, and ignore any 'pay now' link that arrives by SMS or WhatsApp; a collection drive is exactly when fake ones circulate."
     },
     {
       "tag": "Commute",
-      "what": "Seven firms have bid for ₹618 crore of pending works on the Tamil Nadu section of the Bengaluru–Chennai Expressway, and the Arakkonam–Kancheepuram stretch is to resume soon, The Hindu and The Financial Express report. The road is meant to cut the journey by three hours.",
-      "so_what": "No opening date has been given, so book Chennai trips on today's travel times. The saving arrives only when the last stretch does, not when the first sections open."
+      "what": "Karnataka's transport department has received more than 2,000 responses on its draft bike-taxi rules for Bengaluru, and auto and taxi unions have objected, The Times of India reports.",
+      "so_what": "The rules are not final, so bike-taxi availability and pricing could still change. If a bike taxi is your daily link to the Metro or office, know your fallback, whether a bus, an auto or a walk, before the rules land."
     },
     {
-      "tag": "Prices",
-      "what": "Mercedes-Benz has cut prices of its imported cars by up to ₹65 lakh following the India–EU trade agreement, The Hindu reports.",
-      "so_what": "If an imported car is on your list, any quote from before the agreement is out of date: get a fresh written one. 'Up to ₹65 lakh' is the cut on the costliest model; ask what it is on the one you want."
+      "tag": "Commute",
+      "what": "Work on an air concourse has begun at Bengaluru Cantonment railway station, The Times of India reports.",
+      "so_what": "Construction at a working station usually means barricades and changed walkways for a while. Leave a few extra minutes when catching a train from Cantonment over the coming weeks."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "Bengaluru will host India's Davis Cup tie against Canada in February, The New Indian Express reports, and Dhakshineswar Suresh has a wildcard for the Bengaluru Open 2027.",
+      "so_what": "If you want to watch, keep an eye out for ticket announcements now, and decide early if you want to go: a home Davis Cup tie in your own city is not an annual event."
     }
   ],
   "carry_over": {
-    "id": "directions-pretext",
-    "prompt": "On a quiet road, a group waves you down for directions and asks you to show them the way on your phone. What is the tell?",
-    "answer": "A stranger's question that needs you to stop, come closer, or let go of your keys or phone is not about the answer."
+    "id": "fake-payment-screenshot",
+    "prompt": "A buyer shows you a UPI success screen with your name and the right amount, says the bank is slow, and reaches for the goods. What is the tell?",
+    "answer": "Confirmation came from their screen, not from your bank."
   },
   "quiz": [
     {
-      "question": "A buyer shows a UPI success screen and says the bank server is slow. What counts as proof you've been paid?",
+      "question": "A WhatsApp message from a relative's name says they've had an accident and need money sent to another person's account. What should you do first?",
       "options": [
-        "The reference number on his screen",
-        "Your own bank SMS or app balance",
-        "A photo of his screen",
-        "His promise to send it again"
+        "Pay quickly, then check",
+        "Ask them a personal question in the same chat",
+        "Call them on the number saved in your phone",
+        "Ask for a voice note"
       ],
-      "answer": 1,
-      "why": "Confirmation must arrive through a channel the other person cannot author; anything on his phone can be generated."
+      "answer": 2,
+      "why": "A name and photo cost nothing to copy; only the person's own known number reaches the real person."
     },
     {
-      "question": "Why does the fake payment screenshot work?",
+      "question": "Why does a voice note not settle whether the request is real?",
       "options": [
-        "Banks really are slow in the evenings",
-        "It breaks the link between handing over goods and receiving money",
-        "UPI has no reference numbers",
-        "Sellers never check their phones"
+        "Voice notes can't be forwarded",
+        "Voices can be cloned, and it still comes from the same suspect account",
+        "WhatsApp deletes them",
+        "Hospitals don't allow phones"
       ],
       "answer": 1,
-      "why": "Trust normally travels with money; a forgeable, instant screen separates them, and every defence restores the link."
+      "why": "The check has to go through a channel the fraudster doesn't control: the number you already had."
     },
     {
-      "question": "What did the Karnataka High Court hold in the Lalit Ashok water bottle case?",
+      "question": "Namma Metro says a journey between different stations can last how long before an overstay charge?",
       "options": [
-        "Hotels must refund anything above MRP",
-        "Hotels can charge above the printed MRP",
-        "MRP rules no longer apply anywhere",
-        "Bottled water must be free"
-      ],
-      "answer": 1,
-      "why": "The court quashed proceedings over a ₹354 charge on a ₹200-MRP bottle, holding that hotels can charge above MRP, The Times of India reports."
-    },
-    {
-      "question": "Bengaluru may elect corporators in February or March after how long without a council?",
-      "options": [
-        "3 years",
-        "5 years",
-        "8 years",
-        "11 years"
+        "90 minutes",
+        "120 minutes",
+        "180 minutes",
+        "230 minutes"
       ],
       "answer": 3,
-      "why": "It would be the first council election in 11 years; check your voter roll entry now."
+      "why": "BMRCL clarified a 230-minute window after Tejasvi Surya's request; commuters still report ₹50 fines, so note your entry time."
     },
     {
-      "question": "The Bengaluru–Chennai Expressway's three-hour saving depends on what?",
+      "question": "Bengaluru's property tax collection stands at what share of its annual target?",
       "options": [
-        "The fastest finished stretch",
-        "The pending Tamil Nadu stretch being completed",
-        "How many firms bid",
-        "The toll rate"
+        "37%",
+        "57%",
+        "77%",
+        "97%"
       ],
       "answer": 1,
-      "why": "Complements: a road is only worth as much as its weakest necessary piece, and the Arakkonam–Kancheepuram works are still pending."
+      "why": "The Times of India reports 57%, and the minister's criticism signals a collection push; pay only through the official portal."
+    },
+    {
+      "question": "Which question tests whether a cost is fixed?",
+      "options": [
+        "Is it paid in cash?",
+        "Would it still be owed if usage doubled or halved?",
+        "Did it rise this year?",
+        "Is it shown on the bill?"
+      ],
+      "answer": 1,
+      "why": "Fixed costs don't move with use, which is why a metro's fares and your own vehicle EMI are best judged per trip."
     }
   ]
 }

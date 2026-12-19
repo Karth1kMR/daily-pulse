@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-19",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-19T07:33:04+05:30",
+  "read_seconds": 80,
+  "weather": {
+    "now_c": 18.4,
+    "condition": "Partly cloudy",
+    "high_c": 28.7,
+    "low_c": 17.8,
+    "rain_chance_pct": 0,
+    "tip": "Cool at 18° now, near 29° by afternoon, no rain expected. A dry Saturday suits a long Metro outing: trips between different stations get up to 230 minutes, but note your entry time in case a ₹50 overstay charge shows up anyway."
+  },
+  "edge": {
+    "id": "emergency-impersonation",
+    "category": "Caller trick",
+    "title": "The emergency from a familiar name",
+    "anchor": "A Bengaluru businessman lost ₹1.8 lakh to a WhatsApp impersonation scam built around a fake accident emergency, The Times of India reports.",
+    "setup": "A WhatsApp message arrives under a friend's or relative's name and photo: there has been an accident, someone is in hospital, and money is needed now for treatment or to settle with the other party. They can't talk because they're in the ward or with the police, so it's text only, and the account to pay belongs to someone else. Every minute you spend checking feels like letting them down.",
+    "tell": "Urgent money, a familiar name, and a reason they can't talk: call the number you already have before a rupee moves.",
+    "move": [
+      "Don't ask your checking questions in the same chat; whoever holds that account will answer them. Call the person on the number saved in your phone, or someone who would be with them.",
+      "Treat 'send it to this other account' as a stop sign. A real hospital or family member can wait the two minutes a call takes.",
+      "A voice note or a call from a new number proves little; voices can be cloned. Only the person's own known number counts.",
+      "If you have already paid, call 1930 or report at cybercrime.gov.in at once, and tell your bank."
+    ],
+    "why": "The scam needs two things: your trust in a name, and no time to check it. A display name and photo cost nothing to copy, and the emergency supplies both the deadline and the excuse for not talking. Calling back on a number you already had restores the one thing the fraudster can't cheaply fake: the real person's own line.",
+    "variants": "Same shape: 'new number, save this one' messages from a relative, a boss's name asking for urgent gift cards, a cloned-voice call from an unknown number, a friend 'stuck abroad' needing a transfer.",
+    "scenario": {
+      "question": "It's 23:00. A WhatsApp message from your cousin's name and photo says he's had a bike accident, is in hospital and needs ₹40,000 now for treatment. He can't take calls in the ward and asks you to pay a hospital staffer's UPI ID. What do you do?",
+      "choices": [
+        {
+          "text": "Call your cousin on the number saved in your phone, or a family member who would know where he is. Send nothing until you've spoken to him or someone with him.",
+          "verdict": "best"
+        },
+        {
+          "text": "Pay the UPI ID straight away: it's his name and photo, and a hospital can't wait.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Reply in the same chat asking for his date of birth, and pay if he gets it right.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask him to send a voice note first, and pay if it sounds like him.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "fixed-costs",
+    "name": "Fixed costs",
+    "one_line": "When most of the cost does not move with use, more use does not fix the books quickly.",
+    "detail": "Costs come in two kinds: those that rise with every unit sold (fuel, ingredients, a driver's shift) and those owed regardless (loan repayments, interest, rent, depreciation). When the second kind dominates, growth in customers helps only slowly, and anything that raises the fixed part, such as a rate rise or a weaker rupee on a foreign loan, can swamp it. Before concluding that more users will rescue something, ask where the money actually goes.",
+    "elsewhere": [
+      "A car whose EMI, insurance and parking cost the same whether you drive it twice a month or daily, so the real question is the cost per trip.",
+      "A restaurant full every night that still shuts because its rent was fixed at the peak.",
+      "A household where the home-loan EMI, not the grocery bill, decides how badly a pay cut hurts."
+    ],
+    "test": "Which of these costs would still be owed if usage doubled, or halved?",
+    "today": "Tejasvi Surya has asked for a fresh fare panel and a review of the Namma Metro fare hike, flagging high costs for commuters, Deccan Herald and The Times of India report. A metro is a fixed-cost machine: the track, the loans and the staff are paid for whether trains run full or empty, which is why fares tend to move only through a formal fare-fixation process rather than falling as ridership grows. For you, the useful comparison is the other way round: your bike or car EMI and insurance are fixed too, so price your commute per trip before deciding the metro is the expensive option."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Namma Metro has clarified that a journey between different stations may take up to 230 minutes before an overstay charge applies, after Tejasvi Surya asked BMRCL to ease the limit; Metro Rail News reports commuters still say they are being fined ₹50. Surya has also sought a fresh fare panel to review the fare hike.",
+      "so_what": "If you are charged ₹50 on a trip between two different stations well inside 230 minutes, raise it at the station counter before you leave, with your entry time. Fares stay as they are for now: a review request is not a cut."
+    },
+    {
+      "tag": "Money",
+      "what": "Bengaluru's property tax collection is at 57% of its annual target, and Karnataka minister Krishna Byre Gowda has publicly criticised the shortfall, The Times of India reports.",
+      "so_what": "Expect a collection push: reminders, notices, possibly penalty warnings. If this year's tax is unpaid, pay it on the official portal you've used before, and ignore any 'pay now' link that arrives by SMS or WhatsApp; a collection drive is exactly when fake ones circulate."
+    },
+    {
+      "tag": "Commute",
+      "what": "Karnataka's transport department has received more than 2,000 responses on its draft bike-taxi rules for Bengaluru, and auto and taxi unions have objected, The Times of India reports.",
+      "so_what": "The rules are not final, so bike-taxi availability and pricing could still change. If a bike taxi is your daily link to the Metro or office, know your fallback, whether a bus, an auto or a walk, before the rules land."
+    },
+    {
+      "tag": "Commute",
+      "what": "Work on an air concourse has begun at Bengaluru Cantonment railway station, The Times of India reports.",
+      "so_what": "Construction at a working station usually means barricades and changed walkways for a while. Leave a few extra minutes when catching a train from Cantonment over the coming weeks."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "Bengaluru will host India's Davis Cup tie against Canada in February, The New Indian Express reports, and Dhakshineswar Suresh has a wildcard for the Bengaluru Open 2027.",
+      "so_what": "If you want to watch, keep an eye out for ticket announcements now, and decide early if you want to go: a home Davis Cup tie in your own city is not an annual event."
+    }
+  ],
+  "carry_over": {
+    "id": "fake-payment-screenshot",
+    "prompt": "A buyer shows you a UPI success screen with your name and the right amount, says the bank is slow, and reaches for the goods. What is the tell?",
+    "answer": "Confirmation came from their screen, not from your bank."
+  },
+  "quiz": [
+    {
+      "question": "A WhatsApp message from a relative's name says they've had an accident and need money sent to another person's account. What should you do first?",
+      "options": [
+        "Pay quickly, then check",
+        "Ask them a personal question in the same chat",
+        "Call them on the number saved in your phone",
+        "Ask for a voice note"
+      ],
+      "answer": 2,
+      "why": "A name and photo cost nothing to copy; only the person's own known number reaches the real person."
+    },
+    {
+      "question": "Why does a voice note not settle whether the request is real?",
+      "options": [
+        "Voice notes can't be forwarded",
+        "Voices can be cloned, and it still comes from the same suspect account",
+        "WhatsApp deletes them",
+        "Hospitals don't allow phones"
+      ],
+      "answer": 1,
+      "why": "The check has to go through a channel the fraudster doesn't control: the number you already had."
+    },
+    {
+      "question": "Namma Metro says a journey between different stations can last how long before an overstay charge?",
+      "options": [
+        "90 minutes",
+        "120 minutes",
+        "180 minutes",
+        "230 minutes"
+      ],
+      "answer": 3,
+      "why": "BMRCL clarified a 230-minute window after Tejasvi Surya's request; commuters still report ₹50 fines, so note your entry time."
+    },
+    {
+      "question": "Bengaluru's property tax collection stands at what share of its annual target?",
+      "options": [
+        "37%",
+        "57%",
+        "77%",
+        "97%"
+      ],
+      "answer": 1,
+      "why": "The Times of India reports 57%, and the minister's criticism signals a collection push; pay only through the official portal."
+    },
+    {
+      "question": "Which question tests whether a cost is fixed?",
+      "options": [
+        "Is it paid in cash?",
+        "Would it still be owed if usage doubled or halved?",
+        "Did it rise this year?",
+        "Is it shown on the bill?"
+      ],
+      "answer": 1,
+      "why": "Fixed costs don't move with use, which is why a metro's fares and your own vehicle EMI are best judged per trip."
+    }
+  ]
+}
