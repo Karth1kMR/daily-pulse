@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-19",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-19T19:35:00+05:30",
+  "read_seconds": 85,
+  "weather": {
+    "now_c": 23.8,
+    "condition": "Overcast",
+    "high_c": 28.4,
+    "low_c": 17.6,
+    "rain_chance_pct": 0,
+    "tip": "Overcast at 24° now and dry, dropping towards 18° overnight. If you're out late at a weekend event or pre-New Year party, carry a layer for the wait home, and give the Kasturi Nagar metro site a wide berth on the way."
+  },
+  "edge": {
+    "id": "filmed-in-public",
+    "category": "Safety",
+    "title": "The phone that is pointed, not used",
+    "setup": "You're in a packed metro coach, a bus, or a New Year crowd this fortnight. Someone nearby holds a phone still at chest or hip height, lens toward you, thumb nowhere near the screen. You tell yourself you are imagining it, and by the time you are sure, the doors have opened and they are gone.",
+    "tell": "A phone held still with the lens toward you and no one touching the screen.",
+    "move": [
+      "Act before the next stop: say loudly, 'Please stop recording me', so people around you hear it.",
+      "Ask a co-passenger to stay as a witness and alert metro or bus staff, so the person cannot slip away at the doors.",
+      "Note the coach, station and time, then file a police complaint the same day."
+    ],
+    "why": "Filming works only while it goes unnoticed and the person can leave. Naming it aloud, in front of witnesses, before the doors open removes both. Delay is the filmer's whole advantage, so the move is to act in the first minute.",
+    "variants": "Same shape: a lens under a changing-room gap, a phone angled up a stairwell, a 'selfie' with you deliberately in the frame.",
+    "scenario": {
+      "question": "It's 21:00 on a crowded Purple Line train. A man beside the door has held his phone still at hip height for three stops, lens pointed at you, screen dark under his thumb. The next station is two minutes away. What do you do?",
+      "choices": [
+        {
+          "text": "Say clearly, so the coach hears, 'Please stop recording me', ask the person next to you to stay as a witness, and alert metro staff at the next stop.",
+          "verdict": "best"
+        },
+        {
+          "text": "Move to the other end of the coach and let it go; you can't be completely sure.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Wait until you get home, then post about it online to warn others.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Quietly grab his phone to check the gallery yourself.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "stocks-and-flows",
+    "name": "Stocks and flows",
+    "one_line": "A backlog keeps growing until what goes out each day overtakes what comes in, however much capacity is announced.",
+    "detail": "A stock is an amount sitting somewhere: a pile of untreated sewage, a queue of pending files, a balance on a card. A flow is the rate at which it fills or drains. The stock only shrinks when the outflow is larger than the inflow, and it shrinks only by that difference. Announced capacity is not outflow until it is running, and if the inflow keeps rising the gap can stay open even after new capacity arrives. To judge whether a problem is getting better, compare the two rates, not the size of the promise.",
+    "elsewhere": [
+      "A credit-card balance that grows even though you pay every month, because the interest added is larger than what you pay off.",
+      "A court or a government office whose pending cases rise while it disposes of more files than ever, because new filings rise faster.",
+      "An inbox that never empties because you answer forty mails a day and receive fifty."
+    ],
+    "test": "How much comes in each day, how much goes out, and which of the two is actually changing?",
+    "today": "Two big promises landed this week: BMRCL is ready to prepare a DPR for an Inner Ring Metro, with the roughly ₹50,000 crore cost flagged as the hurdle, and Krishna Byre Gowda has proposed ₹2,809 crore for roads on the city's outskirts, Deccan Herald and The Hindu report. Both are proposals, not outflow: a DPR and a funding request move no traffic. When you weigh a home or office location on the strength of 'metro is coming', count only lines and roads that are actually under construction."
+  },
+  "moved": [
+    {
+      "tag": "Safety",
+      "what": "A crane collapsed during Namma Metro construction work in Kasturi Nagar, and a cab driver had a narrow escape when it fell on his vehicle, Deccan Herald and Public TV report.",
+      "so_what": "Along active metro work, don't wait, park or stop in the lane right beside the barricades, and keep moving past a crane that is lifting. If your route runs past Kasturi Nagar, expect delays while the site is cleared."
+    },
+    {
+      "tag": "Your record",
+      "what": "A consumer commission has held Amazon and the seller liable after a ₹999 parcel was marked delivered but never reached a 26-year-old Bengaluru man, ordering a refund with 6% interest and ₹2,000 compensation, The Times of India reports.",
+      "so_what": "If a parcel shows 'delivered' and never came, complain to the platform in writing the same day and keep screenshots of the order, the status and every reply. That paper trail is what lets a consumer commission rule for you, even over a small amount."
+    },
+    {
+      "tag": "Commute",
+      "what": "Guidelines for pubs, hotels and parties for New Year 2027 have been issued, reports say, and a New Year safety plan with late buses has been announced for Bengaluru South.",
+      "so_what": "If you are going out on 31 December, settle how you are getting home before you buy a ticket: check the official late-bus and Metro timings closer to the date, and don't plan on driving after drinking."
+    },
+    {
+      "tag": "Civic",
+      "what": "The NCPCR has released draft guidelines on social media use by children and is seeking public comments, The Hindu reports.",
+      "so_what": "If you have children or teach them, this is the window to have a say before the rules are final; read the draft on the NCPCR's official site and note the comment deadline there."
+    }
+  ],
+  "carry_over": {
+    "id": "emergency-impersonation",
+    "prompt": "A WhatsApp message from a relative's name and photo says there has been an accident, they can't talk, and money must go to someone else's account now. What is the tell?",
+    "answer": "Urgent money, a familiar name, and a reason they can't talk: call the number you already have before a rupee moves."
+  },
+  "quiz": [
+    {
+      "question": "On a crowded coach, what is the tell that someone may be filming you?",
+      "options": [
+        "They are looking at their screen and scrolling",
+        "A phone held still, lens toward you, no one touching the screen",
+        "They are wearing earphones",
+        "They take a call"
+      ],
+      "answer": 1,
+      "why": "Someone using a phone touches it; a phone that is only pointed is recording."
+    },
+    {
+      "question": "Why act before the next stop rather than after?",
+      "options": [
+        "Metro staff only work between stations",
+        "Filming relies on going unnoticed and being able to leave; at the doors they're gone",
+        "It is illegal to report it later",
+        "The video deletes itself"
+      ],
+      "answer": 1,
+      "why": "Naming it aloud in front of witnesses removes both of the filmer's advantages; delay gives them back."
+    },
+    {
+      "question": "A parcel marked 'delivered' never arrived. What most strengthens your case?",
+      "options": [
+        "Leaving a one-star review",
+        "Waiting a month to see if it turns up",
+        "Complaining in writing and keeping screenshots of the order and status",
+        "Ordering it again"
+      ],
+      "answer": 2,
+      "why": "A Bengaluru consumer commission ordered a refund with 6% interest and ₹2,000 compensation in exactly this situation; the record is what wins."
+    },
+    {
+      "question": "What did Karnataka propose spending on roads on Bengaluru's outskirts?",
+      "options": [
+        "₹280 crore",
+        "₹2,809 crore",
+        "₹28,090 crore",
+        "₹50,000 crore"
+      ],
+      "answer": 1,
+      "why": "Krishna Byre Gowda proposed ₹2,809 crore; ₹50,000 crore is the estimated cost of the Inner Ring Metro."
+    },
+    {
+      "question": "When does a backlog like city traffic actually start to shrink?",
+      "options": [
+        "When new capacity is announced",
+        "When a DPR is approved",
+        "When what goes out each day overtakes what comes in",
+        "When the budget is sanctioned"
+      ],
+      "answer": 2,
+      "why": "Announced capacity is not outflow until it is running; compare the rates, not the size of the promise."
+    }
+  ]
+}
