@@ -1,153 +1,146 @@
 {
   "date": "2026-12-20",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-20T07:33:04+05:30",
+  "generated_at": "2026-12-20T19:33:53+05:30",
   "read_seconds": 85,
-  "weather": {
-    "now_c": 18.1,
-    "condition": "Overcast",
-    "high_c": 26.9,
-    "low_c": 17.7,
-    "rain_chance_pct": 0,
-    "tip": "A cool 18° start under cloud, warming to about 27° with no rain expected. A good dry day for the Hennur pet drive or errands; if you're heading out tonight, the drop back towards 18° means carrying a layer for the ride home."
-  },
+  "weather": null,
   "edge": {
-    "id": "first-meeting-indoors",
-    "category": "Safety trap",
-    "title": "The first meeting indoors",
-    "setup": "You've been chatting with someone from a dating app for a week, and the New Year party season is filling everyone's evenings. They suggest skipping the café: a friend's place is empty tonight, it's quieter, and there's no point paying for coffee. You are told to come alone, and you mention you'll wear your usual chain and ring.",
-    "tell": "The first meeting is private, at a place you did not choose, with no one who knows where you are.",
+    "id": "upi-wrong-transfer",
+    "category": "Money trap",
+    "title": "The accidental ₹8,000",
+    "anchor": "In the Bank of Maharashtra fraud, money was moved through 1,113 transactions into accounts at 57 banks, The Hindu reports. Each of those receiving accounts is a hop in the chain.",
+    "setup": "₹8,000 lands in your account. A distressed message follows: wrong number, elderly mother's medicine money, please return. The transaction is real — you can see it. They ask you to send it back to a different UPI ID than the one it came from, or via a link they share.",
+    "tell": "They want the refund to go somewhere other than exactly where it came from.",
     "move": [
-      "Meet first in a busy public place you pick, in daylight or early evening.",
-      "Send a friend the person's name, photos and your live location before you go; agree a check-in time.",
-      "Do not wear or carry gold or other valuables to a first meeting, and do not go to an address you cannot leave on your own.",
-      "If anything feels wrong, leave first and explain later; 112 is the national emergency number."
+      "Never return it yourself. Call your bank, report an unknown credit, let the bank reverse it.",
+      "If the money came from a stolen account or a loan app, your voluntary transfer makes you the visible link in the chain.",
+      "Screenshot everything before you touch anything."
     ],
-    "why": "Every protection a stranger has to earn from you, such as witnesses, an exit, and someone who knows where you are, disappears when you move indoors on their terms. A stranger does not need to be dangerous for you to lose these; they only need you to agree to give them up before you know them.",
-    "variants": "Same shape: a 'quick look' at a flat with no one else around, a buyer who wants to meet at your home to inspect jewellery, a ride-share stranger who suggests a detour.",
+    "why": "The money is usually stolen or borrowed in someone else's name. You are being recruited as a mule — an account that launders it one hop further. The bank reversal costs you nothing; the manual refund hands them a clean path and leaves your name on it.",
+    "variants": "Same shape: 'extra salary credited by mistake', refund-for-cancelled-order overpayments, 'I sent you the full amount, send back the difference'.",
     "scenario": {
-      "question": "It's Sunday evening. Someone you've chatted with on a dating app for a week messages: their friend's flat, in a part of town you don't know, is empty tonight and quieter than a café, so come alone. Nobody else knows you are meeting. What do you do?",
+      "question": "₹8,000 arrives in your account from a number you don't know. Minutes later a message: it was sent by mistake, it's their mother's medicine money, and could you please send it back to this other UPI ID instead. What do you do?",
       "choices": [
         {
-          "text": "Say you'd rather meet first at a busy café you choose, send a friend their name, photos and your live location, and agree a check-in time.",
+          "text": "Take screenshots, don't send anything, and call your bank to report an unknown credit so the bank reverses it.",
           "verdict": "best"
         },
         {
-          "text": "Go to the flat. A week of good conversation is enough to know someone.",
+          "text": "Send it to the new UPI ID they gave; the money isn't yours and they sound upset.",
           "verdict": "trap"
         },
         {
-          "text": "Go, but don't tell anyone, so it doesn't feel awkward if it goes well.",
+          "text": "Open the payment link they share so the refund goes through faster.",
           "verdict": "trap"
         },
         {
-          "text": "Agree to the flat, but ask them to pick you up so you don't have to find the address.",
+          "text": "Send it back yourself, but to the exact account it came from.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "more-looking-more-finding",
-    "name": "More looking, more finding",
-    "one_line": "A rise in what gets found often means more people are looking, not that more is happening.",
-    "detail": "Every count of failures, frauds or faults is really two numbers multiplied together: how often the thing happens, and how hard anyone is looking for it. When a regulator starts testing, a police unit starts a drive, or a hospital buys a better scanner, the reported number jumps even if reality has not moved. The reverse matters more for daily life: the products, landlords and companies that have never appeared in a failure report have usually not been cleared, only not been checked. Absence of bad news is evidence of a test only where a test was actually run.",
+    "id": "who-holds-the-meter",
+    "name": "Who holds the meter",
+    "one_line": "Whoever takes the measurement controls the number, so the first question about any figure is who read it and who checks them.",
+    "detail": "Most transactions settle on a measurement: litres at a pump, units on an electricity meter, kilometres on a taxi meter, the weight on a vendor's scale, the blend ratio at a fuel depot. The party that owns the instrument and reads it has both the means and the motive to shade it, usually by amounts too small to notice on a single bill. Honest numbers survive only where someone else can check: a seal, an independent inspector, a reading you can watch yourself, or a second instrument. When a dispute arises, the side that kept its own record of the measurement usually wins.",
     "elsewhere": [
-      "A spike in reported cyber fraud cases after a new complaint portal launches, which partly measures how easy it has become to report.",
-      "A building with no recorded fire-safety violations because no inspector has visited it in years.",
-      "A used car with a clean record that simply has never been taken to an authorised service centre."
+      "An auto meter that runs fast, which is why you watch it start at the base fare before the ride begins.",
+      "A vendor's scale that never shows zero before your vegetables go on it.",
+      "A water tanker paid by the trip, with nobody measuring how many litres actually arrive in your sump."
     ],
-    "test": "Was this actually tested, or has it just not been looked at yet?",
-    "today": "Four food outlets in Bengaluru malls, including California Burrito and KFC, were temporarily shut over safety violations, Deccan Herald, The Hindu and The Times of India report. Those four are the ones that were inspected and failed; every other outlet in the same food courts has not been declared safe, it simply was not in the report. A familiar brand and a clean-looking counter tell you who has not been caught, not who has been checked."
+    "test": "Who read this number, who gains if it is off, and who, if anyone, checks them?",
+    "today": "Mistakes in AI-issued traffic challans continue even after a human-verification step was added, NewsTrail reports. The camera, the software and the reviewer all sit on the side that issues the fine, so that check is not independent. The independent check is you: compare the photo, plate, place and time before you pay."
   },
   "moved": [
     {
-      "tag": "Commute",
-      "what": "Around 100 Bengaluru–Chennai trains may be cancelled between January and March, The Times of India reports.",
-      "so_what": "If you have Chennai trips in the first quarter, check the train's status before you book and again before you travel, prefer refundable tickets, and keep a bus or flight fallback in mind rather than planning tight onward connections."
+      "tag": "Your record",
+      "what": "Next year's GBA civic elections will use the SIR voter rolls, and people restored through the SSR revision won't be able to vote in the Bengaluru civic polls, The Times of India reports.",
+      "so_what": "Having voted before doesn't put you on this roll. Check your name and address on the SIR roll now, while there is still time to fix a missing entry before the polls."
+    },
+    {
+      "tag": "Your rights",
+      "what": "The Karnataka High Court quashed an obstruction case against a Bengaluru man who filmed a police inspector during a scooter seizure, saying citizens can photograph police stations and officers who misbehave, The Times of India reports.",
+      "so_what": "In a roadside dispute you may record calmly. Keep your distance, keep your hands off the officer and the vehicle, and keep filming; the record protects you only if you aren't obstructing."
+    },
+    {
+      "tag": "Money",
+      "what": "Mistakes in AI-issued traffic challans are still turning up after a human-verification step was added, NewsTrail reports.",
+      "so_what": "Before you pay any e-challan, open the photo and check the plate, place and time against where you actually were. Screenshot a mismatch and dispute it; don't pay first and argue later."
     },
     {
       "tag": "Safety",
-      "what": "Four food outlets in Bengaluru malls, including California Burrito and KFC, have been temporarily shut over food safety violations, several papers report.",
-      "so_what": "A big brand or a mall address is not an inspection result. If something you ate tastes or smells off, stop eating, keep the bill and complain in writing; that record is what an inspector can act on."
+      "what": "Bengaluru police are stepping up New Year's Eve security, with bandobast continuing until 04:00, and safety rules for the night have been tightened, several papers report.",
+      "so_what": "If you're going out on 31 December, sort out your ride home before you leave, expect checks and slow roads near the party areas after midnight, and don't count on getting a cab on demand."
     },
     {
-      "tag": "Money",
-      "what": "Bengaluru MP Tejasvi Surya has asked for the metro fare hike to be reviewed, flagging high costs, Deccan Herald reports.",
-      "so_what": "A request for review is not a fare cut. Budget your monthly commute at today's fares, and treat any change as real only once BMRCL announces it."
-    },
-    {
-      "tag": "Money",
-      "what": "Homebuyers want Karnataka to follow Uttar Pradesh and link new project approvals to builders clearing their dues, The Times of India reports.",
-      "so_what": "This is a demand, not a rule. If you are buying under construction, check the builder's record on earlier projects and any complaints against them before paying a booking amount; today nothing ties their next approval to finishing yours."
-    },
-    {
-      "tag": "Worth doing",
-      "what": "A pet adoption and anti-rabies vaccination drive is on at Hennur today, 20 December, The Bengaluru Live reports.",
-      "so_what": "If your pet's rabies shot is due or you have been thinking of adopting, this is the day; confirm the timing and venue with the organisers before you set out."
+      "tag": "Commute",
+      "what": "Alternative roads to the airport are due for upgrades ahead of flyover work on Ballari Road, NYOOOZ reports.",
+      "so_what": "Airport trips over the coming months face roadworks on the main route and on the alternatives. Add buffer time for flights, especially for early-morning departures over the holidays."
     }
   ],
   "carry_over": {
-    "id": "filmed-in-public",
-    "prompt": "On a crowded metro coach, someone holds a phone still at hip height with the lens toward you for several stops. What is the tell?",
-    "answer": "A phone held still with the lens toward you and no one touching the screen."
+    "id": "first-meeting-indoors",
+    "prompt": "Someone you've chatted with on an app for a week suggests skipping the café and meeting alone at a friend's empty flat tonight. What is the tell?",
+    "answer": "The first meeting is private, at a place you did not choose, with no one who knows where you are."
   },
   "quiz": [
     {
-      "question": "What is the tell in a first meeting with someone from an app?",
+      "question": "Money arrives by mistake and the sender asks for it back. What is the tell?",
       "options": [
-        "They want to meet on a weekday",
-        "The meeting is private, at a place you did not choose, with no one who knows where you are",
-        "They suggest a café near your office",
-        "They ask what you do for work"
+        "They message within minutes",
+        "They want the refund sent somewhere other than exactly where it came from",
+        "The amount is a round number",
+        "They say it's for medicine"
       ],
       "answer": 1,
-      "why": "Witnesses, an exit and someone who knows where you are disappear together when the first meeting moves indoors on their terms."
+      "why": "Sending it to a different ID or through a link moves stolen money one hop further, with your name on the transfer."
     },
     {
-      "question": "Before a first meeting, what should a friend have?",
+      "question": "What is the safe way to return an unknown credit?",
       "options": [
-        "Nothing, it's awkward",
-        "Only the person's first name",
-        "The person's name, photos, your live location and a check-in time",
-        "Your phone's password"
+        "Send it back by UPI straight away",
+        "Pay through the link they send",
+        "Report it to your bank and let the bank reverse it",
+        "Keep it and ignore them"
       ],
       "answer": 2,
-      "why": "Someone who knows where you are and when to expect you is the protection you shouldn't give up for a stranger."
+      "why": "A bank reversal costs you nothing and keeps you out of the chain."
     },
     {
-      "question": "Four mall food outlets were shut over safety violations. What does that say about the others in the same food court?",
+      "question": "An AI-issued challan has already been checked by a person. Who should still check it?",
       "options": [
-        "They passed inspection",
-        "They are definitely unsafe",
-        "Nothing for certain: they may simply not have been checked",
-        "They are safer because they are bigger brands"
-      ],
-      "answer": 2,
-      "why": "More looking, more finding: a clean record only counts where a test was actually run."
-    },
-    {
-      "question": "An MP has asked for the metro fare hike to be reviewed. How should you budget your commute?",
-      "options": [
-        "Assume fares will drop next month",
-        "At today's fares until BMRCL announces a change",
-        "Switch to driving immediately",
-        "Assume fares will double"
+        "No one, it's verified",
+        "You: compare the photo, plate, place and time",
+        "Only a lawyer",
+        "The insurance company"
       ],
       "answer": 1,
-      "why": "A request for review is not a cut; plan on the announced fare."
+      "why": "Who holds the meter: the camera and the reviewer are on the side that issues the fine, so the independent check is yours."
     },
     {
-      "question": "Around how many Bengaluru–Chennai trains may be cancelled from January to March?",
+      "question": "What will next year's GBA civic polls in Bengaluru use as the voter list?",
       "options": [
-        "10",
-        "50",
-        "100",
-        "500"
+        "The SIR voter rolls",
+        "Aadhaar records",
+        "Property tax records",
+        "The last Lok Sabha roll as it stands"
+      ],
+      "answer": 0,
+      "why": "The Times of India reports the polls will use the SIR rolls, and people restored through SSR won't be able to vote, so check your entry."
+    },
+    {
+      "question": "What did the Karnataka High Court say about photographing police?",
+      "options": [
+        "It is always an offence",
+        "Only journalists may do it",
+        "Citizens can photograph police stations and officers who misbehave",
+        "It needs prior written permission"
       ],
       "answer": 2,
-      "why": "The Times of India reports about 100 may be cancelled, so check status and keep a fallback for Chennai trips."
+      "why": "The court quashed an obstruction case against a man who filmed an inspector, The Times of India reports. Record calmly and don't obstruct."
     }
   ]
 }

@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-20",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-20T19:33:53+05:30",
+  "read_seconds": 85,
+  "weather": null,
+  "edge": {
+    "id": "upi-wrong-transfer",
+    "category": "Money trap",
+    "title": "The accidental ₹8,000",
+    "anchor": "In the Bank of Maharashtra fraud, money was moved through 1,113 transactions into accounts at 57 banks, The Hindu reports. Each of those receiving accounts is a hop in the chain.",
+    "setup": "₹8,000 lands in your account. A distressed message follows: wrong number, elderly mother's medicine money, please return. The transaction is real — you can see it. They ask you to send it back to a different UPI ID than the one it came from, or via a link they share.",
+    "tell": "They want the refund to go somewhere other than exactly where it came from.",
+    "move": [
+      "Never return it yourself. Call your bank, report an unknown credit, let the bank reverse it.",
+      "If the money came from a stolen account or a loan app, your voluntary transfer makes you the visible link in the chain.",
+      "Screenshot everything before you touch anything."
+    ],
+    "why": "The money is usually stolen or borrowed in someone else's name. You are being recruited as a mule — an account that launders it one hop further. The bank reversal costs you nothing; the manual refund hands them a clean path and leaves your name on it.",
+    "variants": "Same shape: 'extra salary credited by mistake', refund-for-cancelled-order overpayments, 'I sent you the full amount, send back the difference'.",
+    "scenario": {
+      "question": "₹8,000 arrives in your account from a number you don't know. Minutes later a message: it was sent by mistake, it's their mother's medicine money, and could you please send it back to this other UPI ID instead. What do you do?",
+      "choices": [
+        {
+          "text": "Take screenshots, don't send anything, and call your bank to report an unknown credit so the bank reverses it.",
+          "verdict": "best"
+        },
+        {
+          "text": "Send it to the new UPI ID they gave; the money isn't yours and they sound upset.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Open the payment link they share so the refund goes through faster.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Send it back yourself, but to the exact account it came from.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "who-holds-the-meter",
+    "name": "Who holds the meter",
+    "one_line": "Whoever takes the measurement controls the number, so the first question about any figure is who read it and who checks them.",
+    "detail": "Most transactions settle on a measurement: litres at a pump, units on an electricity meter, kilometres on a taxi meter, the weight on a vendor's scale, the blend ratio at a fuel depot. The party that owns the instrument and reads it has both the means and the motive to shade it, usually by amounts too small to notice on a single bill. Honest numbers survive only where someone else can check: a seal, an independent inspector, a reading you can watch yourself, or a second instrument. When a dispute arises, the side that kept its own record of the measurement usually wins.",
+    "elsewhere": [
+      "An auto meter that runs fast, which is why you watch it start at the base fare before the ride begins.",
+      "A vendor's scale that never shows zero before your vegetables go on it.",
+      "A water tanker paid by the trip, with nobody measuring how many litres actually arrive in your sump."
+    ],
+    "test": "Who read this number, who gains if it is off, and who, if anyone, checks them?",
+    "today": "Mistakes in AI-issued traffic challans continue even after a human-verification step was added, NewsTrail reports. The camera, the software and the reviewer all sit on the side that issues the fine, so that check is not independent. The independent check is you: compare the photo, plate, place and time before you pay."
+  },
+  "moved": [
+    {
+      "tag": "Your record",
+      "what": "Next year's GBA civic elections will use the SIR voter rolls, and people restored through the SSR revision won't be able to vote in the Bengaluru civic polls, The Times of India reports.",
+      "so_what": "Having voted before doesn't put you on this roll. Check your name and address on the SIR roll now, while there is still time to fix a missing entry before the polls."
+    },
+    {
+      "tag": "Your rights",
+      "what": "The Karnataka High Court quashed an obstruction case against a Bengaluru man who filmed a police inspector during a scooter seizure, saying citizens can photograph police stations and officers who misbehave, The Times of India reports.",
+      "so_what": "In a roadside dispute you may record calmly. Keep your distance, keep your hands off the officer and the vehicle, and keep filming; the record protects you only if you aren't obstructing."
+    },
+    {
+      "tag": "Money",
+      "what": "Mistakes in AI-issued traffic challans are still turning up after a human-verification step was added, NewsTrail reports.",
+      "so_what": "Before you pay any e-challan, open the photo and check the plate, place and time against where you actually were. Screenshot a mismatch and dispute it; don't pay first and argue later."
+    },
+    {
+      "tag": "Safety",
+      "what": "Bengaluru police are stepping up New Year's Eve security, with bandobast continuing until 04:00, and safety rules for the night have been tightened, several papers report.",
+      "so_what": "If you're going out on 31 December, sort out your ride home before you leave, expect checks and slow roads near the party areas after midnight, and don't count on getting a cab on demand."
+    },
+    {
+      "tag": "Commute",
+      "what": "Alternative roads to the airport are due for upgrades ahead of flyover work on Ballari Road, NYOOOZ reports.",
+      "so_what": "Airport trips over the coming months face roadworks on the main route and on the alternatives. Add buffer time for flights, especially for early-morning departures over the holidays."
+    }
+  ],
+  "carry_over": {
+    "id": "first-meeting-indoors",
+    "prompt": "Someone you've chatted with on an app for a week suggests skipping the café and meeting alone at a friend's empty flat tonight. What is the tell?",
+    "answer": "The first meeting is private, at a place you did not choose, with no one who knows where you are."
+  },
+  "quiz": [
+    {
+      "question": "Money arrives by mistake and the sender asks for it back. What is the tell?",
+      "options": [
+        "They message within minutes",
+        "They want the refund sent somewhere other than exactly where it came from",
+        "The amount is a round number",
+        "They say it's for medicine"
+      ],
+      "answer": 1,
+      "why": "Sending it to a different ID or through a link moves stolen money one hop further, with your name on the transfer."
+    },
+    {
+      "question": "What is the safe way to return an unknown credit?",
+      "options": [
+        "Send it back by UPI straight away",
+        "Pay through the link they send",
+        "Report it to your bank and let the bank reverse it",
+        "Keep it and ignore them"
+      ],
+      "answer": 2,
+      "why": "A bank reversal costs you nothing and keeps you out of the chain."
+    },
+    {
+      "question": "An AI-issued challan has already been checked by a person. Who should still check it?",
+      "options": [
+        "No one, it's verified",
+        "You: compare the photo, plate, place and time",
+        "Only a lawyer",
+        "The insurance company"
+      ],
+      "answer": 1,
+      "why": "Who holds the meter: the camera and the reviewer are on the side that issues the fine, so the independent check is yours."
+    },
+    {
+      "question": "What will next year's GBA civic polls in Bengaluru use as the voter list?",
+      "options": [
+        "The SIR voter rolls",
+        "Aadhaar records",
+        "Property tax records",
+        "The last Lok Sabha roll as it stands"
+      ],
+      "answer": 0,
+      "why": "The Times of India reports the polls will use the SIR rolls, and people restored through SSR won't be able to vote, so check your entry."
+    },
+    {
+      "question": "What did the Karnataka High Court say about photographing police?",
+      "options": [
+        "It is always an offence",
+        "Only journalists may do it",
+        "Citizens can photograph police stations and officers who misbehave",
+        "It needs prior written permission"
+      ],
+      "answer": 2,
+      "why": "The court quashed an obstruction case against a man who filmed an inspector, The Times of India reports. Record calmly and don't obstruct."
+    }
+  ]
+}
