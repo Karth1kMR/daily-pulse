@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-21",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-21T07:33:32+05:30",
+  "read_seconds": 85,
+  "weather": {
+    "now_c": 17.0,
+    "condition": "Overcast",
+    "high_c": 28.4,
+    "low_c": 16.7,
+    "rain_chance_pct": 0,
+    "tip": "Cool 17°C start, dry and 28°C by afternoon with no rain due. Dry days kick up the most dust on dug-up stretches like Hennur–Bagalur Road, so keep the window up or a mask handy if you're on it."
+  },
+  "edge": {
+    "id": "job-fee",
+    "category": "Money trap",
+    "title": "The job that charges you",
+    "anchor": "In the Karnataka Public Service Commission scam, a facilitator arranged government jobs for three candidates at ₹30–40 lakh each, The Times of India reports. A job that has to be bought is the same trap at its largest size.",
+    "setup": "An offer letter arrives — good company, better package than you expected, for a role you half-remember applying to. HR is responsive and warm. There's a refundable registration, or a laptop deposit, or a background-verification fee. ₹4,000 to ₹25,000, payable today to confirm the seat.",
+    "tell": "Money flowing from employee to employer, in any form, at any stage.",
+    "move": [
+      "Legitimate employers never charge you. Not for verification, not for equipment, not refundably.",
+      "Verify via the company's official domain and switchboard — never a number or email in the offer itself.",
+      "Check the offer's email domain character by character. @infosys-hr.com is not @infosys.com."
+    ],
+    "why": "The scam exploits the asymmetry of hope: a job changes your life, so a small fee feels like a rounding error against the upside. That asymmetry is also why victims stay silent, which is why these keep running.",
+    "variants": "Same shape: work-from-home data-entry kits, 'task' and review-earning schemes that start by paying you, visa-processing fees for offers abroad. At the top end: a 'contact' who can get you a government post or a pass in a recruitment exam for a lump sum.",
+    "scenario": {
+      "question": "An offer letter arrives from a well-known company for a role you vaguely remember applying to. The package is better than you expected. HR is quick and friendly, and asks for a refundable ₹15,000 background-verification fee today to hold your seat. What do you do?",
+      "choices": [
+        {
+          "text": "Pay nothing. Find the company's official website yourself, call its switchboard or email its official domain, and ask whether the offer is real.",
+          "verdict": "best"
+        },
+        {
+          "text": "Pay the fee; it's refundable and the package is worth far more.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Call the HR number printed on the offer letter to confirm it's genuine, then pay.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask them to deduct the fee from your first month's salary instead.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "costly-signals",
+    "name": "Costly signals",
+    "one_line": "A signal is only trustworthy if it is expensive for a liar to fake.",
+    "detail": "We rely on cheap markers of trust: a local phone number, a logo, a polished video, a confident tone. They work only while faking them costs more than the fraud earns. When technology makes a marker cheap to copy, it stops carrying information, and you must switch to something the faker cannot produce cheaply.",
+    "elsewhere": [
+      "A letterhead or PDF 'offer letter' versus a verified company email domain.",
+      "A five-star review count versus a reviewer with a long, varied history.",
+      "A flat shown in a video versus a key that turns in the lock."
+    ],
+    "test": "What would this signal cost a liar to fake? If almost nothing, treat it as no evidence.",
+    "today": "Food-safety officials temporarily shut four food outlets in Bengaluru malls, including KFC and California Burrito, over safety violations, Deccan Herald and The Hindu report. A national brand and a mall address are expensive, but they are signals of capital and marketing, not of what happens in that kitchen on that day. The signal that is hard to fake is an inspection, which is why a closure notice tells you more than any logo."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Bengaluru's traffic commissioner has ordered FIRs and vehicle seizures for red-light jumping and illegal right turns, after catching signal jumpers on Infantry Road, Deccan Herald and The Times of India report.",
+      "so_what": "Creeping through an amber or cutting an illegal right can now cost you your vehicle and an FIR, not just a challan. Getting a seized vehicle back takes days and paperwork; wait out the signal."
+    },
+    {
+      "tag": "Commute",
+      "what": "White-topping work is choking Hennur–Bagalur Road, Deccan Herald reports.",
+      "so_what": "If that is your route north or to the airport, add buffer or go round it until the work is done, especially for early flights."
+    },
+    {
+      "tag": "Money",
+      "what": "Action against about 23,000 potential property-tax underpayers in Bengaluru is on hold because officials are busy with SIR work, the development minister says, per The Times of India.",
+      "so_what": "If you own property and self-assess, the check is delayed, not dropped. Recheck your declared area and zone now; a correction you file yourself is easier than one a notice forces later."
+    },
+    {
+      "tag": "Commute",
+      "what": "Pink Line metro trials have reached Dairy Circle through the southbound tunnel from Pottery Town, and BMRCL still targets a mid-2027 opening, reports say.",
+      "so_what": "Don't sign a lease or pick a flat on the promise of the Pink Line. Treat mid-2027 as the earliest date, not the expected one."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "Aero India 2027 is set for 8–12 February at Yelahanka Air Force Station, and the state plans ticket-linked parking and coordinated shuttles, The Times of India and Vartha Bharati report.",
+      "so_what": "If you plan to go, expect parking to be tied to your ticket, so book them together. If you fly out that week, leave much earlier for the airport road."
+    }
+  ],
+  "carry_over": {
+    "id": "upi-wrong-transfer",
+    "prompt": "₹8,000 lands in your account from a stranger, who then pleads for it back to a different UPI ID than the one it came from. What is the tell?",
+    "answer": "They want the refund to go somewhere other than exactly where it came from."
+  },
+  "quiz": [
+    {
+      "question": "A job offer asks you for a refundable verification fee. What is the tell?",
+      "options": [
+        "The fee is refundable",
+        "Money flowing from you to the employer, in any form",
+        "The package is higher than expected",
+        "HR replies very fast"
+      ],
+      "answer": 1,
+      "why": "Legitimate employers never charge you, not for verification, equipment or a seat, refundable or not."
+    },
+    {
+      "question": "How should you check whether an offer letter is genuine?",
+      "options": [
+        "Call the HR number on the letter",
+        "Reply to the email it came from",
+        "Contact the company through its official website and switchboard",
+        "Ask the recruiter for a second letter"
+      ],
+      "answer": 2,
+      "why": "Anything printed in the offer was chosen by whoever sent it. Verify through a channel you found yourself."
+    },
+    {
+      "question": "Four mall food outlets, including big brands, were shut over safety violations. What does the lens say about brand names?",
+      "options": [
+        "A big brand guarantees a clean kitchen",
+        "A brand signals capital and marketing, not that day's hygiene",
+        "Mall outlets are never inspected",
+        "Only small eateries break rules"
+      ],
+      "answer": 1,
+      "why": "Costly signals: trust a signal only for what it is expensive to fake. An inspection tells you about the kitchen; a logo doesn't."
+    },
+    {
+      "question": "What has Bengaluru's traffic commissioner ordered for red-light jumping and illegal right turns?",
+      "options": [
+        "Warnings only",
+        "A higher online fine",
+        "FIRs and vehicle seizure",
+        "Licence points"
+      ],
+      "answer": 2,
+      "why": "Deccan Herald and The Times of India report FIRs and seizures, which cost far more time than a challan."
+    },
+    {
+      "question": "What opening does BMRCL still target for the Pink Line?",
+      "options": [
+        "January 2027",
+        "Mid-2027",
+        "End of 2028",
+        "It has opened"
+      ],
+      "answer": 1,
+      "why": "Trials have reached Dairy Circle, but treat mid-2027 as the earliest date before planning a move around it."
+    }
+  ]
+}
