@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-21",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-21T19:33:04+05:30",
+  "read_seconds": 80,
+  "weather": {
+    "now_c": 23.5,
+    "condition": "Clear",
+    "high_c": 27.3,
+    "low_c": 16.7,
+    "rain_chance_pct": 0,
+    "tip": "Clear and dry tonight, falling to about 17°C by morning, with no rain due. If your evening route runs past the unfinished Ejipura flyover, it is a good night to walk or take the metro for the short hop instead of sitting in that queue."
+  },
+  "edge": {
+    "id": "branch-staff-side-deal",
+    "category": "Money trap",
+    "title": "The helpful man at the branch",
+    "setup": "A branch executive you have known for years says there is a better return than your FD, a special scheme that is not on the website. Hand over the cheque or cash today, he will 'process it internally' and give you a handwritten acknowledgement. He is in uniform, at his desk, inside the bank.",
+    "tell": "Your money leaves your hands, but no entry appears under your name in your own bank app or statement.",
+    "move": [
+      "Pay only by transfer from your own account to a product you can see in your own app or on a system-generated receipt.",
+      "Never hand cash or a cheque to an individual, whatever the building he sits in.",
+      "Check your statement and SMS the same day; if the entry is missing, escalate in writing to the branch manager and the bank's grievance channel."
+    ],
+    "why": "A familiar face and a bank's walls stand in for verification, but only your own record of the transaction proves where the money went. A side deal is built to live outside that record, so it cannot be seen, insured or reversed. The check works on any scheme, whoever is offering it.",
+    "variants": "Same shape: the agent who 'invests' premiums himself, the society treasurer who holds the corpus in his own account, the relative who 'pools' money for a chit.",
+    "scenario": {
+      "question": "The executive at your branch, whom you have dealt with for years, mentions a deposit scheme that pays more than your FD. It is not on the website, only for regular customers. Write him a cheque today as he directs and he will process it internally and give you a signed note. What do you do?",
+      "choices": [
+        {
+          "text": "Decline the side route. Ask for the product by name, invest only by transfer into something that appears in your own app or on a system-generated receipt, and check your statement the same day.",
+          "verdict": "best"
+        },
+        {
+          "text": "Write the cheque. He is in uniform, at his desk inside the bank, and you have known him for years.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay in cash instead so there is less paperwork, and keep his signed note safely.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Go ahead, but ask him to send you a photo of the scheme brochure first.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "selection-effects",
+    "name": "Selection effects",
+    "one_line": "How a group got assembled usually explains the result better than anything about its members.",
+    "detail": "A survey of app users can't tell you about people who deleted it. Hospital data on a disease overrepresents severe cases, because mild ones never came. Online reviews over-sample the delighted and the furious. Before accepting a comparison between two groups, the first question is always how each group came to be in the sample.",
+    "elsewhere": [
+      "'Our customers love us' — the unhappy ones already left.",
+      "Exam toppers from a coaching centre that only admits toppers.",
+      "Crime statistics shaped by which complaints get registered."
+    ],
+    "test": "How did these people end up in this group — and who never had the chance to?",
+    "today": "Today's placement tables put IIT-B's median salary at ₹39.7 lakh and IIM Bangalore's at ₹32.6 lakh, The Times of India reports, while 34.8% of approved management seats nationally stayed empty in 2025-26. A placement median describes the students who went through placements at that campus, chosen by a hard entrance exam, not what a degree does for anyone who enrols. Before paying for a course on its placement number, ask who is counted in that median and who is left out."
+  },
+  "moved": [
+    {
+      "tag": "Your record",
+      "what": "A social audit of SIR in Bengaluru found citizens who did not know their names had been deleted from the electoral rolls after being marked 'shifted', The Hindu reports. Residents also flagged roll discrepancies at a public hearing, per The New Indian Express.",
+      "so_what": "Search your name on the Election Commission's voter portal tonight, especially if you have changed flats recently. People only find out at the booth, when it is too late to fix."
+    },
+    {
+      "tag": "Money",
+      "what": "A consumer commission ordered SBI General Insurance to pay a Bengaluru man ₹75,755 with 6% interest and ₹35,000 compensation, after the insurer refused cashless treatment for his dengue-hit son and then rejected his reimbursement claim over extra records, The Times of India reports.",
+      "so_what": "If an insurer refuses or rejects a claim, get the reason in writing and keep every bill and discharge paper. A rejection is not the last word; the consumer commission is a working route."
+    },
+    {
+      "tag": "Commute",
+      "what": "The unfinished Ejipura flyover continues to choke traffic in the area, The Federal reports.",
+      "so_what": "If you cross Ejipura or the Koramangala inner ring stretch at peak hour, budget extra time; there is no completion in sight to plan around."
+    },
+    {
+      "tag": "Civic",
+      "what": "Karnataka has issued interim guidelines for registering apartment owners' associations, The Times of India reports.",
+      "so_what": "If you own in an apartment complex, ask your association committee whether it is registered and what the new guidelines change. A registered body is what you need when you dispute maintenance charges or the builder."
+    }
+  ],
+  "carry_over": {
+    "id": "job-fee",
+    "prompt": "A well-known company sends a better-than-expected offer and asks for a refundable ₹15,000 verification fee today to hold your seat. What is the tell?",
+    "answer": "Money flowing from employee to employer, in any form, at any stage."
+  },
+  "quiz": [
+    {
+      "question": "A bank executive offers a better-than-FD scheme processed 'internally' against a signed note. What is the tell?",
+      "options": [
+        "The rate is higher than an FD",
+        "Your money leaves you but no entry appears in your own bank app or statement",
+        "He is not in uniform",
+        "The note is handwritten"
+      ],
+      "answer": 1,
+      "why": "Only your own record of the transaction proves where the money went. A side deal is built to live outside it."
+    },
+    {
+      "question": "How should you put money into any bank product safely?",
+      "options": [
+        "Hand a cheque to the staff member you trust",
+        "Pay cash and keep the acknowledgement",
+        "By transfer from your own account into a product you can see in your app or on a system-generated receipt",
+        "Ask for a brochure first"
+      ],
+      "answer": 2,
+      "why": "If it does not show in your own record, it cannot be seen, insured or reversed."
+    },
+    {
+      "question": "A college reports a high median placement salary. What does the selection-effects lens tell you to ask?",
+      "options": [
+        "Whether the number is in lakh or crore",
+        "Who is counted in that median and who is left out",
+        "Whether the college is in Bengaluru",
+        "Nothing; a median is always fair"
+      ],
+      "answer": 1,
+      "why": "How a group was assembled often explains the result better than anything about the course itself."
+    },
+    {
+      "question": "What did the SIR social audit in Bengaluru find, per The Hindu?",
+      "options": [
+        "Rolls had no errors",
+        "Some citizens were unaware their names were deleted after being marked 'shifted'",
+        "Voting has been postponed",
+        "New voter cards were issued to all"
+      ],
+      "answer": 1,
+      "why": "Check your own entry on the voter portal; a deletion is usually discovered at the booth."
+    },
+    {
+      "question": "After an insurer rejected a Bengaluru man's dengue claim, what did the consumer commission order?",
+      "options": [
+        "Nothing; the rejection stood",
+        "₹75,755 with 6% interest plus ₹35,000 compensation",
+        "A fresh review by the insurer",
+        "A fine on the hospital"
+      ],
+      "answer": 1,
+      "why": "Keep the written rejection and every bill; the consumer commission is a real route when a claim is refused."
+    }
+  ]
+}

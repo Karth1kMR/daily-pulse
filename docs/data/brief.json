@@ -1,153 +1,147 @@
 {
   "date": "2026-12-21",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-21T07:33:32+05:30",
-  "read_seconds": 85,
+  "generated_at": "2026-12-21T19:33:04+05:30",
+  "read_seconds": 80,
   "weather": {
-    "now_c": 17.0,
-    "condition": "Overcast",
-    "high_c": 28.4,
+    "now_c": 23.5,
+    "condition": "Clear",
+    "high_c": 27.3,
     "low_c": 16.7,
     "rain_chance_pct": 0,
-    "tip": "Cool 17°C start, dry and 28°C by afternoon with no rain due. Dry days kick up the most dust on dug-up stretches like Hennur–Bagalur Road, so keep the window up or a mask handy if you're on it."
+    "tip": "Clear and dry tonight, falling to about 17°C by morning, with no rain due. If your evening route runs past the unfinished Ejipura flyover, it is a good night to walk or take the metro for the short hop instead of sitting in that queue."
   },
   "edge": {
-    "id": "job-fee",
+    "id": "branch-staff-side-deal",
     "category": "Money trap",
-    "title": "The job that charges you",
-    "anchor": "In the Karnataka Public Service Commission scam, a facilitator arranged government jobs for three candidates at ₹30–40 lakh each, The Times of India reports. A job that has to be bought is the same trap at its largest size.",
-    "setup": "An offer letter arrives — good company, better package than you expected, for a role you half-remember applying to. HR is responsive and warm. There's a refundable registration, or a laptop deposit, or a background-verification fee. ₹4,000 to ₹25,000, payable today to confirm the seat.",
-    "tell": "Money flowing from employee to employer, in any form, at any stage.",
+    "title": "The helpful man at the branch",
+    "setup": "A branch executive you have known for years says there is a better return than your FD, a special scheme that is not on the website. Hand over the cheque or cash today, he will 'process it internally' and give you a handwritten acknowledgement. He is in uniform, at his desk, inside the bank.",
+    "tell": "Your money leaves your hands, but no entry appears under your name in your own bank app or statement.",
     "move": [
-      "Legitimate employers never charge you. Not for verification, not for equipment, not refundably.",
-      "Verify via the company's official domain and switchboard — never a number or email in the offer itself.",
-      "Check the offer's email domain character by character. @infosys-hr.com is not @infosys.com."
+      "Pay only by transfer from your own account to a product you can see in your own app or on a system-generated receipt.",
+      "Never hand cash or a cheque to an individual, whatever the building he sits in.",
+      "Check your statement and SMS the same day; if the entry is missing, escalate in writing to the branch manager and the bank's grievance channel."
     ],
-    "why": "The scam exploits the asymmetry of hope: a job changes your life, so a small fee feels like a rounding error against the upside. That asymmetry is also why victims stay silent, which is why these keep running.",
-    "variants": "Same shape: work-from-home data-entry kits, 'task' and review-earning schemes that start by paying you, visa-processing fees for offers abroad. At the top end: a 'contact' who can get you a government post or a pass in a recruitment exam for a lump sum.",
+    "why": "A familiar face and a bank's walls stand in for verification, but only your own record of the transaction proves where the money went. A side deal is built to live outside that record, so it cannot be seen, insured or reversed. The check works on any scheme, whoever is offering it.",
+    "variants": "Same shape: the agent who 'invests' premiums himself, the society treasurer who holds the corpus in his own account, the relative who 'pools' money for a chit.",
     "scenario": {
-      "question": "An offer letter arrives from a well-known company for a role you vaguely remember applying to. The package is better than you expected. HR is quick and friendly, and asks for a refundable ₹15,000 background-verification fee today to hold your seat. What do you do?",
+      "question": "The executive at your branch, whom you have dealt with for years, mentions a deposit scheme that pays more than your FD. It is not on the website, only for regular customers. Write him a cheque today as he directs and he will process it internally and give you a signed note. What do you do?",
       "choices": [
         {
-          "text": "Pay nothing. Find the company's official website yourself, call its switchboard or email its official domain, and ask whether the offer is real.",
+          "text": "Decline the side route. Ask for the product by name, invest only by transfer into something that appears in your own app or on a system-generated receipt, and check your statement the same day.",
           "verdict": "best"
         },
         {
-          "text": "Pay the fee; it's refundable and the package is worth far more.",
+          "text": "Write the cheque. He is in uniform, at his desk inside the bank, and you have known him for years.",
           "verdict": "trap"
         },
         {
-          "text": "Call the HR number printed on the offer letter to confirm it's genuine, then pay.",
+          "text": "Pay in cash instead so there is less paperwork, and keep his signed note safely.",
           "verdict": "trap"
         },
         {
-          "text": "Ask them to deduct the fee from your first month's salary instead.",
+          "text": "Go ahead, but ask him to send you a photo of the scheme brochure first.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "costly-signals",
-    "name": "Costly signals",
-    "one_line": "A signal is only trustworthy if it is expensive for a liar to fake.",
-    "detail": "We rely on cheap markers of trust: a local phone number, a logo, a polished video, a confident tone. They work only while faking them costs more than the fraud earns. When technology makes a marker cheap to copy, it stops carrying information, and you must switch to something the faker cannot produce cheaply.",
+    "id": "selection-effects",
+    "name": "Selection effects",
+    "one_line": "How a group got assembled usually explains the result better than anything about its members.",
+    "detail": "A survey of app users can't tell you about people who deleted it. Hospital data on a disease overrepresents severe cases, because mild ones never came. Online reviews over-sample the delighted and the furious. Before accepting a comparison between two groups, the first question is always how each group came to be in the sample.",
     "elsewhere": [
-      "A letterhead or PDF 'offer letter' versus a verified company email domain.",
-      "A five-star review count versus a reviewer with a long, varied history.",
-      "A flat shown in a video versus a key that turns in the lock."
+      "'Our customers love us' — the unhappy ones already left.",
+      "Exam toppers from a coaching centre that only admits toppers.",
+      "Crime statistics shaped by which complaints get registered."
     ],
-    "test": "What would this signal cost a liar to fake? If almost nothing, treat it as no evidence.",
-    "today": "Food-safety officials temporarily shut four food outlets in Bengaluru malls, including KFC and California Burrito, over safety violations, Deccan Herald and The Hindu report. A national brand and a mall address are expensive, but they are signals of capital and marketing, not of what happens in that kitchen on that day. The signal that is hard to fake is an inspection, which is why a closure notice tells you more than any logo."
+    "test": "How did these people end up in this group — and who never had the chance to?",
+    "today": "Today's placement tables put IIT-B's median salary at ₹39.7 lakh and IIM Bangalore's at ₹32.6 lakh, The Times of India reports, while 34.8% of approved management seats nationally stayed empty in 2025-26. A placement median describes the students who went through placements at that campus, chosen by a hard entrance exam, not what a degree does for anyone who enrols. Before paying for a course on its placement number, ask who is counted in that median and who is left out."
   },
   "moved": [
     {
-      "tag": "Commute",
-      "what": "Bengaluru's traffic commissioner has ordered FIRs and vehicle seizures for red-light jumping and illegal right turns, after catching signal jumpers on Infantry Road, Deccan Herald and The Times of India report.",
-      "so_what": "Creeping through an amber or cutting an illegal right can now cost you your vehicle and an FIR, not just a challan. Getting a seized vehicle back takes days and paperwork; wait out the signal."
-    },
-    {
-      "tag": "Commute",
-      "what": "White-topping work is choking Hennur–Bagalur Road, Deccan Herald reports.",
-      "so_what": "If that is your route north or to the airport, add buffer or go round it until the work is done, especially for early flights."
+      "tag": "Your record",
+      "what": "A social audit of SIR in Bengaluru found citizens who did not know their names had been deleted from the electoral rolls after being marked 'shifted', The Hindu reports. Residents also flagged roll discrepancies at a public hearing, per The New Indian Express.",
+      "so_what": "Search your name on the Election Commission's voter portal tonight, especially if you have changed flats recently. People only find out at the booth, when it is too late to fix."
     },
     {
       "tag": "Money",
-      "what": "Action against about 23,000 potential property-tax underpayers in Bengaluru is on hold because officials are busy with SIR work, the development minister says, per The Times of India.",
-      "so_what": "If you own property and self-assess, the check is delayed, not dropped. Recheck your declared area and zone now; a correction you file yourself is easier than one a notice forces later."
+      "what": "A consumer commission ordered SBI General Insurance to pay a Bengaluru man ₹75,755 with 6% interest and ₹35,000 compensation, after the insurer refused cashless treatment for his dengue-hit son and then rejected his reimbursement claim over extra records, The Times of India reports.",
+      "so_what": "If an insurer refuses or rejects a claim, get the reason in writing and keep every bill and discharge paper. A rejection is not the last word; the consumer commission is a working route."
     },
     {
       "tag": "Commute",
-      "what": "Pink Line metro trials have reached Dairy Circle through the southbound tunnel from Pottery Town, and BMRCL still targets a mid-2027 opening, reports say.",
-      "so_what": "Don't sign a lease or pick a flat on the promise of the Pink Line. Treat mid-2027 as the earliest date, not the expected one."
+      "what": "The unfinished Ejipura flyover continues to choke traffic in the area, The Federal reports.",
+      "so_what": "If you cross Ejipura or the Koramangala inner ring stretch at peak hour, budget extra time; there is no completion in sight to plan around."
     },
     {
-      "tag": "Worth booking",
-      "what": "Aero India 2027 is set for 8–12 February at Yelahanka Air Force Station, and the state plans ticket-linked parking and coordinated shuttles, The Times of India and Vartha Bharati report.",
-      "so_what": "If you plan to go, expect parking to be tied to your ticket, so book them together. If you fly out that week, leave much earlier for the airport road."
+      "tag": "Civic",
+      "what": "Karnataka has issued interim guidelines for registering apartment owners' associations, The Times of India reports.",
+      "so_what": "If you own in an apartment complex, ask your association committee whether it is registered and what the new guidelines change. A registered body is what you need when you dispute maintenance charges or the builder."
     }
   ],
   "carry_over": {
-    "id": "upi-wrong-transfer",
-    "prompt": "₹8,000 lands in your account from a stranger, who then pleads for it back to a different UPI ID than the one it came from. What is the tell?",
-    "answer": "They want the refund to go somewhere other than exactly where it came from."
+    "id": "job-fee",
+    "prompt": "A well-known company sends a better-than-expected offer and asks for a refundable ₹15,000 verification fee today to hold your seat. What is the tell?",
+    "answer": "Money flowing from employee to employer, in any form, at any stage."
   },
   "quiz": [
     {
-      "question": "A job offer asks you for a refundable verification fee. What is the tell?",
+      "question": "A bank executive offers a better-than-FD scheme processed 'internally' against a signed note. What is the tell?",
       "options": [
-        "The fee is refundable",
-        "Money flowing from you to the employer, in any form",
-        "The package is higher than expected",
-        "HR replies very fast"
+        "The rate is higher than an FD",
+        "Your money leaves you but no entry appears in your own bank app or statement",
+        "He is not in uniform",
+        "The note is handwritten"
       ],
       "answer": 1,
-      "why": "Legitimate employers never charge you, not for verification, equipment or a seat, refundable or not."
+      "why": "Only your own record of the transaction proves where the money went. A side deal is built to live outside it."
     },
     {
-      "question": "How should you check whether an offer letter is genuine?",
+      "question": "How should you put money into any bank product safely?",
       "options": [
-        "Call the HR number on the letter",
-        "Reply to the email it came from",
-        "Contact the company through its official website and switchboard",
-        "Ask the recruiter for a second letter"
+        "Hand a cheque to the staff member you trust",
+        "Pay cash and keep the acknowledgement",
+        "By transfer from your own account into a product you can see in your app or on a system-generated receipt",
+        "Ask for a brochure first"
       ],
       "answer": 2,
-      "why": "Anything printed in the offer was chosen by whoever sent it. Verify through a channel you found yourself."
+      "why": "If it does not show in your own record, it cannot be seen, insured or reversed."
     },
     {
-      "question": "Four mall food outlets, including big brands, were shut over safety violations. What does the lens say about brand names?",
+      "question": "A college reports a high median placement salary. What does the selection-effects lens tell you to ask?",
       "options": [
-        "A big brand guarantees a clean kitchen",
-        "A brand signals capital and marketing, not that day's hygiene",
-        "Mall outlets are never inspected",
-        "Only small eateries break rules"
+        "Whether the number is in lakh or crore",
+        "Who is counted in that median and who is left out",
+        "Whether the college is in Bengaluru",
+        "Nothing; a median is always fair"
       ],
       "answer": 1,
-      "why": "Costly signals: trust a signal only for what it is expensive to fake. An inspection tells you about the kitchen; a logo doesn't."
+      "why": "How a group was assembled often explains the result better than anything about the course itself."
     },
     {
-      "question": "What has Bengaluru's traffic commissioner ordered for red-light jumping and illegal right turns?",
+      "question": "What did the SIR social audit in Bengaluru find, per The Hindu?",
       "options": [
-        "Warnings only",
-        "A higher online fine",
-        "FIRs and vehicle seizure",
-        "Licence points"
-      ],
-      "answer": 2,
-      "why": "Deccan Herald and The Times of India report FIRs and seizures, which cost far more time than a challan."
-    },
-    {
-      "question": "What opening does BMRCL still target for the Pink Line?",
-      "options": [
-        "January 2027",
-        "Mid-2027",
-        "End of 2028",
-        "It has opened"
+        "Rolls had no errors",
+        "Some citizens were unaware their names were deleted after being marked 'shifted'",
+        "Voting has been postponed",
+        "New voter cards were issued to all"
       ],
       "answer": 1,
-      "why": "Trials have reached Dairy Circle, but treat mid-2027 as the earliest date before planning a move around it."
+      "why": "Check your own entry on the voter portal; a deletion is usually discovered at the booth."
+    },
+    {
+      "question": "After an insurer rejected a Bengaluru man's dengue claim, what did the consumer commission order?",
+      "options": [
+        "Nothing; the rejection stood",
+        "₹75,755 with 6% interest plus ₹35,000 compensation",
+        "A fresh review by the insurer",
+        "A fine on the hospital"
+      ],
+      "answer": 1,
+      "why": "Keep the written rejection and every bill; the consumer commission is a real route when a claim is refused."
     }
   ]
 }
