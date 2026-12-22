@@ -1,149 +1,140 @@
 {
   "date": "2026-12-22",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-22T07:32:51+05:30",
+  "generated_at": "2026-12-22T19:34:08+05:30",
   "read_seconds": 85,
-  "weather": {
-    "now_c": 17.3,
-    "condition": "Overcast",
-    "high_c": 29.7,
-    "low_c": 16.8,
-    "rain_chance_pct": 0,
-    "tip": "Overcast at 17°C now, warming to about 30°C, with no rain due. A dry day suits that pending bike-chain clean; do it with the engine off, for the reason under Safety below."
-  },
+  "weather": null,
   "edge": {
-    "id": "fake-cab-staff",
-    "category": "Safety trap",
-    "title": "The cab helper who finds you first",
-    "anchor": "A flyer says fake Uber staff at Bengaluru airport led to them being locked in a cab, their phone snatched and money demanded, according to reports in The Times of India, Deccan Herald and Moneycontrol on 21–22 December.",
-    "setup": "You land late, tired, with a bag in each hand and a cab still to book. A man with a lanyard says he is from the cab company, the pickup point has changed, and he will take you to your car. He knows which app you use because everyone here uses it. The car he leads you to is not the one on your screen.",
-    "tell": "The help came looking for you, and the car's number plate does not match the one in your own app.",
+    "id": "fake-profit-dashboard",
+    "category": "Money trap",
+    "title": "The profit you can only see",
+    "setup": "Someone you met online adds you to a trading group where members post daily gains. A 'mentor' points you to an app or site, you deposit a small sum, and the screen shows it growing. A small withdrawal even works. Then a much bigger opportunity appears, with a deadline.",
+    "tell": "Your profit exists only on a screen run by the people asking for your next deposit, and getting money out needs another payment first.",
     "move": [
-      "Match the full number plate and the driver's face to your app before your bag or you go in. No match, no ride, whatever the explanation.",
-      "Ignore anyone who approaches you. Walk to the signed pickup zone or a staffed counter yourself, and ask there if something seems to have changed.",
-      "If your app gives a ride PIN, share it only with the driver of the matched car, once you have checked the plate.",
-      "If something feels wrong after you are in, call 112 and share your live location with someone. If you are threatened, hand over the money; report it once you are out."
+      "Invest only through a broker or platform you can find on SEBI's list of registered intermediaries, and open the app from the official store listing, not from a link sent to you.",
+      "Never pay a 'tax', 'fee' or 'verification deposit' to release your own money. A real broker deducts charges from the balance.",
+      "If money has gone, call the national cyber-crime helpline 1930 at once and report at cybercrime.gov.in, since early reports give the best chance of freezing the receiving account."
     ],
-    "why": "A lanyard and a confident tone cost nothing, and a tired traveller wants the problem solved by someone else. The app booking is the only link between you and a driver who can be traced; the helper's job is to move you off it. Once you are inside an unrecorded car, he sets the price and you have lost the option to walk away.",
-    "variants": "Same shape: the driver who asks you to cancel and pay him directly, the 'your cab broke down, I'm the replacement' man, the railway-station porter with a cousin's taxi, the hotel tout who says your booking is closed.",
+    "why": "A balance on a screen is just a number the operator controls. The first small withdrawal is bait that buys trust, and the real test, taking out a large sum, only arrives after you have committed most. The check is about who controls the ledger, so it works for any app, group or 'mentor' offering returns.",
+    "variants": "Same shape: the crypto 'staking' site, the IPO-allotment group, the 'VIP' forex channel, the task-for-pay app that shows earnings you cannot withdraw.",
     "scenario": {
-      "question": "It's 23:40 at the airport arrivals kerb. A man with a cab-company lanyard says your app's pickup point is shut tonight and his colleague's car will take you at the same fare. The car is ten steps away, and its plate is not the one in your app. What do you do?",
+      "question": "A trading group you joined last month has a 'mentor' and an app he linked you to. Your ₹20,000 now shows as ₹58,000. You ask to withdraw all of it, and the app says a 15% 'tax', about ₹8,700, must be paid first by UPI. The mentor says everyone pays it and it is refunded within the hour. What do you do?",
       "choices": [
         {
-          "text": "Go with him but photograph the number plate and send it to a friend before getting in.",
-          "verdict": "risky"
-        },
-        {
-          "text": "Get in. He has a company lanyard, he is inside the airport area, and the fare is the same.",
+          "text": "Pay the ₹8,700. It is small next to ₹58,000, and an earlier ₹1,500 withdrawal went through.",
           "verdict": "trap"
         },
         {
-          "text": "Say no and keep walking. Go to the signed pickup zone or a staffed counter yourself, and get in only when the plate and driver match your app.",
+          "text": "Pay nothing more. Save the chats and payment details, then call 1930 and report at cybercrime.gov.in the same day.",
           "verdict": "best"
         },
         {
-          "text": "Cancel the app booking as he suggests so you are not charged twice, then pay him in cash.",
+          "text": "Leave the balance where it is for now and wait to see whether other members get paid.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Deposit a little more to reach the 'VIP' tier, where the mentor says the tax is waived.",
           "verdict": "trap"
         }
       ]
     }
   },
   "lens": {
-    "id": "the-denominator",
-    "name": "Ask for the denominator",
-    "one_line": "A count means nothing until you know what it was out of.",
-    "detail": "Big numbers in headlines are usually numerators: cases filed, notices issued, people listed, defects found. Without the number it was drawn from — how many were checked, how many exist, over what period — the figure cannot tell you whether something is common or rare, getting better or worse. The same event reported as '91 notices' and '11 violations' can sound like a crackdown or a clean bill of health depending on which numerator the writer picked. The habit is cheap: before reacting to any count, ask 'out of how many?', and if nobody says, treat the number as decoration.",
+    "id": "compounding",
+    "name": "Compounding",
+    "one_line": "Small consistent changes beat big sporadic ones, because the result is multiplicative, not additive.",
+    "detail": "Intuition is linear; compounding isn't, which is why almost everyone underestimates it. ₹5,000 a month at 12% is about ₹11 lakh in 10 years and roughly ₹50 lakh in 20 — most of that gain arriving in the final stretch. The same shape governs skills, reputation and debt. Credit-card interest at 3.5% a month is this force running against you at roughly 50% a year.",
     "elsewhere": [
-      "'5,000 complaints against an app' — out of how many million users, and compared with its rivals?",
-      "A coaching centre's '300 selections', with no mention of how many thousand enrolled.",
-      "'Accidents rose by 200' on a road whose traffic doubled."
+      "Daily reading beating occasional cramming.",
+      "Minimum card payments keeping a balance alive for years.",
+      "Reputation: slow to build, then suddenly everything arrives at once."
     ],
-    "test": "Out of how many — and who chose which number to show me?",
-    "today": "The Hans India reports 947 drunk-driving and 131 over-speeding cases booked in Bengaluru. The headline does not say how many drivers were tested or how many vehicles were checked, so it cannot tell you whether drunk driving is rising or whether more people were stopped. Read it as a sign that checks are on, not as a measure of how the city drives."
+    "test": "Is this a one-time event, or something that multiplies? Multiplying things deserve disproportionate attention.",
+    "today": "ET Realty reports that Greater Bengaluru's property tax collection has reached ₹3,803 crore, up 7.36%. One year of that looks modest, but if the pace held, the total would double in about ten years. Run the same sum on your own rent, school fees or maintenance: anything rising about 7% a year costs twice as much in a decade, so your income has to keep pace."
   },
   "moved": [
     {
-      "tag": "Home",
-      "what": "Some Whitefield residents are stuck without piped gas connections and unable to get LPG refills, The Times of India reports.",
-      "so_what": "If you are moving flats, ask whether piped gas is live in that kitchen today, not 'coming soon', and do not give up an LPG connection until it is. An induction hob is a sensible backup."
+      "tag": "Commute",
+      "what": "Railway work has caused an 8 km jam on Electronic City Road, Mena FN reports. Separately, The New Indian Express reports that a Bengaluru expressway has been dug up for an underpass.",
+      "so_what": "If you are heading to or from Electronic City tonight or tomorrow, check live traffic before you leave and add buffer time, or take the metro if it covers your stretch."
     },
     {
-      "tag": "Safety",
-      "what": "Bengaluru doctors are warning of serious finger injuries from cleaning a motorcycle chain with the engine running, The Times of India reports.",
-      "so_what": "Switch the engine off and take the key out before a cloth or finger goes near the chain. Turn the wheel by hand instead, and ask your mechanic to do the same."
+      "tag": "Your rights",
+      "what": "A consumer commission has ordered IndiGo to pay over ₹71,000, plus interest and litigation costs, to a Bengaluru man stranded in Gurgaon for two days after his flight was cancelled without an explanation of the operational reasons, The Times of India reports.",
+      "so_what": "If your holiday flight is cancelled, ask the airline for the reason in writing and keep every hotel, food and rebooking receipt. That is the evidence you would need for a complaint later."
     },
     {
       "tag": "Money",
-      "what": "The High Court has upheld an order quashing a Karnataka State Law University circular on a fee hike, The Times of India reports.",
-      "so_what": "If you or someone at home studies at a KSLU-affiliated college, keep the fee receipts and ask the college in writing whether the quashed circular affected what you paid, and what happens to any excess."
+      "what": "Bengaluru has recovered ₹422.45 crore from property tax defaulters, 42% of what they owed, The Indian Express reports.",
+      "so_what": "More than half is still outstanding, so expect the chasing to continue. If you own a flat, check that your property shows no dues and save the receipt; if you are buying one, ask to see the seller's paid-up record first."
     },
     {
-      "tag": "Admissions",
-      "what": "The Consortium of NLUs has told the Delhi High Court it won't proceed with CLAT-UG 2027 counselling, Live Law reports. The exam's glitches have revived calls for an overhaul, per The Times of India.",
-      "so_what": "If someone in your family sat CLAT, keep other law-school applications alive and follow dates only on the Consortium's own site. Ignore anyone offering to 'arrange' a seat during the pause."
+      "tag": "Health",
+      "what": "Vani Vilas Hospital in Bengaluru is to get a dedicated menopause clinic on 22 January, The Times of India reports.",
+      "so_what": "If your mother, partner or a colleague has been putting up with symptoms, tell them about it and note the date. Check timings with the hospital before going."
     }
   ],
   "carry_over": {
-    "id": "branch-staff-side-deal",
-    "prompt": "A branch executive you have known for years offers a better-than-FD scheme that is not on the website, if you hand him a cheque today against a handwritten note. What is the tell?",
-    "answer": "Your money leaves your hands, but no entry appears under your name in your own bank app or statement."
+    "id": "fake-cab-staff",
+    "prompt": "You land late, and a man with a cab-company lanyard says the pickup point has changed and he will walk you to your car. What is the tell?",
+    "answer": "The help came looking for you, and the car's number plate does not match the one in your own app."
   },
   "quiz": [
     {
-      "question": "A man with a cab-company lanyard offers to walk you to your car at the airport. What is the tell?",
+      "question": "A trading app shows your money has nearly tripled. What is the tell that it is fake?",
       "options": [
-        "He is polite",
-        "It is late at night",
-        "He came looking for you, and the plate does not match your app",
-        "He offers the same fare"
-      ],
-      "answer": 2,
-      "why": "A lanyard costs nothing to fake. The plate in your own app is the link to a traceable driver."
-    },
-    {
-      "question": "When is it safe to put your bag in the cab?",
-      "options": [
-        "After the full plate and the driver match your app",
-        "After you photograph the car",
-        "After the fare is agreed",
-        "After he shows his ID card"
-      ],
-      "answer": 0,
-      "why": "A photo or an ID card he supplies does not connect the car to your booking. The match in your app does."
-    },
-    {
-      "question": "Bengaluru police booked 947 drunk-driving cases. What does the denominator lens tell you to ask?",
-      "options": [
-        "Which roads they were on",
-        "How large the fines were",
-        "Who announced the number",
-        "How many drivers were tested"
-      ],
-      "answer": 3,
-      "why": "Without the number tested, the count cannot show whether drunk driving is rising or checking is."
-    },
-    {
-      "question": "What are Bengaluru doctors warning motorcyclists about?",
-      "options": [
-        "Riding with worn tyres",
-        "Cleaning the chain with the engine running",
-        "Riding in cold weather",
-        "Using the wrong chain oil"
+        "The growth is fast",
+        "You must pay again before you can take money out",
+        "The group has many members",
+        "The mentor replies late at night"
       ],
       "answer": 1,
-      "why": "A moving chain can cause serious finger injuries. Engine off, key out, turn the wheel by hand."
+      "why": "A real broker deducts charges from the balance. Asking for a fresh payment to release your own money is the giveaway."
     },
     {
-      "question": "What did the Consortium of NLUs tell the Delhi High Court about CLAT-UG 2027?",
+      "question": "Why does a small successful withdrawal prove little?",
       "options": [
-        "It won't proceed with counselling",
-        "Results are cancelled for good",
-        "Counselling is already complete",
-        "The exam will move to Bengaluru"
+        "Small withdrawals are always free",
+        "Banks approve them automatically",
+        "It is bait that buys trust before a larger deposit",
+        "It means the app is registered"
+      ],
+      "answer": 2,
+      "why": "The real test is taking out a large sum, and that comes only after you have committed most of your money."
+    },
+    {
+      "question": "Something rises about 7% a year. Roughly how long until it doubles?",
+      "options": [
+        "Ten years",
+        "Four years",
+        "Fourteen years",
+        "Twenty-five years"
       ],
       "answer": 0,
-      "why": "If it affects your family, keep other applications alive and follow only the Consortium's own site for dates."
+      "why": "Each year's rise builds on the last, so 7% a year doubles in about ten years, not fourteen."
+    },
+    {
+      "question": "Your flight is cancelled. What helps most if you complain later?",
+      "options": [
+        "A social media post",
+        "A photo of the departure board",
+        "A call to a travel agent",
+        "The reason in writing and all your receipts"
+      ],
+      "answer": 3,
+      "why": "A complaint rests on what you can show. The Bengaluru passenger in today's report was awarded over ₹71,000."
+    },
+    {
+      "question": "How much of the property tax owed by defaulters has Bengaluru recovered?",
+      "options": [
+        "About 12%",
+        "About 42%",
+        "About 72%",
+        "All of it"
+      ],
+      "answer": 1,
+      "why": "₹422.45 crore is 42% of the dues, so more than half is still being chased."
     }
   ]
 }
