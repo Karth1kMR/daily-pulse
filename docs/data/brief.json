@@ -1,147 +1,149 @@
 {
-  "date": "2026-12-21",
-  "edition": "evening",
+  "date": "2026-12-22",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-21T19:33:04+05:30",
-  "read_seconds": 80,
+  "generated_at": "2026-12-22T07:32:51+05:30",
+  "read_seconds": 85,
   "weather": {
-    "now_c": 23.5,
-    "condition": "Clear",
-    "high_c": 27.3,
-    "low_c": 16.7,
+    "now_c": 17.3,
+    "condition": "Overcast",
+    "high_c": 29.7,
+    "low_c": 16.8,
     "rain_chance_pct": 0,
-    "tip": "Clear and dry tonight, falling to about 17°C by morning, with no rain due. If your evening route runs past the unfinished Ejipura flyover, it is a good night to walk or take the metro for the short hop instead of sitting in that queue."
+    "tip": "Overcast at 17°C now, warming to about 30°C, with no rain due. A dry day suits that pending bike-chain clean; do it with the engine off, for the reason under Safety below."
   },
   "edge": {
-    "id": "branch-staff-side-deal",
-    "category": "Money trap",
-    "title": "The helpful man at the branch",
-    "setup": "A branch executive you have known for years says there is a better return than your FD, a special scheme that is not on the website. Hand over the cheque or cash today, he will 'process it internally' and give you a handwritten acknowledgement. He is in uniform, at his desk, inside the bank.",
-    "tell": "Your money leaves your hands, but no entry appears under your name in your own bank app or statement.",
+    "id": "fake-cab-staff",
+    "category": "Safety trap",
+    "title": "The cab helper who finds you first",
+    "anchor": "A flyer says fake Uber staff at Bengaluru airport led to them being locked in a cab, their phone snatched and money demanded, according to reports in The Times of India, Deccan Herald and Moneycontrol on 21–22 December.",
+    "setup": "You land late, tired, with a bag in each hand and a cab still to book. A man with a lanyard says he is from the cab company, the pickup point has changed, and he will take you to your car. He knows which app you use because everyone here uses it. The car he leads you to is not the one on your screen.",
+    "tell": "The help came looking for you, and the car's number plate does not match the one in your own app.",
     "move": [
-      "Pay only by transfer from your own account to a product you can see in your own app or on a system-generated receipt.",
-      "Never hand cash or a cheque to an individual, whatever the building he sits in.",
-      "Check your statement and SMS the same day; if the entry is missing, escalate in writing to the branch manager and the bank's grievance channel."
+      "Match the full number plate and the driver's face to your app before your bag or you go in. No match, no ride, whatever the explanation.",
+      "Ignore anyone who approaches you. Walk to the signed pickup zone or a staffed counter yourself, and ask there if something seems to have changed.",
+      "If your app gives a ride PIN, share it only with the driver of the matched car, once you have checked the plate.",
+      "If something feels wrong after you are in, call 112 and share your live location with someone. If you are threatened, hand over the money; report it once you are out."
     ],
-    "why": "A familiar face and a bank's walls stand in for verification, but only your own record of the transaction proves where the money went. A side deal is built to live outside that record, so it cannot be seen, insured or reversed. The check works on any scheme, whoever is offering it.",
-    "variants": "Same shape: the agent who 'invests' premiums himself, the society treasurer who holds the corpus in his own account, the relative who 'pools' money for a chit.",
+    "why": "A lanyard and a confident tone cost nothing, and a tired traveller wants the problem solved by someone else. The app booking is the only link between you and a driver who can be traced; the helper's job is to move you off it. Once you are inside an unrecorded car, he sets the price and you have lost the option to walk away.",
+    "variants": "Same shape: the driver who asks you to cancel and pay him directly, the 'your cab broke down, I'm the replacement' man, the railway-station porter with a cousin's taxi, the hotel tout who says your booking is closed.",
     "scenario": {
-      "question": "The executive at your branch, whom you have dealt with for years, mentions a deposit scheme that pays more than your FD. It is not on the website, only for regular customers. Write him a cheque today as he directs and he will process it internally and give you a signed note. What do you do?",
+      "question": "It's 23:40 at the airport arrivals kerb. A man with a cab-company lanyard says your app's pickup point is shut tonight and his colleague's car will take you at the same fare. The car is ten steps away, and its plate is not the one in your app. What do you do?",
       "choices": [
         {
-          "text": "Decline the side route. Ask for the product by name, invest only by transfer into something that appears in your own app or on a system-generated receipt, and check your statement the same day.",
+          "text": "Go with him but photograph the number plate and send it to a friend before getting in.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Get in. He has a company lanyard, he is inside the airport area, and the fare is the same.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Say no and keep walking. Go to the signed pickup zone or a staffed counter yourself, and get in only when the plate and driver match your app.",
           "verdict": "best"
         },
         {
-          "text": "Write the cheque. He is in uniform, at his desk inside the bank, and you have known him for years.",
+          "text": "Cancel the app booking as he suggests so you are not charged twice, then pay him in cash.",
           "verdict": "trap"
-        },
-        {
-          "text": "Pay in cash instead so there is less paperwork, and keep his signed note safely.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Go ahead, but ask him to send you a photo of the scheme brochure first.",
-          "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "selection-effects",
-    "name": "Selection effects",
-    "one_line": "How a group got assembled usually explains the result better than anything about its members.",
-    "detail": "A survey of app users can't tell you about people who deleted it. Hospital data on a disease overrepresents severe cases, because mild ones never came. Online reviews over-sample the delighted and the furious. Before accepting a comparison between two groups, the first question is always how each group came to be in the sample.",
+    "id": "the-denominator",
+    "name": "Ask for the denominator",
+    "one_line": "A count means nothing until you know what it was out of.",
+    "detail": "Big numbers in headlines are usually numerators: cases filed, notices issued, people listed, defects found. Without the number it was drawn from — how many were checked, how many exist, over what period — the figure cannot tell you whether something is common or rare, getting better or worse. The same event reported as '91 notices' and '11 violations' can sound like a crackdown or a clean bill of health depending on which numerator the writer picked. The habit is cheap: before reacting to any count, ask 'out of how many?', and if nobody says, treat the number as decoration.",
     "elsewhere": [
-      "'Our customers love us' — the unhappy ones already left.",
-      "Exam toppers from a coaching centre that only admits toppers.",
-      "Crime statistics shaped by which complaints get registered."
+      "'5,000 complaints against an app' — out of how many million users, and compared with its rivals?",
+      "A coaching centre's '300 selections', with no mention of how many thousand enrolled.",
+      "'Accidents rose by 200' on a road whose traffic doubled."
     ],
-    "test": "How did these people end up in this group — and who never had the chance to?",
-    "today": "Today's placement tables put IIT-B's median salary at ₹39.7 lakh and IIM Bangalore's at ₹32.6 lakh, The Times of India reports, while 34.8% of approved management seats nationally stayed empty in 2025-26. A placement median describes the students who went through placements at that campus, chosen by a hard entrance exam, not what a degree does for anyone who enrols. Before paying for a course on its placement number, ask who is counted in that median and who is left out."
+    "test": "Out of how many — and who chose which number to show me?",
+    "today": "The Hans India reports 947 drunk-driving and 131 over-speeding cases booked in Bengaluru. The headline does not say how many drivers were tested or how many vehicles were checked, so it cannot tell you whether drunk driving is rising or whether more people were stopped. Read it as a sign that checks are on, not as a measure of how the city drives."
   },
   "moved": [
     {
-      "tag": "Your record",
-      "what": "A social audit of SIR in Bengaluru found citizens who did not know their names had been deleted from the electoral rolls after being marked 'shifted', The Hindu reports. Residents also flagged roll discrepancies at a public hearing, per The New Indian Express.",
-      "so_what": "Search your name on the Election Commission's voter portal tonight, especially if you have changed flats recently. People only find out at the booth, when it is too late to fix."
+      "tag": "Home",
+      "what": "Some Whitefield residents are stuck without piped gas connections and unable to get LPG refills, The Times of India reports.",
+      "so_what": "If you are moving flats, ask whether piped gas is live in that kitchen today, not 'coming soon', and do not give up an LPG connection until it is. An induction hob is a sensible backup."
+    },
+    {
+      "tag": "Safety",
+      "what": "Bengaluru doctors are warning of serious finger injuries from cleaning a motorcycle chain with the engine running, The Times of India reports.",
+      "so_what": "Switch the engine off and take the key out before a cloth or finger goes near the chain. Turn the wheel by hand instead, and ask your mechanic to do the same."
     },
     {
       "tag": "Money",
-      "what": "A consumer commission ordered SBI General Insurance to pay a Bengaluru man ₹75,755 with 6% interest and ₹35,000 compensation, after the insurer refused cashless treatment for his dengue-hit son and then rejected his reimbursement claim over extra records, The Times of India reports.",
-      "so_what": "If an insurer refuses or rejects a claim, get the reason in writing and keep every bill and discharge paper. A rejection is not the last word; the consumer commission is a working route."
+      "what": "The High Court has upheld an order quashing a Karnataka State Law University circular on a fee hike, The Times of India reports.",
+      "so_what": "If you or someone at home studies at a KSLU-affiliated college, keep the fee receipts and ask the college in writing whether the quashed circular affected what you paid, and what happens to any excess."
     },
     {
-      "tag": "Commute",
-      "what": "The unfinished Ejipura flyover continues to choke traffic in the area, The Federal reports.",
-      "so_what": "If you cross Ejipura or the Koramangala inner ring stretch at peak hour, budget extra time; there is no completion in sight to plan around."
-    },
-    {
-      "tag": "Civic",
-      "what": "Karnataka has issued interim guidelines for registering apartment owners' associations, The Times of India reports.",
-      "so_what": "If you own in an apartment complex, ask your association committee whether it is registered and what the new guidelines change. A registered body is what you need when you dispute maintenance charges or the builder."
+      "tag": "Admissions",
+      "what": "The Consortium of NLUs has told the Delhi High Court it won't proceed with CLAT-UG 2027 counselling, Live Law reports. The exam's glitches have revived calls for an overhaul, per The Times of India.",
+      "so_what": "If someone in your family sat CLAT, keep other law-school applications alive and follow dates only on the Consortium's own site. Ignore anyone offering to 'arrange' a seat during the pause."
     }
   ],
   "carry_over": {
-    "id": "job-fee",
-    "prompt": "A well-known company sends a better-than-expected offer and asks for a refundable ₹15,000 verification fee today to hold your seat. What is the tell?",
-    "answer": "Money flowing from employee to employer, in any form, at any stage."
+    "id": "branch-staff-side-deal",
+    "prompt": "A branch executive you have known for years offers a better-than-FD scheme that is not on the website, if you hand him a cheque today against a handwritten note. What is the tell?",
+    "answer": "Your money leaves your hands, but no entry appears under your name in your own bank app or statement."
   },
   "quiz": [
     {
-      "question": "A bank executive offers a better-than-FD scheme processed 'internally' against a signed note. What is the tell?",
+      "question": "A man with a cab-company lanyard offers to walk you to your car at the airport. What is the tell?",
       "options": [
-        "The rate is higher than an FD",
-        "Your money leaves you but no entry appears in your own bank app or statement",
-        "He is not in uniform",
-        "The note is handwritten"
-      ],
-      "answer": 1,
-      "why": "Only your own record of the transaction proves where the money went. A side deal is built to live outside it."
-    },
-    {
-      "question": "How should you put money into any bank product safely?",
-      "options": [
-        "Hand a cheque to the staff member you trust",
-        "Pay cash and keep the acknowledgement",
-        "By transfer from your own account into a product you can see in your app or on a system-generated receipt",
-        "Ask for a brochure first"
+        "He is polite",
+        "It is late at night",
+        "He came looking for you, and the plate does not match your app",
+        "He offers the same fare"
       ],
       "answer": 2,
-      "why": "If it does not show in your own record, it cannot be seen, insured or reversed."
+      "why": "A lanyard costs nothing to fake. The plate in your own app is the link to a traceable driver."
     },
     {
-      "question": "A college reports a high median placement salary. What does the selection-effects lens tell you to ask?",
+      "question": "When is it safe to put your bag in the cab?",
       "options": [
-        "Whether the number is in lakh or crore",
-        "Who is counted in that median and who is left out",
-        "Whether the college is in Bengaluru",
-        "Nothing; a median is always fair"
+        "After the full plate and the driver match your app",
+        "After you photograph the car",
+        "After the fare is agreed",
+        "After he shows his ID card"
       ],
-      "answer": 1,
-      "why": "How a group was assembled often explains the result better than anything about the course itself."
+      "answer": 0,
+      "why": "A photo or an ID card he supplies does not connect the car to your booking. The match in your app does."
     },
     {
-      "question": "What did the SIR social audit in Bengaluru find, per The Hindu?",
+      "question": "Bengaluru police booked 947 drunk-driving cases. What does the denominator lens tell you to ask?",
       "options": [
-        "Rolls had no errors",
-        "Some citizens were unaware their names were deleted after being marked 'shifted'",
-        "Voting has been postponed",
-        "New voter cards were issued to all"
+        "Which roads they were on",
+        "How large the fines were",
+        "Who announced the number",
+        "How many drivers were tested"
       ],
-      "answer": 1,
-      "why": "Check your own entry on the voter portal; a deletion is usually discovered at the booth."
+      "answer": 3,
+      "why": "Without the number tested, the count cannot show whether drunk driving is rising or checking is."
     },
     {
-      "question": "After an insurer rejected a Bengaluru man's dengue claim, what did the consumer commission order?",
+      "question": "What are Bengaluru doctors warning motorcyclists about?",
       "options": [
-        "Nothing; the rejection stood",
-        "₹75,755 with 6% interest plus ₹35,000 compensation",
-        "A fresh review by the insurer",
-        "A fine on the hospital"
+        "Riding with worn tyres",
+        "Cleaning the chain with the engine running",
+        "Riding in cold weather",
+        "Using the wrong chain oil"
       ],
       "answer": 1,
-      "why": "Keep the written rejection and every bill; the consumer commission is a real route when a claim is refused."
+      "why": "A moving chain can cause serious finger injuries. Engine off, key out, turn the wheel by hand."
+    },
+    {
+      "question": "What did the Consortium of NLUs tell the Delhi High Court about CLAT-UG 2027?",
+      "options": [
+        "It won't proceed with counselling",
+        "Results are cancelled for good",
+        "Counselling is already complete",
+        "The exam will move to Bengaluru"
+      ],
+      "answer": 0,
+      "why": "If it affects your family, keep other applications alive and follow only the Consortium's own site for dates."
     }
   ]
 }

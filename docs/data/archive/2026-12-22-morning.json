@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-22",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-22T07:32:51+05:30",
+  "read_seconds": 85,
+  "weather": {
+    "now_c": 17.3,
+    "condition": "Overcast",
+    "high_c": 29.7,
+    "low_c": 16.8,
+    "rain_chance_pct": 0,
+    "tip": "Overcast at 17°C now, warming to about 30°C, with no rain due. A dry day suits that pending bike-chain clean; do it with the engine off, for the reason under Safety below."
+  },
+  "edge": {
+    "id": "fake-cab-staff",
+    "category": "Safety trap",
+    "title": "The cab helper who finds you first",
+    "anchor": "A flyer says fake Uber staff at Bengaluru airport led to them being locked in a cab, their phone snatched and money demanded, according to reports in The Times of India, Deccan Herald and Moneycontrol on 21–22 December.",
+    "setup": "You land late, tired, with a bag in each hand and a cab still to book. A man with a lanyard says he is from the cab company, the pickup point has changed, and he will take you to your car. He knows which app you use because everyone here uses it. The car he leads you to is not the one on your screen.",
+    "tell": "The help came looking for you, and the car's number plate does not match the one in your own app.",
+    "move": [
+      "Match the full number plate and the driver's face to your app before your bag or you go in. No match, no ride, whatever the explanation.",
+      "Ignore anyone who approaches you. Walk to the signed pickup zone or a staffed counter yourself, and ask there if something seems to have changed.",
+      "If your app gives a ride PIN, share it only with the driver of the matched car, once you have checked the plate.",
+      "If something feels wrong after you are in, call 112 and share your live location with someone. If you are threatened, hand over the money; report it once you are out."
+    ],
+    "why": "A lanyard and a confident tone cost nothing, and a tired traveller wants the problem solved by someone else. The app booking is the only link between you and a driver who can be traced; the helper's job is to move you off it. Once you are inside an unrecorded car, he sets the price and you have lost the option to walk away.",
+    "variants": "Same shape: the driver who asks you to cancel and pay him directly, the 'your cab broke down, I'm the replacement' man, the railway-station porter with a cousin's taxi, the hotel tout who says your booking is closed.",
+    "scenario": {
+      "question": "It's 23:40 at the airport arrivals kerb. A man with a cab-company lanyard says your app's pickup point is shut tonight and his colleague's car will take you at the same fare. The car is ten steps away, and its plate is not the one in your app. What do you do?",
+      "choices": [
+        {
+          "text": "Go with him but photograph the number plate and send it to a friend before getting in.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Get in. He has a company lanyard, he is inside the airport area, and the fare is the same.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Say no and keep walking. Go to the signed pickup zone or a staffed counter yourself, and get in only when the plate and driver match your app.",
+          "verdict": "best"
+        },
+        {
+          "text": "Cancel the app booking as he suggests so you are not charged twice, then pay him in cash.",
+          "verdict": "trap"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "the-denominator",
+    "name": "Ask for the denominator",
+    "one_line": "A count means nothing until you know what it was out of.",
+    "detail": "Big numbers in headlines are usually numerators: cases filed, notices issued, people listed, defects found. Without the number it was drawn from — how many were checked, how many exist, over what period — the figure cannot tell you whether something is common or rare, getting better or worse. The same event reported as '91 notices' and '11 violations' can sound like a crackdown or a clean bill of health depending on which numerator the writer picked. The habit is cheap: before reacting to any count, ask 'out of how many?', and if nobody says, treat the number as decoration.",
+    "elsewhere": [
+      "'5,000 complaints against an app' — out of how many million users, and compared with its rivals?",
+      "A coaching centre's '300 selections', with no mention of how many thousand enrolled.",
+      "'Accidents rose by 200' on a road whose traffic doubled."
+    ],
+    "test": "Out of how many — and who chose which number to show me?",
+    "today": "The Hans India reports 947 drunk-driving and 131 over-speeding cases booked in Bengaluru. The headline does not say how many drivers were tested or how many vehicles were checked, so it cannot tell you whether drunk driving is rising or whether more people were stopped. Read it as a sign that checks are on, not as a measure of how the city drives."
+  },
+  "moved": [
+    {
+      "tag": "Home",
+      "what": "Some Whitefield residents are stuck without piped gas connections and unable to get LPG refills, The Times of India reports.",
+      "so_what": "If you are moving flats, ask whether piped gas is live in that kitchen today, not 'coming soon', and do not give up an LPG connection until it is. An induction hob is a sensible backup."
+    },
+    {
+      "tag": "Safety",
+      "what": "Bengaluru doctors are warning of serious finger injuries from cleaning a motorcycle chain with the engine running, The Times of India reports.",
+      "so_what": "Switch the engine off and take the key out before a cloth or finger goes near the chain. Turn the wheel by hand instead, and ask your mechanic to do the same."
+    },
+    {
+      "tag": "Money",
+      "what": "The High Court has upheld an order quashing a Karnataka State Law University circular on a fee hike, The Times of India reports.",
+      "so_what": "If you or someone at home studies at a KSLU-affiliated college, keep the fee receipts and ask the college in writing whether the quashed circular affected what you paid, and what happens to any excess."
+    },
+    {
+      "tag": "Admissions",
+      "what": "The Consortium of NLUs has told the Delhi High Court it won't proceed with CLAT-UG 2027 counselling, Live Law reports. The exam's glitches have revived calls for an overhaul, per The Times of India.",
+      "so_what": "If someone in your family sat CLAT, keep other law-school applications alive and follow dates only on the Consortium's own site. Ignore anyone offering to 'arrange' a seat during the pause."
+    }
+  ],
+  "carry_over": {
+    "id": "branch-staff-side-deal",
+    "prompt": "A branch executive you have known for years offers a better-than-FD scheme that is not on the website, if you hand him a cheque today against a handwritten note. What is the tell?",
+    "answer": "Your money leaves your hands, but no entry appears under your name in your own bank app or statement."
+  },
+  "quiz": [
+    {
+      "question": "A man with a cab-company lanyard offers to walk you to your car at the airport. What is the tell?",
+      "options": [
+        "He is polite",
+        "It is late at night",
+        "He came looking for you, and the plate does not match your app",
+        "He offers the same fare"
+      ],
+      "answer": 2,
+      "why": "A lanyard costs nothing to fake. The plate in your own app is the link to a traceable driver."
+    },
+    {
+      "question": "When is it safe to put your bag in the cab?",
+      "options": [
+        "After the full plate and the driver match your app",
+        "After you photograph the car",
+        "After the fare is agreed",
+        "After he shows his ID card"
+      ],
+      "answer": 0,
+      "why": "A photo or an ID card he supplies does not connect the car to your booking. The match in your app does."
+    },
+    {
+      "question": "Bengaluru police booked 947 drunk-driving cases. What does the denominator lens tell you to ask?",
+      "options": [
+        "Which roads they were on",
+        "How large the fines were",
+        "Who announced the number",
+        "How many drivers were tested"
+      ],
+      "answer": 3,
+      "why": "Without the number tested, the count cannot show whether drunk driving is rising or checking is."
+    },
+    {
+      "question": "What are Bengaluru doctors warning motorcyclists about?",
+      "options": [
+        "Riding with worn tyres",
+        "Cleaning the chain with the engine running",
+        "Riding in cold weather",
+        "Using the wrong chain oil"
+      ],
+      "answer": 1,
+      "why": "A moving chain can cause serious finger injuries. Engine off, key out, turn the wheel by hand."
+    },
+    {
+      "question": "What did the Consortium of NLUs tell the Delhi High Court about CLAT-UG 2027?",
+      "options": [
+        "It won't proceed with counselling",
+        "Results are cancelled for good",
+        "Counselling is already complete",
+        "The exam will move to Bengaluru"
+      ],
+      "answer": 0,
+      "why": "If it affects your family, keep other applications alive and follow only the Consortium's own site for dates."
+    }
+  ]
+}

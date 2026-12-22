@@ -849,6 +849,42 @@
           }
         ]
       }
+    },
+    {
+      "id": "fake-cab-staff",
+      "category": "Safety trap",
+      "title": "The cab helper who finds you first",
+      "setup": "You land late, tired, with a bag in each hand and a cab still to book. A man with a lanyard says he is from the cab company, the pickup point has changed, and he will take you to your car. He knows which app you use because everyone here uses it. The car he leads you to is not the one on your screen.",
+      "tell": "The help came looking for you, and the car's number plate does not match the one in your own app.",
+      "move": [
+        "Match the full number plate and the driver's face to your app before your bag or you go in. No match, no ride, whatever the explanation.",
+        "Ignore anyone who approaches you. Walk to the signed pickup zone or a staffed counter yourself, and ask there if something seems to have changed.",
+        "If your app gives a ride PIN, share it only with the driver of the matched car, once you have checked the plate.",
+        "If something feels wrong after you are in, call 112 and share your live location with someone. If you are threatened, hand over the money; report it once you are out."
+      ],
+      "why": "A lanyard and a confident tone cost nothing, and a tired traveller wants the problem solved by someone else. The app booking is the only link between you and a driver who can be traced; the helper's job is to move you off it. Once you are inside an unrecorded car, he sets the price and you have lost the option to walk away.",
+      "variants": "Same shape: the driver who asks you to cancel and pay him directly, the 'your cab broke down, I'm the replacement' man, the railway-station porter with a cousin's taxi, the hotel tout who says your booking is closed.",
+      "scenario": {
+        "question": "It's 23:40 at the airport arrivals kerb. A man with a cab-company lanyard says your app's pickup point is shut tonight and his colleague's car will take you at the same fare. The car is ten steps away, and its plate is not the one in your app. What do you do?",
+        "choices": [
+          {
+            "text": "Go with him but photograph the number plate and send it to a friend before getting in.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Get in. He has a company lanyard, he is inside the airport area, and the fare is the same.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Say no and keep walking. Go to the signed pickup zone or a staffed counter yourself, and get in only when the plate and driver match your app.",
+            "verdict": "best"
+          },
+          {
+            "text": "Cancel the app booking as he suggests so you are not charged twice, then pay him in cash.",
+            "verdict": "trap"
+          }
+        ]
+      }
     }
   ]
 }
