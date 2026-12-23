@@ -1,146 +1,141 @@
 {
   "date": "2026-12-23",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-23T07:33:35+05:30",
-  "read_seconds": 95,
+  "generated_at": "2026-12-23T19:34:11+05:30",
+  "read_seconds": 90,
   "weather": null,
   "edge": {
-    "id": "unmet-fiance",
-    "category": "Money trap",
-    "title": "The match who is never free to meet",
-    "anchor": "A youth posing as a woman on Facebook cheated a farmer of ₹5 lakh with a promise of marriage, The Times of India reports.",
-    "setup": "Someone finds you on Facebook or a matrimony site. Weeks of warm messages follow, then talk of marriage. There is always a reason the meeting slips: work, a strict family, an illness. Then comes the first request for money, small and urgent, with a promise to return it. After that, there is another.",
-    "tell": "They want money before you have met in person, and every plan to meet falls through.",
+    "id": "indoor-engine-fumes",
+    "category": "Safety",
+    "title": "The generator inside the house",
+    "anchor": "Nine workers suffocated after generator smoke filled a house in Odisha, NDTV reports.",
+    "setup": "The power is out or the night is cold. Someone brings the generator into the corridor, or carries a pan of glowing coals into the bedroom, and shuts the windows. The noise is bearable, the room is warm, and people go to sleep.",
+    "tell": "Something is burning fuel in the space where people are breathing, and nobody can point to where the fumes go.",
     "move": [
-      "Send nothing, not even a small amount, to someone you have not met in person. A real match can wait; a script cannot.",
-      "Ask for a live video call now, then a meeting in a public place with family present. Watch for the excuse, not the promise.",
-      "If money has already gone, stop paying, save the chats and payment details, call 1930 at once and report at cybercrime.gov.in."
+      "Keep generators outdoors, well away from doors, windows and vents. A garage, a stairwell or a covered balcony is not outdoors.",
+      "Never sleep in a room with burning coal, charcoal or a fuel heater. Put it out and take it outside before anyone lies down.",
+      "If two or more people get a headache, dizziness or nausea together, get everyone into fresh air first, then call 112. Do not go back in to switch the machine off."
     ],
-    "why": "Photos, a name and affection cost the other side almost nothing to produce, and weeks of chatting make you feel you know them. Turning up in person is the one step a false identity cannot take, so it keeps getting postponed. Each payment also makes the next one easier to justify, because stopping means admitting the earlier ones are lost.",
-    "variants": "Same shape: the overseas match whose gift is 'stuck at customs', the online friend with a hospital bill, the matrimony agent who wants a fee before any family will meet you, the 'army officer' who needs travel money to come and see you.",
+    "why": "Burning fuel gives off carbon monoxide, which has no colour or smell. It takes oxygen's place in the blood, so the first effects are a headache and drowsiness, which feel like tiredness. People lie down instead of leaving, and the smoke they can see is not a reliable measure of the gas they cannot.",
+    "variants": "Same shape: the gas geyser in a bathroom with no vent, the charcoal grill moved inside when it rains, the car left idling in a closed garage, the coal brazier in a tent or a guard's cabin.",
     "scenario": {
-      "question": "You have been chatting for two months with someone you met on Facebook, and both of you have talked about marriage. Two meetings were called off at the last minute. Tonight they message that their mother is in hospital and they need ₹15,000 by UPI, to be returned next week. What do you do?",
+      "question": "You are at a homestay with friends and the power fails at 23:00. The caretaker sets a petrol generator running in the ground-floor corridor, below your rooms, because it is drizzling outside. He says he does it every week. What do you do?",
       "choices": [
         {
-          "text": "Send ₹5,000 instead of ₹15,000, so the loss is limited if something is wrong.",
+          "text": "Go to sleep but keep your bedroom window slightly open.",
           "verdict": "risky"
         },
         {
-          "text": "Send the ₹15,000. Two months of daily chats is long enough to know someone.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Ask for their Aadhaar photo and send the money once it arrives.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Send nothing. Ask for a video call now and offer to meet at the hospital with a family member. If they refuse, stop there.",
+          "text": "Ask him to switch it off and move it outdoors, away from doors and windows. Until then, manage without power.",
           "verdict": "best"
+        },
+        {
+          "text": "Shut your bedroom door and put a towel along the gap, so the smoke stays out.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Leave it running. He has done it many times, and you would smell the fumes if there were a problem.",
+          "verdict": "trap"
         }
       ]
     }
   },
   "lens": {
-    "id": "prevention-paradox",
-    "name": "Prevention is invisible",
-    "one_line": "An accident that was prevented leaves no evidence, so safety usually gets funded after the incidents, not before them.",
-    "detail": "A barrier that works produces nothing to point at: no injuries, no headlines, no line in the budget review. A barrier that is missing produces a count of incidents. So the case for prevention is almost always made with the tally of things that already went wrong, and fixes arrive late and in the places that have already hurt someone. The habit: in any system you use daily, ask which safeguard is missing that nobody has been hurt by yet — and protect yourself there before the count starts.",
+    "id": "sunk-cost",
+    "name": "Sunk cost",
+    "one_line": "Money and time already spent are gone, and should carry zero weight in what you do next.",
+    "detail": "Rationally, only future costs and benefits matter. Psychologically, abandoning something feels like converting an investment into a loss, so people escalate — another year in the wrong job, another ₹50,000 into a failing car, another two hours of a bad film. The trick that works: ask what you'd advise someone who'd just arrived at this exact situation with no history.",
     "elsewhere": [
-      "A housing society installing a gate or CCTV only after a theft.",
-      "A junction getting a signal only after a fatal crash.",
-      "A company buying backups only after it loses its data once."
+      "Government projects continued because of money already spent.",
+      "Relationships extended by their length rather than their state.",
+      "Reading a book to the end because you're halfway."
     ],
-    "test": "What safeguard here is missing only because nobody has been hurt by its absence yet?",
-    "today": "After a DTC bus accident in Delhi, Chief Minister Rekha Gupta announced a 10-point safety plan that proposes speed governors and driver checks, The Hindu reports. The plan has a headline because the accident happened; the same checks a month earlier would have gone unnoticed. Use the model at home: look at your own bus, lift or building wiring, and ask for the missing check before it has a story attached."
+    "test": "If I were arriving at this fresh today, with nothing already invested, would I choose it?",
+    "today": "A Bengaluru man paid lakhs for sliding wardrobe and balcony doors, and the interior designer delayed the installation for over a year, The Times of India reports. A consumer commission has now ordered ₹4.53 lakh with 6% interest and ₹1 lakh compensation. In a delay like that, the money already paid feels like a reason to keep waiting. It isn't: judge the next month only on whether the work is likely to happen, and if not, ask for the refund in writing."
   },
   "moved": [
     {
-      "tag": "Your record",
-      "what": "Revised e-khatas are showing inflated plot dimensions, leaving Bengaluru property owners concerned, The Times of India reports.",
-      "so_what": "If you own property, open your e-khata and compare its measurements with your sale deed. If they differ, save a copy and ask for a correction in writing now, before a sale or loan depends on it."
+      "tag": "Commute",
+      "what": "Four junctions on Bengaluru's Airport Road are set for changes, The Bengaluru Live reports.",
+      "so_what": "If you are flying over Christmas or New Year, do not rely on your usual turns. Check the live route just before you leave and add buffer time."
+    },
+    {
+      "tag": "Your rights",
+      "what": "A Bengaluru woman who booked Porter to move a 150 kg car engine fractured a fingertip while helping to unload it. A consumer commission held the company liable and ordered it to pay ₹60,000, The Times of India reports.",
+      "so_what": "When you book a heavy move, add loading and unloading help to the booking and keep your own hands off the load. If something goes wrong, save the booking record and medical bills the same day."
+    },
+    {
+      "tag": "Health",
+      "what": "Bengaluru has acted against eight private medical facilities for violations of KPME, the state law that governs private medical establishments, Deccan Herald reports.",
+      "so_what": "Before treatment at a small clinic or lab you have not used before, ask to see its KPME registration. If staff cannot show one, go elsewhere."
     },
     {
       "tag": "Commute",
-      "what": "Shoffr, the Bengaluru-based premium airport cab service, has halted operations following the BluSmart shutdown, Moneycontrol reports.",
-      "so_what": "If you had a Shoffr ride planned for a holiday flight, book another way to the airport today, and ask in writing for any prepaid amount back."
-    },
-    {
-      "tag": "Money",
-      "what": "Karnataka's education department has ordered Bengaluru schools to refund excess RTE fees, The Times of India reports.",
-      "so_what": "If your child, or the child of someone who works for you, has an RTE seat, gather the fee receipts and ask the school in writing whether a refund is due."
-    },
-    {
-      "tag": "Commute",
-      "what": "Bengaluru Traffic Police registered about 125 FIRs in a week for wrong-side driving and signal jumping, The Hindu and The New Indian Express report.",
-      "so_what": "The crackdown is being applied, not just announced. The short wrong-side run to the next U-turn can now mean a police case, so take the longer way round and tell anyone who drives for you."
-    },
-    {
-      "tag": "Property",
-      "what": "A land acquisition notice has been issued for the alternative Bengaluru airport road, The Times of India reports.",
-      "so_what": "If you own or are about to buy land towards the airport, check whether its survey number is in the notice before you pay any advance."
+      "what": "BMTC is asking IT firms to move their staff onto its buses and is offering to bring the service to them, The Times of India reports.",
+      "so_what": "If you work at a tech campus, ask HR or the transport desk whether they are in talks with BMTC, and tell them your pickup area while routes can still be influenced."
     }
   ],
   "carry_over": {
-    "id": "fake-profit-dashboard",
-    "prompt": "A trading app shows your ₹20,000 has become ₹58,000, but wants a 15% 'tax' by UPI before you can withdraw. What is the tell?",
-    "answer": "Your profit exists only on a screen run by the people asking for your next deposit, and getting money out needs another payment first."
+    "id": "unmet-fiance",
+    "prompt": "Someone you met on Facebook two months ago has cancelled two meetings and now needs ₹15,000 for a hospital bill. What is the tell?",
+    "answer": "They want money before you have met in person, and every plan to meet falls through."
   },
   "quiz": [
     {
-      "question": "You met someone online two months ago. What is the clearest warning sign?",
+      "question": "Why can't you rely on your nose to detect carbon monoxide?",
       "options": [
-        "They message late at night",
-        "They ask for money before you have met in person",
-        "They live in another city",
-        "They mention marriage early"
+        "It smells like cooking gas",
+        "It has no smell",
+        "It only smells when cold",
+        "It smells only outdoors"
       ],
       "answer": 1,
-      "why": "The money request plus the missing meeting is the pattern. The other signs also appear in genuine relationships."
+      "why": "It has no colour or smell, so a room can be dangerous without seeming so."
     },
     {
-      "question": "Why does a false identity keep postponing the meeting?",
+      "question": "Two friends in the same room get a headache and feel dizzy while a generator runs nearby. What comes first?",
       "options": [
-        "Turning up in person is the one step it cannot fake",
-        "Travel is expensive",
-        "It wants more photos first",
-        "Matrimony sites forbid early meetings"
-      ],
-      "answer": 0,
-      "why": "Photos and affectionate messages are cheap to produce. Being there in person is not."
-    },
-    {
-      "question": "Why do safety measures so often arrive after an accident?",
-      "options": [
-        "They are cheaper then",
-        "The law forbids acting earlier",
-        "Engineers need a crash to design them",
-        "Prevention that works leaves nothing to point at"
+        "Take a painkiller and lie down",
+        "Go and switch the generator off",
+        "Open one window and wait",
+        "Get everyone out into fresh air"
       ],
       "answer": 3,
-      "why": "Without an incident there is no visible proof of need, so the case for spending is hard to make."
+      "why": "Several people feeling ill together points to the air. Leave first, then call 112."
     },
     {
-      "question": "Your e-khata shows a bigger plot than your sale deed. What is the sensible step?",
+      "question": "Which of these is a safe place to run a generator?",
       "options": [
-        "Enjoy the extra area",
-        "Wait until you sell",
-        "Save a copy and ask for a correction in writing",
-        "Build up to the new boundary"
+        "Outdoors, well away from doors and windows",
+        "A garage with the shutter half open",
+        "A stairwell",
+        "A covered balcony"
       ],
-      "answer": 2,
-      "why": "A mismatch between records tends to surface at the worst moment, such as during a sale or a loan."
+      "answer": 0,
+      "why": "Partly enclosed spaces can trap fumes or let them drift into rooms."
     },
     {
-      "question": "Roughly how many FIRs did Bengaluru Traffic Police register in a week for wrong-side driving and signal jumping?",
+      "question": "You paid an advance and the work is a year late. What should decide your next step?",
       "options": [
-        "About 12",
-        "About 60",
-        "About 125",
-        "About 1,250"
+        "How much you have already paid",
+        "How long you have already waited",
+        "Whether the work is likely to happen from here",
+        "How polite the contractor is"
       ],
       "answer": 2,
-      "why": "About 125 cases were registered in one week, so this is a police matter now, not only a fine."
+      "why": "The money and time already spent are gone either way. Only what happens next should count."
+    },
+    {
+      "question": "How much did the commission order Porter to pay the woman hurt while unloading an engine?",
+      "options": [
+        "₹6,000",
+        "₹60,000",
+        "₹1.6 lakh",
+        "₹6 lakh"
+      ],
+      "answer": 1,
+      "why": "The order was ₹50,000 in damages plus ₹10,000 in litigation costs."
     }
   ]
 }

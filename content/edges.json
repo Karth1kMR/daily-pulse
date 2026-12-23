@@ -920,6 +920,41 @@
           }
         ]
       }
+    },
+    {
+      "id": "indoor-engine-fumes",
+      "category": "Safety",
+      "title": "The generator inside the house",
+      "setup": "The power is out or the night is cold. Someone brings the generator into the corridor, or carries a pan of glowing coals into the bedroom, and shuts the windows. The noise is bearable, the room is warm, and people go to sleep.",
+      "tell": "Something is burning fuel in the space where people are breathing, and nobody can point to where the fumes go.",
+      "move": [
+        "Keep generators outdoors, well away from doors, windows and vents. A garage, a stairwell or a covered balcony is not outdoors.",
+        "Never sleep in a room with burning coal, charcoal or a fuel heater. Put it out and take it outside before anyone lies down.",
+        "If two or more people get a headache, dizziness or nausea together, get everyone into fresh air first, then call 112. Do not go back in to switch the machine off."
+      ],
+      "why": "Burning fuel gives off carbon monoxide, which has no colour or smell. It takes oxygen's place in the blood, so the first effects are a headache and drowsiness, which feel like tiredness. People lie down instead of leaving, and the smoke they can see is not a reliable measure of the gas they cannot.",
+      "variants": "Same shape: the gas geyser in a bathroom with no vent, the charcoal grill moved inside when it rains, the car left idling in a closed garage, the coal brazier in a tent or a guard's cabin.",
+      "scenario": {
+        "question": "You are at a homestay with friends and the power fails at 23:00. The caretaker sets a petrol generator running in the ground-floor corridor, below your rooms, because it is drizzling outside. He says he does it every week. What do you do?",
+        "choices": [
+          {
+            "text": "Go to sleep but keep your bedroom window slightly open.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Ask him to switch it off and move it outdoors, away from doors and windows. Until then, manage without power.",
+            "verdict": "best"
+          },
+          {
+            "text": "Shut your bedroom door and put a towel along the gap, so the smoke stays out.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Leave it running. He has done it many times, and you would smell the fumes if there were a problem.",
+            "verdict": "trap"
+          }
+        ]
+      }
     }
   ]
 }

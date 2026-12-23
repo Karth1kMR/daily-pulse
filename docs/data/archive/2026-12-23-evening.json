@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-23",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-23T19:34:11+05:30",
+  "read_seconds": 90,
+  "weather": null,
+  "edge": {
+    "id": "indoor-engine-fumes",
+    "category": "Safety",
+    "title": "The generator inside the house",
+    "anchor": "Nine workers suffocated after generator smoke filled a house in Odisha, NDTV reports.",
+    "setup": "The power is out or the night is cold. Someone brings the generator into the corridor, or carries a pan of glowing coals into the bedroom, and shuts the windows. The noise is bearable, the room is warm, and people go to sleep.",
+    "tell": "Something is burning fuel in the space where people are breathing, and nobody can point to where the fumes go.",
+    "move": [
+      "Keep generators outdoors, well away from doors, windows and vents. A garage, a stairwell or a covered balcony is not outdoors.",
+      "Never sleep in a room with burning coal, charcoal or a fuel heater. Put it out and take it outside before anyone lies down.",
+      "If two or more people get a headache, dizziness or nausea together, get everyone into fresh air first, then call 112. Do not go back in to switch the machine off."
+    ],
+    "why": "Burning fuel gives off carbon monoxide, which has no colour or smell. It takes oxygen's place in the blood, so the first effects are a headache and drowsiness, which feel like tiredness. People lie down instead of leaving, and the smoke they can see is not a reliable measure of the gas they cannot.",
+    "variants": "Same shape: the gas geyser in a bathroom with no vent, the charcoal grill moved inside when it rains, the car left idling in a closed garage, the coal brazier in a tent or a guard's cabin.",
+    "scenario": {
+      "question": "You are at a homestay with friends and the power fails at 23:00. The caretaker sets a petrol generator running in the ground-floor corridor, below your rooms, because it is drizzling outside. He says he does it every week. What do you do?",
+      "choices": [
+        {
+          "text": "Go to sleep but keep your bedroom window slightly open.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Ask him to switch it off and move it outdoors, away from doors and windows. Until then, manage without power.",
+          "verdict": "best"
+        },
+        {
+          "text": "Shut your bedroom door and put a towel along the gap, so the smoke stays out.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Leave it running. He has done it many times, and you would smell the fumes if there were a problem.",
+          "verdict": "trap"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "sunk-cost",
+    "name": "Sunk cost",
+    "one_line": "Money and time already spent are gone, and should carry zero weight in what you do next.",
+    "detail": "Rationally, only future costs and benefits matter. Psychologically, abandoning something feels like converting an investment into a loss, so people escalate — another year in the wrong job, another ₹50,000 into a failing car, another two hours of a bad film. The trick that works: ask what you'd advise someone who'd just arrived at this exact situation with no history.",
+    "elsewhere": [
+      "Government projects continued because of money already spent.",
+      "Relationships extended by their length rather than their state.",
+      "Reading a book to the end because you're halfway."
+    ],
+    "test": "If I were arriving at this fresh today, with nothing already invested, would I choose it?",
+    "today": "A Bengaluru man paid lakhs for sliding wardrobe and balcony doors, and the interior designer delayed the installation for over a year, The Times of India reports. A consumer commission has now ordered ₹4.53 lakh with 6% interest and ₹1 lakh compensation. In a delay like that, the money already paid feels like a reason to keep waiting. It isn't: judge the next month only on whether the work is likely to happen, and if not, ask for the refund in writing."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Four junctions on Bengaluru's Airport Road are set for changes, The Bengaluru Live reports.",
+      "so_what": "If you are flying over Christmas or New Year, do not rely on your usual turns. Check the live route just before you leave and add buffer time."
+    },
+    {
+      "tag": "Your rights",
+      "what": "A Bengaluru woman who booked Porter to move a 150 kg car engine fractured a fingertip while helping to unload it. A consumer commission held the company liable and ordered it to pay ₹60,000, The Times of India reports.",
+      "so_what": "When you book a heavy move, add loading and unloading help to the booking and keep your own hands off the load. If something goes wrong, save the booking record and medical bills the same day."
+    },
+    {
+      "tag": "Health",
+      "what": "Bengaluru has acted against eight private medical facilities for violations of KPME, the state law that governs private medical establishments, Deccan Herald reports.",
+      "so_what": "Before treatment at a small clinic or lab you have not used before, ask to see its KPME registration. If staff cannot show one, go elsewhere."
+    },
+    {
+      "tag": "Commute",
+      "what": "BMTC is asking IT firms to move their staff onto its buses and is offering to bring the service to them, The Times of India reports.",
+      "so_what": "If you work at a tech campus, ask HR or the transport desk whether they are in talks with BMTC, and tell them your pickup area while routes can still be influenced."
+    }
+  ],
+  "carry_over": {
+    "id": "unmet-fiance",
+    "prompt": "Someone you met on Facebook two months ago has cancelled two meetings and now needs ₹15,000 for a hospital bill. What is the tell?",
+    "answer": "They want money before you have met in person, and every plan to meet falls through."
+  },
+  "quiz": [
+    {
+      "question": "Why can't you rely on your nose to detect carbon monoxide?",
+      "options": [
+        "It smells like cooking gas",
+        "It has no smell",
+        "It only smells when cold",
+        "It smells only outdoors"
+      ],
+      "answer": 1,
+      "why": "It has no colour or smell, so a room can be dangerous without seeming so."
+    },
+    {
+      "question": "Two friends in the same room get a headache and feel dizzy while a generator runs nearby. What comes first?",
+      "options": [
+        "Take a painkiller and lie down",
+        "Go and switch the generator off",
+        "Open one window and wait",
+        "Get everyone out into fresh air"
+      ],
+      "answer": 3,
+      "why": "Several people feeling ill together points to the air. Leave first, then call 112."
+    },
+    {
+      "question": "Which of these is a safe place to run a generator?",
+      "options": [
+        "Outdoors, well away from doors and windows",
+        "A garage with the shutter half open",
+        "A stairwell",
+        "A covered balcony"
+      ],
+      "answer": 0,
+      "why": "Partly enclosed spaces can trap fumes or let them drift into rooms."
+    },
+    {
+      "question": "You paid an advance and the work is a year late. What should decide your next step?",
+      "options": [
+        "How much you have already paid",
+        "How long you have already waited",
+        "Whether the work is likely to happen from here",
+        "How polite the contractor is"
+      ],
+      "answer": 2,
+      "why": "The money and time already spent are gone either way. Only what happens next should count."
+    },
+    {
+      "question": "How much did the commission order Porter to pay the woman hurt while unloading an engine?",
+      "options": [
+        "₹6,000",
+        "₹60,000",
+        "₹1.6 lakh",
+        "₹6 lakh"
+      ],
+      "answer": 1,
+      "why": "The order was ₹50,000 in damages plus ₹10,000 in litigation costs."
+    }
+  ]
+}
