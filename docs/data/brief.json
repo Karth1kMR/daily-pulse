@@ -1,140 +1,146 @@
 {
-  "date": "2026-12-22",
-  "edition": "evening",
+  "date": "2026-12-23",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-22T19:34:08+05:30",
-  "read_seconds": 85,
+  "generated_at": "2026-12-23T07:33:35+05:30",
+  "read_seconds": 95,
   "weather": null,
   "edge": {
-    "id": "fake-profit-dashboard",
+    "id": "unmet-fiance",
     "category": "Money trap",
-    "title": "The profit you can only see",
-    "setup": "Someone you met online adds you to a trading group where members post daily gains. A 'mentor' points you to an app or site, you deposit a small sum, and the screen shows it growing. A small withdrawal even works. Then a much bigger opportunity appears, with a deadline.",
-    "tell": "Your profit exists only on a screen run by the people asking for your next deposit, and getting money out needs another payment first.",
+    "title": "The match who is never free to meet",
+    "anchor": "A youth posing as a woman on Facebook cheated a farmer of ₹5 lakh with a promise of marriage, The Times of India reports.",
+    "setup": "Someone finds you on Facebook or a matrimony site. Weeks of warm messages follow, then talk of marriage. There is always a reason the meeting slips: work, a strict family, an illness. Then comes the first request for money, small and urgent, with a promise to return it. After that, there is another.",
+    "tell": "They want money before you have met in person, and every plan to meet falls through.",
     "move": [
-      "Invest only through a broker or platform you can find on SEBI's list of registered intermediaries, and open the app from the official store listing, not from a link sent to you.",
-      "Never pay a 'tax', 'fee' or 'verification deposit' to release your own money. A real broker deducts charges from the balance.",
-      "If money has gone, call the national cyber-crime helpline 1930 at once and report at cybercrime.gov.in, since early reports give the best chance of freezing the receiving account."
+      "Send nothing, not even a small amount, to someone you have not met in person. A real match can wait; a script cannot.",
+      "Ask for a live video call now, then a meeting in a public place with family present. Watch for the excuse, not the promise.",
+      "If money has already gone, stop paying, save the chats and payment details, call 1930 at once and report at cybercrime.gov.in."
     ],
-    "why": "A balance on a screen is just a number the operator controls. The first small withdrawal is bait that buys trust, and the real test, taking out a large sum, only arrives after you have committed most. The check is about who controls the ledger, so it works for any app, group or 'mentor' offering returns.",
-    "variants": "Same shape: the crypto 'staking' site, the IPO-allotment group, the 'VIP' forex channel, the task-for-pay app that shows earnings you cannot withdraw.",
+    "why": "Photos, a name and affection cost the other side almost nothing to produce, and weeks of chatting make you feel you know them. Turning up in person is the one step a false identity cannot take, so it keeps getting postponed. Each payment also makes the next one easier to justify, because stopping means admitting the earlier ones are lost.",
+    "variants": "Same shape: the overseas match whose gift is 'stuck at customs', the online friend with a hospital bill, the matrimony agent who wants a fee before any family will meet you, the 'army officer' who needs travel money to come and see you.",
     "scenario": {
-      "question": "A trading group you joined last month has a 'mentor' and an app he linked you to. Your ₹20,000 now shows as ₹58,000. You ask to withdraw all of it, and the app says a 15% 'tax', about ₹8,700, must be paid first by UPI. The mentor says everyone pays it and it is refunded within the hour. What do you do?",
+      "question": "You have been chatting for two months with someone you met on Facebook, and both of you have talked about marriage. Two meetings were called off at the last minute. Tonight they message that their mother is in hospital and they need ₹15,000 by UPI, to be returned next week. What do you do?",
       "choices": [
         {
-          "text": "Pay the ₹8,700. It is small next to ₹58,000, and an earlier ₹1,500 withdrawal went through.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Pay nothing more. Save the chats and payment details, then call 1930 and report at cybercrime.gov.in the same day.",
-          "verdict": "best"
-        },
-        {
-          "text": "Leave the balance where it is for now and wait to see whether other members get paid.",
+          "text": "Send ₹5,000 instead of ₹15,000, so the loss is limited if something is wrong.",
           "verdict": "risky"
         },
         {
-          "text": "Deposit a little more to reach the 'VIP' tier, where the mentor says the tax is waived.",
+          "text": "Send the ₹15,000. Two months of daily chats is long enough to know someone.",
           "verdict": "trap"
+        },
+        {
+          "text": "Ask for their Aadhaar photo and send the money once it arrives.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Send nothing. Ask for a video call now and offer to meet at the hospital with a family member. If they refuse, stop there.",
+          "verdict": "best"
         }
       ]
     }
   },
   "lens": {
-    "id": "compounding",
-    "name": "Compounding",
-    "one_line": "Small consistent changes beat big sporadic ones, because the result is multiplicative, not additive.",
-    "detail": "Intuition is linear; compounding isn't, which is why almost everyone underestimates it. ₹5,000 a month at 12% is about ₹11 lakh in 10 years and roughly ₹50 lakh in 20 — most of that gain arriving in the final stretch. The same shape governs skills, reputation and debt. Credit-card interest at 3.5% a month is this force running against you at roughly 50% a year.",
+    "id": "prevention-paradox",
+    "name": "Prevention is invisible",
+    "one_line": "An accident that was prevented leaves no evidence, so safety usually gets funded after the incidents, not before them.",
+    "detail": "A barrier that works produces nothing to point at: no injuries, no headlines, no line in the budget review. A barrier that is missing produces a count of incidents. So the case for prevention is almost always made with the tally of things that already went wrong, and fixes arrive late and in the places that have already hurt someone. The habit: in any system you use daily, ask which safeguard is missing that nobody has been hurt by yet — and protect yourself there before the count starts.",
     "elsewhere": [
-      "Daily reading beating occasional cramming.",
-      "Minimum card payments keeping a balance alive for years.",
-      "Reputation: slow to build, then suddenly everything arrives at once."
+      "A housing society installing a gate or CCTV only after a theft.",
+      "A junction getting a signal only after a fatal crash.",
+      "A company buying backups only after it loses its data once."
     ],
-    "test": "Is this a one-time event, or something that multiplies? Multiplying things deserve disproportionate attention.",
-    "today": "ET Realty reports that Greater Bengaluru's property tax collection has reached ₹3,803 crore, up 7.36%. One year of that looks modest, but if the pace held, the total would double in about ten years. Run the same sum on your own rent, school fees or maintenance: anything rising about 7% a year costs twice as much in a decade, so your income has to keep pace."
+    "test": "What safeguard here is missing only because nobody has been hurt by its absence yet?",
+    "today": "After a DTC bus accident in Delhi, Chief Minister Rekha Gupta announced a 10-point safety plan that proposes speed governors and driver checks, The Hindu reports. The plan has a headline because the accident happened; the same checks a month earlier would have gone unnoticed. Use the model at home: look at your own bus, lift or building wiring, and ask for the missing check before it has a story attached."
   },
   "moved": [
     {
-      "tag": "Commute",
-      "what": "Railway work has caused an 8 km jam on Electronic City Road, Mena FN reports.",
-      "so_what": "If you are heading to or from Electronic City tonight or tomorrow, check live traffic before you leave and add buffer time, or take the metro if it covers your stretch."
+      "tag": "Your record",
+      "what": "Revised e-khatas are showing inflated plot dimensions, leaving Bengaluru property owners concerned, The Times of India reports.",
+      "so_what": "If you own property, open your e-khata and compare its measurements with your sale deed. If they differ, save a copy and ask for a correction in writing now, before a sale or loan depends on it."
     },
     {
-      "tag": "Your rights",
-      "what": "A consumer commission has ordered IndiGo to pay over ₹71,000, plus interest and litigation costs, to a Bengaluru man stranded in Gurgaon for two days after his flight was cancelled without an explanation of the operational reasons, The Times of India reports.",
-      "so_what": "If your holiday flight is cancelled, ask the airline for the reason in writing and keep every hotel, food and rebooking receipt. That is the evidence you would need for a complaint later."
+      "tag": "Commute",
+      "what": "Shoffr, the Bengaluru-based premium airport cab service, has halted operations following the BluSmart shutdown, Moneycontrol reports.",
+      "so_what": "If you had a Shoffr ride planned for a holiday flight, book another way to the airport today, and ask in writing for any prepaid amount back."
     },
     {
       "tag": "Money",
-      "what": "Bengaluru has recovered ₹422.45 crore from property tax defaulters, 42% of what they owed, The Indian Express reports.",
-      "so_what": "More than half is still outstanding, so expect the chasing to continue. If you own a flat, check that your property shows no dues and save the receipt; if you are buying one, ask to see the seller's paid-up record first."
+      "what": "Karnataka's education department has ordered Bengaluru schools to refund excess RTE fees, The Times of India reports.",
+      "so_what": "If your child, or the child of someone who works for you, has an RTE seat, gather the fee receipts and ask the school in writing whether a refund is due."
     },
     {
-      "tag": "Health",
-      "what": "Vani Vilas Hospital in Bengaluru is to get a dedicated menopause clinic on 22 January, The Times of India reports.",
-      "so_what": "If your mother, partner or a colleague has been putting up with symptoms, tell them about it and note the date. Check timings with the hospital before going."
+      "tag": "Commute",
+      "what": "Bengaluru Traffic Police registered about 125 FIRs in a week for wrong-side driving and signal jumping, The Hindu and The New Indian Express report.",
+      "so_what": "The crackdown is being applied, not just announced. The short wrong-side run to the next U-turn can now mean a police case, so take the longer way round and tell anyone who drives for you."
+    },
+    {
+      "tag": "Property",
+      "what": "A land acquisition notice has been issued for the alternative Bengaluru airport road, The Times of India reports.",
+      "so_what": "If you own or are about to buy land towards the airport, check whether its survey number is in the notice before you pay any advance."
     }
   ],
   "carry_over": {
-    "id": "fake-cab-staff",
-    "prompt": "You land late, and a man with a cab-company lanyard says the pickup point has changed and he will walk you to your car. What is the tell?",
-    "answer": "The help came looking for you, and the car's number plate does not match the one in your own app."
+    "id": "fake-profit-dashboard",
+    "prompt": "A trading app shows your ₹20,000 has become ₹58,000, but wants a 15% 'tax' by UPI before you can withdraw. What is the tell?",
+    "answer": "Your profit exists only on a screen run by the people asking for your next deposit, and getting money out needs another payment first."
   },
   "quiz": [
     {
-      "question": "A trading app shows your money has nearly tripled. What is the tell that it is fake?",
+      "question": "You met someone online two months ago. What is the clearest warning sign?",
       "options": [
-        "The growth is fast",
-        "You must pay again before you can take money out",
-        "The group has many members",
-        "The mentor replies late at night"
+        "They message late at night",
+        "They ask for money before you have met in person",
+        "They live in another city",
+        "They mention marriage early"
       ],
       "answer": 1,
-      "why": "A real broker deducts charges from the balance. Asking for a fresh payment to release your own money is the giveaway."
+      "why": "The money request plus the missing meeting is the pattern. The other signs also appear in genuine relationships."
     },
     {
-      "question": "Why does a small successful withdrawal prove little?",
+      "question": "Why does a false identity keep postponing the meeting?",
       "options": [
-        "Small withdrawals are always free",
-        "Banks approve them automatically",
-        "It is bait that buys trust before a larger deposit",
-        "It means the app is registered"
-      ],
-      "answer": 2,
-      "why": "The real test is taking out a large sum, and that comes only after you have committed most of your money."
-    },
-    {
-      "question": "Something rises about 7% a year. Roughly how long until it doubles?",
-      "options": [
-        "Ten years",
-        "Four years",
-        "Fourteen years",
-        "Twenty-five years"
+        "Turning up in person is the one step it cannot fake",
+        "Travel is expensive",
+        "It wants more photos first",
+        "Matrimony sites forbid early meetings"
       ],
       "answer": 0,
-      "why": "Each year's rise builds on the last, so 7% a year doubles in about ten years, not fourteen."
+      "why": "Photos and affectionate messages are cheap to produce. Being there in person is not."
     },
     {
-      "question": "Your flight is cancelled. What helps most if you complain later?",
+      "question": "Why do safety measures so often arrive after an accident?",
       "options": [
-        "A social media post",
-        "A photo of the departure board",
-        "A call to a travel agent",
-        "The reason in writing and all your receipts"
+        "They are cheaper then",
+        "The law forbids acting earlier",
+        "Engineers need a crash to design them",
+        "Prevention that works leaves nothing to point at"
       ],
       "answer": 3,
-      "why": "A complaint rests on what you can show. The Bengaluru passenger in today's report was awarded over ₹71,000."
+      "why": "Without an incident there is no visible proof of need, so the case for spending is hard to make."
     },
     {
-      "question": "How much of the property tax owed by defaulters has Bengaluru recovered?",
+      "question": "Your e-khata shows a bigger plot than your sale deed. What is the sensible step?",
       "options": [
-        "About 12%",
-        "About 42%",
-        "About 72%",
-        "All of it"
+        "Enjoy the extra area",
+        "Wait until you sell",
+        "Save a copy and ask for a correction in writing",
+        "Build up to the new boundary"
       ],
-      "answer": 1,
-      "why": "₹422.45 crore is 42% of the dues, so more than half is still being chased."
+      "answer": 2,
+      "why": "A mismatch between records tends to surface at the worst moment, such as during a sale or a loan."
+    },
+    {
+      "question": "Roughly how many FIRs did Bengaluru Traffic Police register in a week for wrong-side driving and signal jumping?",
+      "options": [
+        "About 12",
+        "About 60",
+        "About 125",
+        "About 1,250"
+      ],
+      "answer": 2,
+      "why": "About 125 cases were registered in one week, so this is a police matter now, not only a fine."
     }
   ]
 }

@@ -885,6 +885,41 @@
           }
         ]
       }
+    },
+    {
+      "id": "unmet-fiance",
+      "category": "Money trap",
+      "title": "The match who is never free to meet",
+      "setup": "Someone finds you on Facebook or a matrimony site. Weeks of warm messages follow, then talk of marriage. There is always a reason the meeting slips: work, a strict family, an illness. Then comes the first request for money, small and urgent, with a promise to return it. After that, there is another.",
+      "tell": "They want money before you have met in person, and every plan to meet falls through.",
+      "move": [
+        "Send nothing, not even a small amount, to someone you have not met in person. A real match can wait; a script cannot.",
+        "Ask for a live video call now, then a meeting in a public place with family present. Watch for the excuse, not the promise.",
+        "If money has already gone, stop paying, save the chats and payment details, call 1930 at once and report at cybercrime.gov.in."
+      ],
+      "why": "Photos, a name and affection cost the other side almost nothing to produce, and weeks of chatting make you feel you know them. Turning up in person is the one step a false identity cannot take, so it keeps getting postponed. Each payment also makes the next one easier to justify, because stopping means admitting the earlier ones are lost.",
+      "variants": "Same shape: the overseas match whose gift is 'stuck at customs', the online friend with a hospital bill, the matrimony agent who wants a fee before any family will meet you, the 'army officer' who needs travel money to come and see you.",
+      "scenario": {
+        "question": "You have been chatting for two months with someone you met on Facebook, and both of you have talked about marriage. Two meetings were called off at the last minute. Tonight they message that their mother is in hospital and they need ₹15,000 by UPI, to be returned next week. What do you do?",
+        "choices": [
+          {
+            "text": "Send ₹5,000 instead of ₹15,000, so the loss is limited if something is wrong.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Send the ₹15,000. Two months of daily chats is long enough to know someone.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Ask for their Aadhaar photo and send the money once it arrives.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Send nothing. Ask for a video call now and offer to meet at the hospital with a family member. If they refuse, stop there.",
+            "verdict": "best"
+          }
+        ]
+      }
     }
   ]
 }
