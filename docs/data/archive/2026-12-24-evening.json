@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-24",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-24T19:33:19+05:30",
+  "read_seconds": 95,
+  "weather": null,
+  "edge": {
+    "id": "prepaid-package",
+    "category": "Money trap",
+    "title": "The package you pay for on day one",
+    "anchor": "EV cab startup Shoffr has halted rides in Bengaluru and Delhi amid a fund crunch, with cabs seized and refunds stuck, Livemint reports.",
+    "setup": "A clinic, a salon, a gym, a coaching centre or an online boutique offers a bundle — six sessions, a full course, eight outfits — at a better price if you pay the whole amount now. The staff are attentive, the first visit goes well, and the discount for paying upfront looks like plain good sense.",
+    "tell": "You have paid for everything before you have received anything that shows you the rest will come.",
+    "move": [
+      "Pay per session or per delivery, or in stages tied to what has actually been delivered. A smaller discount is cheaper than losing your leverage.",
+      "Before paying, get in writing what is included, the number of sessions or items, the timeline, and the refund terms for whatever is not delivered.",
+      "Keep the invoice, payment proof and every chat. If the provider stops delivering, a complaint to the District Consumer Disputes Redressal Commission is the route."
+    ],
+    "why": "Payment is your only leverage over someone delivering a service over time. Once all of it is paid, the provider's incentive to deliver the remaining sessions well — or at all — drops, and you become an unsecured lender to their business. Staged payment keeps the incentive alive until the last delivery. Upfront discounts are priced to buy exactly that leverage from you.",
+    "variants": "Same shape: annual gym memberships, prepaid coaching fees, wedding vendors paid in full a year ahead, builder flats paid ahead of construction milestones, pre-orders from small online sellers, multi-year AMC contracts.",
+    "scenario": {
+      "question": "A new gym near you offers a year for ₹18,000 if you pay today, or ₹2,000 a month. The trainer is good, the place is busy, and the offer ends tonight. What do you do?",
+      "choices": [
+        {
+          "text": "Pay the ₹18,000. You save ₹6,000, and a busy gym is clearly doing well.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay the full year, but ask for a receipt that says 'refundable'.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Pay for one month, get the terms in writing, and decide on longer cover after you have used it.",
+          "verdict": "best"
+        },
+        {
+          "text": "Pay half now and promise the rest next week to hold the discount.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "commitment-ladder",
+    "name": "The commitment ladder",
+    "one_line": "A project announced is not a project built — every plan sits on a rung, and each rung down from 'built' is a smaller promise.",
+    "detail": "Public works climb a ladder: idea, proposal, feasibility study, detailed project report, approval, funding, tender, construction, opening. Headlines treat every rung as news, so 'metro to your area' can mean anything from a consultant's study to trains next month. Each rung is cheaper to announce than the next is to deliver, and many plans stop partway. The habit: when a project touches your money — a flat priced on 'upcoming metro', a commute you're planning around — find out which rung it is on, and price it as if it ends there.",
+    "elsewhere": [
+      "A builder's brochure listing an 'upcoming' road, mall or metro station near the site.",
+      "A company 'exploring' or 'in talks' about a move, versus one that has signed.",
+      "A government scheme announced in a budget speech, versus one with notified rules and a working portal."
+    ],
+    "test": "Which rung is this on — and would I still want it if it stopped there?",
+    "today": "Bengaluru has a 10-year roadmap for planned, climate-resilient growth by 2037, The New Indian Express reports. A roadmap is one of the lowest rungs: it says what is intended, not what is funded or under construction. If a flat or plot is sold to you on the strength of it, ask which specific project has a tender."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Traffic restrictions are in place near Bengaluru malls for Christmas celebrations, Bangalore Mirror reports.",
+      "so_what": "If you are heading to a mall tonight or tomorrow, go by metro where you can, or check the live map before you set out. If you are only passing through, pick a route that avoids the big malls."
+    },
+    {
+      "tag": "New Year",
+      "what": "Additional metro services and tighter security have been ordered for New Year celebrations in Bengaluru, ThePrint reports.",
+      "so_what": "If you are going out on the 31st, plan the trip home around the metro rather than a late cab. Check the last-train time for your line once the timings are published."
+    },
+    {
+      "tag": "Flights",
+      "what": "Quotes for mid-January flights between metros were 7.2% lower at 30 days out than at 90 days on 36 of 48 routes, but December fares rose 11.3% in the final month, The Times of India reports.",
+      "so_what": "If you have a mid-January trip in mind, you are already inside that final month. Compare fares tonight and book if the price works, rather than waiting for a late drop."
+    },
+    {
+      "tag": "Flights",
+      "what": "Dense fog in Delhi led to 70 flight cancellations, The New Indian Express reports.",
+      "so_what": "If you are flying to or through Delhi over the Christmas weekend, check the flight's status before you leave for the airport, and keep hotel and onward bookings changeable."
+    },
+    {
+      "tag": "Your rights",
+      "what": "A consumer commission ordered a Karnataka co-operative society to pay a widow ₹6.73 lakh with 8% interest, after it withheld her late husband's matured FDs and savings, citing a loan adjustment, The Times of India reports.",
+      "so_what": "If your family has deposits and a loan at the same society, keep the FD receipts and loan statements together, and ask for any adjustment in writing. A consumer commission is a route if money is held back."
+    }
+  ],
+  "carry_over": {
+    "id": "sim-upgrade-call",
+    "prompt": "A polite caller from 'your operator' offers a free 5G SIM upgrade and needs you to forward an SMS while they wait. What is the tell?",
+    "answer": "Someone who called you wants to change your SIM during the call."
+  },
+  "quiz": [
+    {
+      "question": "A clinic offers six sessions at a discount if you pay for all of them today. What is the warning sign?",
+      "options": [
+        "The staff are attentive",
+        "You pay for everything before seeing that the rest will come",
+        "The first visit went well",
+        "The sessions are spread over weeks"
+      ],
+      "answer": 1,
+      "why": "Good service on day one tells you little about session six. Paying in full removes your leverage."
+    },
+    {
+      "question": "What is the safest way to pay for a long service?",
+      "options": [
+        "In full, by credit card",
+        "In full, with a verbal promise of refund",
+        "In cash, for a bigger discount",
+        "In stages tied to what has been delivered"
+      ],
+      "answer": 3,
+      "why": "Staged payment keeps the provider's incentive alive until the last delivery."
+    },
+    {
+      "question": "You paid upfront and the provider has stopped delivering. What helps most?",
+      "options": [
+        "The invoice, payment proof and chats",
+        "A bad online review",
+        "A second payment to restart the service",
+        "Waiting for the provider to call"
+      ],
+      "answer": 0,
+      "why": "Those papers support a complaint to the District Consumer Disputes Redressal Commission."
+    },
+    {
+      "question": "Which of these is highest on the commitment ladder?",
+      "options": [
+        "A feasibility study",
+        "A 10-year roadmap",
+        "A project under construction",
+        "A budget speech"
+      ],
+      "answer": 2,
+      "why": "Each rung nearer to 'built' costs more to reach, so it is a stronger promise."
+    },
+    {
+      "question": "On how many of 48 metro routes were mid-January flight quotes lower at 30 days than at 90 days?",
+      "options": [
+        "12",
+        "24",
+        "30",
+        "36"
+      ],
+      "answer": 3,
+      "why": "The Times of India reports 36 of 48. December fares then rose 11.3% in the final month."
+    }
+  ]
+}
