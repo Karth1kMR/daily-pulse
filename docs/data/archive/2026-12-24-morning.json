@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-24",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-24T07:33:48+05:30",
+  "read_seconds": 95,
+  "weather": {
+    "now_c": 16.3,
+    "condition": "Clear",
+    "high_c": 27.0,
+    "low_c": 15.6,
+    "rain_chance_pct": 0,
+    "tip": "Clear and 16°C now, reaching 27°C, with no rain due. If you are riding to the airport before dawn, take a jacket: the night diversions there could keep you out in the cold longer than usual."
+  },
+  "edge": {
+    "id": "sim-upgrade-call",
+    "category": "Caller trick",
+    "title": "The SIM upgrade that comes to you",
+    "anchor": "A fake telecom executive offering a 5G SIM upgrade duped a Bengaluru man of ₹9.7 lakh, The Times of India reports.",
+    "setup": "A polite caller says they are from your mobile operator. Your SIM is old, the 5G upgrade is free, and it can be done right now on the phone. You only need to forward an SMS, read out a code, or install a small app while they wait.",
+    "tell": "Someone who called you wants to change your SIM during the call.",
+    "move": [
+      "Hang up. If you do want the upgrade, start it yourself in the operator's official app or at its store.",
+      "Do not read out a code, forward an SMS, scan a QR or install an app for a caller, even if they know your name and plan.",
+      "If your signal vanishes after such a call, use another phone to call your operator and block the SIM, then call your bank to freeze your accounts.",
+      "If money has moved, call 1930 straight away."
+    ],
+    "why": "Your mobile number receives the codes that unlock your bank, email and UPI. Whoever controls the SIM, or can see your screen, gets those codes too. An upgrade is good cover because it explains everything odd that follows: the codes, the wait, even the loss of signal.",
+    "variants": "Same shape: a call to convert your SIM to eSIM, a 'KYC expiring' call that threatens disconnection, a number-porting offer that needs a code now.",
+    "scenario": {
+      "question": "A caller from 'your operator' offers a free 5G SIM upgrade. She knows your name and plan. She asks you to forward an SMS to finish, and says your signal will drop for two hours, which is normal. What do you do?",
+      "choices": [
+        {
+          "text": "Forward the SMS. It contains no bank details, and she already knows your plan.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask for her employee ID and a callback number, then go ahead if both sound right.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Hang up, send nothing, and check for any upgrade in the operator's official app.",
+          "verdict": "best"
+        },
+        {
+          "text": "Stay on the line and ask her to explain the process before you decide.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "goodharts-law",
+    "name": "Goodhart's Law",
+    "one_line": "When a measure becomes a target, it stops measuring what it used to.",
+    "detail": "Any number used to judge people will be optimised directly, often by routes that bypass the thing the number was standing in for. Not usually by cheating — by honest, rational effort aimed at the metric rather than the goal, because the metric is what's rewarded.",
+    "elsewhere": [
+      "Police judged on cases closed may book easier cases and discourage hard complaints.",
+      "Schools judged on pass rates quietly move weak students out before the exam.",
+      "Support teams judged on ticket-closing time close tickets fast, unresolved."
+    ],
+    "test": "What number are these people judged on, and what's the cheapest way to move it that doesn't involve doing the actual job?",
+    "today": "Karnataka's colleges have been told not to suspend II PU classes in December just because the syllabus is complete, The Times of India reports. Finishing the syllabus is meant to be a sign that students are prepared. Once it is treated as the finish line, classes can stop whether or not anyone is ready for the exam."
+  },
+  "moved": [
+    {
+      "tag": "Your record",
+      "what": "E-khata holders in Bengaluru can correct most details online without an official's approval, The Times of India reports.",
+      "so_what": "If you own property here, open your e-khata this week and check the name, address and plot dimensions. Try the online correction first, before paying an agent or visiting an office."
+    },
+    {
+      "tag": "Commute",
+      "what": "Metro work is bringing night-time traffic diversions on the Bengaluru airport road until 21 March, Deccan Herald reports.",
+      "so_what": "For late-night or pre-dawn flights over the next three months, check the live route before you leave and add buffer time. The usual empty-road timing may not hold."
+    },
+    {
+      "tag": "Trains",
+      "what": "Track quadrupling between Cantonment and Whitefield stations will disrupt 288 trains over 51 days, The Times of India reports.",
+      "so_what": "If you have a train booked through that stretch, check its status and boarding station when you book and again on the day of travel."
+    },
+    {
+      "tag": "Flights",
+      "what": "Dense fog hit Delhi Airport, delaying flights and leaving passengers stuck inside aircraft for hours, The Hindu reported on Wednesday.",
+      "so_what": "If you are flying to or through Delhi this week, avoid tight connections and check the flight's status before leaving home. Carry water, a snack and a charged power bank."
+    },
+    {
+      "tag": "Money",
+      "what": "BMTC penalised over 2,000 passengers for ticketless travel in November, Deccan Herald reports.",
+      "so_what": "Buy the ticket as soon as you board and keep it until you get off. On a crowded bus, call out to the conductor rather than waiting to be reached."
+    }
+  ],
+  "carry_over": {
+    "id": "indoor-engine-fumes",
+    "prompt": "The power fails at a homestay and the caretaker runs a generator in the corridor below your rooms. What is the tell?",
+    "answer": "Something is burning fuel in the space where people are breathing, and nobody can point to where the fumes go."
+  },
+  "quiz": [
+    {
+      "question": "A caller offers to upgrade your SIM right now. What is the giveaway?",
+      "options": [
+        "They know your name",
+        "They speak politely",
+        "They called you and want the SIM changed on the call",
+        "They mention 5G"
+      ],
+      "answer": 2,
+      "why": "A real upgrade can wait for you to start it in the official app or at a store."
+    },
+    {
+      "question": "Why is control of your SIM so valuable to a fraudster?",
+      "options": [
+        "It receives the codes that unlock your accounts",
+        "It holds your bank balance",
+        "It can be resold at a high price",
+        "It stores your UPI PIN"
+      ],
+      "answer": 0,
+      "why": "Banking, email and UPI codes arrive on your number."
+    },
+    {
+      "question": "Your signal vanishes soon after a call about your SIM. What comes first?",
+      "options": [
+        "Wait two hours for it to return",
+        "Restart the phone until it works",
+        "Visit the store at the weekend",
+        "Use another phone to have the SIM blocked"
+      ],
+      "answer": 3,
+      "why": "While the number is in someone else's hands, your codes may be too. Block the SIM, then call your bank."
+    },
+    {
+      "question": "Which of these is Goodhart's Law at work?",
+      "options": [
+        "A bus runs late in the rain",
+        "A support team closes tickets fast without solving them",
+        "A shop raises prices before a festival",
+        "A student studies more before an exam"
+      ],
+      "answer": 1,
+      "why": "The team is improving the number it is judged on, not the help it was meant to measure."
+    },
+    {
+      "question": "Until when are night-time diversions reported on the airport road?",
+      "options": [
+        "31 December",
+        "26 January",
+        "21 March",
+        "30 June"
+      ],
+      "answer": 2,
+      "why": "Deccan Herald reports the metro-work diversions run till 21 March."
+    }
+  ]
+}

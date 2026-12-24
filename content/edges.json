@@ -955,6 +955,43 @@
           }
         ]
       }
+    },
+    {
+      "id": "sim-upgrade-call",
+      "category": "Caller trick",
+      "title": "The SIM upgrade that comes to you",
+      "anchor": "A fake telecom executive offering a 5G SIM upgrade duped a Bengaluru man of ₹9.7 lakh, The Times of India reports.",
+      "setup": "A polite caller says they are from your mobile operator. Your SIM is old, the 5G upgrade is free, and it can be done right now on the phone. You only need to forward an SMS, read out a code, or install a small app while they wait.",
+      "tell": "Someone who called you wants to change your SIM during the call.",
+      "move": [
+        "Hang up. If you do want the upgrade, start it yourself in the operator's official app or at its store.",
+        "Do not read out a code, forward an SMS, scan a QR or install an app for a caller, even if they know your name and plan.",
+        "If your signal vanishes after such a call, use another phone to call your operator and block the SIM, then call your bank to freeze your accounts.",
+        "If money has moved, call 1930 straight away."
+      ],
+      "why": "Your mobile number receives the codes that unlock your bank, email and UPI. Whoever controls the SIM, or can see your screen, gets those codes too. An upgrade is good cover because it explains everything odd that follows: the codes, the wait, even the loss of signal.",
+      "variants": "Same shape: a call to convert your SIM to eSIM, a 'KYC expiring' call that threatens disconnection, a number-porting offer that needs a code now.",
+      "scenario": {
+        "question": "A caller from 'your operator' offers a free 5G SIM upgrade. She knows your name and plan. She asks you to forward an SMS to finish, and says your signal will drop for two hours, which is normal. What do you do?",
+        "choices": [
+          {
+            "text": "Forward the SMS. It contains no bank details, and she already knows your plan.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Ask for her employee ID and a callback number, then go ahead if both sound right.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Hang up, send nothing, and check for any upgrade in the operator's official app.",
+            "verdict": "best"
+          },
+          {
+            "text": "Stay on the line and ask her to explain the process before you decide.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }
