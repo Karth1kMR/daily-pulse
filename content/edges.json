@@ -992,6 +992,43 @@
           }
         ]
       }
+    },
+    {
+      "id": "house-hunter-pretext",
+      "category": "Safety trap",
+      "title": "The house-hunter at your door",
+      "anchor": "A man posing as a house-hunter has been arrested for sexually assaulting a 20-year-old student at her rented home in Bengaluru, The Times of India and The New Indian Express report.",
+      "setup": "You are home alone when the bell rings. A well-dressed stranger says he is looking for a flat in the building. He asks what rent you pay, who the owner is, and whether he could take a quick look at the layout. It sounds ordinary, and half the city is house-hunting.",
+      "tell": "A stranger you were not expecting has a question that can be answered through a closed door, but he wants it opened.",
+      "move": [
+        "Speak through the closed door or a locked grille. You do not have to open it to be polite.",
+        "Give one line and stop: 'Please ask the owner or the security desk.' Do not say what you pay, who lives with you or when they are back.",
+        "If a viewing is genuine, the owner or broker can arrange it with you in advance. Choose a time when someone you trust is there.",
+        "If he stays, pushes or tries the door, keep it locked, call 112, and alert a neighbour or security."
+      ],
+      "why": "An ordinary question gives a stranger a reason to be at your door, and politeness does the rest. Once the door is open, the barrier that protected you is gone, and he may also have learnt that you are alone. A genuine house-hunter loses nothing by being sent to the owner. That makes the redirect a cheap test: it costs an honest person a minute and gives anyone else nothing to work with.",
+      "variants": "Same shape: an unscheduled 'meter check' or 'gas inspection', a survey that needs you to step out, a delivery you never ordered, someone asking for water or to use the washroom.",
+      "scenario": {
+        "question": "It is 15:00 and you are home alone in a rented flat. A polite man at the door says he is looking for a place in the building and asks what rent you pay and whether he can see the layout. What do you do?",
+        "choices": [
+          {
+            "text": "Open the door and chat on the doorstep, but do not let him in.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Show him around quickly. He is polite, and you know how hard house-hunting is.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Keep the door locked, tell him to ask the owner or security, and end the conversation.",
+            "verdict": "best"
+          },
+          {
+            "text": "Say through the door that you are alone now and he should return when your flatmate is back at 19:00.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }

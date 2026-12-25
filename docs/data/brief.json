@@ -1,154 +1,147 @@
 {
   "date": "2026-12-25",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-25T07:32:35+05:30",
+  "generated_at": "2026-12-25T19:33:43+05:30",
   "read_seconds": 95,
-  "weather": {
-    "now_c": 18.0,
-    "condition": "Overcast",
-    "high_c": 29.4,
-    "low_c": 17.4,
-    "rain_chance_pct": 0,
-    "tip": "Overcast and 18°C now, reaching 29°C, with no rain due. A dry Christmas holiday means parks and shopping streets will fill up, so go before lunch and note your second way out."
-  },
+  "weather": null,
   "edge": {
-    "id": "crowd-exit",
+    "id": "house-hunter-pretext",
     "category": "Safety trap",
-    "title": "The crowd with one way out",
-    "anchor": "Minister Krishna Byre Gowda has ordered tighter security and crowd control at Bengaluru's New Year hotspots, The Hindu reports.",
-    "setup": "It is New Year's Eve and the street or party ground is packed. You came in from one side and have not looked for another way out. There are barricades, stalls and perhaps a temporary stage, and people are still streaming in behind you. The good view is deep in the middle; the exit is somewhere behind a few thousand people.",
-    "tell": "If you cannot point to two exits without crossing the thickest part of the crowd, you are standing in a bottleneck.",
+    "title": "The house-hunter at your door",
+    "anchor": "A man posing as a house-hunter has been arrested for sexually assaulting a 20-year-old student at her rented home in Bengaluru, The Times of India and The New Indian Express report.",
+    "setup": "You are home alone when the bell rings. A well-dressed stranger says he is looking for a flat in the building. He asks what rent you pay, who the owner is, and whether he could take a quick look at the layout. It sounds ordinary, and half the city is house-hunting.",
+    "tell": "A stranger you were not expecting has a question that can be answered through a closed door, but he wants it opened.",
     "move": [
-      "On arrival, spend one minute locating two exits and note which side of the ground they are on; stay on that side, not in the centre.",
-      "Keep children and older family members at the edge, and agree a meeting point outside the gate in case you are separated.",
-      "If the crowd starts to compress, do not push against it: keep your feet moving with the flow, arms up near your chest, and angle sideways toward an edge.",
-      "Stay clear of makeshift stages, scaffolding and temporary stands, and leave before the closing rush rather than in it."
+      "Speak through the closed door or a locked grille. You do not have to open it to be polite.",
+      "Give one line and stop: 'Please ask the owner or the security desk.' Do not say what you pay, who lives with you or when they are back.",
+      "If a viewing is genuine, the owner or broker can arrange it with you in advance. Choose a time when someone you trust is there.",
+      "If he stays, pushes or tries the door, keep it locked, call 112, and alert a neighbour or security."
     ],
-    "why": "Crowd disasters rarely need a big trigger. A rumour, a loud noise or a small structural failure becomes deadly only where density is high and people cannot disperse. You cannot control the trigger; you can control where you stand and how fast you can leave. Choosing position before anything goes wrong is the whole defence.",
-    "variants": "Same shape: cricket stadium gates after a match, concert and rally grounds, temple queues on festival days, railway foot-over-bridges at peak hour.",
+    "why": "An ordinary question gives a stranger a reason to be at your door, and politeness does the rest. Once the door is open, the barrier that protected you is gone, and he may also have learnt that you are alone. A genuine house-hunter loses nothing by being sent to the owner. That makes the redirect a cheap test: it costs an honest person a minute and gives anyone else nothing to work with.",
+    "variants": "Same shape: an unscheduled 'meter check' or 'gas inspection', a survey that needs you to step out, a delivery you never ordered, someone asking for water or to use the washroom.",
     "scenario": {
-      "question": "It is 23:30 on New Year's Eve. You and two friends are at the edge of a packed street, near a side road that leads out. The countdown stage is in the middle and the crowd is still building. What do you do?",
+      "question": "It is 15:00 and you are home alone in a rented flat. A polite man at the door says he is looking for a place in the building and asks what rent you pay and whether he can see the layout. What do you do?",
       "choices": [
         {
-          "text": "Push to the middle now, before it gets any fuller. You came for the countdown.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Go to the middle, but share live locations so you can find each other.",
+          "text": "Open the door and chat on the doorstep, but do not let him in.",
           "verdict": "risky"
         },
         {
-          "text": "Stay at the edge, find a second way out, agree a meeting point, and leave before the closing rush.",
+          "text": "Show him around quickly. He is polite, and you know how hard house-hunting is.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Keep the door locked, tell him to ask the owner or security, and end the conversation.",
           "verdict": "best"
         },
         {
-          "text": "Climb onto a temporary stand at the side for the view and some space.",
+          "text": "Say through the door that you are alone now and he should return when your flatmate is back at 19:00.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "anchoring",
-    "name": "Anchoring",
-    "one_line": "The first number you see sets the scale you judge every later number against.",
-    "detail": "Once a figure is in your head, later figures feel big or small relative to it rather than to what is actually fair. A large first number makes a smaller second one feel like a concession, even when the second is still well above where you started. Sellers, negotiators and price-setters use this deliberately; the defence is to compare against the original baseline, not against the number you were just shown.",
+    "id": "costs-stack",
+    "name": "Costs stack",
+    "one_line": "Each increase is judged on its own, but you pay all of them together — so your budget moves more than any single hike suggests.",
+    "detail": "A milk price revision, a fare hike, a new civic fee: each is small enough to be defended on its own terms and small enough to be shrugged off on its own terms. Nobody announces the sum. Your monthly budget absorbs the sum, while fixed obligations like rent and EMIs do not shrink to make room. The habit: when a new charge is announced, don't ask only 'is this one reasonable?' — ask 'what do my fixed recurring costs add up to now, against a year ago?' and decide from that number.",
     "elsewhere": [
-      "A 'was ₹4,999, now ₹2,499' tag on a product that never really sold at ₹4,999.",
-      "A broker quoting a high rent first, so a 'reduced' figure still above the area rate feels like a win.",
-      "A contractor's inflated first estimate that makes the revised one look reasonable."
+      "Subscriptions — each ₹199 looks trivial, together they are a bill.",
+      "Bank charges: SMS alerts, card fees, minimum-balance penalties, each small on its own.",
+      "A housing society's maintenance, plus sinking fund, plus 'one-time' levies that recur."
     ],
-    "test": "Compared with what it was before anyone moved the number, is this actually cheaper?",
-    "today": "Puravankara has launched an ₹800 crore project in South Bengaluru with homes from ₹2.99 crore, Business Standard reports. That 'from' figure is the anchor: it is the lowest price on offer, and it becomes the scale for every other quote you hear. If you are house-hunting, ask for the all-in cost of the exact flat you want, then compare it with recent registered sales nearby rather than with ₹2.99 crore."
+    "test": "What is the total of this cost and every other one like it, against a year ago?",
+    "today": "The Times of India looks back at 2026 as the year Bengaluru felt the pinch, 'one price hike at a time'. That phrasing is the model: each rise arrives alone, so none feels worth reacting to. Before the year ends, add up this December's fixed costs, such as rent, maintenance, commute and subscriptions, and compare the total with last December's."
   },
   "moved": [
     {
+      "tag": "New Year",
+      "what": "Metro services will run till 03:00 for New Year in Bengaluru, with 20,300 police personnel deployed, The Hindu reports. Traffic curbs are also planned, and The Bengaluru Live flags MG Road metro arrangements.",
+      "so_what": "Plan the 31st around the metro rather than a cab or your own vehicle. Check which MG Road area stations and roads are restricted before you leave, and do not leave the last train as your only way home."
+    },
+    {
       "tag": "Money",
-      "what": "Bengaluru will enforce stricter parking rules from January, with fines of ₹500 for two-wheelers and ₹1,000 for cars, Vartha Bharati reports.",
-      "so_what": "If you regularly leave your vehicle on the street, find a legal spot near home and work before the month ends. Two car fines a week would cost about ₹8,000 a month, likely more than a paid slot."
+      "what": "Bank of India has suspended internet banking, mobile transactions and QR payments amid cyberattack attempts, BusinessLine reports.",
+      "so_what": "If you bank there, keep some cash or a second account ready and check the bank's official site for restoration. Treat any call or link offering to 'reactivate' your account as a scam. If you bank elsewhere, this is still a reason not to depend on one account."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "Bengaluru-Goa flight quotes fall from ₹6,519 in New Year week to ₹3,292 for 8-14 January, The Times of India reports. Jaipur and Lucknow show no such saving.",
+      "so_what": "If your Goa dates are flexible, moving the trip by a week or so roughly halves the fare. These are quotes, not fixed prices, so check yours before you plan around it."
     },
     {
       "tag": "Commute",
-      "what": "140 feeder buses on 39 new routes have been proposed for Bengaluru's metro, with 43 to start immediately, The Bengaluru Live reports.",
-      "so_what": "If the last stretch to the station is why you skip the metro, check whether your area is on the first list. Treat the remaining buses as a proposal until they are running."
+      "what": "Bengaluru Traffic Police have issued an advisory on heavy traffic towards Mysuru, with congestion at the NICE Road junction, NDTV Profit and The Bengaluru Live report. Drivers have been asked to take other routes.",
+      "so_what": "If you are driving to Mysuru this weekend, check live traffic before you commit to that junction. Expect the return leg on Sunday to be busy too, and avoid the evening if you can."
     },
     {
-      "tag": "New Year",
-      "what": "Bengaluru restaurants are seeking leeway over a possible bar on walk-ins on New Year's Eve, Deccan Herald reports.",
-      "so_what": "If you plan to eat out on the 31st, get a confirmed booking now and keep the message on your phone. Do not count on finding a table on the night."
-    },
-    {
-      "tag": "Prices",
-      "what": "Christmas and New Year demand has pushed up egg prices in Bengaluru, The Times of India reports.",
-      "so_what": "The cause is seasonal demand, so buy only what you need this week rather than stocking up. If you are baking for New Year, budget a little more."
-    },
-    {
-      "tag": "Roads",
-      "what": "Only 30% of the 3,713 km of city road works taken up since 2023 are complete, The Times of India reports, citing Greater Bengaluru Authority data. A further ₹6,070 crore of works, covering 2,970 km of roads, has been lined up, Deccan Herald reports.",
-      "so_what": "Expect dug-up stretches to be part of your commute for a while. Keep a second route in mind, and slow down on unlit roads if you ride at night."
+      "tag": "Health",
+      "what": "Nimhans has added 215 reviewed mental health apps to its free repository. Only apps scoring above 3 out of 5 on a quality rating scale are included, The Times of India reports.",
+      "so_what": "If you want an app for sleep, stress or anxiety, start there rather than with app store ratings. You can filter by concern, type of therapy and phone system."
     }
   ],
   "carry_over": {
-    "id": "prepaid-package",
-    "prompt": "A clinic, gym or coaching centre offers a better price if you pay for the whole package today. What is the tell?",
-    "answer": "You have paid for everything before you have received anything that shows you the rest will come."
+    "id": "crowd-exit",
+    "prompt": "You are at a packed New Year street party and have not looked for a way out. What tells you that you are standing in the wrong place?",
+    "answer": "If you cannot point to two exits without crossing the thickest part of the crowd, you are standing in a bottleneck."
   },
   "quiz": [
     {
-      "question": "You have just arrived at a packed New Year venue. What should you do first?",
+      "question": "A stranger at your door asks about rent in the building. What is the safest reply?",
       "options": [
-        "Locate two exits",
-        "Find the best view",
-        "Post your location",
-        "Join the thickest part of the crowd"
-      ],
-      "answer": 0,
-      "why": "One minute spent on exits before anything goes wrong is most of the defence."
-    },
-    {
-      "question": "The crowd around you starts to compress. What is the right response?",
-      "options": [
-        "Push back against it",
-        "Stand still and brace",
-        "Crouch down to protect yourself",
-        "Move with the flow, arms near your chest, angling to an edge"
+        "Tell him your rent so he leaves",
+        "Open the door and explain",
+        "Ask him to return when others are home",
+        "Send him to the owner or security, door closed"
       ],
       "answer": 3,
-      "why": "Pushing against a dense crowd wastes strength. Moving diagonally gets you to space."
+      "why": "A genuine house-hunter loses nothing by asking the owner."
     },
     {
-      "question": "What usually makes a small trigger deadly in a crowd?",
+      "question": "Why is 'come back when my flatmate is home' a poor answer?",
       "options": [
-        "Loud music",
-        "High density with no way to disperse",
-        "Poor lighting",
-        "The time of night"
+        "It is rude",
+        "It tells him you are alone now",
+        "It breaks your rental agreement",
+        "It delays the owner"
       ],
       "answer": 1,
-      "why": "You cannot control the trigger, but you can control where you stand."
+      "why": "It gives away who is home and when, which a stranger does not need to know."
     },
     {
-      "question": "A project advertises homes 'from ₹2.99 crore'. What is the best comparison for the flat you want?",
+      "question": "What does 'costs stack' tell you to compare?",
       "options": [
-        "The 'from' price",
-        "The developer's costliest flat",
-        "Recent registered sales nearby",
-        "The project's total value"
+        "Your total fixed costs now against a year ago",
+        "Each price hike against inflation",
+        "Your rent against your neighbour's",
+        "This month's shopping against last month's"
       ],
-      "answer": 2,
-      "why": "The 'from' price is an anchor. Actual sales give you an independent baseline."
+      "answer": 0,
+      "why": "Each hike looks small alone. The total is what your budget actually absorbs."
     },
     {
-      "question": "From January, what is the reported parking fine for a car in Bengaluru?",
+      "question": "Your bank's app is down and a caller offers to 'reactivate' your account. What do you do?",
       "options": [
-        "₹250",
-        "₹500",
-        "₹1,000",
-        "₹2,000"
+        "Share the code so it is done quickly",
+        "Install the app he suggests",
+        "Hang up and check the bank's official site",
+        "Ask him to call back later"
       ],
       "answer": 2,
-      "why": "Vartha Bharati reports ₹1,000 for cars and ₹500 for two-wheelers."
+      "why": "An outage in the news is ready-made cover for a scam call."
+    },
+    {
+      "question": "Until what time will Bengaluru's metro run for New Year, as reported?",
+      "options": [
+        "00:30",
+        "01:00",
+        "03:00",
+        "05:00"
+      ],
+      "answer": 2,
+      "why": "The Hindu reports services extended till 03:00."
     }
   ]
 }

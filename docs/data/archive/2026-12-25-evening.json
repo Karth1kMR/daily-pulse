@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-25",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-25T19:33:43+05:30",
+  "read_seconds": 95,
+  "weather": null,
+  "edge": {
+    "id": "house-hunter-pretext",
+    "category": "Safety trap",
+    "title": "The house-hunter at your door",
+    "anchor": "A man posing as a house-hunter has been arrested for sexually assaulting a 20-year-old student at her rented home in Bengaluru, The Times of India and The New Indian Express report.",
+    "setup": "You are home alone when the bell rings. A well-dressed stranger says he is looking for a flat in the building. He asks what rent you pay, who the owner is, and whether he could take a quick look at the layout. It sounds ordinary, and half the city is house-hunting.",
+    "tell": "A stranger you were not expecting has a question that can be answered through a closed door, but he wants it opened.",
+    "move": [
+      "Speak through the closed door or a locked grille. You do not have to open it to be polite.",
+      "Give one line and stop: 'Please ask the owner or the security desk.' Do not say what you pay, who lives with you or when they are back.",
+      "If a viewing is genuine, the owner or broker can arrange it with you in advance. Choose a time when someone you trust is there.",
+      "If he stays, pushes or tries the door, keep it locked, call 112, and alert a neighbour or security."
+    ],
+    "why": "An ordinary question gives a stranger a reason to be at your door, and politeness does the rest. Once the door is open, the barrier that protected you is gone, and he may also have learnt that you are alone. A genuine house-hunter loses nothing by being sent to the owner. That makes the redirect a cheap test: it costs an honest person a minute and gives anyone else nothing to work with.",
+    "variants": "Same shape: an unscheduled 'meter check' or 'gas inspection', a survey that needs you to step out, a delivery you never ordered, someone asking for water or to use the washroom.",
+    "scenario": {
+      "question": "It is 15:00 and you are home alone in a rented flat. A polite man at the door says he is looking for a place in the building and asks what rent you pay and whether he can see the layout. What do you do?",
+      "choices": [
+        {
+          "text": "Open the door and chat on the doorstep, but do not let him in.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Show him around quickly. He is polite, and you know how hard house-hunting is.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Keep the door locked, tell him to ask the owner or security, and end the conversation.",
+          "verdict": "best"
+        },
+        {
+          "text": "Say through the door that you are alone now and he should return when your flatmate is back at 19:00.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "costs-stack",
+    "name": "Costs stack",
+    "one_line": "Each increase is judged on its own, but you pay all of them together — so your budget moves more than any single hike suggests.",
+    "detail": "A milk price revision, a fare hike, a new civic fee: each is small enough to be defended on its own terms and small enough to be shrugged off on its own terms. Nobody announces the sum. Your monthly budget absorbs the sum, while fixed obligations like rent and EMIs do not shrink to make room. The habit: when a new charge is announced, don't ask only 'is this one reasonable?' — ask 'what do my fixed recurring costs add up to now, against a year ago?' and decide from that number.",
+    "elsewhere": [
+      "Subscriptions — each ₹199 looks trivial, together they are a bill.",
+      "Bank charges: SMS alerts, card fees, minimum-balance penalties, each small on its own.",
+      "A housing society's maintenance, plus sinking fund, plus 'one-time' levies that recur."
+    ],
+    "test": "What is the total of this cost and every other one like it, against a year ago?",
+    "today": "The Times of India looks back at 2026 as the year Bengaluru felt the pinch, 'one price hike at a time'. That phrasing is the model: each rise arrives alone, so none feels worth reacting to. Before the year ends, add up this December's fixed costs, such as rent, maintenance, commute and subscriptions, and compare the total with last December's."
+  },
+  "moved": [
+    {
+      "tag": "New Year",
+      "what": "Metro services will run till 03:00 for New Year in Bengaluru, with 20,300 police personnel deployed, The Hindu reports. Traffic curbs are also planned, and The Bengaluru Live flags MG Road metro arrangements.",
+      "so_what": "Plan the 31st around the metro rather than a cab or your own vehicle. Check which MG Road area stations and roads are restricted before you leave, and do not leave the last train as your only way home."
+    },
+    {
+      "tag": "Money",
+      "what": "Bank of India has suspended internet banking, mobile transactions and QR payments amid cyberattack attempts, BusinessLine reports.",
+      "so_what": "If you bank there, keep some cash or a second account ready and check the bank's official site for restoration. Treat any call or link offering to 'reactivate' your account as a scam. If you bank elsewhere, this is still a reason not to depend on one account."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "Bengaluru-Goa flight quotes fall from ₹6,519 in New Year week to ₹3,292 for 8-14 January, The Times of India reports. Jaipur and Lucknow show no such saving.",
+      "so_what": "If your Goa dates are flexible, moving the trip by a week or so roughly halves the fare. These are quotes, not fixed prices, so check yours before you plan around it."
+    },
+    {
+      "tag": "Commute",
+      "what": "Bengaluru Traffic Police have issued an advisory on heavy traffic towards Mysuru, with congestion at the NICE Road junction, NDTV Profit and The Bengaluru Live report. Drivers have been asked to take other routes.",
+      "so_what": "If you are driving to Mysuru this weekend, check live traffic before you commit to that junction. Expect the return leg on Sunday to be busy too, and avoid the evening if you can."
+    },
+    {
+      "tag": "Health",
+      "what": "Nimhans has added 215 reviewed mental health apps to its free repository. Only apps scoring above 3 out of 5 on a quality rating scale are included, The Times of India reports.",
+      "so_what": "If you want an app for sleep, stress or anxiety, start there rather than with app store ratings. You can filter by concern, type of therapy and phone system."
+    }
+  ],
+  "carry_over": {
+    "id": "crowd-exit",
+    "prompt": "You are at a packed New Year street party and have not looked for a way out. What tells you that you are standing in the wrong place?",
+    "answer": "If you cannot point to two exits without crossing the thickest part of the crowd, you are standing in a bottleneck."
+  },
+  "quiz": [
+    {
+      "question": "A stranger at your door asks about rent in the building. What is the safest reply?",
+      "options": [
+        "Tell him your rent so he leaves",
+        "Open the door and explain",
+        "Ask him to return when others are home",
+        "Send him to the owner or security, door closed"
+      ],
+      "answer": 3,
+      "why": "A genuine house-hunter loses nothing by asking the owner."
+    },
+    {
+      "question": "Why is 'come back when my flatmate is home' a poor answer?",
+      "options": [
+        "It is rude",
+        "It tells him you are alone now",
+        "It breaks your rental agreement",
+        "It delays the owner"
+      ],
+      "answer": 1,
+      "why": "It gives away who is home and when, which a stranger does not need to know."
+    },
+    {
+      "question": "What does 'costs stack' tell you to compare?",
+      "options": [
+        "Your total fixed costs now against a year ago",
+        "Each price hike against inflation",
+        "Your rent against your neighbour's",
+        "This month's shopping against last month's"
+      ],
+      "answer": 0,
+      "why": "Each hike looks small alone. The total is what your budget actually absorbs."
+    },
+    {
+      "question": "Your bank's app is down and a caller offers to 'reactivate' your account. What do you do?",
+      "options": [
+        "Share the code so it is done quickly",
+        "Install the app he suggests",
+        "Hang up and check the bank's official site",
+        "Ask him to call back later"
+      ],
+      "answer": 2,
+      "why": "An outage in the news is ready-made cover for a scam call."
+    },
+    {
+      "question": "Until what time will Bengaluru's metro run for New Year, as reported?",
+      "options": [
+        "00:30",
+        "01:00",
+        "03:00",
+        "05:00"
+      ],
+      "answer": 2,
+      "why": "The Hindu reports services extended till 03:00."
+    }
+  ]
+}
