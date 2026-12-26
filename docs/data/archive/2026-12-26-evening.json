@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-26",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-26T19:33:30+05:30",
+  "read_seconds": 95,
+  "weather": null,
+  "edge": {
+    "id": "otp-bank-call",
+    "category": "Pressure play",
+    "title": "The caller who already knows you",
+    "anchor": "SBI Life has flagged a security event, and Bank of India suspended fund transfers after a suspected cyber incident, Public TV English reports. No scam calls are reported from either, but news like this gives a caller a ready script.",
+    "setup": "Someone calls from 'your bank'. They know your name, the last four digits of your card, your recent transaction at a Koramangala restaurant. They're calling about a fraudulent charge they've blocked, and need to verify you're really you — an OTP is on its way.",
+    "tell": "Anyone asking you to read out a code is, by definition, not your bank.",
+    "move": [
+      "Say: 'I'll call the number on the back of my card.' Then hang up and do exactly that.",
+      "Read the OTP message itself — it states the purpose. It usually says you are authorising the very transaction they claim to be blocking.",
+      "Knowing your details proves a leak happened, not that the caller is legitimate."
+    ],
+    "why": "Your personal data is already circulating — breaches, delivery apps, that form you filled at a mall kiosk. Scammers exploit a false equation in your head: 'knows private things' = 'is authorised'. An OTP exists precisely so that no one but you ever needs it.",
+    "variants": "Same shape: 'KYC expiring today', electricity-disconnection SMS with a callback number, fake customer-care numbers ranked high on search.",
+    "scenario": {
+      "question": "A caller from 'your bank' reads out your name, your card's last four digits and a purchase you made yesterday. He says he has blocked a fraud and needs the OTP that has just arrived. What do you do?",
+      "choices": [
+        {
+          "text": "Read out the OTP. He already has your details, so he must be from the bank.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Hang up and call the number on the back of your card.",
+          "verdict": "best"
+        },
+        {
+          "text": "Keep him talking and ask more questions to test him.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Refuse the OTP, but confirm your date of birth and card expiry so he can log the case.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "payout-flip",
+    "name": "Easy to pay in, hard to take out",
+    "one_line": "A firm's incentives flip at the moment money has to flow back to you, so the terms get read most strictly then.",
+    "detail": "While you are paying instalments or premiums, every party wants you happy and nobody checks the fine print. At payout the same contract becomes a cost to them, and every clause, form and missing disclosure gets tested. The contract didn't change; whose money is moving did. That's why disputes cluster at claims, maturities, refunds and deposit returns, not at sign-up.",
+    "elsewhere": [
+      "A rental deposit is collected in one transfer and returned after a list of deductions.",
+      "A refund on a cancelled booking takes 'seven to ten working days'; the charge took seconds.",
+      "An exit load or surrender charge matters only on the day you want out."
+    ],
+    "test": "Before paying in, ask: on the day they owe me, what will they check, and do I have it in writing?",
+    "today": "The Times of India reports that a Bengaluru man paid Eternal Transcripts ₹87,800 to retrieve lost academic certificates, then waited nearly two years for his Class 10 marks memo. A consumer commission has now ordered ₹20,000 compensation, ₹10,000 costs and a conditional ₹50,000 refund. Paying in was the easy part; getting something back took a legal order. Before paying any agent upfront, get the delivery date and refund terms in writing."
+  },
+  "moved": [
+    {
+      "tag": "Safety",
+      "what": "Police booked 198 drunk-driving cases after checking more than 9,500 vehicles, The Bengaluru Live reports. Separately, 125 FIRs have been filed for traffic violations as the new commissioner begins a crackdown, according to Cartoq.",
+      "so_what": "If you are drinking this week, settle the ride home before you go out and leave your vehicle behind. An FIR is a police case, not a fine you pay and forget."
+    },
+    {
+      "tag": "New Year",
+      "what": "Police have set up 152 women safety islands and a New Year portal, and The Times of India has published the list of roads expecting massive crowds.",
+      "so_what": "Check that list before you fix a venue for the 31st, and save the nearest safety island and a meeting point on your phone before you leave."
+    },
+    {
+      "tag": "Fares",
+      "what": "Lucknow flights cost 23% more a week before departure, and flying out was dearer than flying in for 79.5% of cases across eight metros including Bengaluru, The Times of India reports.",
+      "so_what": "If you have a Lucknow trip coming up, book before the final week. On any route, price the two legs separately, since the outbound one is usually where you can save by shifting a day."
+    },
+    {
+      "tag": "Airport",
+      "what": "All international flights now use T2, and Bengaluru airport plans more boarding gates and food outlets at T1 for domestic traffic, The Times of India reports.",
+      "so_what": "If you are flying abroad or receiving someone from abroad, set the cab to T2. For domestic flights, check the terminal on your ticket rather than going by your last trip."
+    },
+    {
+      "tag": "Commute",
+      "what": "Works on Bannerghatta Road between Kalena Agrahara metro station and NICE Road are complete, The Bengaluru Live reports.",
+      "so_what": "If you have been detouring around this stretch, try it again on a quiet day before you rely on it for the weekday commute."
+    }
+  ],
+  "carry_over": {
+    "id": "festival-sweets",
+    "prompt": "A shop's loose, undated sweets are ₹400 cheaper than the packaged box next door, and the shopkeeper says they were made this morning. What tells you to walk on?",
+    "answer": "If nobody can show you a date on the tray or a food licence number on the wall, 'fresh this morning' is just a sentence."
+  },
+  "quiz": [
+    {
+      "question": "A caller knows your card's last four digits. What does that prove?",
+      "options": [
+        "He works at your bank",
+        "Your account is blocked",
+        "Your details have leaked somewhere",
+        "The call is recorded"
+      ],
+      "answer": 2,
+      "why": "Knowing private things is not the same as being authorised."
+    },
+    {
+      "question": "An OTP arrives while the caller is talking. What should you read first?",
+      "options": [
+        "The code, aloud",
+        "The message's stated purpose",
+        "The caller's number",
+        "Your account balance"
+      ],
+      "answer": 1,
+      "why": "The message usually says you are authorising the very transaction he claims to be blocking."
+    },
+    {
+      "question": "When does a firm usually read its terms most strictly?",
+      "options": [
+        "When money has to flow back to you",
+        "When you sign up",
+        "When you pay the first instalment",
+        "When you recommend a friend"
+      ],
+      "answer": 0,
+      "why": "The contract has not changed. Whose money is moving has."
+    },
+    {
+      "question": "How much did the man in the certificates case pay the firm?",
+      "options": [
+        "₹10,000",
+        "₹20,000",
+        "₹50,000",
+        "₹87,800"
+      ],
+      "answer": 3,
+      "why": "He paid ₹87,800. The other figures are the costs, compensation and conditional refund ordered."
+    },
+    {
+      "question": "Which terminal should you use for an international flight from Bengaluru?",
+      "options": [
+        "T1",
+        "T2",
+        "Either one",
+        "It depends on the time of day"
+      ],
+      "answer": 1,
+      "why": "All international flights have shifted to T2, The Times of India reports."
+    }
+  ]
+}
