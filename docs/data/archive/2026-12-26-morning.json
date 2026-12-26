@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-26",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-26T07:32:58+05:30",
+  "read_seconds": 95,
+  "weather": {
+    "now_c": 18.7,
+    "condition": "Clear",
+    "high_c": 29.6,
+    "low_c": 18.1,
+    "rain_chance_pct": 2,
+    "tip": "Clear and 19°C now, reaching 30°C, with almost no chance of rain. Deccan Herald reports holiday queues stretching for kilometres on the city's exit routes, so a dry weekend is better spent in town than on the highway."
+  },
+  "edge": {
+    "id": "festival-sweets",
+    "category": "Everyday safety",
+    "title": "The sweets with no date on them",
+    "anchor": "Food safety officials inspected 220 bakeries across Karnataka and issued notices to 48 of them, The Times of India reports.",
+    "setup": "Year-end week. The shop's trays are piled with bright, glossy mithai, loose, in a glass counter, with no date anywhere. A box is ₹400 cheaper than the packaged brand next door, and the shopkeeper says it was made fresh this morning. Everyone is buying; you have ten minutes and guests on the way.",
+    "tell": "If nobody can show you a date on the tray or a food licence number on the wall, 'fresh this morning' is just a sentence.",
+    "move": [
+      "Look for the best-before date on the tray or counter: FSSAI requires loose sweets to display one. No date means walk on.",
+      "Look for the shop's FSSAI licence or registration number displayed at the counter.",
+      "Prefer milk-based sweets from a high-turnover shop on a busy day over a bargain from a quiet one.",
+      "If you fall ill or find something wrong, keep the box and bill, and report it to the food safety authority through the FSSAI Food Safety Connect app."
+    ],
+    "why": "Freshness and safety are invisible at the counter, so the seller knows what you can't, and festival rush removes your time to check. A displayed date and licence number turn an unverifiable claim into a checkable one; an unwillingness to display them is itself the information.",
+    "variants": "Same shape: loose ghee and oil sold by weight, 'organic' produce with no label, street food at a mela where nothing is traceable.",
+    "scenario": {
+      "question": "You are picking up a box of loose sweets for a year-end get-together. There is no date on the tray and no licence number on the wall. The shopkeeper says everything was made this morning. What do you do?",
+      "choices": [
+        {
+          "text": "Buy it. The shop is crowded, so the stock must be moving.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Take his word and the ₹400 saving. He would know when it was made.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask to see the date and the FSSAI number. If he cannot show them, buy elsewhere.",
+          "verdict": "best"
+        },
+        {
+          "text": "Taste a piece first and buy if it seems fine.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "path-dependence",
+    "name": "Path dependence",
+    "one_line": "Whatever gets built first fixes the options of everything built after it, so early plans are the least reliable promises.",
+    "detail": "A flyover, a pipeline or a pillar is poured once and stays for decades; everything that comes later has to route around it. So the cheapest moment to choose a route is before anything is built, and the most expensive is after. That is why a later project's alignment, station or exit is often redrawn once engineers meet the concrete already in the ground. The habit: when a plan shows a station, exit or road near you, ask what is already built in that spot — and treat the map as provisional until construction there has actually started.",
+    "elsewhere": [
+      "A building's first floor plan deciding where every later renovation can put a bathroom.",
+      "An early software choice that every later feature has to work around.",
+      "A city's first ring road setting where the next forty years of offices and homes went."
+    ],
+    "test": "What is already in the ground here that the new plan has to bend around?",
+    "today": "Bangalore Mirror reports that metro plans have put Tumakuru property on buyers' radar. The land is priced and sold today, while the line is still a plan that can be redrawn around whatever is already built. If a seller's pitch rests on a future station, ask what the plot is worth without it, and pay no more than that."
+  },
+  "moved": [
+    {
+      "tag": "New Year",
+      "what": "Metro trains will run till 03:00 on New Year's Eve but will not stop at MG Road after 22:00, The Bengaluru Live reports. The police have also launched a New Year's Eve portal, according to The Indian Express.",
+      "so_what": "If you are celebrating around MG Road, plan to walk to another station for the trip home, and agree on which one with your group beforehand. Check the police portal for road curbs before you leave."
+    },
+    {
+      "tag": "Commute",
+      "what": "EV cab service Shoffr has shut operations in Bengaluru and Delhi amid a cash crunch and a shareholder dispute, Firstpost reports.",
+      "so_what": "If you had a ride booked, especially to the airport, arrange another one now. If you had prepaid or are owed a refund, save the receipts and make the claim in writing today."
+    },
+    {
+      "tag": "Money",
+      "what": "SBI Life has flagged a security event, and Bank of India has temporarily suspended fund transfers after a suspected cyber incident, Public TV English reports.",
+      "so_what": "If you hold an SBI Life policy, treat any call about it with suspicion, even if the caller knows your details. Hang up and ring the number on your policy document. Bank of India customers should line up another way to make month-end payments."
+    },
+    {
+      "tag": "Airport",
+      "what": "An alternative road to Bengaluru airport is likely to be ready in 12 months, Deccan Herald reports. It is expected to ease traffic at Hebbal, according to Aviation Jeta.",
+      "so_what": "Nothing changes for your 2027 flights yet. Keep the Hebbal buffer in your airport timing, and do not let a broker charge you today for a road that is a year away."
+    },
+    {
+      "tag": "Worth a visit",
+      "what": "Shanthinagar's 17-day Festival of Humanity opens this weekend, The Times of India reports.",
+      "so_what": "It runs well into January, so you can skip the holiday weekend and pick a quieter weekday. Check the day's programme before you go."
+    }
+  ],
+  "carry_over": {
+    "id": "house-hunter-pretext",
+    "prompt": "You are home alone and a polite stranger at the door says he is house-hunting, asks what rent you pay and wants a quick look inside. What gives him away?",
+    "answer": "A stranger you were not expecting has a question that can be answered through a closed door, but he wants it opened."
+  },
+  "quiz": [
+    {
+      "question": "A sweet shop says its loose mithai was 'made this morning'. What makes that claim checkable?",
+      "options": [
+        "A date displayed on the tray",
+        "A long queue",
+        "A lower price",
+        "A confident shopkeeper"
+      ],
+      "answer": 0,
+      "why": "A displayed date can be checked. The other three are only impressions."
+    },
+    {
+      "question": "How many of the 220 bakeries inspected in Karnataka were issued notices?",
+      "options": [
+        "8",
+        "22",
+        "48",
+        "120"
+      ],
+      "answer": 2,
+      "why": "The Times of India reports notices to 48, a little over one in five."
+    },
+    {
+      "question": "A plot near Tumakuru is priced on a planned metro line. What does path dependence suggest?",
+      "options": [
+        "Buy before the line is announced",
+        "Value it as if the line may move or never come",
+        "Assume the station location is final",
+        "Wait only for a lower interest rate"
+      ],
+      "answer": 1,
+      "why": "Early plans get redrawn around what is already built, so they are the least reliable promises."
+    },
+    {
+      "question": "You are at MG Road at 23:30 on New Year's Eve. What does the reported metro plan mean for you?",
+      "options": [
+        "The metro shut at 22:00",
+        "MG Road station is open till 03:00",
+        "Trains run only on the Purple Line",
+        "Trains are running, but you must board at another station"
+      ],
+      "answer": 3,
+      "why": "Trains run till 03:00 but reportedly skip MG Road after 22:00."
+    },
+    {
+      "question": "A caller quotes your policy number and says he is fixing a security problem. What do you do?",
+      "options": [
+        "Confirm your details, since he already has them",
+        "Hang up and call the number on your policy document",
+        "Share the OTP but not the PIN",
+        "Ask him to send a link"
+      ],
+      "answer": 1,
+      "why": "Knowing your details shows that they leaked, not that the caller is genuine."
+    }
+  ]
+}
