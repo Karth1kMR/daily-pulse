@@ -1,146 +1,154 @@
 {
-  "date": "2026-12-26",
-  "edition": "evening",
+  "date": "2026-12-27",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-26T19:33:30+05:30",
+  "generated_at": "2026-12-27T07:32:39+05:30",
   "read_seconds": 95,
-  "weather": null,
+  "weather": {
+    "now_c": 19.1,
+    "condition": "Mostly clear",
+    "high_c": 28.0,
+    "low_c": 18.9,
+    "rain_chance_pct": 8,
+    "tip": "Mostly clear and 19°C now, reaching 28°C, with little chance of rain. A dry holiday-week Sunday means crowded buses and markets, so note your phone's IMEI on paper before you head out."
+  },
   "edge": {
-    "id": "otp-bank-call",
-    "category": "Pressure play",
-    "title": "The caller who already knows you",
-    "anchor": "SBI Life has flagged a security event, and Bank of India suspended fund transfers after a suspected cyber incident, Public TV English reports. No scam calls are reported from either, but news like this gives a caller a ready script.",
-    "setup": "Someone calls from 'your bank'. They know your name, the last four digits of your card, your recent transaction at a Koramangala restaurant. They're calling about a fraudulent charge they've blocked, and need to verify you're really you — an OTP is on its way.",
-    "tell": "Anyone asking you to read out a code is, by definition, not your bank.",
+    "id": "phone-snatch",
+    "category": "Safety",
+    "title": "The first twenty minutes after your phone goes",
+    "anchor": "Bengaluru police recovered 90 missing phones with the help of a portal, The Times of India reports.",
+    "setup": "Phone gone — snatched at a signal, lifted on a bus, left in an auto. The handset is the small loss. What's sitting on it: UPI apps, bank OTPs arriving by SMS, email that can reset every password you own, photos of documents.",
+    "tell": "The sequence is SIM, then banking, then handset — in that order, and the order is the whole thing.",
     "move": [
-      "Say: 'I'll call the number on the back of my card.' Then hang up and do exactly that.",
-      "Read the OTP message itself — it states the purpose. It usually says you are authorising the very transaction they claim to be blocking.",
-      "Knowing your details proves a leak happened, not that the caller is legitimate."
+      "Block the SIM first, from any phone. While it's live, every OTP you own is being delivered to the thief.",
+      "From a laptop: sign out of all sessions on Google/Apple, then freeze UPI and net banking.",
+      "Block the handset itself on ceir.gov.in using the IMEI — it bricks the device across all networks in India. File the FIR; you'll need it.",
+      "Keep your IMEI somewhere that isn't your phone. Today."
     ],
-    "why": "Your personal data is already circulating — breaches, delivery apps, that form you filled at a mall kiosk. Scammers exploit a false equation in your head: 'knows private things' = 'is authorised'. An OTP exists precisely so that no one but you ever needs it.",
-    "variants": "Same shape: 'KYC expiring today', electricity-disconnection SMS with a callback number, fake customer-care numbers ranked high on search.",
+    "why": "People instinctively chase the hardware and lose the accounts. The thief's value is almost never resale — it's the twenty-minute window where your SMS inbox is in their hand. Speed on the SIM beats everything else combined.",
+    "variants": "Same shape: a lost wallet (cards before cash), a compromised email (sessions before password), a stolen laptop (remote wipe before FIR).",
     "scenario": {
-      "question": "A caller from 'your bank' reads out your name, your card's last four digits and a purchase you made yesterday. He says he has blocked a fraud and needs the OTP that has just arrived. What do you do?",
+      "question": "You step off a crowded bus and your phone is gone. A friend beside you offers theirs. You have one call to make first. What is it?",
       "choices": [
         {
-          "text": "Read out the OTP. He already has your details, so he must be from the bank.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Hang up and call the number on the back of your card.",
-          "verdict": "best"
-        },
-        {
-          "text": "Keep him talking and ask more questions to test him.",
+          "text": "Ring your own phone repeatedly and offer whoever answers a reward.",
           "verdict": "risky"
         },
         {
-          "text": "Refuse the OTP, but confirm your date of birth and card expiry so he can log the case.",
+          "text": "Call your mobile operator and block the SIM.",
+          "verdict": "best"
+        },
+        {
+          "text": "Leave the SIM active so you can keep tracking the phone, and chase the handset.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Go to the police station and file the FIR before doing anything else.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "payout-flip",
-    "name": "Easy to pay in, hard to take out",
-    "one_line": "A firm's incentives flip at the moment money has to flow back to you, so the terms get read most strictly then.",
-    "detail": "While you are paying instalments or premiums, every party wants you happy and nobody checks the fine print. At payout the same contract becomes a cost to them, and every clause, form and missing disclosure gets tested. The contract didn't change; whose money is moving did. That's why disputes cluster at claims, maturities, refunds and deposit returns, not at sign-up.",
+    "id": "survivorship-bias",
+    "name": "Survivorship bias",
+    "one_line": "You only see the things that made it, so you learn the wrong lesson from them.",
+    "detail": "The classic case: WWII engineers wanted to armour the bullet holes on returning planes, until Abraham Wald pointed out those were the survivable hits — the armour belonged where returning planes had no holes, because planes hit there never came back. Every 'habits of successful people' list has the same flaw: the identically-behaving failures aren't available to interview.",
     "elsewhere": [
-      "A rental deposit is collected in one transfer and returned after a list of deductions.",
-      "A refund on a cancelled booking takes 'seven to ten working days'; the charge took seconds.",
-      "An exit load or surrender charge matters only on the day you want out."
+      "Dropout-founder stories, drawn from the tiny surviving tail.",
+      "Fund performance tables that quietly exclude closed funds.",
+      "Old buildings seeming better built — the shoddy ones were demolished."
     ],
-    "test": "Before paying in, ask: on the day they owe me, what will they check, and do I have it in writing?",
-    "today": "The Times of India reports that a Bengaluru man paid Eternal Transcripts ₹87,800 to retrieve lost academic certificates, then waited nearly two years for his Class 10 marks memo. A consumer commission has now ordered ₹20,000 compensation, ₹10,000 costs and a conditional ₹50,000 refund. Paying in was the easy part; getting something back took a legal order. Before paying any agent upfront, get the delivery date and refund terms in writing."
+    "test": "Who is missing from this dataset because they didn't make it this far?",
+    "today": "The Times of India headline says a portal helped Bengaluru police recover 90 missing phones. Those 90 are the ones that came back; the headline does not say how many were reported missing. Report yours, because it costs little, but secure your accounts as if the phone is never coming home."
   },
   "moved": [
     {
       "tag": "Safety",
-      "what": "Police booked 198 drunk-driving cases after checking more than 9,500 vehicles, The Bengaluru Live reports. Separately, 125 FIRs have been filed for traffic violations as the new commissioner begins a crackdown, according to Cartoq.",
-      "so_what": "If you are drinking this week, settle the ride home before you go out and leave your vehicle behind. An FIR is a police case, not a fine you pay and forget."
-    },
-    {
-      "tag": "New Year",
-      "what": "Police have set up 152 women safety islands and a New Year portal, and The Times of India has published the list of roads expecting massive crowds.",
-      "so_what": "Check that list before you fix a venue for the 31st, and save the nearest safety island and a meeting point on your phone before you leave."
-    },
-    {
-      "tag": "Fares",
-      "what": "Lucknow flights cost 23% more a week before departure, and flying out was dearer than flying in for 79.5% of cases across eight metros including Bengaluru, The Times of India reports.",
-      "so_what": "If you have a Lucknow trip coming up, book before the final week. On any route, price the two legs separately, since the outbound one is usually where you can save by shifting a day."
-    },
-    {
-      "tag": "Airport",
-      "what": "All international flights now use T2, and Bengaluru airport plans more boarding gates and food outlets at T1 for domestic traffic, The Times of India reports.",
-      "so_what": "If you are flying abroad or receiving someone from abroad, set the cab to T2. For domestic flights, check the terminal on your ticket rather than going by your last trip."
+      "what": "A man who confronted a reckless scooterist in Bengaluru has died of head injuries, and a 17-year-old has been held, The Times of India reports. Separately, 57 people were arrested and 40 vehicles seized in a crackdown on wheelies, according to Deccan Herald.",
+      "so_what": "Do not take on a reckless rider yourself. Let them pass, note the number plate and the place, and report it to the police from a safe distance."
     },
     {
       "tag": "Commute",
-      "what": "Works on Bannerghatta Road between Kalena Agrahara metro station and NICE Road are complete, The Bengaluru Live reports.",
-      "so_what": "If you have been detouring around this stretch, try it again on a quiet day before you rely on it for the weekday commute."
+      "what": "The Youth Congress plans a protest in Bengaluru on Tuesday, 29 December, over central funds for Karnataka, according to ThePrint and NDTV.",
+      "so_what": "If you have to cross the city on Tuesday, check traffic police updates before leaving and keep some slack for anything you cannot be late for."
+    },
+    {
+      "tag": "Commute",
+      "what": "NHAI has finished lowering the carriageway on one side of the Chandapura road under bridge, Deccan Herald reports.",
+      "so_what": "One side done is not the whole job. If you drive through Chandapura, check live traffic for your direction before assuming the slow stretch is over."
+    },
+    {
+      "tag": "Water",
+      "what": "Data show a disparity in water quality across Bengaluru, The Hindu reports.",
+      "so_what": "A city-wide average tells you little about your own tap. If you have never had your water tested, get a sample checked, and choose a filter based on the result rather than the sales pitch."
+    },
+    {
+      "tag": "Your record",
+      "what": "The Bangalore Development Authority has gone digital and shut its record room to break a file 'nexus', The Times of India reports.",
+      "so_what": "If you own or are buying a BDA property, ask the authority directly how to get copies of your file now. Be wary of anyone who offers to pull it out for a fee."
     }
   ],
   "carry_over": {
-    "id": "festival-sweets",
-    "prompt": "A shop's loose, undated sweets are ₹400 cheaper than the packaged box next door, and the shopkeeper says they were made this morning. What tells you to walk on?",
-    "answer": "If nobody can show you a date on the tray or a food licence number on the wall, 'fresh this morning' is just a sentence."
+    "id": "otp-bank-call",
+    "prompt": "A caller from 'your bank' knows your name, card digits and a recent purchase, and needs the OTP that has just arrived to block a fraud. What gives him away?",
+    "answer": "Anyone asking you to read out a code is, by definition, not your bank."
   },
   "quiz": [
     {
-      "question": "A caller knows your card's last four digits. What does that prove?",
+      "question": "Your phone has just been stolen. What do you block first?",
       "options": [
-        "He works at your bank",
-        "Your account is blocked",
-        "Your details have leaked somewhere",
-        "The call is recorded"
+        "The handset",
+        "The bank accounts",
+        "The SIM",
+        "Your social media"
       ],
       "answer": 2,
-      "why": "Knowing private things is not the same as being authorised."
+      "why": "While the SIM is live, every OTP you own is being delivered to the thief."
     },
     {
-      "question": "An OTP arrives while the caller is talking. What should you read first?",
+      "question": "What do you need to block a stolen handset on ceir.gov.in?",
       "options": [
-        "The code, aloud",
-        "The message's stated purpose",
-        "The caller's number",
-        "Your account balance"
-      ],
-      "answer": 1,
-      "why": "The message usually says you are authorising the very transaction he claims to be blocking."
-    },
-    {
-      "question": "When does a firm usually read its terms most strictly?",
-      "options": [
-        "When money has to flow back to you",
-        "When you sign up",
-        "When you pay the first instalment",
-        "When you recommend a friend"
+        "Its IMEI",
+        "Its screen PIN",
+        "Its charger serial number",
+        "Your UPI PIN"
       ],
       "answer": 0,
-      "why": "The contract has not changed. Whose money is moving has."
+      "why": "The IMEI identifies the device, so keep it somewhere that is not your phone."
     },
     {
-      "question": "How much did the man in the certificates case pay the firm?",
+      "question": "A headline says 90 missing phones were recovered. What should you ask next?",
       "options": [
-        "₹10,000",
-        "₹20,000",
-        "₹50,000",
-        "₹87,800"
-      ],
-      "answer": 3,
-      "why": "He paid ₹87,800. The other figures are the costs, compensation and conditional refund ordered."
-    },
-    {
-      "question": "Which terminal should you use for an international flight from Bengaluru?",
-      "options": [
-        "T1",
-        "T2",
-        "Either one",
-        "It depends on the time of day"
+        "Which brand they were",
+        "How many were reported missing",
+        "Who found the first one",
+        "What colour they were"
       ],
       "answer": 1,
-      "why": "All international flights have shifted to T2, The Times of India reports."
+      "why": "Recovered phones are the survivors. Without the total, 90 says nothing about your odds."
+    },
+    {
+      "question": "In the wartime planes example, where did the extra armour belong?",
+      "options": [
+        "Where returning planes had the most holes",
+        "Evenly across the plane",
+        "Only on the newest planes",
+        "Where returning planes had no holes"
+      ],
+      "answer": 3,
+      "why": "Planes hit in those places never came back to be counted."
+    },
+    {
+      "question": "A rider is weaving dangerously ahead of you. What is the safest useful response?",
+      "options": [
+        "Block their path",
+        "Note the number plate and report it",
+        "Follow them home",
+        "Shout at the next signal"
+      ],
+      "answer": 1,
+      "why": "A report can be acted on later. A roadside confrontation can turn fatal, as the case reported this weekend shows."
     }
   ]
 }
