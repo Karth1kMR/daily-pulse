@@ -1,154 +1,145 @@
 {
   "date": "2026-12-27",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-27T07:32:39+05:30",
+  "generated_at": "2026-12-27T19:34:42+05:30",
   "read_seconds": 95,
-  "weather": {
-    "now_c": 19.1,
-    "condition": "Mostly clear",
-    "high_c": 28.0,
-    "low_c": 18.9,
-    "rain_chance_pct": 8,
-    "tip": "Mostly clear and 19°C now, reaching 28°C, with little chance of rain. A dry holiday-week Sunday means crowded buses and markets, so note your phone's IMEI on paper before you head out."
-  },
   "edge": {
-    "id": "phone-snatch",
-    "category": "Safety",
-    "title": "The first twenty minutes after your phone goes",
-    "anchor": "Bengaluru police recovered 90 missing phones with the help of a portal, The Times of India reports.",
-    "setup": "Phone gone — snatched at a signal, lifted on a bus, left in an auto. The handset is the small loss. What's sitting on it: UPI apps, bank OTPs arriving by SMS, email that can reset every password you own, photos of documents.",
-    "tell": "The sequence is SIM, then banking, then handset — in that order, and the order is the whole thing.",
+    "id": "vendor-substitution",
+    "category": "Money trap",
+    "title": "The vendor who sends someone else",
+    "setup": "You book a photographer, caterer or decorator for a wedding or family event and pay a large advance. The sales call promised the senior person, 'personal coverage' and a named team. The agreement you sign says only 'photography package'. On the day, assistants you have never met turn up and the person you paid is elsewhere.",
+    "tell": "The thing you were promised in conversation is missing from the paper you signed.",
     "move": [
-      "Block the SIM first, from any phone. While it's live, every OTP you own is being delivered to the thief.",
-      "From a laptop: sign out of all sessions on Google/Apple, then freeze UPI and net banking.",
-      "Block the handset itself on ceir.gov.in using the IMEI — it bricks the device across all networks in India. File the FIR; you'll need it.",
-      "Keep your IMEI somewhere that isn't your phone. Today."
+      "Before paying, get every promise written into the booking: who will attend in person, how many people, which hours, what is delivered and by when.",
+      "Pay in stages and keep the largest part until delivery, never the full amount upfront.",
+      "If the vendor will not write the promise down, treat that as your answer and book someone else.",
+      "If it goes wrong, keep the messages, receipts and the agreement, send a written complaint first, and then approach the consumer commission."
     ],
-    "why": "People instinctively chase the hardware and lose the accounts. The thief's value is almost never resale — it's the twenty-minute window where your SMS inbox is in their hand. Speed on the SIM beats everything else combined.",
-    "variants": "Same shape: a lost wallet (cards before cash), a compromised email (sessions before password), a stolen laptop (remote wipe before FIR).",
+    "why": "Verbal promises are cheap for a seller to make and impossible for you to enforce. A vendor sells the senior name to win the booking and then delivers whatever is cheapest, and only the signed terms can be held against them. Writing a promise down costs an honest vendor nothing, which is why a vendor who resists it is telling you something.",
+    "variants": "Same shape: a contractor who promises a named supervisor, a coaching class that promises a particular teacher, a caterer who shows a tasting menu and serves another.",
     "scenario": {
-      "question": "You step off a crowded bus and your phone is gone. A friend beside you offers theirs. You have one call to make first. What is it?",
+      "question": "A caterer's owner hosts you for a superb tasting and says he will personally run your family function with the same menu and staff. The booking form says only 'Catering, 150 guests', and he wants full payment tonight to hold the date. What do you do?",
       "choices": [
         {
-          "text": "Ring your own phone repeatedly and offer whoever answers a reward.",
-          "verdict": "risky"
-        },
-        {
-          "text": "Call your mobile operator and block the SIM.",
-          "verdict": "best"
-        },
-        {
-          "text": "Leave the SIM active so you can keep tracking the phone, and chase the handset.",
+          "text": "Pay in full tonight. The tasting proved the quality.",
           "verdict": "trap"
         },
         {
-          "text": "Go to the police station and file the FIR before doing anything else.",
+          "text": "Pay in full, but ask him to repeat the promise on a phone call.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay a small advance on the form as it stands and sort out the details closer to the day.",
           "verdict": "risky"
+        },
+        {
+          "text": "Have the menu, the staff count and his attendance written into the booking first, then pay in stages with the largest part held back.",
+          "verdict": "best"
         }
       ]
     }
   },
   "lens": {
-    "id": "survivorship-bias",
-    "name": "Survivorship bias",
-    "one_line": "You only see the things that made it, so you learn the wrong lesson from them.",
-    "detail": "The classic case: WWII engineers wanted to armour the bullet holes on returning planes, until Abraham Wald pointed out those were the survivable hits — the armour belonged where returning planes had no holes, because planes hit there never came back. Every 'habits of successful people' list has the same flaw: the identically-behaving failures aren't available to interview.",
+    "id": "bottleneck",
+    "name": "The bottleneck",
+    "one_line": "A system moves only as fast as its slowest step, so improving any other step changes almost nothing.",
+    "detail": "Every journey, process or project is a chain, and one link sets the pace for the whole. Speed up a step that isn't the constraint and you get queues in front of the real one, not a faster result. The useful question is never 'what got better?' but 'what is still the slowest part, and did this touch it?'",
     "elsewhere": [
-      "Dropout-founder stories, drawn from the tiny surviving tail.",
-      "Fund performance tables that quietly exclude closed funds.",
-      "Old buildings seeming better built — the shoddy ones were demolished."
+      "A faster laptop that doesn't help because the wait is on approvals, not computing.",
+      "A wider road that ends at the same junction signal.",
+      "A quick online application followed by a three-week document verification."
     ],
-    "test": "Who is missing from this dataset because they didn't make it this far?",
-    "today": "The Times of India headline says a portal helped Bengaluru police recover 90 missing phones. Those 90 are the ones that came back; the headline does not say how many were reported missing. Report yours, because it costs little, but secure your accounts as if the phone is never coming home."
+    "test": "Find the single slowest step. If a change doesn't touch it, expect little to change.",
+    "today": "Namma Metro will run until 03:00 on New Year's Eve, but MG Road station closes early, NYOOOZ and The Times of India report. Longer hours add trains, but they do nothing for the step that is likely to be slow: getting a big crowd out of the centre and through the stations that stay open. Plan around that walk and that queue, not around the last train."
   },
   "moved": [
     {
+      "tag": "Commute",
+      "what": "Metro trains will run until 03:00 on New Year's Eve, while MG Road station closes early. Cab pick-up points and traffic curbs are also listed for the night, The Times of India reports.",
+      "so_what": "If you are going out on Thursday, choose a boarding station other than MG Road now, and agree on it with your group before phones run low. If you are staying in, avoid driving through the centre that evening."
+    },
+    {
       "tag": "Safety",
-      "what": "A man who confronted a reckless scooterist in Bengaluru has died of head injuries, and a 17-year-old has been held, The Times of India reports. Separately, 57 people were arrested and 40 vehicles seized in a crackdown on wheelies, according to Deccan Herald.",
-      "so_what": "Do not take on a reckless rider yourself. Let them pass, note the number plate and the place, and report it to the police from a safe distance."
+      "what": "At least ten people returning from Tirupati were killed when their vehicle hit a divider on the Bengaluru-Mysuru Expressway, The Hindu and The Times of India report.",
+      "so_what": "If you are driving back from a holiday trip this week, treat the last stretch as part of the journey: seat belts in every row, a second driver or a proper break, and an overnight halt if anyone at the wheel is tired."
     },
     {
       "tag": "Commute",
-      "what": "The Youth Congress plans a protest in Bengaluru on Tuesday, 29 December, over central funds for Karnataka, according to ThePrint and NDTV.",
-      "so_what": "If you have to cross the city on Tuesday, check traffic police updates before leaving and keep some slack for anything you cannot be late for."
-    },
-    {
-      "tag": "Commute",
-      "what": "NHAI has finished lowering the carriageway on one side of the Chandapura road under bridge, Deccan Herald reports.",
-      "so_what": "One side done is not the whole job. If you drive through Chandapura, check live traffic for your direction before assuming the slow stretch is over."
-    },
-    {
-      "tag": "Water",
-      "what": "Data show a disparity in water quality across Bengaluru, The Hindu reports.",
-      "so_what": "A city-wide average tells you little about your own tap. If you have never had your water tested, get a sample checked, and choose a filter based on the result rather than the sales pitch."
+      "what": "Auto and cab drivers protested at Freedom Park against the proposed bike taxi policy and want Green SM's permission withdrawn, according to The Times of India and Livemint.",
+      "so_what": "The policy is still a proposal, so do not build a daily commute around bike taxis alone. Keep a bus or metro option you have actually tried."
     },
     {
       "tag": "Your record",
-      "what": "The Bangalore Development Authority has gone digital and shut its record room to break a file 'nexus', The Times of India reports.",
-      "so_what": "If you own or are buying a BDA property, ask the authority directly how to get copies of your file now. Be wary of anyone who offers to pull it out for a fee."
+      "what": "Sewage treatment plants for Karanth Layout have missed their deadline, and the Bangalore Development Authority has extended it to August 2027, The Times of India reports.",
+      "so_what": "If you own a site there or are being offered one, ask the BDA in writing when sewage service will reach your block, and budget for an interim arrangement before you build or buy."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "Bengaluru's open-air art festival returns on 3 January with sculptures, live portraits and folk art, Curly Tales reports.",
+      "so_what": "That is next Sunday. Keep the morning free if you want to buy directly from artists, and check the venue and road closures before you set out."
     }
   ],
   "carry_over": {
-    "id": "otp-bank-call",
-    "prompt": "A caller from 'your bank' knows your name, card digits and a recent purchase, and needs the OTP that has just arrived to block a fraud. What gives him away?",
-    "answer": "Anyone asking you to read out a code is, by definition, not your bank."
+    "id": "phone-snatch",
+    "prompt": "Your phone has just been snatched, with your UPI apps, bank OTPs and email all on it. What do you block first, and in what order after that?",
+    "answer": "The sequence is SIM, then banking, then handset — in that order, and the order is the whole thing."
   },
   "quiz": [
     {
-      "question": "Your phone has just been stolen. What do you block first?",
+      "question": "A photographer promises to attend in person, but the agreement says only 'photography package'. What is the warning sign?",
       "options": [
-        "The handset",
-        "The bank accounts",
-        "The SIM",
-        "Your social media"
+        "The package has no brand name",
+        "The promise is missing from the paper",
+        "He works weekends",
+        "He asked for the venue address"
+      ],
+      "answer": 1,
+      "why": "Only the signed terms can be held against a vendor. A spoken promise is close to unenforceable."
+    },
+    {
+      "question": "How should you pay an event vendor?",
+      "options": [
+        "Everything upfront for a discount",
+        "Everything in cash on the day",
+        "In stages, with the largest part held until delivery",
+        "Whenever they ask"
       ],
       "answer": 2,
-      "why": "While the SIM is live, every OTP you own is being delivered to the thief."
+      "why": "Money you still hold is what keeps the vendor's attention on delivering."
     },
     {
-      "question": "What do you need to block a stolen handset on ceir.gov.in?",
+      "question": "A vendor refuses to write down what was promised on the call. What does that tell you?",
       "options": [
-        "Its IMEI",
-        "Its screen PIN",
-        "Its charger serial number",
-        "Your UPI PIN"
+        "Treat it as your answer and book someone else",
+        "He is too busy, so pay quickly",
+        "The promise is standard and needs no writing",
+        "You should offer a bigger advance"
       ],
       "answer": 0,
-      "why": "The IMEI identifies the device, so keep it somewhere that is not your phone."
+      "why": "Writing a promise down costs an honest vendor nothing."
     },
     {
-      "question": "A headline says 90 missing phones were recovered. What should you ask next?",
+      "question": "A road is widened but still ends at the same slow signal. What should you expect?",
       "options": [
-        "Which brand they were",
-        "How many were reported missing",
-        "Who found the first one",
-        "What colour they were"
-      ],
-      "answer": 1,
-      "why": "Recovered phones are the survivors. Without the total, 90 says nothing about your odds."
-    },
-    {
-      "question": "In the wartime planes example, where did the extra armour belong?",
-      "options": [
-        "Where returning planes had the most holes",
-        "Evenly across the plane",
-        "Only on the newest planes",
-        "Where returning planes had no holes"
+        "Travel time halves",
+        "The signal gets faster",
+        "Traffic disappears",
+        "Little change, with the queue forming at the signal"
       ],
       "answer": 3,
-      "why": "Planes hit in those places never came back to be counted."
+      "why": "The signal is the slowest step, and widening the road did not touch it."
     },
     {
-      "question": "A rider is weaving dangerously ahead of you. What is the safest useful response?",
+      "question": "Metro trains run until 03:00 on New Year's Eve. What should you still sort out in advance?",
       "options": [
-        "Block their path",
-        "Note the number plate and report it",
-        "Follow them home",
-        "Shout at the next signal"
+        "Nothing, any station will do",
+        "Which station you will board from, since MG Road closes early",
+        "A seat reservation",
+        "A paper map of every line"
       ],
       "answer": 1,
-      "why": "A report can be acted on later. A roadside confrontation can turn fatal, as the case reported this weekend shows."
+      "why": "Longer running hours do not help if the station you planned to use is shut."
     }
   ]
 }

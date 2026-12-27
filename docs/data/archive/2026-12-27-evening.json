@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-27",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-27T19:34:42+05:30",
+  "read_seconds": 95,
+  "edge": {
+    "id": "vendor-substitution",
+    "category": "Money trap",
+    "title": "The vendor who sends someone else",
+    "setup": "You book a photographer, caterer or decorator for a wedding or family event and pay a large advance. The sales call promised the senior person, 'personal coverage' and a named team. The agreement you sign says only 'photography package'. On the day, assistants you have never met turn up and the person you paid is elsewhere.",
+    "tell": "The thing you were promised in conversation is missing from the paper you signed.",
+    "move": [
+      "Before paying, get every promise written into the booking: who will attend in person, how many people, which hours, what is delivered and by when.",
+      "Pay in stages and keep the largest part until delivery, never the full amount upfront.",
+      "If the vendor will not write the promise down, treat that as your answer and book someone else.",
+      "If it goes wrong, keep the messages, receipts and the agreement, send a written complaint first, and then approach the consumer commission."
+    ],
+    "why": "Verbal promises are cheap for a seller to make and impossible for you to enforce. A vendor sells the senior name to win the booking and then delivers whatever is cheapest, and only the signed terms can be held against them. Writing a promise down costs an honest vendor nothing, which is why a vendor who resists it is telling you something.",
+    "variants": "Same shape: a contractor who promises a named supervisor, a coaching class that promises a particular teacher, a caterer who shows a tasting menu and serves another.",
+    "scenario": {
+      "question": "A caterer's owner hosts you for a superb tasting and says he will personally run your family function with the same menu and staff. The booking form says only 'Catering, 150 guests', and he wants full payment tonight to hold the date. What do you do?",
+      "choices": [
+        {
+          "text": "Pay in full tonight. The tasting proved the quality.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay in full, but ask him to repeat the promise on a phone call.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay a small advance on the form as it stands and sort out the details closer to the day.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Have the menu, the staff count and his attendance written into the booking first, then pay in stages with the largest part held back.",
+          "verdict": "best"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "bottleneck",
+    "name": "The bottleneck",
+    "one_line": "A system moves only as fast as its slowest step, so improving any other step changes almost nothing.",
+    "detail": "Every journey, process or project is a chain, and one link sets the pace for the whole. Speed up a step that isn't the constraint and you get queues in front of the real one, not a faster result. The useful question is never 'what got better?' but 'what is still the slowest part, and did this touch it?'",
+    "elsewhere": [
+      "A faster laptop that doesn't help because the wait is on approvals, not computing.",
+      "A wider road that ends at the same junction signal.",
+      "A quick online application followed by a three-week document verification."
+    ],
+    "test": "Find the single slowest step. If a change doesn't touch it, expect little to change.",
+    "today": "Namma Metro will run until 03:00 on New Year's Eve, but MG Road station closes early, NYOOOZ and The Times of India report. Longer hours add trains, but they do nothing for the step that is likely to be slow: getting a big crowd out of the centre and through the stations that stay open. Plan around that walk and that queue, not around the last train."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Metro trains will run until 03:00 on New Year's Eve, while MG Road station closes early. Cab pick-up points and traffic curbs are also listed for the night, The Times of India reports.",
+      "so_what": "If you are going out on Thursday, choose a boarding station other than MG Road now, and agree on it with your group before phones run low. If you are staying in, avoid driving through the centre that evening."
+    },
+    {
+      "tag": "Safety",
+      "what": "At least ten people returning from Tirupati were killed when their vehicle hit a divider on the Bengaluru-Mysuru Expressway, The Hindu and The Times of India report.",
+      "so_what": "If you are driving back from a holiday trip this week, treat the last stretch as part of the journey: seat belts in every row, a second driver or a proper break, and an overnight halt if anyone at the wheel is tired."
+    },
+    {
+      "tag": "Commute",
+      "what": "Auto and cab drivers protested at Freedom Park against the proposed bike taxi policy and want Green SM's permission withdrawn, according to The Times of India and Livemint.",
+      "so_what": "The policy is still a proposal, so do not build a daily commute around bike taxis alone. Keep a bus or metro option you have actually tried."
+    },
+    {
+      "tag": "Your record",
+      "what": "Sewage treatment plants for Karanth Layout have missed their deadline, and the Bangalore Development Authority has extended it to August 2027, The Times of India reports.",
+      "so_what": "If you own a site there or are being offered one, ask the BDA in writing when sewage service will reach your block, and budget for an interim arrangement before you build or buy."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "Bengaluru's open-air art festival returns on 3 January with sculptures, live portraits and folk art, Curly Tales reports.",
+      "so_what": "That is next Sunday. Keep the morning free if you want to buy directly from artists, and check the venue and road closures before you set out."
+    }
+  ],
+  "carry_over": {
+    "id": "phone-snatch",
+    "prompt": "Your phone has just been snatched, with your UPI apps, bank OTPs and email all on it. What do you block first, and in what order after that?",
+    "answer": "The sequence is SIM, then banking, then handset — in that order, and the order is the whole thing."
+  },
+  "quiz": [
+    {
+      "question": "A photographer promises to attend in person, but the agreement says only 'photography package'. What is the warning sign?",
+      "options": [
+        "The package has no brand name",
+        "The promise is missing from the paper",
+        "He works weekends",
+        "He asked for the venue address"
+      ],
+      "answer": 1,
+      "why": "Only the signed terms can be held against a vendor. A spoken promise is close to unenforceable."
+    },
+    {
+      "question": "How should you pay an event vendor?",
+      "options": [
+        "Everything upfront for a discount",
+        "Everything in cash on the day",
+        "In stages, with the largest part held until delivery",
+        "Whenever they ask"
+      ],
+      "answer": 2,
+      "why": "Money you still hold is what keeps the vendor's attention on delivering."
+    },
+    {
+      "question": "A vendor refuses to write down what was promised on the call. What does that tell you?",
+      "options": [
+        "Treat it as your answer and book someone else",
+        "He is too busy, so pay quickly",
+        "The promise is standard and needs no writing",
+        "You should offer a bigger advance"
+      ],
+      "answer": 0,
+      "why": "Writing a promise down costs an honest vendor nothing."
+    },
+    {
+      "question": "A road is widened but still ends at the same slow signal. What should you expect?",
+      "options": [
+        "Travel time halves",
+        "The signal gets faster",
+        "Traffic disappears",
+        "Little change, with the queue forming at the signal"
+      ],
+      "answer": 3,
+      "why": "The signal is the slowest step, and widening the road did not touch it."
+    },
+    {
+      "question": "Metro trains run until 03:00 on New Year's Eve. What should you still sort out in advance?",
+      "options": [
+        "Nothing, any station will do",
+        "Which station you will board from, since MG Road closes early",
+        "A seat reservation",
+        "A paper map of every line"
+      ],
+      "answer": 1,
+      "why": "Longer running hours do not help if the station you planned to use is shut."
+    }
+  ]
+}
