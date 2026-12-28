@@ -1066,6 +1066,43 @@
           }
         ]
       }
+    },
+    {
+      "id": "fit-to-drive",
+      "category": "Night safety",
+      "title": "The driver who feels fine",
+      "anchor": "Bengaluru Traffic Police booked 1,482 drunk-driving cases in a week-long special drive, The Hindu reports.",
+      "setup": "The party is ending and your friend has the car keys. He had a few drinks, but he stopped a while ago, he has had coffee, and home is only 6 km away. He is talking normally and says he is fine. Cabs are showing a long wait, and everyone is already walking to the car.",
+      "tell": "The only evidence that the driver is fit to drive is the driver saying so, and he has been drinking.",
+      "move": [
+        "Settle the way home before the first drink: a named driver who drinks nothing, a pre-booked cab, or the metro.",
+        "If you have had anything to drink, do not drive. Leave the vehicle parked and collect it the next day.",
+        "If the driver has been drinking, do not get in. Offer him a practical way out: 'Leave the car, I'll book the cab, we'll fetch it tomorrow.'",
+        "Do not rely on coffee, food, a cold shower or a short nap. Only time clears alcohol, and after a heavy night you can still be unfit the next morning."
+      ],
+      "why": "Alcohol weakens judgement along with reaction time, so the part of you that would notice the problem is affected too. That is why feeling fine proves nothing. Coffee can make a person more alert without making them sober. A plan made before the first drink works because it was made by someone who could still judge.",
+      "variants": "Same shape: the tired driver who says he can manage the last 100 km, someone on a new medicine that causes drowsiness, the rider who says a two-wheeler is easier to handle after a drink.",
+      "scenario": {
+        "question": "It is 00:45 and the friend driving you home had three drinks, the last an hour ago. He has had a coffee and says he is fine. The cab app shows a 35-minute wait. What do you do?",
+        "choices": [
+          {
+            "text": "Go with him. He sounds normal, and it is only 6 km.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Drive his car yourself. You had only two drinks, so you are the safer choice.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Book the cab for both of you, wait somewhere indoors, and leave the car parked until tomorrow.",
+            "verdict": "best"
+          },
+          {
+            "text": "Let him drive, but sit in front and tell him to go slowly.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }

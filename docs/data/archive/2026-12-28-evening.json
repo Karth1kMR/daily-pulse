@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-28",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-28T19:32:58+05:30",
+  "read_seconds": 95,
+  "edge": {
+    "id": "fit-to-drive",
+    "category": "Night safety",
+    "title": "The driver who feels fine",
+    "anchor": "Bengaluru Traffic Police booked 1,482 drunk-driving cases in a week-long special drive, The Hindu reports.",
+    "setup": "The party is ending and your friend has the car keys. He had a few drinks, but he stopped a while ago, he has had coffee, and home is only 6 km away. He is talking normally and says he is fine. Cabs are showing a long wait, and everyone is already walking to the car.",
+    "tell": "The only evidence that the driver is fit to drive is the driver saying so, and he has been drinking.",
+    "move": [
+      "Settle the way home before the first drink: a named driver who drinks nothing, a pre-booked cab, or the metro.",
+      "If you have had anything to drink, do not drive. Leave the vehicle parked and collect it the next day.",
+      "If the driver has been drinking, do not get in. Offer him a practical way out: 'Leave the car, I'll book the cab, we'll fetch it tomorrow.'",
+      "Do not rely on coffee, food, a cold shower or a short nap. Only time clears alcohol, and after a heavy night you can still be unfit the next morning."
+    ],
+    "why": "Alcohol weakens judgement along with reaction time, so the part of you that would notice the problem is affected too. That is why feeling fine proves nothing. Coffee can make a person more alert without making them sober. A plan made before the first drink works because it was made by someone who could still judge.",
+    "variants": "Same shape: the tired driver who says he can manage the last 100 km, someone on a new medicine that causes drowsiness, the rider who says a two-wheeler is easier to handle after a drink.",
+    "scenario": {
+      "question": "It is 00:45 and the friend driving you home had three drinks, the last an hour ago. He has had a coffee and says he is fine. The cab app shows a 35-minute wait. What do you do?",
+      "choices": [
+        {
+          "text": "Go with him. He sounds normal, and it is only 6 km.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Drive his car yourself. You had only two drinks, so you are the safer choice.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Book the cab for both of you, wait somewhere indoors, and leave the car parked until tomorrow.",
+          "verdict": "best"
+        },
+        {
+          "text": "Let him drive, but sit in front and tell him to go slowly.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "moral-hazard",
+    "name": "Moral hazard",
+    "one_line": "People take more risk when someone else carries the downside.",
+    "detail": "Insurance against theft reduces the care taken to prevent theft. Bailouts reduce the caution of the next lender. Deductibles, co-pays and skin-in-the-game rules exist specifically to re-link a decision to its consequence — which is why their removal, however humane it sounds, changes behaviour.",
+    "elsewhere": [
+      "Limited liability encourages risk-taking — deliberately, as a feature.",
+      "A free replacement warranty subtly reduces how carefully a device is handled.",
+      "Deposit guarantees reduce depositors' scrutiny of their bank."
+    ],
+    "test": "Who eats the loss if this goes wrong? Whoever it is, their caution is the only caution in the system.",
+    "today": "Citizen Matters has a piece today on unsafe roads and what Bengaluru's road contracts leave out. The question to ask of any such contract is who pays when the road turns out to be unsafe. If the document is silent, the loss falls on whoever is riding there, while the people who built the road have less reason to take care. Until that changes, treat a dug-up or newly finished stretch as unchecked, and slow down."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Bengaluru is tightening traffic rules, with a ₹1,000 fine for cars from New Year, The Siasat Daily reports. The headline does not say which violation it covers.",
+      "so_what": "If you drive, look up the exact rule on the traffic police's official channels before Friday. If a message about the new fine arrives with a payment link, do not use the link."
+    },
+    {
+      "tag": "Road trip",
+      "what": "The Chennai-Bengaluru Expressway has been dug up for a railway underpass, Construction World reports.",
+      "so_what": "If you plan to drive towards Chennai over the New Year weekend, check on the day which stretches are open, and keep the old highway as your fallback."
+    },
+    {
+      "tag": "Home",
+      "what": "Karnataka's surface-water schemes have fallen 39.3% as groundwater and deep tubewells take over, The Times of India reports.",
+      "so_what": "Before you sign a lease or buy a flat, ask how much of its water is piped and how much comes from a borewell or tankers. Ask to see last summer's tanker bills, because that cost can reach you through maintenance."
+    },
+    {
+      "tag": "Your rights",
+      "what": "A consumer commission in Karnataka ordered a ₹1.23 lakh payout to a man burnt when a ₹23,499 phone, a gift from his cousin, exploded in his pocket. Separately, the High Court quashed a cheating case against NoBroker over a cancelled ₹3,538 subscription. Both are from The Times of India.",
+      "so_what": "For a faulty product or a poor service, a consumer complaint is often a better fit than a police case. Keep the bill, photos and medical papers, and ask for the bill even when the item is a gift."
+    },
+    {
+      "tag": "Your record",
+      "what": "The Times of India has set out what the Motor Vehicles Amendment Bill 2026 could change for drivers and vehicle owners.",
+      "so_what": "It is a Bill, not yet law, so you need not pay or update anything because of it. Ignore any agent or message that says otherwise."
+    }
+  ],
+  "carry_over": {
+    "id": "no-receipt-fine",
+    "prompt": "A man in uniform offers to settle your violation for a smaller amount, paid now to a personal UPI number. What is the warning sign?",
+    "answer": "An official wants money from you now but will not give you an official receipt for it."
+  },
+  "quiz": [
+    {
+      "question": "A friend who has been drinking says he is fine to drive. What does that tell you?",
+      "options": [
+        "He is under the legal limit",
+        "Nothing reliable, because alcohol also affects his judgement",
+        "He is safe for a short distance",
+        "He is safe if he drives slowly"
+      ],
+      "answer": 1,
+      "why": "The judgement he is using to assess himself is one of the things alcohol weakens."
+    },
+    {
+      "question": "What actually makes a person sober?",
+      "options": [
+        "Strong coffee",
+        "A cold shower",
+        "A heavy meal",
+        "Time"
+      ],
+      "answer": 3,
+      "why": "Coffee may make you more alert, but only time clears the alcohol."
+    },
+    {
+      "question": "When is the best moment to decide how you will get home from a party?",
+      "options": [
+        "Before the first drink",
+        "When the party ends",
+        "After checking cab prices at midnight",
+        "When someone offers a lift"
+      ],
+      "answer": 0,
+      "why": "A plan made early is made by someone who can still judge."
+    },
+    {
+      "question": "A road contract does not say who pays if the road is unsafe. What does moral hazard predict?",
+      "options": [
+        "The road will be built faster",
+        "The contractor will take extra care",
+        "Less care, because someone else carries the loss",
+        "Nothing, since contracts do not affect behaviour"
+      ],
+      "answer": 2,
+      "why": "People take more risk when the downside falls on others, and here it falls on road users."
+    },
+    {
+      "question": "An agent says the Motor Vehicles Amendment Bill 2026 means you must pay to update your papers now. What is the sound response?",
+      "options": [
+        "Pay quickly to avoid a rush",
+        "Do not pay, because a Bill is not yet law",
+        "Pay half now",
+        "Send him your RC and licence to check"
+      ],
+      "answer": 1,
+      "why": "A Bill creates no duty for you until it is passed and brought into force."
+    }
+  ]
+}
