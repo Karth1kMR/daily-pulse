@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-28",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-28T07:33:07+05:30",
+  "read_seconds": 95,
+  "weather": {
+    "now_c": 17.7,
+    "condition": "Overcast",
+    "high_c": 27.8,
+    "low_c": 17.2,
+    "rain_chance_pct": 0,
+    "tip": "Overcast and 18°C now, reaching 28°C, with no rain expected. With holiday traffic lighter in the city, it is a good dry day for a cross-town errand; take a layer if you leave early on a two-wheeler."
+  },
+  "edge": {
+    "id": "no-receipt-fine",
+    "category": "Money trap",
+    "title": "The fine with no receipt",
+    "anchor": "Two police personnel have been held after feedback on a Hoysala patrol response exposed extortion, The Times of India reports.",
+    "setup": "Someone in uniform, or with an official badge, says you have broken a rule. It could mean a case, a trip to the station or a long delay. Then the tone softens: pay a smaller amount now, in cash or to a personal UPI number, and it ends here.",
+    "tell": "An official wants money from you now but will not give you an official receipt for it.",
+    "move": [
+      "Stay polite and ask one question: 'Please give me the challan or notice, and I will pay it officially.'",
+      "Do not transfer money to a personal UPI ID or phone number. A real fine is paid to the government, not to a person.",
+      "Note the name, station, vehicle number, time and place. Do not argue or resist; if you feel unsafe, put your safety first and call 112 when you can.",
+      "Report it in writing to a senior police officer or the Lokayukta, and keep any payment record. If you are asked for feedback after a police visit, answer honestly."
+    ],
+    "why": "The demand works because the official route sounds slow and frightening, and the private one sounds like a favour. A receipt breaks that. It creates a record with a name, an amount and a reason, which costs an honest officer nothing and is the one thing a dishonest one cannot give you. The same test catches an impostor in a uniform.",
+    "variants": "Same shape: an inspector who can 'close the file' for cash, a clerk who wants a 'processing charge' outside the counter, a fake officer collecting an on-the-spot penalty.",
+    "scenario": {
+      "question": "At 23:00 two men in uniform stop you and say you have committed an offence. They mention the station, then offer to settle it for ₹3,000 to a phone number on UPI. What do you do?",
+      "choices": [
+        {
+          "text": "Pay the ₹3,000. It is cheaper than a night at the station.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Politely ask for a challan or written notice you can pay officially, and note their names and vehicle number.",
+          "verdict": "best"
+        },
+        {
+          "text": "Bargain it down to ₹1,000 and pay, so there is less to lose.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Accuse them of extortion, film them up close and refuse to stay.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "bill-not-announcement",
+    "name": "Check the bill, not the announcement",
+    "one_line": "A decision changes nothing until it reaches the system that actually sends the bill, so the announcement is not the proof.",
+    "detail": "A waiver, refund or rule change is decided in one place and executed in another: a billing system, a utility, a bank's software, a clerk's ledger. Until someone changes that second system, it keeps doing what it did before, and the decision exists only on paper. The gap can last months, and whoever is on the receiving end usually pays first and argues later.",
+    "elsewhere": [
+      "A bank says a fee is waived for your account type, and the debit still appears every quarter.",
+      "A society votes to cut maintenance, and the next invoice comes at the old rate.",
+      "A service is cancelled on the phone, and the auto-debit runs the following month anyway."
+    ],
+    "test": "After any waiver or change in your favour, look at the next bill or statement. If it hasn't changed, the decision hasn't reached you yet.",
+    "today": "GST evasion of ₹43,900 crore was detected in the Bengaluru zone over six years, but just 10% has been recovered, The Times of India reports. Detecting evasion is one step and collecting the money is another, and only the second fills the treasury. When you next read a big 'detected', 'sanctioned' or 'approved' figure, look for how much has actually arrived."
+  },
+  "moved": [
+    {
+      "tag": "Power",
+      "what": "Some Bengaluru areas face a power disruption tomorrow, Tuesday 29 December, The Times of India reports.",
+      "so_what": "Check today whether your area is on BESCOM's list. If it is, charge your phone, laptop and inverter tonight, fill the overhead tank, and move any important call away from home."
+    },
+    {
+      "tag": "Commute",
+      "what": "Bengaluru's roads are 'breathing easy' as the holiday rush shifts elsewhere, Bangalore Mirror reports.",
+      "so_what": "Use the lull for the cross-town errand you keep postponing. Do it before Thursday, when New Year's Eve crowds and curbs return to the centre."
+    },
+    {
+      "tag": "Property",
+      "what": "The suburban rail project is entangled in land problems, The New Indian Express reports. The Sarjapur–Hebbal metro line (Phase 3A) is still waiting for Union approval, in its third year, according to Swarajya.",
+      "so_what": "Do not pay extra rent or a higher price today for a station on either line. Value the home on the commute it offers now, and treat a future station as a bonus."
+    },
+    {
+      "tag": "Your record",
+      "what": "Karnataka has launched an online exchange for transferable development rights, meant to boost land acquisition, The Times of India reports. The paper calls it India's first.",
+      "so_what": "If your land is marked for a road or civic project and you are offered these rights instead of cash, check what they are actually selling for on the exchange before you accept."
+    },
+    {
+      "tag": "Commute",
+      "what": "BMTC has ordered 700 electric buses from Olectra Greentech in a deal worth ₹800 crore, The Economic Times and CNBC TV18 report.",
+      "so_what": "An order is not a bus at your stop. Do not change a commute, a pass or a vehicle purchase until the new buses are running on your route."
+    }
+  ],
+  "carry_over": {
+    "id": "vendor-substitution",
+    "prompt": "A photographer promises to cover your family wedding in person, but the agreement says only 'photography package' and a large advance is due. What is the warning sign?",
+    "answer": "The thing you were promised in conversation is missing from the paper you signed."
+  },
+  "quiz": [
+    {
+      "question": "An official offers to settle a violation for cash. What is the simplest test?",
+      "options": [
+        "Ask whether the amount can be reduced",
+        "Ask for an official challan or receipt",
+        "Ask how long they have been on duty",
+        "Ask to pay half now"
+      ],
+      "answer": 1,
+      "why": "A receipt creates a record. An honest officer loses nothing by giving one."
+    },
+    {
+      "question": "Which payment request should stop you at once?",
+      "options": [
+        "A fine paid on an official portal",
+        "A fee paid at a counter with a receipt",
+        "A written notice with a due date",
+        "A 'fine' sent to a personal UPI number"
+      ],
+      "answer": 3,
+      "why": "A real fine goes to the government, not to a person."
+    },
+    {
+      "question": "You are pressed for money and feel unsafe. What comes first?",
+      "options": [
+        "Your safety, with the details noted and reported afterwards",
+        "Winning the argument",
+        "Grabbing their ID card",
+        "Posting about it while you are still there"
+      ],
+      "answer": 0,
+      "why": "You can report it later with a name, vehicle number, time and place."
+    },
+    {
+      "question": "GST evasion of ₹43,900 crore was detected and 10% recovered. What does the big number tell you?",
+      "options": [
+        "How much reached the treasury",
+        "How much tax will fall",
+        "How much was found, not how much was collected",
+        "How much was refunded"
+      ],
+      "answer": 2,
+      "why": "Detection and collection are separate steps, and only the second brings in money."
+    },
+    {
+      "question": "A broker wants a premium for a flat near a proposed Phase 3A metro station. What is the sound response?",
+      "options": [
+        "Pay it, since the line has been announced",
+        "Value the flat on today's commute, as the line still awaits Union approval",
+        "Pay it if he promises an opening date",
+        "Pay half the premium now"
+      ],
+      "answer": 1,
+      "why": "A line without approval has no dependable opening date, so the premium buys only a hope."
+    }
+  ]
+}

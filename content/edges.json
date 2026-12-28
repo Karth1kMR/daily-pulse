@@ -1029,6 +1029,43 @@
           }
         ]
       }
+    },
+    {
+      "id": "no-receipt-fine",
+      "category": "Money trap",
+      "title": "The fine with no receipt",
+      "anchor": "Two police personnel have been held after feedback on a Hoysala patrol response exposed extortion, The Times of India reports.",
+      "setup": "Someone in uniform, or with an official badge, says you have broken a rule. It could mean a case, a trip to the station or a long delay. Then the tone softens: pay a smaller amount now, in cash or to a personal UPI number, and it ends here.",
+      "tell": "An official wants money from you now but will not give you an official receipt for it.",
+      "move": [
+        "Stay polite and ask one question: 'Please give me the challan or notice, and I will pay it officially.'",
+        "Do not transfer money to a personal UPI ID or phone number. A real fine is paid to the government, not to a person.",
+        "Note the name, station, vehicle number, time and place. Do not argue or resist; if you feel unsafe, put your safety first and call 112 when you can.",
+        "Report it in writing to a senior police officer or the Lokayukta, and keep any payment record. If you are asked for feedback after a police visit, answer honestly."
+      ],
+      "why": "The demand works because the official route sounds slow and frightening, and the private one sounds like a favour. A receipt breaks that. It creates a record with a name, an amount and a reason, which costs an honest officer nothing and is the one thing a dishonest one cannot give you. The same test catches an impostor in a uniform.",
+      "variants": "Same shape: an inspector who can 'close the file' for cash, a clerk who wants a 'processing charge' outside the counter, a fake officer collecting an on-the-spot penalty.",
+      "scenario": {
+        "question": "At 23:00 two men in uniform stop you and say you have committed an offence. They mention the station, then offer to settle it for ₹3,000 to a phone number on UPI. What do you do?",
+        "choices": [
+          {
+            "text": "Pay the ₹3,000. It is cheaper than a night at the station.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Politely ask for a challan or written notice you can pay officially, and note their names and vehicle number.",
+            "verdict": "best"
+          },
+          {
+            "text": "Bargain it down to ₹1,000 and pay, so there is less to lose.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Accuse them of extortion, film them up close and refuse to stay.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }
