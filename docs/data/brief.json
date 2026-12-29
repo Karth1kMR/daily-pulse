@@ -1,154 +1,147 @@
 {
   "date": "2026-12-29",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-29T07:32:56+05:30",
-  "read_seconds": 95,
-  "weather": {
-    "now_c": 19.5,
-    "condition": "Partly cloudy",
-    "high_c": 29.4,
-    "low_c": 18.7,
-    "rain_chance_pct": 59,
-    "tip": "Partly cloudy and 20°C now, reaching 29°C, with a 59% chance of rain. If you are driving out for the holidays today, allow for wet roads on top of the holiday traffic."
-  },
+  "generated_at": "2026-12-29T19:35:18+05:30",
+  "read_seconds": 100,
+  "weather": null,
   "edge": {
-    "id": "new-friend-home-details",
-    "category": "Safety trap",
-    "title": "The new friend who learns your house",
-    "anchor": "A Facebook friend of 10 days broke into a Bengaluru woman's house and fled with a gold chain, The Times of India reports.",
-    "setup": "Someone you met online last week is easy to talk to. Between jokes come small questions: which area do you live in, do you stay alone, what time do you get back, are you travelling for New Year? Each one sounds like interest, and you have already answered two of them.",
-    "tell": "Someone you have never met in person is learning where you live and when you are alone or away.",
+    "id": "reserved-seat-fixer",
+    "category": "Money trap",
+    "title": "The seat that skips the queue",
+    "anchor": "A woman convicted in a ₹45 lakh MBBS seat fraud, involving a promised management-quota admission, has been arrested in Bengaluru after months on the run, The Times of India reports.",
+    "setup": "A child in the family has missed the cut-off for a medical seat. Someone who knows someone says there is another door: a management-quota seat, held back quietly, available if you pay an advance this week. They come from a well-known family, name the college with confidence and offer to take you around the campus.",
+    "tell": "You are paying a person, not the institution, for a place that is supposed to be allotted by a process.",
     "move": [
-      "Keep the answers vague until you know them offline: a broad area, never the building, street or a live location.",
-      "Do not say that you live alone, when you get home or when the house will be empty. 'There's usually someone around' is enough.",
-      "Post travel and jewellery photos after you are back, not while you are away, and check that old posts do not show your door number or gate.",
-      "If they turn up uninvited, keep the door locked, call 112 and alert a neighbour or security. Save the chat and profile link before you block them."
+      "Ask which official process allots the seat, then check it yourself on the counselling authority's website. For medical seats in Karnataka, start with the Karnataka Examinations Authority.",
+      "Call the college on the number on its own website and ask whether this person can collect money for it.",
+      "Pay fees only to the institution's own account, against an allotment letter and an official receipt. Never pay an individual, and never pay in cash.",
+      "If you have already paid, keep the chats, the transfer records and any receipt, and file a police complaint. Do not pay more to 'release' the seat."
     ],
-    "why": "Each answer is harmless alone, so nothing sets off an alarm. Together they make a plan: the address, the hours and what is worth taking. Daily chatting makes a person feel familiar long before you have checked anything about them. A genuine friend loses nothing by waiting for these details, so holding them back costs you little.",
-    "variants": "Same shape: a marketplace buyer who asks when you are home alone, a gaming friend asking a child about the parents' work hours, a public post counting down to your holiday.",
+    "why": "The fixer sells access you cannot check, to a family that badly wants it to be true. Paying for a shortcut also feels faintly improper, so people skip the questions they would normally ask and stay quiet when it fails. A respected surname or a campus tour shows that the person is connected, not that they can allot a seat.",
+    "variants": "Same shape: a government job through 'a contact in the department', a school seat for a 'donation' to an agent, a housing-board flat from someone who can 'manage the list', a faster visa slot for a fee.",
     "scenario": {
-      "question": "Someone you have chatted with online for 10 days says they want to send you a New Year gift. They ask for your full address and whether you will be home on the 31st. What do you do?",
+      "question": "A family acquaintance says he can get your cousin a management-quota medical seat. He wants ₹5 lakh by Friday, paid to his own account, and says the college will confirm later. What do you do?",
       "choices": [
         {
-          "text": "Share the address. A gift is a kind gesture, and refusing would be rude.",
+          "text": "Pay the ₹5 lakh now, since the seat may go to someone else by Friday.",
           "verdict": "trap"
         },
         {
-          "text": "Give the address, but say you will be away that night so they should send it later.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Thank them, decline the gift, and suggest a coffee some day at a busy café you choose.",
+          "text": "Pay nothing. Call the college on its published number and check how the seat is allotted.",
           "verdict": "best"
         },
         {
-          "text": "Give only the building name and offer to collect it at the gate.",
+          "text": "Pay half now and the rest after the admission letter arrives.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask him to sign a paper promising a refund, then decide.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "second-order",
-    "name": "Second-order effects",
-    "one_line": "The first consequence of a change is usually obvious and usually not the one that matters.",
-    "detail": "First order: a metro line opens, your commute drops 40 minutes. Second order: everyone else's does too, so rents near the stations rise, which prices out the people the line was meant to serve, which changes who rides it. Most policy arguments are conducted entirely in first-order terms, which is why they keep surprising everyone.",
+    "id": "opportunity-cost",
+    "name": "Opportunity cost",
+    "one_line": "The true price of anything is the best thing you gave up to get it.",
+    "detail": "₹5 lakh in a fixed deposit isn't 'safe' in isolation — its real cost is whatever that money would have done elsewhere, against inflation. Two hours commuting costs whatever those two hours were worth. This is also the honest way to evaluate any 'free' thing: free tends to be paid in time, attention or optionality.",
     "elsewhere": [
-      "A subsidy lowers a price, so demand rises, so the queue becomes the real cost.",
-      "A company bans a tool, so work routes through an unmonitored one.",
-      "Rent control holds rents, so landlords stop maintaining and supply shrinks."
+      "A cheap flat 25 km out, priced in hours of your life per year.",
+      "Studying one more degree versus the earnings and experience forgone.",
+      "A free app paid for with attention and data."
     ],
-    "test": "Ask 'and then what?' three times. The answer that surprises you is where the real story is.",
-    "today": "Bengaluru's metro will run until 03:00 on New Year's Eve, but MG Road station will close earlier, NYOOOZ reports. The first effect is a less crowded MG Road station. The likely second effect is that the same crowd walks to the stations on either side, so the nearest open station may be the worst one to use. If you are going out on Thursday, choose a station further from the crowd before you leave home."
+    "test": "Not 'can I afford this?' but 'what is the best thing I'm giving up to have it?'",
+    "today": "A woman paid ₹1,900 for a 36 km ride on the Bengaluru airport route and said the two hours it took were longer than her flight from Mumbai, The Times of India and The Economic Times report. The fare is the visible price; the two hours are the other one. When you compare flights, add the airport trip to both cost and time: a cheaper ticket that puts you on that road at a busy hour may not be the cheaper trip."
   },
   "moved": [
     {
-      "tag": "Road trip",
-      "what": "Bengalureans leaving for the holidays are running into traffic jams, The Times of India reports. Separately, highway deaths in Bengaluru South reached a three-year high in 2026, according to NYOOOZ.",
-      "so_what": "If your dates are flexible, avoid leaving when everyone else does. If they are not, plan for a late arrival instead of speeding up to recover the time, and have everyone belted, back seat included."
+      "tag": "Commute",
+      "what": "Bengaluru Metro has announced revised timings for New Year's Eve, Thursday. The train from Kalena Agrahara will leave at 01:40, Inshorts reports.",
+      "so_what": "The 03:00 finish reported earlier may not apply at every station. Look up the last train from the station you will be returning from, not just your line, and save it before you go out."
     },
     {
-      "tag": "Money",
-      "what": "Cars face a ₹1,000 fine under tighter Bengaluru traffic rules from New Year, The Siasat Daily reports. Vartha Bharati earlier reported the same amount for cars, and ₹500 for two-wheelers, under stricter parking rules from January.",
-      "so_what": "If you usually leave your vehicle on the roadside, find a legal parking spot this week. One fine could cost more than several paid parking sessions."
+      "tag": "Your rights",
+      "what": "A Bengaluru couple who paid extra for Emirates premium economy were moved to economy after a flight cancellation. A consumer commission ordered ₹1.1 lakh for mental agony, The Times of India reports.",
+      "so_what": "If an airline downgrades you, keep the original booking showing the cabin you paid for, the new boarding pass and a written reason. Accepting the seat to get home does not mean you have to drop the claim."
     },
     {
-      "tag": "Health",
-      "what": "Karnataka's food safety and drug administration is cracking down on pharmacy billing software that allows backdated entries, The Times of India reports.",
-      "so_what": "Ask for a printed bill each time you buy medicine, and check the date and batch number against the strip before you leave. That bill is your proof if you need to return or question a medicine."
+      "tag": "Prices",
+      "what": "Karnataka is planning a consumer watchdog, with hidden charges and false health claims in focus, The Times of India reports.",
+      "so_what": "This is a plan, so do not count on it yet. For now, screenshot the advertised price and the final checkout page whenever a fee appears late; that pair is your evidence in any complaint."
     },
     {
-      "tag": "Property",
-      "what": "Tenders have been called for two more packages of the Bengaluru Business Corridor, covering 31.8 km, The Times of India reports. The Hindu says 78% of the project is now out to tender, but land acquisition remains a hurdle.",
-      "so_what": "A tender is not a road. If a seller is charging extra for a plot near the corridor, do not pay as if it were already open, and check whether the plot itself falls on land to be acquired."
+      "tag": "Safety",
+      "what": "Two more FIRs have been registered against the man held for harassing a woman jogger in Kasturinagar, The Hindu and ThePrint report.",
+      "so_what": "An arrest does not close the door on other complaints. If something similar happened to you or someone you know, it is still worth reporting, with the place, time and any vehicle number."
     },
     {
-      "tag": "Worth a visit",
-      "what": "Bengaluru's open-air art festival returns on Sunday, 3 January, with sculptures, live portraits and folk art, Curly Tales reports.",
-      "so_what": "Keep Sunday free if you want to go. Check the venue and timings first, and consider public transport, since roadside parking may be riskier under the new fines."
+      "tag": "Travel",
+      "what": "Tourists have been stranded in Kashmir snow for four days, NDTV reports.",
+      "so_what": "If you are heading to the hills for New Year, check road status on the day you travel. Carry extra medicines, cash and warm layers, and avoid a tight return flight."
     }
   ],
   "carry_over": {
-    "id": "fit-to-drive",
-    "prompt": "The friend driving you home had a few drinks, has since had coffee, and says he is fine. What is the warning sign?",
-    "answer": "The only evidence that the driver is fit to drive is the driver saying so, and he has been drinking."
+    "id": "new-friend-home-details",
+    "prompt": "Someone you met online last week asks which area you live in, whether you stay alone and if you are away for New Year. What is the warning sign?",
+    "answer": "Someone you have never met in person is learning where you live and when you are alone or away."
   },
   "quiz": [
     {
-      "question": "An online friend of one week asks if you live alone. What is the sound response?",
+      "question": "Someone offers a reserved college seat for an advance. What is the clearest warning sign?",
       "options": [
-        "Answer honestly, since it is a normal question",
-        "Keep it vague and give no details",
-        "Share your address so they trust you",
-        "Tell them when your flatmate is away"
+        "The college is well known",
+        "The money goes to a person, not the institution",
+        "The course is expensive",
+        "The campus is far away"
       ],
       "answer": 1,
-      "why": "A genuine friend loses nothing by waiting, and the answer is useful to anyone planning a break-in."
+      "why": "Real seats are allotted by a process, and the fee goes to the institution."
     },
     {
-      "question": "When is the safest time to post your holiday photos?",
+      "question": "A fixer takes you on a tour of the campus. What does that prove?",
       "options": [
-        "While waiting at the airport",
-        "On the first day of the trip",
-        "After you are back home",
-        "The night before you leave"
+        "The seat is reserved for you",
+        "The college has authorised them",
+        "They can allot seats",
+        "Only that they can get onto the campus"
+      ],
+      "answer": 3,
+      "why": "Access to a place is not authority over its admissions."
+    },
+    {
+      "question": "What is the opportunity cost of a two-hour airport ride?",
+      "options": [
+        "The best use you had for those two hours",
+        "Only the cab fare",
+        "The price of the flight",
+        "The driver's fuel bill"
+      ],
+      "answer": 0,
+      "why": "The true price includes the best thing you gave up, not just the money you paid."
+    },
+    {
+      "question": "You plan to take the metro home on New Year's Eve. What should you check?",
+      "options": [
+        "The closing time on a normal day",
+        "The first train on 1 January",
+        "The last train from your return station",
+        "The time your friends plan to leave"
       ],
       "answer": 2,
-      "why": "Posting during the trip tells people that your home is empty."
+      "why": "Last trains can differ by station, so one citywide time is not enough."
     },
     {
-      "question": "MG Road station closes earlier on New Year's Eve. What is the likely second-order effect?",
+      "question": "An airline moves you to a cheaper cabin than you paid for. What helps a claim most?",
       "options": [
-        "The crowd disappears",
-        "All trains stop running",
-        "Nearby stations get more crowded",
-        "Fewer people go out in the city"
-      ],
-      "answer": 2,
-      "why": "The people still need to get home, so the pressure moves to the nearest open stations."
-    },
-    {
-      "question": "What does a tender for a road project tell you?",
-      "options": [
-        "The road is open",
-        "The government is inviting bids to build it",
-        "All the land has been acquired",
-        "Construction is complete"
+        "A photo of the aircraft",
+        "The original booking and the new boarding pass",
+        "A post on social media",
+        "The name of the pilot"
       ],
       "answer": 1,
-      "why": "A tender is an early step. Here, land acquisition is still reported as a hurdle."
-    },
-    {
-      "question": "What should you check on a medicine bill before leaving the shop?",
-      "options": [
-        "The shop's logo",
-        "The date and batch number",
-        "The cashier's name",
-        "The colour of the paper"
-      ],
-      "answer": 1,
-      "why": "A bill with the right date and matching batch number links that strip to that purchase."
+      "why": "Together they show what you paid for and what you received."
     }
   ]
 }

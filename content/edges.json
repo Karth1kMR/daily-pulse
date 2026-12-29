@@ -1139,6 +1139,21 @@
           }
         ]
       }
+    },
+    {
+      "id": "reserved-seat-fixer",
+      "category": "Money trap",
+      "title": "The seat that skips the queue",
+      "setup": "A child in the family has missed the cut-off for a medical seat. Someone who knows someone says there is another door: a management-quota seat, held back quietly, available if you pay an advance this week. They come from a well-known family, name the college with confidence and offer to take you around the campus.",
+      "tell": "You are paying a person, not the institution, for a place that is supposed to be allotted by a process.",
+      "move": [
+        "Ask which official process allots the seat, then check it yourself on the counselling authority's website. For medical seats in Karnataka, start with the Karnataka Examinations Authority.",
+        "Call the college on the number on its own website and ask whether this person can collect money for it.",
+        "Pay fees only to the institution's own account, against an allotment letter and an official receipt. Never pay an individual, and never pay in cash.",
+        "If you have already paid, keep the chats, the transfer records and any receipt, and file a police complaint. Do not pay more to 'release' the seat."
+      ],
+      "why": "The fixer sells access you cannot check, to a family that badly wants it to be true. Paying for a shortcut also feels faintly improper, so people skip the questions they would normally ask and stay quiet when it fails. A respected surname or a campus tour shows that the person is connected, not that they can allot a seat.",
+      "variants": "Same shape: a government job through 'a contact in the department', a school seat for a 'donation' to an agent, a housing-board flat from someone who can 'manage the list', a faster visa slot for a fee."
     }
   ]
 }
