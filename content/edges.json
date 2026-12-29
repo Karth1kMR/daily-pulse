@@ -1103,6 +1103,42 @@
           }
         ]
       }
+    },
+    {
+      "id": "new-friend-home-details",
+      "category": "Safety trap",
+      "title": "The new friend who learns your house",
+      "setup": "Someone you met online last week is easy to talk to. Between jokes come small questions: which area do you live in, do you stay alone, what time do you get back, are you travelling for New Year? Each one sounds like interest, and you have already answered two of them.",
+      "tell": "Someone you have never met in person is learning where you live and when you are alone or away.",
+      "move": [
+        "Keep the answers vague until you know them offline: a broad area, never the building, street or a live location.",
+        "Do not say that you live alone, when you get home or when the house will be empty. 'There's usually someone around' is enough.",
+        "Post travel and jewellery photos after you are back, not while you are away, and check that old posts do not show your door number or gate.",
+        "If they turn up uninvited, keep the door locked, call 112 and alert a neighbour or security. Save the chat and profile link before you block them."
+      ],
+      "why": "Each answer is harmless alone, so nothing sets off an alarm. Together they make a plan: the address, the hours and what is worth taking. Daily chatting makes a person feel familiar long before you have checked anything about them. A genuine friend loses nothing by waiting for these details, so holding them back costs you little.",
+      "variants": "Same shape: a marketplace buyer who asks when you are home alone, a gaming friend asking a child about the parents' work hours, a public post counting down to your holiday.",
+      "scenario": {
+        "question": "Someone you have chatted with online for 10 days says they want to send you a New Year gift. They ask for your full address and whether you will be home on the 31st. What do you do?",
+        "choices": [
+          {
+            "text": "Share the address. A gift is a kind gesture, and refusing would be rude.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Give the address, but say you will be away that night so they should send it later.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Thank them, decline the gift, and suggest a coffee some day at a busy café you choose.",
+            "verdict": "best"
+          },
+          {
+            "text": "Give only the building name and offer to collect it at the gate.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }

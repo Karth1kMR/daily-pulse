@@ -1,146 +1,154 @@
 {
-  "date": "2026-12-28",
-  "edition": "evening",
+  "date": "2026-12-29",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-28T19:32:58+05:30",
+  "generated_at": "2026-12-29T07:32:56+05:30",
   "read_seconds": 95,
+  "weather": {
+    "now_c": 19.5,
+    "condition": "Partly cloudy",
+    "high_c": 29.4,
+    "low_c": 18.7,
+    "rain_chance_pct": 59,
+    "tip": "Partly cloudy and 20°C now, reaching 29°C, with a 59% chance of rain. If you are driving out for the holidays today, allow for wet roads on top of the holiday traffic."
+  },
   "edge": {
-    "id": "fit-to-drive",
-    "category": "Night safety",
-    "title": "The driver who feels fine",
-    "anchor": "Bengaluru Traffic Police booked 1,482 drunk-driving cases in a week-long special drive, The Hindu reports.",
-    "setup": "The party is ending and your friend has the car keys. He had a few drinks, but he stopped a while ago, he has had coffee, and home is only 6 km away. He is talking normally and says he is fine. Cabs are showing a long wait, and everyone is already walking to the car.",
-    "tell": "The only evidence that the driver is fit to drive is the driver saying so, and he has been drinking.",
+    "id": "new-friend-home-details",
+    "category": "Safety trap",
+    "title": "The new friend who learns your house",
+    "anchor": "A Facebook friend of 10 days broke into a Bengaluru woman's house and fled with a gold chain, The Times of India reports.",
+    "setup": "Someone you met online last week is easy to talk to. Between jokes come small questions: which area do you live in, do you stay alone, what time do you get back, are you travelling for New Year? Each one sounds like interest, and you have already answered two of them.",
+    "tell": "Someone you have never met in person is learning where you live and when you are alone or away.",
     "move": [
-      "Settle the way home before the first drink: a named driver who drinks nothing, a pre-booked cab, or the metro.",
-      "If you have had anything to drink, do not drive. Leave the vehicle parked and collect it the next day.",
-      "If the driver has been drinking, do not get in. Offer him a practical way out: 'Leave the car, I'll book the cab, we'll fetch it tomorrow.'",
-      "Do not rely on coffee, food, a cold shower or a short nap. Only time clears alcohol, and after a heavy night you can still be unfit the next morning."
+      "Keep the answers vague until you know them offline: a broad area, never the building, street or a live location.",
+      "Do not say that you live alone, when you get home or when the house will be empty. 'There's usually someone around' is enough.",
+      "Post travel and jewellery photos after you are back, not while you are away, and check that old posts do not show your door number or gate.",
+      "If they turn up uninvited, keep the door locked, call 112 and alert a neighbour or security. Save the chat and profile link before you block them."
     ],
-    "why": "Alcohol weakens judgement along with reaction time, so the part of you that would notice the problem is affected too. That is why feeling fine proves nothing. Coffee can make a person more alert without making them sober. A plan made before the first drink works because it was made by someone who could still judge.",
-    "variants": "Same shape: the tired driver who says he can manage the last 100 km, someone on a new medicine that causes drowsiness, the rider who says a two-wheeler is easier to handle after a drink.",
+    "why": "Each answer is harmless alone, so nothing sets off an alarm. Together they make a plan: the address, the hours and what is worth taking. Daily chatting makes a person feel familiar long before you have checked anything about them. A genuine friend loses nothing by waiting for these details, so holding them back costs you little.",
+    "variants": "Same shape: a marketplace buyer who asks when you are home alone, a gaming friend asking a child about the parents' work hours, a public post counting down to your holiday.",
     "scenario": {
-      "question": "It is 00:45 and the friend driving you home had three drinks, the last an hour ago. He has had a coffee and says he is fine. The cab app shows a 35-minute wait. What do you do?",
+      "question": "Someone you have chatted with online for 10 days says they want to send you a New Year gift. They ask for your full address and whether you will be home on the 31st. What do you do?",
       "choices": [
         {
-          "text": "Go with him. He sounds normal, and it is only 6 km.",
+          "text": "Share the address. A gift is a kind gesture, and refusing would be rude.",
           "verdict": "trap"
         },
         {
-          "text": "Drive his car yourself. You had only two drinks, so you are the safer choice.",
+          "text": "Give the address, but say you will be away that night so they should send it later.",
           "verdict": "trap"
         },
         {
-          "text": "Book the cab for both of you, wait somewhere indoors, and leave the car parked until tomorrow.",
+          "text": "Thank them, decline the gift, and suggest a coffee some day at a busy café you choose.",
           "verdict": "best"
         },
         {
-          "text": "Let him drive, but sit in front and tell him to go slowly.",
+          "text": "Give only the building name and offer to collect it at the gate.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "moral-hazard",
-    "name": "Moral hazard",
-    "one_line": "People take more risk when someone else carries the downside.",
-    "detail": "Insurance against theft reduces the care taken to prevent theft. Bailouts reduce the caution of the next lender. Deductibles, co-pays and skin-in-the-game rules exist specifically to re-link a decision to its consequence — which is why their removal, however humane it sounds, changes behaviour.",
+    "id": "second-order",
+    "name": "Second-order effects",
+    "one_line": "The first consequence of a change is usually obvious and usually not the one that matters.",
+    "detail": "First order: a metro line opens, your commute drops 40 minutes. Second order: everyone else's does too, so rents near the stations rise, which prices out the people the line was meant to serve, which changes who rides it. Most policy arguments are conducted entirely in first-order terms, which is why they keep surprising everyone.",
     "elsewhere": [
-      "Limited liability encourages risk-taking — deliberately, as a feature.",
-      "A free replacement warranty subtly reduces how carefully a device is handled.",
-      "Deposit guarantees reduce depositors' scrutiny of their bank."
+      "A subsidy lowers a price, so demand rises, so the queue becomes the real cost.",
+      "A company bans a tool, so work routes through an unmonitored one.",
+      "Rent control holds rents, so landlords stop maintaining and supply shrinks."
     ],
-    "test": "Who eats the loss if this goes wrong? Whoever it is, their caution is the only caution in the system.",
-    "today": "Citizen Matters has a piece today on unsafe roads and what Bengaluru's road contracts leave out. The question to ask of any such contract is who pays when the road turns out to be unsafe. If the document is silent, the loss falls on whoever is riding there, while the people who built the road have less reason to take care. Until that changes, treat a dug-up or newly finished stretch as unchecked, and slow down."
+    "test": "Ask 'and then what?' three times. The answer that surprises you is where the real story is.",
+    "today": "Bengaluru's metro will run until 03:00 on New Year's Eve, but MG Road station will close earlier, NYOOOZ reports. The first effect is a less crowded MG Road station. The likely second effect is that the same crowd walks to the stations on either side, so the nearest open station may be the worst one to use. If you are going out on Thursday, choose a station further from the crowd before you leave home."
   },
   "moved": [
     {
-      "tag": "Commute",
-      "what": "Bengaluru is tightening traffic rules, with a ₹1,000 fine for cars from New Year, The Siasat Daily reports. The headline does not say which violation it covers.",
-      "so_what": "If you drive, look up the exact rule on the traffic police's official channels before Friday. If a message about the new fine arrives with a payment link, do not use the link."
-    },
-    {
       "tag": "Road trip",
-      "what": "The Chennai-Bengaluru Expressway has been dug up for a railway underpass, Construction World reports.",
-      "so_what": "If you plan to drive towards Chennai over the New Year weekend, check on the day which stretches are open, and keep the old highway as your fallback."
+      "what": "Bengalureans leaving for the holidays are running into traffic jams, The Times of India reports. Separately, highway deaths in Bengaluru South reached a three-year high in 2026, according to NYOOOZ.",
+      "so_what": "If your dates are flexible, avoid leaving when everyone else does. If they are not, plan for a late arrival instead of speeding up to recover the time, and have everyone belted, back seat included."
     },
     {
-      "tag": "Home",
-      "what": "Karnataka's surface-water schemes have fallen 39.3% as groundwater and deep tubewells take over, The Times of India reports.",
-      "so_what": "Before you sign a lease or buy a flat, ask how much of its water is piped and how much comes from a borewell or tankers. Ask to see last summer's tanker bills, because that cost can reach you through maintenance."
+      "tag": "Money",
+      "what": "Cars face a ₹1,000 fine under tighter Bengaluru traffic rules from New Year, The Siasat Daily reports. Vartha Bharati earlier reported the same amount for cars, and ₹500 for two-wheelers, under stricter parking rules from January.",
+      "so_what": "If you usually leave your vehicle on the roadside, find a legal parking spot this week. One fine could cost more than several paid parking sessions."
     },
     {
-      "tag": "Your rights",
-      "what": "A consumer commission in Karnataka ordered a ₹1.23 lakh payout to a man burnt when a ₹23,499 phone, a gift from his cousin, exploded in his pocket. Separately, the High Court quashed a cheating case against NoBroker over a cancelled ₹3,538 subscription. Both are from The Times of India.",
-      "so_what": "For a faulty product or a poor service, a consumer complaint is often a better fit than a police case. Keep the bill, photos and medical papers, and ask for the bill even when the item is a gift."
+      "tag": "Health",
+      "what": "Karnataka's food safety and drug administration is cracking down on pharmacy billing software that allows backdated entries, The Times of India reports.",
+      "so_what": "Ask for a printed bill each time you buy medicine, and check the date and batch number against the strip before you leave. That bill is your proof if you need to return or question a medicine."
     },
     {
-      "tag": "Your record",
-      "what": "The Times of India has set out what the Motor Vehicles Amendment Bill 2026 could change for drivers and vehicle owners.",
-      "so_what": "It is a Bill, not yet law, so you need not pay or update anything because of it. Ignore any agent or message that says otherwise."
+      "tag": "Property",
+      "what": "Tenders have been called for two more packages of the Bengaluru Business Corridor, covering 31.8 km, The Times of India reports. The Hindu says 78% of the project is now out to tender, but land acquisition remains a hurdle.",
+      "so_what": "A tender is not a road. If a seller is charging extra for a plot near the corridor, do not pay as if it were already open, and check whether the plot itself falls on land to be acquired."
+    },
+    {
+      "tag": "Worth a visit",
+      "what": "Bengaluru's open-air art festival returns on Sunday, 3 January, with sculptures, live portraits and folk art, Curly Tales reports.",
+      "so_what": "Keep Sunday free if you want to go. Check the venue and timings first, and consider public transport, since roadside parking may be riskier under the new fines."
     }
   ],
   "carry_over": {
-    "id": "no-receipt-fine",
-    "prompt": "A man in uniform offers to settle your violation for a smaller amount, paid now to a personal UPI number. What is the warning sign?",
-    "answer": "An official wants money from you now but will not give you an official receipt for it."
+    "id": "fit-to-drive",
+    "prompt": "The friend driving you home had a few drinks, has since had coffee, and says he is fine. What is the warning sign?",
+    "answer": "The only evidence that the driver is fit to drive is the driver saying so, and he has been drinking."
   },
   "quiz": [
     {
-      "question": "A friend who has been drinking says he is fine to drive. What does that tell you?",
+      "question": "An online friend of one week asks if you live alone. What is the sound response?",
       "options": [
-        "He is under the legal limit",
-        "Nothing reliable, because alcohol also affects his judgement",
-        "He is safe for a short distance",
-        "He is safe if he drives slowly"
+        "Answer honestly, since it is a normal question",
+        "Keep it vague and give no details",
+        "Share your address so they trust you",
+        "Tell them when your flatmate is away"
       ],
       "answer": 1,
-      "why": "The judgement he is using to assess himself is one of the things alcohol weakens."
+      "why": "A genuine friend loses nothing by waiting, and the answer is useful to anyone planning a break-in."
     },
     {
-      "question": "What actually makes a person sober?",
+      "question": "When is the safest time to post your holiday photos?",
       "options": [
-        "Strong coffee",
-        "A cold shower",
-        "A heavy meal",
-        "Time"
-      ],
-      "answer": 3,
-      "why": "Coffee may make you more alert, but only time clears the alcohol."
-    },
-    {
-      "question": "When is the best moment to decide how you will get home from a party?",
-      "options": [
-        "Before the first drink",
-        "When the party ends",
-        "After checking cab prices at midnight",
-        "When someone offers a lift"
-      ],
-      "answer": 0,
-      "why": "A plan made early is made by someone who can still judge."
-    },
-    {
-      "question": "A road contract does not say who pays if the road is unsafe. What does moral hazard predict?",
-      "options": [
-        "The road will be built faster",
-        "The contractor will take extra care",
-        "Less care, because someone else carries the loss",
-        "Nothing, since contracts do not affect behaviour"
+        "While waiting at the airport",
+        "On the first day of the trip",
+        "After you are back home",
+        "The night before you leave"
       ],
       "answer": 2,
-      "why": "People take more risk when the downside falls on others, and here it falls on road users."
+      "why": "Posting during the trip tells people that your home is empty."
     },
     {
-      "question": "An agent says the Motor Vehicles Amendment Bill 2026 means you must pay to update your papers now. What is the sound response?",
+      "question": "MG Road station closes earlier on New Year's Eve. What is the likely second-order effect?",
       "options": [
-        "Pay quickly to avoid a rush",
-        "Do not pay, because a Bill is not yet law",
-        "Pay half now",
-        "Send him your RC and licence to check"
+        "The crowd disappears",
+        "All trains stop running",
+        "Nearby stations get more crowded",
+        "Fewer people go out in the city"
+      ],
+      "answer": 2,
+      "why": "The people still need to get home, so the pressure moves to the nearest open stations."
+    },
+    {
+      "question": "What does a tender for a road project tell you?",
+      "options": [
+        "The road is open",
+        "The government is inviting bids to build it",
+        "All the land has been acquired",
+        "Construction is complete"
       ],
       "answer": 1,
-      "why": "A Bill creates no duty for you until it is passed and brought into force."
+      "why": "A tender is an early step. Here, land acquisition is still reported as a hurdle."
+    },
+    {
+      "question": "What should you check on a medicine bill before leaving the shop?",
+      "options": [
+        "The shop's logo",
+        "The date and batch number",
+        "The cashier's name",
+        "The colour of the paper"
+      ],
+      "answer": 1,
+      "why": "A bill with the right date and matching batch number links that strip to that purchase."
     }
   ]
 }
