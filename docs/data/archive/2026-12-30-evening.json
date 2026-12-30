@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-30",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-30T19:33:51+05:30",
+  "read_seconds": 95,
+  "weather": null,
+  "edge": {
+    "id": "fake-challan",
+    "category": "Money trap",
+    "title": "The fine that arrives as a link",
+    "anchor": "A private firm employee in Bengaluru received three traffic violation notices after his scooter was stolen, The Hindu reports today. A notice you did not expect can be real, which is why you look it up yourself instead of trusting or ignoring the message.",
+    "setup": "An SMS or WhatsApp message says a traffic challan is pending on your vehicle, with a small amount and a link or an app file to 'pay now before it doubles'. The vehicle number may be correct, the page looks official, and the deadline is tonight.",
+    "tell": "A fine that comes with a link, an app to install, and a deadline of hours.",
+    "move": [
+      "Do not tap the link or install any file sent in the message, even if the vehicle number is correct.",
+      "Check for challans yourself: type echallan.parivahan.gov.in into the browser, or use the traffic police's own app, and search by your vehicle number.",
+      "If you paid or entered card or UPI details, call your bank at once to block the card, then report on 1930 or cybercrime.gov.in."
+    ],
+    "why": "Vehicle numbers are visible to everyone, so a correct number proves nothing. The message borrows the authority of the traffic police and the fear of a growing penalty so you act before checking. A real fine can be looked up on the official site without any link from a stranger.",
+    "variants": "Same shape: 'FASTag KYC expired', 'electricity connection will be cut tonight', 'RC or licence suspended, click to update', any pending-dues message with an APK attached.",
+    "scenario": {
+      "question": "At 21:00 a WhatsApp message shows your correct vehicle number, a ₹500 challan and a link, and says the fine doubles at midnight. You did drive through that junction last week. What do you do?",
+      "choices": [
+        {
+          "text": "Pay through the link. The number is right and you were there.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Leave the link alone, type echallan.parivahan.gov.in yourself and search by your vehicle number.",
+          "verdict": "best"
+        },
+        {
+          "text": "Open the link only to see the photo, without paying.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Delete it and assume every challan message is fake.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "availability-heuristic",
+    "name": "The availability heuristic",
+    "one_line": "You judge how likely something is by how easily an example comes to mind.",
+    "detail": "Ease of recall is driven by how recent, vivid and emotionally charged an event was — not its frequency. News selects for exactly those properties, so consuming more news systematically distorts your risk sense rather than sharpening it. This is the single strongest argument for reading less news and understanding more structure.",
+    "elsewhere": [
+      "Fearing a kidnapping while texting at the wheel.",
+      "Overrating lottery odds after a winner is interviewed.",
+      "Believing an industry is collapsing because layoffs are covered and hiring isn't."
+    ],
+    "test": "Am I estimating this from data, or from how easily a story came to mind?",
+    "today": "Two killings lead today's Bengaluru headlines, and they are the stories you will remember. The Times of India's quieter report is that 153 people were killed on the city's highways in the first 10 months of 2026, roughly one every two days. If the news makes you more careful this week, spend that care on the road: the belt, the speed and who is driving tomorrow night."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Flyovers will be closed on New Year's Eve, over 20,000 police will be deployed across Bengaluru and the metro will run until 03:00, ANI reports. The Financial Express says there are route changes too.",
+      "so_what": "If you are out tomorrow night, plan the return by metro and save the last-train time for your own station tonight. If you must drive or take a cab, check which flyovers are shut before you set off."
+    },
+    {
+      "tag": "Prices",
+      "what": "Namma Metro fares may rise 10% in February 2027, Dynamite News reports.",
+      "so_what": "It is a possibility, not a notified fare. If you commute daily, add 10% to your monthly metro spend to see what it would cost you, and wait for the official announcement before changing plans."
+    },
+    {
+      "tag": "Your record",
+      "what": "A scooter owner got three traffic violation notices after the vehicle was stolen, The Hindu reports.",
+      "so_what": "If your vehicle is ever stolen, report it the same day and keep a copy of the complaint. It is your dated proof that someone else was riding when a notice arrives."
+    },
+    {
+      "tag": "Money",
+      "what": "The Karnataka High Court has upheld a man's conviction in a cheque-bounce case, The Times of India reports.",
+      "so_what": "A bounced cheque can become a criminal case, not only a bank charge. Before you hand over a post-dated or 'security' cheque, note its number, date and amount, and get its purpose in writing."
+    },
+    {
+      "tag": "Worth a visit",
+      "what": "The 24th Chitra Santhe is on Sunday, 3 January, with 1,500 artists, The Hindu reports. BLR Hubba is also returning for a fourth edition with 350 events, Deccan Herald reports.",
+      "so_what": "Keep Sunday free if you want to buy art directly from artists. For the Hubba, look up the schedule now and shortlist two or three events, since 350 is too many to choose from on the day."
+    }
+  ],
+  "carry_over": {
+    "id": "video-call-sextortion",
+    "prompt": "A new dating-app match rushes you onto a late-night video call and quickly turns it intimate. What is really going on?",
+    "answer": "A stranger who rushes you onto a video call and makes it intimate is recording you, not getting to know you."
+  },
+  "quiz": [
+    {
+      "question": "A challan message shows your correct vehicle number. What does that prove?",
+      "options": [
+        "The fine is genuine",
+        "The police sent it",
+        "Nothing, since anyone can see your number plate",
+        "You have already been charged"
+      ],
+      "answer": 2,
+      "why": "Vehicle numbers are visible to everyone, so a correct one is not evidence."
+    },
+    {
+      "question": "What is the safest way to check whether a fine is real?",
+      "options": [
+        "Type the official site address yourself and search",
+        "Call the number in the message",
+        "Open the link but do not pay",
+        "Install the attached app"
+      ],
+      "answer": 0,
+      "why": "A real fine can be looked up without using anything the message gave you."
+    },
+    {
+      "question": "Which of these uses the same trick as a fake challan?",
+      "options": [
+        "A shop offering a printed bill",
+        "A 'power cut tonight' message with a payment link",
+        "A bank statement at month end",
+        "A metro route change notice"
+      ],
+      "answer": 1,
+      "why": "It borrows authority and adds a deadline so that you act before checking."
+    },
+    {
+      "question": "After reading several crime stories you feel the city is suddenly unsafe. What should you ask first?",
+      "options": [
+        "Which story was the worst?",
+        "Who else feels the same?",
+        "Has the news covered it enough?",
+        "Am I using data, or what comes to mind easily?"
+      ],
+      "answer": 3,
+      "why": "Vivid, recent stories are easy to recall, which is not the same as being common."
+    },
+    {
+      "question": "Your scooter is stolen. What best protects you from later violation notices?",
+      "options": [
+        "Waiting to see if it turns up",
+        "A prompt complaint, with a copy kept",
+        "Ignoring any notices",
+        "Paying each one quietly"
+      ],
+      "answer": 1,
+      "why": "A dated complaint shows the vehicle was out of your hands before the violations."
+    }
+  ]
+}

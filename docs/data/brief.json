@@ -1,158 +1,146 @@
 {
   "date": "2026-12-30",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-30T07:32:43+05:30",
-  "read_seconds": 100,
-  "weather": {
-    "now_c": 19.7,
-    "condition": "Overcast",
-    "high_c": 29.0,
-    "low_c": 19.3,
-    "rain_chance_pct": 24,
-    "tip": "Overcast and 20°C now, reaching 29°C, with a 24% chance of rain. If Nandi Hills was your New Year sunrise plan, today is the last full day before Thursday afternoon's closure, though cloud may hide the view."
-  },
+  "generated_at": "2026-12-30T19:33:51+05:30",
+  "read_seconds": 95,
+  "weather": null,
   "edge": {
-    "id": "video-call-sextortion",
-    "category": "Safety trap",
-    "title": "The video call that is being recorded",
-    "setup": "A match on a dating app is friendly, attractive and quick to move the chat to WhatsApp. Within a day or two they suggest a video call late at night, and on the call they turn intimate fast and ask you to do the same. Minutes after it ends, a new number sends you a clip of yourself next to a list of your friends and family from social media, with a demand for money or it goes to all of them.",
-    "tell": "A stranger who rushes you onto a video call and makes it intimate is recording you, not getting to know you.",
+    "id": "fake-challan",
+    "category": "Money trap",
+    "title": "The fine that arrives as a link",
+    "anchor": "A private firm employee in Bengaluru received three traffic violation notices after his scooter was stolen, The Hindu reports today. A notice you did not expect can be real, which is why you look it up yourself instead of trusting or ignoring the message.",
+    "setup": "An SMS or WhatsApp message says a traffic challan is pending on your vehicle, with a small amount and a link or an app file to 'pay now before it doubles'. The vehicle number may be correct, the page looks official, and the deadline is tonight.",
+    "tell": "A fine that comes with a link, an app to install, and a deadline of hours.",
     "move": [
-      "Keep early video calls with new matches short and fully clothed, and decline any that turn sexual before you have met in person.",
-      "Keep your friend and follower lists private, since that list is what the threat is built on.",
-      "If a demand arrives, do not pay and do not negotiate; stop replying, but do not delete the chat.",
-      "Screenshot the profile, numbers, messages and any payment details, then report on 1930 or cybercrime.gov.in the same day and tell one person you trust."
+      "Do not tap the link or install any file sent in the message, even if the vehicle number is correct.",
+      "Check for challans yourself: type echallan.parivahan.gov.in into the browser, or use the traffic police's own app, and search by your vehicle number.",
+      "If you paid or entered card or UPI details, call your bank at once to block the card, then report on 1930 or cybercrime.gov.in."
     ],
-    "why": "The whole scheme runs on shame and speed: the footage takes seconds to capture, and the threat works only if you pay before you think. Paying buys nothing, because there is no way to check that a copy was deleted, and it proves you are someone who pays, so the demand usually comes back larger. The leverage disappears once the blackmailer sees you will not engage and the matter is already with the police.",
-    "variants": "Same shape: a 'wrong number' video call that shows a stranger undressing, a fake 'police officer' who calls afterwards about the video, a 'YouTube removal' agent who charges a fee to take a clip down.",
+    "why": "Vehicle numbers are visible to everyone, so a correct number proves nothing. The message borrows the authority of the traffic police and the fear of a growing penalty so you act before checking. A real fine can be looked up on the official site without any link from a stranger.",
+    "variants": "Same shape: 'FASTag KYC expired', 'electricity connection will be cut tonight', 'RC or licence suspended, click to update', any pending-dues message with an APK attached.",
     "scenario": {
-      "question": "You matched with someone three days ago. At 23:30 they video call, undress and urge you to join in, saying you are the only one being shy. Nothing has been demanded yet. What do you do?",
+      "question": "At 21:00 a WhatsApp message shows your correct vehicle number, a ₹500 challan and a link, and says the fine doubles at midnight. You did drive through that junction last week. What do you do?",
       "choices": [
         {
-          "text": "Join in, but keep your face out of the frame.",
-          "verdict": "risky"
-        },
-        {
-          "text": "Join in. They have shown themselves first, so they have as much to lose.",
+          "text": "Pay through the link. The number is right and you were there.",
           "verdict": "trap"
         },
         {
-          "text": "End the call, screenshot the profile, block and report it, and do not pay if a demand follows.",
+          "text": "Leave the link alone, type echallan.parivahan.gov.in yourself and search by your vehicle number.",
           "verdict": "best"
         },
         {
-          "text": "Stay on to be polite and ask them to slow down.",
+          "text": "Open the link only to see the photo, without paying.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Delete it and assume every challan message is fake.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "peak-load",
-    "name": "Peak load",
-    "one_line": "A shared system is sized for its busiest hour, so moving demand off the peak is often cheaper than adding capacity.",
-    "detail": "Roads, power grids, metro trains and servers are not overwhelmed by the daily total; they are overwhelmed by everyone arriving in the same short window. Capacity built for that window sits idle the rest of the day. Spreading the same demand across more hours frees up room without building anything, which is why staggered timings, off-peak pricing and flexible slots keep reappearing as fixes.",
+    "id": "availability-heuristic",
+    "name": "The availability heuristic",
+    "one_line": "You judge how likely something is by how easily an example comes to mind.",
+    "detail": "Ease of recall is driven by how recent, vivid and emotionally charged an event was — not its frequency. News selects for exactly those properties, so consuming more news systematically distorts your risk sense rather than sharpening it. This is the single strongest argument for reading less news and understanding more structure.",
     "elsewhere": [
-      "Electricity tariffs that cost more in the evening than at night.",
-      "Airfares and hotel rates that jump on long weekends.",
-      "A bank branch that is empty at 15:00 and full at 10:30."
+      "Fearing a kidnapping while texting at the wheel.",
+      "Overrating lottery odds after a winner is interviewed.",
+      "Believing an industry is collapsing because layoffs are covered and hiring isn't."
     ],
-    "test": "Is the problem the total, or everyone wanting it at the same time? If it is the timing, ask who could move.",
-    "today": "Nandi Hills will shut to visitors from Thursday afternoon to avoid the New Year rush, The Times of India reports, while The Hindu says the metro will run into the early hours with M.G. Road station closed. The hill and the station cope on most days; the trouble is everyone wanting them in the same few hours. The part you control is your timing: leave well before or well after midnight, or go to the hill on another day."
+    "test": "Am I estimating this from data, or from how easily a story came to mind?",
+    "today": "Two killings lead today's Bengaluru headlines, and they are the stories you will remember. The Times of India's quieter report is that 153 people were killed on the city's highways in the first 10 months of 2026, roughly one every two days. If the news makes you more careful this week, spend that care on the road: the belt, the speed and who is driving tomorrow night."
   },
   "moved": [
     {
       "tag": "Commute",
-      "what": "BMTC will run special late-night buses on New Year's Eve, NewsBytes reports. Metro trains will run past midnight on all four lines, and M.G. Road station closes at 22:00, Deccan Chronicle and Vartha Bharati report.",
-      "so_what": "If you are celebrating around M.G. Road tomorrow night, do not plan to board there after 22:00. Pick another station and a bus as backup before you leave home."
-    },
-    {
-      "tag": "Plans",
-      "what": "Nandi Hills will be shut to visitors from Thursday afternoon to avoid the New Year rush, The Times of India reports.",
-      "so_what": "Drop it as a New Year's Eve or first-sunrise plan. Confirm the reopening time before driving out, and if you have a booking there, call today."
-    },
-    {
-      "tag": "Safety",
-      "what": "Bengaluru's signal-jumping violations are at a five-year high, The Hindu reports. The Times of India says 153 people were killed on the city's highways in the first 10 months of 2026.",
-      "so_what": "A green light does not mean the crossing is clear. Look both ways and wait a beat before moving off, on foot or on wheels, especially late tomorrow night."
-    },
-    {
-      "tag": "Your rights",
-      "what": "The Karnataka High Court upheld ₹23.23 lakh in accident compensation for two married sisters who lived apart from their husbands and were supported by their brother, The Times of India reports. It held that they qualify as dependants.",
-      "so_what": "Marriage alone may not rule someone out of a claim. If a relative supports you or you support one, bank transfers and shared bills are the kind of record worth keeping."
-    },
-    {
-      "tag": "Your record",
-      "what": "Polls to Bengaluru's five city corporations will use ballot papers, not EVMs, ThePrint and Deccan Herald report.",
-      "so_what": "The voting method changes, but you still need to be on the roll. Check your name and address now, while there is time to fix a mistake."
+      "what": "Flyovers will be closed on New Year's Eve, over 20,000 police will be deployed across Bengaluru and the metro will run until 03:00, ANI reports. The Financial Express says there are route changes too.",
+      "so_what": "If you are out tomorrow night, plan the return by metro and save the last-train time for your own station tonight. If you must drive or take a cab, check which flyovers are shut before you set off."
     },
     {
       "tag": "Prices",
-      "what": "A quarry owners' strike is continuing, and the Karnataka government is unlikely to review the one-time settlement of royalty dues, The Times of India reports.",
-      "so_what": "If you are building or renovating, ask your contractor today whether stone and aggregate supplies are affected. Get any price or date change in writing before paying the next instalment."
+      "what": "Namma Metro fares may rise 10% in February 2027, Dynamite News reports.",
+      "so_what": "It is a possibility, not a notified fare. If you commute daily, add 10% to your monthly metro spend to see what it would cost you, and wait for the official announcement before changing plans."
+    },
+    {
+      "tag": "Your record",
+      "what": "A scooter owner got three traffic violation notices after the vehicle was stolen, The Hindu reports.",
+      "so_what": "If your vehicle is ever stolen, report it the same day and keep a copy of the complaint. It is your dated proof that someone else was riding when a notice arrives."
+    },
+    {
+      "tag": "Money",
+      "what": "The Karnataka High Court has upheld a man's conviction in a cheque-bounce case, The Times of India reports.",
+      "so_what": "A bounced cheque can become a criminal case, not only a bank charge. Before you hand over a post-dated or 'security' cheque, note its number, date and amount, and get its purpose in writing."
+    },
+    {
+      "tag": "Worth a visit",
+      "what": "The 24th Chitra Santhe is on Sunday, 3 January, with 1,500 artists, The Hindu reports. BLR Hubba is also returning for a fourth edition with 350 events, Deccan Herald reports.",
+      "so_what": "Keep Sunday free if you want to buy art directly from artists. For the Hubba, look up the schedule now and shortlist two or three events, since 350 is too many to choose from on the day."
     }
   ],
   "carry_over": {
-    "id": "reserved-seat-fixer",
-    "prompt": "A well-connected acquaintance offers a management-quota medical seat if you pay an advance this week. What is the warning sign?",
-    "answer": "You are paying a person, not the institution, for a place that is supposed to be allotted by a process."
+    "id": "video-call-sextortion",
+    "prompt": "A new dating-app match rushes you onto a late-night video call and quickly turns it intimate. What is really going on?",
+    "answer": "A stranger who rushes you onto a video call and makes it intimate is recording you, not getting to know you."
   },
   "quiz": [
     {
-      "question": "A new match rushes you onto a video call and turns it intimate. What should you assume?",
+      "question": "A challan message shows your correct vehicle number. What does that prove?",
       "options": [
-        "They are recording you",
-        "They are serious about you",
-        "The app has verified them",
-        "They are only lonely"
-      ],
-      "answer": 0,
-      "why": "Speed plus intimacy from a stranger is how the footage is collected."
-    },
-    {
-      "question": "A blackmailer promises to delete a clip if you pay once. Why is paying a poor bet?",
-      "options": [
-        "The payment may take too long",
-        "The bank will always refund it",
-        "You cannot check that it was deleted",
-        "It makes the clip public"
+        "The fine is genuine",
+        "The police sent it",
+        "Nothing, since anyone can see your number plate",
+        "You have already been charged"
       ],
       "answer": 2,
-      "why": "Paying buys a promise you cannot verify, and marks you as someone who pays."
+      "why": "Vehicle numbers are visible to everyone, so a correct one is not evidence."
     },
     {
-      "question": "What overwhelms a peak-load system?",
+      "question": "What is the safest way to check whether a fine is real?",
       "options": [
-        "The yearly total",
-        "Everyone arriving in the same window",
-        "Too many quiet hours",
-        "Low prices alone"
+        "Type the official site address yourself and search",
+        "Call the number in the message",
+        "Open the link but do not pay",
+        "Install the attached app"
+      ],
+      "answer": 0,
+      "why": "A real fine can be looked up without using anything the message gave you."
+    },
+    {
+      "question": "Which of these uses the same trick as a fake challan?",
+      "options": [
+        "A shop offering a printed bill",
+        "A 'power cut tonight' message with a payment link",
+        "A bank statement at month end",
+        "A metro route change notice"
       ],
       "answer": 1,
-      "why": "Capacity is tested by the busiest hour, so shifting your timing helps."
+      "why": "It borrows authority and adds a deadline so that you act before checking."
     },
     {
-      "question": "You are near M.G. Road at 23:00 on New Year's Eve. What is the sensible way home by metro?",
+      "question": "After reading several crime stories you feel the city is suddenly unsafe. What should you ask first?",
       "options": [
-        "Wait at M.G. Road station",
-        "Assume all metro service has ended",
-        "Wait for the first morning train",
-        "Use another station that is open"
+        "Which story was the worst?",
+        "Who else feels the same?",
+        "Has the news covered it enough?",
+        "Am I using data, or what comes to mind easily?"
       ],
       "answer": 3,
-      "why": "M.G. Road station closes at 22:00, but trains run past midnight."
+      "why": "Vivid, recent stories are easy to recall, which is not the same as being common."
     },
     {
-      "question": "Your contractor says a strike has raised the cost of stone. What should you do first?",
+      "question": "Your scooter is stolen. What best protects you from later violation notices?",
       "options": [
-        "Pay the next instalment quickly",
-        "Get the revised price and date in writing",
-        "Cancel the whole project",
-        "Agree over the phone"
+        "Waiting to see if it turns up",
+        "A prompt complaint, with a copy kept",
+        "Ignoring any notices",
+        "Paying each one quietly"
       ],
       "answer": 1,
-      "why": "A written change can be checked and compared; a spoken one is hard to dispute later."
+      "why": "A dated complaint shows the vehicle was out of your hands before the violations."
     }
   ]
 }
