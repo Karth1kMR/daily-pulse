@@ -1,153 +1,146 @@
 {
   "date": "2026-12-31",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2026-12-31T07:32:41+05:30",
+  "generated_at": "2026-12-31T19:33:49+05:30",
   "read_seconds": 95,
-  "weather": {
-    "now_c": 19.3,
-    "condition": "Overcast",
-    "high_c": 29.4,
-    "low_c": 18.3,
-    "rain_chance_pct": 0,
-    "tip": "Overcast and 19°C now, reaching 29°C, with no rain forecast. The low is about 18°C, so take a light layer if you are out tonight: the M.G. Road curbs may mean a longer walk to your ride."
-  },
+  "weather": null,
   "edge": {
-    "id": "auto-refusal",
+    "id": "lost-item-ransom",
     "category": "Street tactic",
-    "title": "Meter politics at the junction",
-    "setup": "It is past midnight on New Year's Eve and you have just left the M.G. Road area. The only auto in sight refuses the meter and quotes a flat fare, double. You are tired, there is no other auto, and he knows both. This is not fraud. It is a negotiation where he currently holds every card.",
-    "tell": "If you're arguing about the price, you've already accepted that he's the only option.",
+    "title": "The phone held for ransom",
+    "anchor": "A Bengaluru tyre dealer refused to release a customer's replacement tyres until he paid in full, and he paid ₹2,791 extra. The consumer commission has ordered a refund with 8% interest, ₹3,000 compensation and ₹2,000 costs, The Times of India reports today.",
+    "setup": "It is late on New Year's Eve. You step out of a cab or auto and realise your phone is still on the back seat. You call it from a friend's phone; the driver answers, agrees to return it, then names a price: 'petrol, time, risk', ₹3,000 or more, cash, now.",
+    "tell": "Someone returning your property who sets the price after you have shown you are desperate.",
     "move": [
-      "Change where you stand. Walk 100m to the main road; scarcity was the only leverage he had.",
-      "Open an app and let him watch. The visible alternative resets the price more reliably than argument.",
-      "If you need the formal route: the refusal, auto number and location go to the Bengaluru Traffic Police app or 080-22868550. Mentioning you're noting the number often ends the matter.",
-      "Never start with anger. Start with the alternative — anger is a worse tool than a visible option."
+      "Stay calm and do not agree a figure; the driver's leverage is your panic, so do not show it.",
+      "Report the lost item through the ride app's support first and note the trip details, so the booking itself is the record.",
+      "If the demand stands, call 112 or go to the nearest police station with the trip details; do not hand over cash for something that is yours."
     ],
-    "why": "Price is set by alternatives, not by fairness. Every effective move here manufactures an alternative — distance, an app, a complaint channel — rather than appealing to rules. This is the whole of negotiation in miniature.",
-    "variants": "Same shape: surge pricing you can wait out, 'last room available' at a hotel desk, the mechanic who found three more problems.",
+    "why": "The holder has a monopoly on one object that is worth far more to you than to them, so any price below 'give up' feels reasonable. Framing it as a favour makes refusing feel rude. Bringing a third party with a record of the trip, the app or the police, removes the monopoly and the pressure together.",
+    "variants": "Same shape: a 'finder' of a lost wallet asking for a reward first, a towing or parking man holding your vehicle until you pay an unofficial fee, a repair shop holding your device until an inflated bill is paid.",
     "scenario": {
-      "question": "It is 00:40 and the one auto outside the curbed area wants double, no meter. Buses and the metro are running late tonight, and your phone has charge. What do you do?",
+      "question": "It is 01:15 and the driver who has your phone wants ₹3,000 in cash before he turns back. You booked the ride through an app. What do you do?",
       "choices": [
         {
-          "text": "Argue that the meter is compulsory until he gives in.",
-          "verdict": "risky"
-        },
-        {
-          "text": "Get in and settle the fare when you arrive.",
+          "text": "Tell him the phone has everything on it and you will pay whatever he asks.",
           "verdict": "trap"
         },
         {
-          "text": "Walk with your group to a busier main road, open an app and check the bus or metro before naming a price.",
-          "verdict": "best"
+          "text": "Threaten him until he agrees to bring it back.",
+          "verdict": "risky"
         },
         {
-          "text": "Agree to double at once, before he asks for more.",
+          "text": "Wait until morning and hope he calms down.",
           "verdict": "risky"
+        },
+        {
+          "text": "Agree no figure, report it through the ride app with the trip details, and call 112 if he still insists on cash.",
+          "verdict": "best"
         }
       ]
     }
   },
   "lens": {
-    "id": "fungibility",
-    "name": "Money is fungible",
-    "one_line": "Money labelled for one purpose can be spent on another, so a ring-fenced fund is only as safe as the next shortfall.",
-    "detail": "A rupee in the 'next phase' column buys the same concrete as a rupee in the 'this phase' column. Labels on money are statements of intent, not walls, so when one project overruns, the easiest fix is to borrow from whatever has not started yet. The cost does not disappear; it moves to the later project, which now starts later or needs fresh money nobody has found. The habit is simple: whenever you hear funds were 'diverted' or 'reallocated', ask what they were meant to build, and when that now happens.",
+    "id": "chestertons-fence",
+    "name": "Chesterton's fence",
+    "one_line": "Before removing something that looks pointless, find out why it was put there.",
+    "detail": "A rule, a process or a fence in a field that serves no visible purpose may be solving a problem you can't see precisely because it's being solved. The discipline isn't conservatism — it's the requirement to understand the original reason first, after which you may well still remove it, but now knowing the cost.",
     "elsewhere": [
-      "A household emergency fund that quietly pays for a phone upgrade.",
-      "A cess collected for one purpose that sits in the general pool.",
-      "A company protecting this year's profit by cutting next year's maintenance."
+      "A weird approval step that quietly prevents a rare, expensive error.",
+      "Legacy code nobody dares delete, for reasons occasionally excellent.",
+      "A family practice that looks superstitious and encodes something practical."
     ],
-    "test": "If this money moved here, what was it going to do there — and who is now waiting?",
-    "today": "The Centre has released about ₹3,200 crore in drought relief to Karnataka, The Times of India reports. Deputy chief minister Parameshwara calls it inadequate and alleges that part of the sanctioned amount was adjusted against the state's disaster response fund (SDRF) allocation. Whoever is right, the number to look for is how much is new money, not how large the announcement is."
+    "test": "Do I understand why this exists? If not, I'm not yet qualified to remove it.",
+    "today": "Bengaluru is set to drop electronic voting machines after 26 years and return to ballot papers, printed in Kannada and English, for the 2027 Greater Bengaluru Authority (GBA) elections, The Times of India reports. Whatever your view of the machines, the useful question is what problem they were brought in to solve, and what will handle that problem now. The same question applies in reverse to anyone who wants the machines back."
   },
   "moved": [
     {
       "tag": "Commute",
-      "what": "Traffic curbs apply around M.G. Road and Brigade Road from 20:00 to 02:00 tonight, The Bengaluru Live reports. Metro hours are extended, The Indian Express says, and BMTC is running special New Year buses, according to The Hindu.",
-      "so_what": "Even if you are not celebrating, route around M.G. Road after 20:00. If you are, fix your way home before you leave: pick a metro station or bus stop outside the curbed area and save its last departure."
+      "what": "All flyovers shut from 23:00 tonight, News18 reports. The metro runs until 03:00, but trains will not stop at M.G. Road after 22:00, according to The Bengaluru Live.",
+      "so_what": "Do not plan to board at M.G. Road after 22:00. Choose another station now, check its last train, and allow extra time for any cab after 23:00 because it will be using surface roads."
     },
     {
-      "tag": "Entitlements",
-      "what": "Senior citizens and widows in Bengaluru have gone months without their social security pensions, The Hindu reports.",
-      "so_what": "If a parent, neighbour or someone who works in your home depends on one, help them check the last credit in their passbook today. Note which months are missing, so that any complaint is specific."
+      "tag": "Your record",
+      "what": "Bengaluru police have warned against filming women and children without their consent on New Year's Eve, The News Minute reports.",
+      "so_what": "Keep strangers out of your clips, and ask before you film or post anyone. If someone is filming you, move towards the nearest police personnel and point the person out."
+    },
+    {
+      "tag": "Medical bills",
+      "what": "India Today reports on hospitals selling paracetamol that costs ₹17 for ₹800, and calls the practice an open secret.",
+      "so_what": "If someone in the family is admitted, ask for an itemised pharmacy bill as you go, not at discharge. Compare each medicine with the MRP on its strip, and ask in writing about anything that does not match."
     },
     {
       "tag": "Money",
-      "what": "Japan's Sumitomo Mitsui is to take control of Yes Bank, The Wall Street Journal reports.",
-      "so_what": "If you bank there, the headline alone gives you nothing to do. Treat any message asking you to 'update KYC' or 'migrate your account' because of the takeover as suspect, and check inside the bank's own app."
+      "what": "Indian shares rose in the year's last session but still recorded their first annual loss since 2015, Reuters reports.",
+      "so_what": "A red figure on your fund statement this year is not, by itself, a sign that you chose badly. Compare each fund with its own benchmark before you stop an SIP or switch."
     },
     {
-      "tag": "Health",
-      "what": "Kyasanur Forest Disease has claimed its first life this season in Karnataka, and the vaccine rollout timeline remains uncertain, The Times of India reports.",
-      "so_what": "It spreads mainly through tick bites in forest areas. If you have a Malnad or Western Ghats trek planned, cover your arms and legs, check for ticks afterwards, and tell a doctor about the trip if you get a fever."
-    },
-    {
-      "tag": "Worth booking",
-      "what": "The 18th Bengaluru International Film Festival runs from 28 January to 5 February, Deccan Herald reports. The Times of India says it will screen 200 films from 70 countries.",
-      "so_what": "Block an evening or two now and watch for the pass announcement. The Bengaluru Live says screenings will be in malls across all five corporations, so look for a venue near you first."
+      "tag": "Worth a visit",
+      "what": "The Bengaluru Book Fair has opened in Basavanagudi, The Bengaluru Live reports. A three-day puppet festival is also coming up in the city, according to Deccan Herald.",
+      "so_what": "Both are easy, quieter plans for the days after tonight, especially with children. Check the dates and timings before you go, since the headlines do not give them."
     }
   ],
   "carry_over": {
-    "id": "fake-challan",
-    "prompt": "A message shows your correct vehicle number, a small pending challan and a link to pay before it doubles tonight. What gives it away?",
-    "answer": "A fine that comes with a link, an app to install, and a deadline of hours."
+    "id": "auto-refusal",
+    "prompt": "It is past midnight, and the only auto in sight refuses the meter and quotes double. What have you already conceded if you start haggling?",
+    "answer": "If you're arguing about the price, you've already accepted that he's the only option."
   },
   "quiz": [
     {
-      "question": "What gives the only auto at the stand its power over the fare?",
+      "question": "What gives the driver holding your phone his power over the price?",
       "options": [
-        "The time of night",
-        "The rules on meters",
-        "Your lack of a visible alternative",
-        "The driver's experience"
-      ],
-      "answer": 2,
-      "why": "Price is set by alternatives, not by fairness."
-    },
-    {
-      "question": "Which first move weakens a double-fare quote most reliably?",
-      "options": [
-        "Showing that you have another option",
-        "Raising your voice",
-        "Quoting the official fare",
-        "Offering a tip"
-      ],
-      "answer": 0,
-      "why": "A visible alternative resets the price more reliably than argument."
-    },
-    {
-      "question": "Which of these is the same situation as the lone auto?",
-      "options": [
-        "A fixed-price restaurant menu",
-        "A monthly metro pass",
-        "A printed MRP",
-        "'Last room available' at a hotel desk"
-      ],
-      "answer": 3,
-      "why": "The seller gains from your belief that there is nowhere else to go."
-    },
-    {
-      "question": "A government announces a large relief amount. Which question tells you the most?",
-      "options": [
-        "Who announced it?",
-        "How much is new money, and how much was already due?",
-        "How large is it compared with last year?",
-        "Which department will spend it?"
+        "The cost of his petrol",
+        "Your visible desperation",
+        "The late hour",
+        "The value of the ride"
       ],
       "answer": 1,
-      "why": "Money is fungible, so a big total can include sums moved from another column."
+      "why": "The object is worth far more to you than to him, and showing panic tells him so."
     },
     {
-      "question": "A message says your bank has a new owner and you must update your KYC through a link. What is the sound response?",
+      "question": "What should you do first when he names a figure?",
       "options": [
-        "Tap the link, since the takeover is in the news",
-        "Reply asking for proof",
-        "Open the bank's own app and check there",
-        "Forward it to family as a warning to update"
+        "Offer half",
+        "Ask for his UPI ID",
+        "Tell him how much you need the phone",
+        "Agree nothing, and report it through the ride app"
+      ],
+      "answer": 3,
+      "why": "The app's trip record brings in a third party, which breaks his monopoly."
+    },
+    {
+      "question": "Which of these has the same shape as the phone held for ransom?",
+      "options": [
+        "A repair shop keeping your device until you pay an inflated bill",
+        "A shop that charges the printed MRP",
+        "A cab fare shown before you book",
+        "A library fine for a late book"
+      ],
+      "answer": 0,
+      "why": "Someone holds your property and sets the price after you need it back."
+    },
+    {
+      "question": "Your new manager wants to scrap an approval step that looks pointless. What is the best first question?",
+      "options": [
+        "Who likes this step?",
+        "How soon can we remove it?",
+        "What problem was it put there to solve?",
+        "Do other teams have it?"
       ],
       "answer": 2,
-      "why": "A true event can carry a false message. Check through a channel you opened yourself."
+      "why": "Chesterton's fence: understand the original reason first. You may still remove it, but you will know the cost."
+    },
+    {
+      "question": "The market has had a losing year and your fund is down. Which comparison tells you most?",
+      "options": [
+        "Your fund against its own benchmark",
+        "Your fund against a friend's best stock",
+        "This month against last month",
+        "Your fund against a fixed deposit"
+      ],
+      "answer": 0,
+      "why": "In a falling market most funds fall. The benchmark shows whether yours did worse than it should have."
     }
   ]
 }
