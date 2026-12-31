@@ -1,146 +1,153 @@
 {
-  "date": "2026-12-30",
-  "edition": "evening",
+  "date": "2026-12-31",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-30T19:33:51+05:30",
+  "generated_at": "2026-12-31T07:32:41+05:30",
   "read_seconds": 95,
-  "weather": null,
+  "weather": {
+    "now_c": 19.3,
+    "condition": "Overcast",
+    "high_c": 29.4,
+    "low_c": 18.3,
+    "rain_chance_pct": 0,
+    "tip": "Overcast and 19°C now, reaching 29°C, with no rain forecast. The low is about 18°C, so take a light layer if you are out tonight: the M.G. Road curbs may mean a longer walk to your ride."
+  },
   "edge": {
-    "id": "fake-challan",
-    "category": "Money trap",
-    "title": "The fine that arrives as a link",
-    "anchor": "A private firm employee in Bengaluru received three traffic violation notices after his scooter was stolen, The Hindu reports today. A notice you did not expect can be real, which is why you look it up yourself instead of trusting or ignoring the message.",
-    "setup": "An SMS or WhatsApp message says a traffic challan is pending on your vehicle, with a small amount and a link or an app file to 'pay now before it doubles'. The vehicle number may be correct, the page looks official, and the deadline is tonight.",
-    "tell": "A fine that comes with a link, an app to install, and a deadline of hours.",
+    "id": "auto-refusal",
+    "category": "Street tactic",
+    "title": "Meter politics at the junction",
+    "setup": "It is past midnight on New Year's Eve and you have just left the M.G. Road area. The only auto in sight refuses the meter and quotes a flat fare, double. You are tired, there is no other auto, and he knows both. This is not fraud. It is a negotiation where he currently holds every card.",
+    "tell": "If you're arguing about the price, you've already accepted that he's the only option.",
     "move": [
-      "Do not tap the link or install any file sent in the message, even if the vehicle number is correct.",
-      "Check for challans yourself: type echallan.parivahan.gov.in into the browser, or use the traffic police's own app, and search by your vehicle number.",
-      "If you paid or entered card or UPI details, call your bank at once to block the card, then report on 1930 or cybercrime.gov.in."
+      "Change where you stand. Walk 100m to the main road; scarcity was the only leverage he had.",
+      "Open an app and let him watch. The visible alternative resets the price more reliably than argument.",
+      "If you need the formal route: the refusal, auto number and location go to the Bengaluru Traffic Police app or 080-22868550. Mentioning you're noting the number often ends the matter.",
+      "Never start with anger. Start with the alternative — anger is a worse tool than a visible option."
     ],
-    "why": "Vehicle numbers are visible to everyone, so a correct number proves nothing. The message borrows the authority of the traffic police and the fear of a growing penalty so you act before checking. A real fine can be looked up on the official site without any link from a stranger.",
-    "variants": "Same shape: 'FASTag KYC expired', 'electricity connection will be cut tonight', 'RC or licence suspended, click to update', any pending-dues message with an APK attached.",
+    "why": "Price is set by alternatives, not by fairness. Every effective move here manufactures an alternative — distance, an app, a complaint channel — rather than appealing to rules. This is the whole of negotiation in miniature.",
+    "variants": "Same shape: surge pricing you can wait out, 'last room available' at a hotel desk, the mechanic who found three more problems.",
     "scenario": {
-      "question": "At 21:00 a WhatsApp message shows your correct vehicle number, a ₹500 challan and a link, and says the fine doubles at midnight. You did drive through that junction last week. What do you do?",
+      "question": "It is 00:40 and the one auto outside the curbed area wants double, no meter. Buses and the metro are running late tonight, and your phone has charge. What do you do?",
       "choices": [
         {
-          "text": "Pay through the link. The number is right and you were there.",
-          "verdict": "trap"
-        },
-        {
-          "text": "Leave the link alone, type echallan.parivahan.gov.in yourself and search by your vehicle number.",
-          "verdict": "best"
-        },
-        {
-          "text": "Open the link only to see the photo, without paying.",
+          "text": "Argue that the meter is compulsory until he gives in.",
           "verdict": "risky"
         },
         {
-          "text": "Delete it and assume every challan message is fake.",
+          "text": "Get in and settle the fare when you arrive.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Walk with your group to a busier main road, open an app and check the bus or metro before naming a price.",
+          "verdict": "best"
+        },
+        {
+          "text": "Agree to double at once, before he asks for more.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "availability-heuristic",
-    "name": "The availability heuristic",
-    "one_line": "You judge how likely something is by how easily an example comes to mind.",
-    "detail": "Ease of recall is driven by how recent, vivid and emotionally charged an event was — not its frequency. News selects for exactly those properties, so consuming more news systematically distorts your risk sense rather than sharpening it. This is the single strongest argument for reading less news and understanding more structure.",
+    "id": "fungibility",
+    "name": "Money is fungible",
+    "one_line": "Money labelled for one purpose can be spent on another, so a ring-fenced fund is only as safe as the next shortfall.",
+    "detail": "A rupee in the 'next phase' column buys the same concrete as a rupee in the 'this phase' column. Labels on money are statements of intent, not walls, so when one project overruns, the easiest fix is to borrow from whatever has not started yet. The cost does not disappear; it moves to the later project, which now starts later or needs fresh money nobody has found. The habit is simple: whenever you hear funds were 'diverted' or 'reallocated', ask what they were meant to build, and when that now happens.",
     "elsewhere": [
-      "Fearing a kidnapping while texting at the wheel.",
-      "Overrating lottery odds after a winner is interviewed.",
-      "Believing an industry is collapsing because layoffs are covered and hiring isn't."
+      "A household emergency fund that quietly pays for a phone upgrade.",
+      "A cess collected for one purpose that sits in the general pool.",
+      "A company protecting this year's profit by cutting next year's maintenance."
     ],
-    "test": "Am I estimating this from data, or from how easily a story came to mind?",
-    "today": "Two killings lead today's Bengaluru headlines, and they are the stories you will remember. The Times of India's quieter report is that 153 people were killed on the city's highways in the first 10 months of 2026, roughly one every two days. If the news makes you more careful this week, spend that care on the road: the belt, the speed and who is driving tomorrow night."
+    "test": "If this money moved here, what was it going to do there — and who is now waiting?",
+    "today": "The Centre has released about ₹3,200 crore in drought relief to Karnataka, The Times of India reports. Deputy chief minister Parameshwara calls it inadequate and alleges that part of the sanctioned amount was adjusted against the state's disaster response fund (SDRF) allocation. Whoever is right, the number to look for is how much is new money, not how large the announcement is."
   },
   "moved": [
     {
       "tag": "Commute",
-      "what": "Flyovers will be closed on New Year's Eve, over 20,000 police will be deployed across Bengaluru and the metro will run until 03:00, ANI reports. The Financial Express says there are route changes too.",
-      "so_what": "If you are out tomorrow night, plan the return by metro and save the last-train time for your own station tonight. If you must drive or take a cab, check which flyovers are shut before you set off."
+      "what": "Traffic curbs apply around M.G. Road and Brigade Road from 20:00 to 02:00 tonight, The Bengaluru Live reports. Metro hours are extended, The Indian Express says, and BMTC is running special New Year buses, according to The Hindu.",
+      "so_what": "Even if you are not celebrating, route around M.G. Road after 20:00. If you are, fix your way home before you leave: pick a metro station or bus stop outside the curbed area and save its last departure."
     },
     {
-      "tag": "Prices",
-      "what": "Namma Metro fares may rise 10% in February 2027, Dynamite News reports.",
-      "so_what": "It is a possibility, not a notified fare. If you commute daily, add 10% to your monthly metro spend to see what it would cost you, and wait for the official announcement before changing plans."
-    },
-    {
-      "tag": "Your record",
-      "what": "A scooter owner got three traffic violation notices after the vehicle was stolen, The Hindu reports.",
-      "so_what": "If your vehicle is ever stolen, report it the same day and keep a copy of the complaint. It is your dated proof that someone else was riding when a notice arrives."
+      "tag": "Entitlements",
+      "what": "Senior citizens and widows in Bengaluru have gone months without their social security pensions, The Hindu reports.",
+      "so_what": "If a parent, neighbour or someone who works in your home depends on one, help them check the last credit in their passbook today. Note which months are missing, so that any complaint is specific."
     },
     {
       "tag": "Money",
-      "what": "The Karnataka High Court has upheld a man's conviction in a cheque-bounce case, The Times of India reports.",
-      "so_what": "A bounced cheque can become a criminal case, not only a bank charge. Before you hand over a post-dated or 'security' cheque, note its number, date and amount, and get its purpose in writing."
+      "what": "Japan's Sumitomo Mitsui is to take control of Yes Bank, The Wall Street Journal reports.",
+      "so_what": "If you bank there, the headline alone gives you nothing to do. Treat any message asking you to 'update KYC' or 'migrate your account' because of the takeover as suspect, and check inside the bank's own app."
     },
     {
-      "tag": "Worth a visit",
-      "what": "The 24th Chitra Santhe is on Sunday, 3 January, with 1,500 artists, The Hindu reports. BLR Hubba is also returning for a fourth edition with 350 events, Deccan Herald reports.",
-      "so_what": "Keep Sunday free if you want to buy art directly from artists. For the Hubba, look up the schedule now and shortlist two or three events, since 350 is too many to choose from on the day."
+      "tag": "Health",
+      "what": "Kyasanur Forest Disease has claimed its first life this season in Karnataka, and the vaccine rollout timeline remains uncertain, The Times of India reports.",
+      "so_what": "It spreads mainly through tick bites in forest areas. If you have a Malnad or Western Ghats trek planned, cover your arms and legs, check for ticks afterwards, and tell a doctor about the trip if you get a fever."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "The 18th Bengaluru International Film Festival runs from 28 January to 5 February, Deccan Herald reports. The Times of India says it will screen 200 films from 70 countries.",
+      "so_what": "Block an evening or two now and watch for the pass announcement. The Bengaluru Live says screenings will be in malls across all five corporations, so look for a venue near you first."
     }
   ],
   "carry_over": {
-    "id": "video-call-sextortion",
-    "prompt": "A new dating-app match rushes you onto a late-night video call and quickly turns it intimate. What is really going on?",
-    "answer": "A stranger who rushes you onto a video call and makes it intimate is recording you, not getting to know you."
+    "id": "fake-challan",
+    "prompt": "A message shows your correct vehicle number, a small pending challan and a link to pay before it doubles tonight. What gives it away?",
+    "answer": "A fine that comes with a link, an app to install, and a deadline of hours."
   },
   "quiz": [
     {
-      "question": "A challan message shows your correct vehicle number. What does that prove?",
+      "question": "What gives the only auto at the stand its power over the fare?",
       "options": [
-        "The fine is genuine",
-        "The police sent it",
-        "Nothing, since anyone can see your number plate",
-        "You have already been charged"
+        "The time of night",
+        "The rules on meters",
+        "Your lack of a visible alternative",
+        "The driver's experience"
       ],
       "answer": 2,
-      "why": "Vehicle numbers are visible to everyone, so a correct one is not evidence."
+      "why": "Price is set by alternatives, not by fairness."
     },
     {
-      "question": "What is the safest way to check whether a fine is real?",
+      "question": "Which first move weakens a double-fare quote most reliably?",
       "options": [
-        "Type the official site address yourself and search",
-        "Call the number in the message",
-        "Open the link but do not pay",
-        "Install the attached app"
+        "Showing that you have another option",
+        "Raising your voice",
+        "Quoting the official fare",
+        "Offering a tip"
       ],
       "answer": 0,
-      "why": "A real fine can be looked up without using anything the message gave you."
+      "why": "A visible alternative resets the price more reliably than argument."
     },
     {
-      "question": "Which of these uses the same trick as a fake challan?",
+      "question": "Which of these is the same situation as the lone auto?",
       "options": [
-        "A shop offering a printed bill",
-        "A 'power cut tonight' message with a payment link",
-        "A bank statement at month end",
-        "A metro route change notice"
-      ],
-      "answer": 1,
-      "why": "It borrows authority and adds a deadline so that you act before checking."
-    },
-    {
-      "question": "After reading several crime stories you feel the city is suddenly unsafe. What should you ask first?",
-      "options": [
-        "Which story was the worst?",
-        "Who else feels the same?",
-        "Has the news covered it enough?",
-        "Am I using data, or what comes to mind easily?"
+        "A fixed-price restaurant menu",
+        "A monthly metro pass",
+        "A printed MRP",
+        "'Last room available' at a hotel desk"
       ],
       "answer": 3,
-      "why": "Vivid, recent stories are easy to recall, which is not the same as being common."
+      "why": "The seller gains from your belief that there is nowhere else to go."
     },
     {
-      "question": "Your scooter is stolen. What best protects you from later violation notices?",
+      "question": "A government announces a large relief amount. Which question tells you the most?",
       "options": [
-        "Waiting to see if it turns up",
-        "A prompt complaint, with a copy kept",
-        "Ignoring any notices",
-        "Paying each one quietly"
+        "Who announced it?",
+        "How much is new money, and how much was already due?",
+        "How large is it compared with last year?",
+        "Which department will spend it?"
       ],
       "answer": 1,
-      "why": "A dated complaint shows the vehicle was out of your hands before the violations."
+      "why": "Money is fungible, so a big total can include sums moved from another column."
+    },
+    {
+      "question": "A message says your bank has a new owner and you must update your KYC through a link. What is the sound response?",
+      "options": [
+        "Tap the link, since the takeover is in the news",
+        "Reply asking for proof",
+        "Open the bank's own app and check there",
+        "Forward it to family as a warning to update"
+      ],
+      "answer": 2,
+      "why": "A true event can carry a false message. Check through a channel you opened yourself."
     }
   ]
 }

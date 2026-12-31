@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-31",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2026-12-31T07:32:41+05:30",
+  "read_seconds": 95,
+  "weather": {
+    "now_c": 19.3,
+    "condition": "Overcast",
+    "high_c": 29.4,
+    "low_c": 18.3,
+    "rain_chance_pct": 0,
+    "tip": "Overcast and 19°C now, reaching 29°C, with no rain forecast. The low is about 18°C, so take a light layer if you are out tonight: the M.G. Road curbs may mean a longer walk to your ride."
+  },
+  "edge": {
+    "id": "auto-refusal",
+    "category": "Street tactic",
+    "title": "Meter politics at the junction",
+    "setup": "It is past midnight on New Year's Eve and you have just left the M.G. Road area. The only auto in sight refuses the meter and quotes a flat fare, double. You are tired, there is no other auto, and he knows both. This is not fraud. It is a negotiation where he currently holds every card.",
+    "tell": "If you're arguing about the price, you've already accepted that he's the only option.",
+    "move": [
+      "Change where you stand. Walk 100m to the main road; scarcity was the only leverage he had.",
+      "Open an app and let him watch. The visible alternative resets the price more reliably than argument.",
+      "If you need the formal route: the refusal, auto number and location go to the Bengaluru Traffic Police app or 080-22868550. Mentioning you're noting the number often ends the matter.",
+      "Never start with anger. Start with the alternative — anger is a worse tool than a visible option."
+    ],
+    "why": "Price is set by alternatives, not by fairness. Every effective move here manufactures an alternative — distance, an app, a complaint channel — rather than appealing to rules. This is the whole of negotiation in miniature.",
+    "variants": "Same shape: surge pricing you can wait out, 'last room available' at a hotel desk, the mechanic who found three more problems.",
+    "scenario": {
+      "question": "It is 00:40 and the one auto outside the curbed area wants double, no meter. Buses and the metro are running late tonight, and your phone has charge. What do you do?",
+      "choices": [
+        {
+          "text": "Argue that the meter is compulsory until he gives in.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Get in and settle the fare when you arrive.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Walk with your group to a busier main road, open an app and check the bus or metro before naming a price.",
+          "verdict": "best"
+        },
+        {
+          "text": "Agree to double at once, before he asks for more.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "fungibility",
+    "name": "Money is fungible",
+    "one_line": "Money labelled for one purpose can be spent on another, so a ring-fenced fund is only as safe as the next shortfall.",
+    "detail": "A rupee in the 'next phase' column buys the same concrete as a rupee in the 'this phase' column. Labels on money are statements of intent, not walls, so when one project overruns, the easiest fix is to borrow from whatever has not started yet. The cost does not disappear; it moves to the later project, which now starts later or needs fresh money nobody has found. The habit is simple: whenever you hear funds were 'diverted' or 'reallocated', ask what they were meant to build, and when that now happens.",
+    "elsewhere": [
+      "A household emergency fund that quietly pays for a phone upgrade.",
+      "A cess collected for one purpose that sits in the general pool.",
+      "A company protecting this year's profit by cutting next year's maintenance."
+    ],
+    "test": "If this money moved here, what was it going to do there — and who is now waiting?",
+    "today": "The Centre has released about ₹3,200 crore in drought relief to Karnataka, The Times of India reports. Deputy chief minister Parameshwara calls it inadequate and alleges that part of the sanctioned amount was adjusted against the state's disaster response fund (SDRF) allocation. Whoever is right, the number to look for is how much is new money, not how large the announcement is."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Traffic curbs apply around M.G. Road and Brigade Road from 20:00 to 02:00 tonight, The Bengaluru Live reports. Metro hours are extended, The Indian Express says, and BMTC is running special New Year buses, according to The Hindu.",
+      "so_what": "Even if you are not celebrating, route around M.G. Road after 20:00. If you are, fix your way home before you leave: pick a metro station or bus stop outside the curbed area and save its last departure."
+    },
+    {
+      "tag": "Entitlements",
+      "what": "Senior citizens and widows in Bengaluru have gone months without their social security pensions, The Hindu reports.",
+      "so_what": "If a parent, neighbour or someone who works in your home depends on one, help them check the last credit in their passbook today. Note which months are missing, so that any complaint is specific."
+    },
+    {
+      "tag": "Money",
+      "what": "Japan's Sumitomo Mitsui is to take control of Yes Bank, The Wall Street Journal reports.",
+      "so_what": "If you bank there, the headline alone gives you nothing to do. Treat any message asking you to 'update KYC' or 'migrate your account' because of the takeover as suspect, and check inside the bank's own app."
+    },
+    {
+      "tag": "Health",
+      "what": "Kyasanur Forest Disease has claimed its first life this season in Karnataka, and the vaccine rollout timeline remains uncertain, The Times of India reports.",
+      "so_what": "It spreads mainly through tick bites in forest areas. If you have a Malnad or Western Ghats trek planned, cover your arms and legs, check for ticks afterwards, and tell a doctor about the trip if you get a fever."
+    },
+    {
+      "tag": "Worth booking",
+      "what": "The 18th Bengaluru International Film Festival runs from 28 January to 5 February, Deccan Herald reports. The Times of India says it will screen 200 films from 70 countries.",
+      "so_what": "Block an evening or two now and watch for the pass announcement. The Bengaluru Live says screenings will be in malls across all five corporations, so look for a venue near you first."
+    }
+  ],
+  "carry_over": {
+    "id": "fake-challan",
+    "prompt": "A message shows your correct vehicle number, a small pending challan and a link to pay before it doubles tonight. What gives it away?",
+    "answer": "A fine that comes with a link, an app to install, and a deadline of hours."
+  },
+  "quiz": [
+    {
+      "question": "What gives the only auto at the stand its power over the fare?",
+      "options": [
+        "The time of night",
+        "The rules on meters",
+        "Your lack of a visible alternative",
+        "The driver's experience"
+      ],
+      "answer": 2,
+      "why": "Price is set by alternatives, not by fairness."
+    },
+    {
+      "question": "Which first move weakens a double-fare quote most reliably?",
+      "options": [
+        "Showing that you have another option",
+        "Raising your voice",
+        "Quoting the official fare",
+        "Offering a tip"
+      ],
+      "answer": 0,
+      "why": "A visible alternative resets the price more reliably than argument."
+    },
+    {
+      "question": "Which of these is the same situation as the lone auto?",
+      "options": [
+        "A fixed-price restaurant menu",
+        "A monthly metro pass",
+        "A printed MRP",
+        "'Last room available' at a hotel desk"
+      ],
+      "answer": 3,
+      "why": "The seller gains from your belief that there is nowhere else to go."
+    },
+    {
+      "question": "A government announces a large relief amount. Which question tells you the most?",
+      "options": [
+        "Who announced it?",
+        "How much is new money, and how much was already due?",
+        "How large is it compared with last year?",
+        "Which department will spend it?"
+      ],
+      "answer": 1,
+      "why": "Money is fungible, so a big total can include sums moved from another column."
+    },
+    {
+      "question": "A message says your bank has a new owner and you must update your KYC through a link. What is the sound response?",
+      "options": [
+        "Tap the link, since the takeover is in the news",
+        "Reply asking for proof",
+        "Open the bank's own app and check there",
+        "Forward it to family as a warning to update"
+      ],
+      "answer": 2,
+      "why": "A true event can carry a false message. Check through a channel you opened yourself."
+    }
+  ]
+}
