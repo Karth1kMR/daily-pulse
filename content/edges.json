@@ -1191,6 +1191,43 @@
           }
         ]
       }
+    },
+    {
+      "id": "no-refund-clause",
+      "category": "Money trap",
+      "title": "The policy that ends the argument",
+      "anchor": "A study-abroad firm cited its 'no refund' policy to keep a man's ₹84,960 fee after one counselling session. Bengaluru's consumer commission called the condition one-sided and ordered it to return ₹83,464 with damages and costs, The Times of India reports.",
+      "setup": "You pay a consultancy in full, attend one session and realise it is not for you. You ask for the unused part back. The reply is courteous and final: 'Sorry, our policy is no refunds. It is on your receipt.' It sounds like a law, so you drop it.",
+      "tell": "You ask what they delivered for your money, and they answer with their own policy.",
+      "move": [
+        "Do not argue on the phone. Write an email: what you paid, what you received, what is left, the amount you want back, and a date to reply by.",
+        "Save the receipt, the terms, the payment proof and every chat before you send it.",
+        "If they refuse or go quiet, call the National Consumer Helpline on 1915. The next step is the district consumer commission.",
+        "Next time, ask for the refund terms in writing before you pay, and pay in stages."
+      ],
+      "why": "A policy is something the seller wrote, not a ruling. Printed on a receipt and said calmly, it borrows the authority of law, and most people stop there. The firm loses only to the few who continue, so refusing everyone is cheap. A commission can look at whether the term was fair, which is the question the desk will never raise. You may not always win, but a printed 'no' is not the end of it.",
+      "variants": "Same shape: 'goods once sold will not be taken back', coaching fees kept after you withdraw, a gym that will not cancel, an event organiser that offers only credit, a parking lot sign that disclaims all responsibility.",
+      "scenario": {
+        "question": "You paid a coaching centre ₹60,000 for six months and left after one week. The manager is polite and points to 'fees non-refundable' on your receipt. What do you do?",
+        "choices": [
+          {
+            "text": "Accept it. You signed up, and the receipt is clear.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Argue at the desk until the manager gives in.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Email a dated request for the unused portion, keep the papers, and call 1915 if they refuse.",
+            "verdict": "best"
+          },
+          {
+            "text": "Post an angry review first and hope they call you.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }

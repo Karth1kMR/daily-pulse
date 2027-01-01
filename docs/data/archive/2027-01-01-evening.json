@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-01",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2027-01-01T19:34:02+05:30",
+  "read_seconds": 95,
+  "weather": null,
+  "edge": {
+    "id": "no-refund-clause",
+    "category": "Money trap",
+    "title": "The policy that ends the argument",
+    "anchor": "A study-abroad firm cited its 'no refund' policy to keep a man's ₹84,960 fee after one counselling session. Bengaluru's consumer commission called the condition one-sided and ordered it to return ₹83,464 with damages and costs, The Times of India reports.",
+    "setup": "You pay a consultancy in full, attend one session and realise it is not for you. You ask for the unused part back. The reply is courteous and final: 'Sorry, our policy is no refunds. It is on your receipt.' It sounds like a law, so you drop it.",
+    "tell": "You ask what they delivered for your money, and they answer with their own policy.",
+    "move": [
+      "Do not argue on the phone. Write an email: what you paid, what you received, what is left, the amount you want back, and a date to reply by.",
+      "Save the receipt, the terms, the payment proof and every chat before you send it.",
+      "If they refuse or go quiet, call the National Consumer Helpline on 1915. The next step is the district consumer commission.",
+      "Next time, ask for the refund terms in writing before you pay, and pay in stages."
+    ],
+    "why": "A policy is something the seller wrote, not a ruling. Printed on a receipt and said calmly, it borrows the authority of law, and most people stop there. The firm loses only to the few who continue, so refusing everyone is cheap. A commission can look at whether the term was fair, which is the question the desk will never raise. You may not always win, but a printed 'no' is not the end of it.",
+    "variants": "Same shape: 'goods once sold will not be taken back', coaching fees kept after you withdraw, a gym that will not cancel, an event organiser that offers only credit, a parking lot sign that disclaims all responsibility.",
+    "scenario": {
+      "question": "You paid a coaching centre ₹60,000 for six months and left after one week. The manager is polite and points to 'fees non-refundable' on your receipt. What do you do?",
+      "choices": [
+        {
+          "text": "Accept it. You signed up, and the receipt is clear.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Argue at the desk until the manager gives in.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Email a dated request for the unused portion, keep the papers, and call 1915 if they refuse.",
+          "verdict": "best"
+        },
+        {
+          "text": "Post an angry review first and hope they call you.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "perishable-inventory",
+    "name": "Perishable inventory",
+    "one_line": "An empty seat, room or slot is worth nothing once the moment passes — so its price bends toward whoever is still buying.",
+    "detail": "Some things cannot be stored: a flight seat after take-off, a hotel room after midnight, a cinema seat once the show starts, a vendor's unsold greens at closing. A seller of that kind of stock compares your offer not with a 'fair price' but with zero. Early on they price for the eager buyer; if the deadline nears with stock left over, the floor drops. When the stock is genuinely running out, the opposite happens and prices climb. Knowing which way the stock is moving tells you whether waiting is a bargain or a gamble.",
+    "elsewhere": [
+      "Hotel rates on booking apps dropping the same evening for rooms still unsold.",
+      "Vegetable vendors cutting prices at closing time rather than carrying stock home.",
+      "Coaching classes and gyms discounting seats in a batch that has already started."
+    ],
+    "test": "Does this expire unsold — and is it running out, or left over?",
+    "today": "A Bengaluru banker on a Goa break lost his villa booking to someone offering ₹1,000 more, and got an Ignis instead of the Innova he had paid for in advance, The Times of India reports. In a holiday rush the last room goes to whoever is still bidding, and a loose booking does not stop that. For peak dates, get the confirmation in writing with a penalty if they cancel. On a quiet weekday the same pressure works for you, so ask for a lower price."
+  },
+  "moved": [
+    {
+      "tag": "Your record",
+      "what": "Traffic violations could make vehicle insurance costlier under draft rules, The Bengaluru Live reports.",
+      "so_what": "These are draft rules, so nothing changes at your next renewal yet. Look up your vehicle's challans on the official portal this weekend, pay the genuine ones and dispute any that are not yours while the evidence is fresh."
+    },
+    {
+      "tag": "Property",
+      "what": "Karnataka has introduced uniform zoning rules across the BMRDA limits and relaxed building norms, The Times of India reports.",
+      "so_what": "If you are looking at a plot on the city's outskirts, expect 'the new rules allow it' as a sales line. Ask for the sanctioned plan and the rule being relied on, and have your own lawyer or architect check both before you pay a token."
+    },
+    {
+      "tag": "Safety",
+      "what": "Three people were arrested for posing as Andhra Pradesh police and extorting a dating-app user, Deccan Herald reports. The Times of India says he was abducted and forced to arrange ₹5 lakh.",
+      "so_what": "Anyone who claims to be police and wants money is not settling a case. If you are stopped, stay where there are people, call 112 and ask for it to be handled at the nearest police station. Share your location with someone before a first meeting."
+    },
+    {
+      "tag": "Cash",
+      "what": "The RBI will issue new ₹10 and ₹20 notes with enhanced security features, The Times of India reports.",
+      "so_what": "A new design is not by itself a withdrawal of the old one, so do not let anyone exchange your existing notes at a discount. Look at the features on the RBI's own site before you accept or refuse one."
+    },
+    {
+      "tag": "Health",
+      "what": "A 14-year-old in Gujarat was given chemotherapy before his bone cancer diagnosis turned out to be false, ThePrint reports.",
+      "so_what": "Before a major treatment starts in your family, ask whether the biopsy can be reviewed by a second lab, and how soon. Ask the treating doctor how long it is safe to wait, and do not stop treatment on your own."
+    }
+  ],
+  "carry_over": {
+    "id": "call-forward-code",
+    "prompt": "A courier rider cannot find your address and asks you to dial a short code he has texted you. What gives the trap away?",
+    "answer": "A caller wants you to dial a code that starts with a star and contains a phone number."
+  },
+  "quiz": [
+    {
+      "question": "A firm refuses a refund because 'it is our policy'. What is that policy?",
+      "options": [
+        "A term the seller wrote, which can be challenged",
+        "A law that binds you",
+        "A court ruling",
+        "Proof that the service was delivered"
+      ],
+      "answer": 0,
+      "why": "In today's case the commission looked at the 'no refund' condition and called it one-sided."
+    },
+    {
+      "question": "What should your first refund request look like?",
+      "options": [
+        "A phone call to the manager",
+        "A public review",
+        "A legal threat with no figures",
+        "A dated email with what you paid, what you received and what you want back"
+      ],
+      "answer": 3,
+      "why": "A written request with figures is the first page of any later complaint."
+    },
+    {
+      "question": "You want a good rate on a hotel room. When is the hotel under most pressure to cut it?",
+      "options": [
+        "On New Year's Eve",
+        "On a quiet weekday with rooms still empty",
+        "During a large conference",
+        "On a long weekend"
+      ],
+      "answer": 1,
+      "why": "An empty room tonight earns nothing tomorrow, so low demand moves the price towards you."
+    },
+    {
+      "question": "Two men in plain clothes say they are police and offer to drop a case for ₹50,000. What is the best response?",
+      "options": [
+        "Pay half and ask for time",
+        "Go with them to sort it out quietly",
+        "Stay in public, call 112 and ask to go to the nearest station",
+        "Hand over your phone to prove your innocence"
+      ],
+      "answer": 2,
+      "why": "Impostors need you alone and in a hurry. A station and a recorded call take away both."
+    },
+    {
+      "question": "A rider texts you a code starting *21* to dial. What does it do?",
+      "options": [
+        "Confirms your address",
+        "Forwards all your calls to another number",
+        "Cancels the delivery",
+        "Blocks his number"
+      ],
+      "answer": 1,
+      "why": "From this morning's Edge: it is a genuine forwarding command, so your bank's calls could reach someone else."
+    }
+  ]
+}

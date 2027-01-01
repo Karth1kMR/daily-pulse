@@ -1,154 +1,147 @@
 {
   "date": "2027-01-01",
-  "edition": "morning",
+  "edition": "evening",
   "city": "Bengaluru",
-  "generated_at": "2027-01-01T07:32:51+05:30",
+  "generated_at": "2027-01-01T19:34:02+05:30",
   "read_seconds": 95,
-  "weather": {
-    "now_c": 18.1,
-    "condition": "Mostly clear",
-    "high_c": 28.3,
-    "low_c": 17.5,
-    "rain_chance_pct": 0,
-    "tip": "Mostly clear and 18°C now, reaching 28°C, with no rain forecast. It is a comfortable morning if the rail cancellations push you on to the road, so leave early and carry a light layer."
-  },
+  "weather": null,
   "edge": {
-    "id": "call-forward-code",
-    "category": "Caller trick",
-    "title": "The code that gives your calls away",
-    "anchor": "A Bengaluru couple lost ₹10.4 lakh in what The Times of India calls a 'SIM forwarding scam'. The headline does not say how they were caught; the setup below is the common version of a call-forwarding fraud.",
-    "setup": "A courier rider calls: he has your parcel but cannot find the address. To reach 'the delivery office', he asks you to dial a short code he texts you. It starts with *21* and ends in a mobile number. It is not a link, an app or an OTP, so it feels harmless.",
-    "tell": "A caller wants you to dial a code that starts with a star and contains a phone number.",
+    "id": "no-refund-clause",
+    "category": "Money trap",
+    "title": "The policy that ends the argument",
+    "anchor": "A study-abroad firm cited its 'no refund' policy to keep a man's ₹84,960 fee after one counselling session. Bengaluru's consumer commission called the condition one-sided and ordered it to return ₹83,464 with damages and costs, The Times of India reports.",
+    "setup": "You pay a consultancy in full, attend one session and realise it is not for you. You ask for the unused part back. The reply is courteous and final: 'Sorry, our policy is no refunds. It is on your receipt.' It sounds like a law, so you drop it.",
+    "tell": "You ask what they delivered for your money, and they answer with their own policy.",
     "move": [
-      "Do not dial it. Hang up and check the delivery in the app or site where you placed the order.",
-      "If you already dialled one, dial ##002# to cancel call forwarding, then *#21# to check that it is off. If it is not, call your operator.",
-      "Then call your bank on the number printed on your card and ask it to check for recent activity.",
-      "If money has moved, call 1930 at once or report it at cybercrime.gov.in."
+      "Do not argue on the phone. Write an email: what you paid, what you received, what is left, the amount you want back, and a date to reply by.",
+      "Save the receipt, the terms, the payment proof and every chat before you send it.",
+      "If they refuse or go quiet, call the National Consumer Helpline on 1915. The next step is the district consumer commission.",
+      "Next time, ask for the refund terms in writing before you pay, and pay in stages."
     ],
-    "why": "*21* is a genuine network command that sends all your incoming calls to another number. Once it is active, a bank's verification call or a spoken OTP goes to the fraudster while your phone simply stays quiet. You have been trained to guard links and OTPs, so a request that involves neither gets past your guard.",
-    "variants": "Same shape: codes starting *61* or *67*, which forward calls you miss or calls that come while you are busy; a 'network technician' asking you to dial a code to fix your signal; a caller who wants you to change a phone setting while they wait.",
+    "why": "A policy is something the seller wrote, not a ruling. Printed on a receipt and said calmly, it borrows the authority of law, and most people stop there. The firm loses only to the few who continue, so refusing everyone is cheap. A commission can look at whether the term was fair, which is the question the desk will never raise. You may not always win, but a printed 'no' is not the end of it.",
+    "variants": "Same shape: 'goods once sold will not be taken back', coaching fees kept after you withdraw, a gym that will not cancel, an event organiser that offers only credit, a parking lot sign that disclaims all responsibility.",
     "scenario": {
-      "question": "You are expecting a parcel. A rider calls, says your address is unclear, and texts you *21* followed by a mobile number to dial so that 'the office can confirm'. He is polite and in a hurry. What do you do?",
+      "question": "You paid a coaching centre ₹60,000 for six months and left after one week. The manager is polite and points to 'fees non-refundable' on your receipt. What do you do?",
       "choices": [
         {
-          "text": "Dial it. There is no link, no OTP and no payment involved.",
+          "text": "Accept it. You signed up, and the receipt is clear.",
           "verdict": "trap"
         },
         {
-          "text": "Ask him for the order number, and dial if he gets it right.",
+          "text": "Argue at the desk until the manager gives in.",
           "verdict": "risky"
         },
         {
-          "text": "Ignore him, but keep the text in case you need to dial it later.",
-          "verdict": "risky"
-        },
-        {
-          "text": "Dial nothing, hang up, and check the delivery in the app you ordered from.",
+          "text": "Email a dated request for the unused portion, keep the papers, and call 1915 if they refuse.",
           "verdict": "best"
+        },
+        {
+          "text": "Post an angry review first and hope they call you.",
+          "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "planning-fallacy",
-    "name": "Planning fallacy",
-    "one_line": "We estimate time and cost from the best-case plan, so projects almost always run late and over budget.",
-    "detail": "People picture the plan going smoothly and forget the delays that hit every real project: approvals, weather, supply, rework. Asking 'how long did similar projects actually take?' gives a far better estimate than asking 'how long should this take?'. It is the base rate applied to schedules.",
+    "id": "perishable-inventory",
+    "name": "Perishable inventory",
+    "one_line": "An empty seat, room or slot is worth nothing once the moment passes — so its price bends toward whoever is still buying.",
+    "detail": "Some things cannot be stored: a flight seat after take-off, a hotel room after midnight, a cinema seat once the show starts, a vendor's unsold greens at closing. A seller of that kind of stock compares your offer not with a 'fair price' but with zero. Early on they price for the eager buyer; if the deadline nears with stock left over, the floor drops. When the stock is genuinely running out, the opposite happens and prices climb. Knowing which way the stock is moving tells you whether waiting is a bargain or a gamble.",
     "elsewhere": [
-      "Home renovations finishing weeks after the contractor's date.",
-      "Your own 'it will take ten minutes' tasks.",
-      "Possession dates promised by builders."
+      "Hotel rates on booking apps dropping the same evening for rooms still unsold.",
+      "Vegetable vendors cutting prices at closing time rather than carrying stock home.",
+      "Coaching classes and gyms discounting seats in a batch that has already started."
     ],
-    "test": "What did the last three similar things actually take, and why would this one be different?",
-    "today": "Namma Metro has big expansion plans lined up for 2027, Bangalore Mirror reports, and the city plans 42 more fire stations, according to The Times of India. Plans announced on 1 January describe the year in which nothing goes wrong. Before you choose a flat or a job around a line that is 'opening this year', ask how late the last few openings were."
+    "test": "Does this expire unsold — and is it running out, or left over?",
+    "today": "A Bengaluru banker on a Goa break lost his villa booking to someone offering ₹1,000 more, and got an Ignis instead of the Innova he had paid for in advance, The Times of India reports. In a holiday rush the last room goes to whoever is still bidding, and a loose booking does not stop that. For peak dates, get the confirmation in writing with a penalty if they cancel. On a quiet weekday the same pressure works for you, so ask for a lower price."
   },
   "moved": [
     {
-      "tag": "Travel",
-      "what": "Nine rail services from Bengaluru have been cancelled because of subway works at Tumakuru, The Times of India reports.",
-      "so_what": "If you or a visitor has a train on the Tumakuru side, check its running status by train number before leaving for the station. The headline does not list the trains or dates, so do not assume yours is unaffected."
+      "tag": "Your record",
+      "what": "Traffic violations could make vehicle insurance costlier under draft rules, The Bengaluru Live reports.",
+      "so_what": "These are draft rules, so nothing changes at your next renewal yet. Look up your vehicle's challans on the official portal this weekend, pay the genuine ones and dispute any that are not yours while the evidence is fresh."
     },
     {
-      "tag": "Commute",
-      "what": "Namma Metro commuters say credit card payments are not accepted consistently, Deccan Herald reports.",
-      "so_what": "Do not rely on a credit card as your only way through the gate. Keep a second way to pay ready, especially when you have a train or flight to catch."
+      "tag": "Property",
+      "what": "Karnataka has introduced uniform zoning rules across the BMRDA limits and relaxed building norms, The Times of India reports.",
+      "so_what": "If you are looking at a plot on the city's outskirts, expect 'the new rules allow it' as a sales line. Ask for the sanctioned plan and the rule being relied on, and have your own lawyer or architect check both before you pay a token."
     },
     {
-      "tag": "Your cover",
-      "what": "A vehicle's owner cannot claim compensation when someone else was riding it, the Karnataka High Court has held, The Times of India reports.",
-      "so_what": "Before you lend your scooter or ride pillion on it, open your policy and look for who is covered for personal accident, and for how much. Ask the insurer in writing if it is unclear."
+      "tag": "Safety",
+      "what": "Three people were arrested for posing as Andhra Pradesh police and extorting a dating-app user, Deccan Herald reports. The Times of India says he was abducted and forced to arrange ₹5 lakh.",
+      "so_what": "Anyone who claims to be police and wants money is not settling a case. If you are stopped, stay where there are people, call 112 and ask for it to be handled at the nearest police station. Share your location with someone before a first meeting."
     },
     {
-      "tag": "Prices",
-      "what": "Oil surged 7% as the US weighed resuming strikes on Iran, Reuters reports.",
-      "so_what": "One day's jump is not a pump price change, so there is no need to rush to fill up. If it lasts, fuel and airfares can follow, so compare fares now for any trip you have already decided on."
+      "tag": "Cash",
+      "what": "The RBI will issue new ₹10 and ₹20 notes with enhanced security features, The Times of India reports.",
+      "so_what": "A new design is not by itself a withdrawal of the old one, so do not let anyone exchange your existing notes at a discount. Look at the features on the RBI's own site before you accept or refuse one."
     },
     {
-      "tag": "Worth a visit",
-      "what": "Chitra Santhe is this Sunday, 3 January, The New Indian Express reports.",
-      "so_what": "Settle your plan today. If you want to buy, fix a budget and measure your wall before you go, because both are hard to judge in a crowd."
+      "tag": "Health",
+      "what": "A 14-year-old in Gujarat was given chemotherapy before his bone cancer diagnosis turned out to be false, ThePrint reports.",
+      "so_what": "Before a major treatment starts in your family, ask whether the biopsy can be reviewed by a second lab, and how soon. Ask the treating doctor how long it is safe to wait, and do not stop treatment on your own."
     }
   ],
   "carry_over": {
-    "id": "lost-item-ransom",
-    "prompt": "You left your phone in a cab, and the driver will return it only for ₹3,000 in cash. What gives the trap away?",
-    "answer": "Someone returning your property who sets the price after you have shown you are desperate."
+    "id": "call-forward-code",
+    "prompt": "A courier rider cannot find your address and asks you to dial a short code he has texted you. What gives the trap away?",
+    "answer": "A caller wants you to dial a code that starts with a star and contains a phone number."
   },
   "quiz": [
     {
-      "question": "What does dialling *21* followed by a mobile number do?",
+      "question": "A firm refuses a refund because 'it is our policy'. What is that policy?",
       "options": [
-        "Confirms a delivery",
-        "Checks your balance",
-        "Sends all your incoming calls to that number",
-        "Blocks spam calls"
-      ],
-      "answer": 2,
-      "why": "It is a genuine network command for forwarding every call, which is why nothing looks wrong."
-    },
-    {
-      "question": "You realise you dialled such a code ten minutes ago. What comes first?",
-      "options": [
-        "Dial ##002# to cancel forwarding",
-        "Restart the phone",
-        "Call the rider back",
-        "Wait for a bank alert"
+        "A term the seller wrote, which can be challenged",
+        "A law that binds you",
+        "A court ruling",
+        "Proof that the service was delivered"
       ],
       "answer": 0,
-      "why": "Every minute it stays active, your bank's calls can reach someone else. Cancel it, then call the bank."
+      "why": "In today's case the commission looked at the 'no refund' condition and called it one-sided."
     },
     {
-      "question": "Why does this trick work on careful people?",
+      "question": "What should your first refund request look like?",
       "options": [
-        "It needs a stolen SIM",
-        "It installs a hidden app",
-        "It only targets new phones",
-        "It involves no link or OTP, the things they guard"
+        "A phone call to the manager",
+        "A public review",
+        "A legal threat with no figures",
+        "A dated email with what you paid, what you received and what you want back"
       ],
       "answer": 3,
-      "why": "A guard trained on links and OTPs does not react to a short dialling code."
+      "why": "A written request with figures is the first page of any later complaint."
     },
     {
-      "question": "A builder says possession is 'definitely this December'. What is the best question to ask?",
+      "question": "You want a good rate on a hotel room. When is the hotel under most pressure to cut it?",
       "options": [
-        "How confident are you?",
-        "How late were your last three projects?",
-        "Can I see the brochure?",
-        "How many workers are on site?"
+        "On New Year's Eve",
+        "On a quiet weekday with rooms still empty",
+        "During a large conference",
+        "On a long weekend"
       ],
       "answer": 1,
-      "why": "The planning fallacy: past results predict the date better than the plan does."
+      "why": "An empty room tonight earns nothing tomorrow, so low demand moves the price towards you."
     },
     {
-      "question": "A friend wants to borrow your scooter. After today's High Court report, what is worth checking first?",
+      "question": "Two men in plain clothes say they are police and offer to drop a case for ₹50,000. What is the best response?",
       "options": [
-        "The fuel level",
-        "The tyre pressure",
-        "Who your policy covers for personal accident",
-        "The resale value"
+        "Pay half and ask for time",
+        "Go with them to sort it out quietly",
+        "Stay in public, call 112 and ask to go to the nearest station",
+        "Hand over your phone to prove your innocence"
       ],
       "answer": 2,
-      "why": "Cover depends on the policy and on who was riding, so find out before a claim and not after."
+      "why": "Impostors need you alone and in a hurry. A station and a recorded call take away both."
+    },
+    {
+      "question": "A rider texts you a code starting *21* to dial. What does it do?",
+      "options": [
+        "Confirms your address",
+        "Forwards all your calls to another number",
+        "Cancels the delivery",
+        "Blocks his number"
+      ],
+      "answer": 1,
+      "why": "From this morning's Edge: it is a genuine forwarding command, so your bank's calls could reach someone else."
     }
   ]
 }
