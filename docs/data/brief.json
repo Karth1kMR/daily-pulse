@@ -1,146 +1,154 @@
 {
-  "date": "2026-12-31",
-  "edition": "evening",
+  "date": "2027-01-01",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2026-12-31T19:33:49+05:30",
+  "generated_at": "2027-01-01T07:32:51+05:30",
   "read_seconds": 95,
-  "weather": null,
+  "weather": {
+    "now_c": 18.1,
+    "condition": "Mostly clear",
+    "high_c": 28.3,
+    "low_c": 17.5,
+    "rain_chance_pct": 0,
+    "tip": "Mostly clear and 18°C now, reaching 28°C, with no rain forecast. It is a comfortable morning if the rail cancellations push you on to the road, so leave early and carry a light layer."
+  },
   "edge": {
-    "id": "lost-item-ransom",
-    "category": "Street tactic",
-    "title": "The phone held for ransom",
-    "anchor": "A Bengaluru tyre dealer refused to release a customer's replacement tyres until he paid in full, and he paid ₹2,791 extra. The consumer commission has ordered a refund with 8% interest, ₹3,000 compensation and ₹2,000 costs, The Times of India reports today.",
-    "setup": "It is late on New Year's Eve. You step out of a cab or auto and realise your phone is still on the back seat. You call it from a friend's phone; the driver answers, agrees to return it, then names a price: 'petrol, time, risk', ₹3,000 or more, cash, now.",
-    "tell": "Someone returning your property who sets the price after you have shown you are desperate.",
+    "id": "call-forward-code",
+    "category": "Caller trick",
+    "title": "The code that gives your calls away",
+    "anchor": "A Bengaluru couple lost ₹10.4 lakh in what The Times of India calls a 'SIM forwarding scam'. The headline does not say how they were caught; the setup below is the common version of a call-forwarding fraud.",
+    "setup": "A courier rider calls: he has your parcel but cannot find the address. To reach 'the delivery office', he asks you to dial a short code he texts you. It starts with *21* and ends in a mobile number. It is not a link, an app or an OTP, so it feels harmless.",
+    "tell": "A caller wants you to dial a code that starts with a star and contains a phone number.",
     "move": [
-      "Stay calm and do not agree a figure; the driver's leverage is your panic, so do not show it.",
-      "Report the lost item through the ride app's support first and note the trip details, so the booking itself is the record.",
-      "If the demand stands, call 112 or go to the nearest police station with the trip details; do not hand over cash for something that is yours."
+      "Do not dial it. Hang up and check the delivery in the app or site where you placed the order.",
+      "If you already dialled one, dial ##002# to cancel call forwarding, then *#21# to check that it is off. If it is not, call your operator.",
+      "Then call your bank on the number printed on your card and ask it to check for recent activity.",
+      "If money has moved, call 1930 at once or report it at cybercrime.gov.in."
     ],
-    "why": "The holder has a monopoly on one object that is worth far more to you than to them, so any price below 'give up' feels reasonable. Framing it as a favour makes refusing feel rude. Bringing a third party with a record of the trip, the app or the police, removes the monopoly and the pressure together.",
-    "variants": "Same shape: a 'finder' of a lost wallet asking for a reward first, a towing or parking man holding your vehicle until you pay an unofficial fee, a repair shop holding your device until an inflated bill is paid.",
+    "why": "*21* is a genuine network command that sends all your incoming calls to another number. Once it is active, a bank's verification call or a spoken OTP goes to the fraudster while your phone simply stays quiet. You have been trained to guard links and OTPs, so a request that involves neither gets past your guard.",
+    "variants": "Same shape: codes starting *61* or *67*, which forward calls you miss or calls that come while you are busy; a 'network technician' asking you to dial a code to fix your signal; a caller who wants you to change a phone setting while they wait.",
     "scenario": {
-      "question": "It is 01:15 and the driver who has your phone wants ₹3,000 in cash before he turns back. You booked the ride through an app. What do you do?",
+      "question": "You are expecting a parcel. A rider calls, says your address is unclear, and texts you *21* followed by a mobile number to dial so that 'the office can confirm'. He is polite and in a hurry. What do you do?",
       "choices": [
         {
-          "text": "Tell him the phone has everything on it and you will pay whatever he asks.",
+          "text": "Dial it. There is no link, no OTP and no payment involved.",
           "verdict": "trap"
         },
         {
-          "text": "Threaten him until he agrees to bring it back.",
+          "text": "Ask him for the order number, and dial if he gets it right.",
           "verdict": "risky"
         },
         {
-          "text": "Wait until morning and hope he calms down.",
+          "text": "Ignore him, but keep the text in case you need to dial it later.",
           "verdict": "risky"
         },
         {
-          "text": "Agree no figure, report it through the ride app with the trip details, and call 112 if he still insists on cash.",
+          "text": "Dial nothing, hang up, and check the delivery in the app you ordered from.",
           "verdict": "best"
         }
       ]
     }
   },
   "lens": {
-    "id": "chestertons-fence",
-    "name": "Chesterton's fence",
-    "one_line": "Before removing something that looks pointless, find out why it was put there.",
-    "detail": "A rule, a process or a fence in a field that serves no visible purpose may be solving a problem you can't see precisely because it's being solved. The discipline isn't conservatism — it's the requirement to understand the original reason first, after which you may well still remove it, but now knowing the cost.",
+    "id": "planning-fallacy",
+    "name": "Planning fallacy",
+    "one_line": "We estimate time and cost from the best-case plan, so projects almost always run late and over budget.",
+    "detail": "People picture the plan going smoothly and forget the delays that hit every real project: approvals, weather, supply, rework. Asking 'how long did similar projects actually take?' gives a far better estimate than asking 'how long should this take?'. It is the base rate applied to schedules.",
     "elsewhere": [
-      "A weird approval step that quietly prevents a rare, expensive error.",
-      "Legacy code nobody dares delete, for reasons occasionally excellent.",
-      "A family practice that looks superstitious and encodes something practical."
+      "Home renovations finishing weeks after the contractor's date.",
+      "Your own 'it will take ten minutes' tasks.",
+      "Possession dates promised by builders."
     ],
-    "test": "Do I understand why this exists? If not, I'm not yet qualified to remove it.",
-    "today": "Bengaluru is set to drop electronic voting machines after 26 years and return to ballot papers, printed in Kannada and English, for the 2027 Greater Bengaluru Authority (GBA) elections, The Times of India reports. Whatever your view of the machines, the useful question is what problem they were brought in to solve, and what will handle that problem now. The same question applies in reverse to anyone who wants the machines back."
+    "test": "What did the last three similar things actually take, and why would this one be different?",
+    "today": "Namma Metro has big expansion plans lined up for 2027, Bangalore Mirror reports, and the city plans 42 more fire stations, according to The Times of India. Plans announced on 1 January describe the year in which nothing goes wrong. Before you choose a flat or a job around a line that is 'opening this year', ask how late the last few openings were."
   },
   "moved": [
     {
+      "tag": "Travel",
+      "what": "Nine rail services from Bengaluru have been cancelled because of subway works at Tumakuru, The Times of India reports.",
+      "so_what": "If you or a visitor has a train on the Tumakuru side, check its running status by train number before leaving for the station. The headline does not list the trains or dates, so do not assume yours is unaffected."
+    },
+    {
       "tag": "Commute",
-      "what": "All flyovers shut from 23:00 tonight, News18 reports. The metro runs until 03:00, but trains will not stop at M.G. Road after 22:00, according to The Bengaluru Live.",
-      "so_what": "Do not plan to board at M.G. Road after 22:00. Choose another station now, check its last train, and allow extra time for any cab after 23:00 because it will be using surface roads."
+      "what": "Namma Metro commuters say credit card payments are not accepted consistently, Deccan Herald reports.",
+      "so_what": "Do not rely on a credit card as your only way through the gate. Keep a second way to pay ready, especially when you have a train or flight to catch."
     },
     {
-      "tag": "Your record",
-      "what": "Bengaluru police have warned against filming women and children without their consent on New Year's Eve, The News Minute reports.",
-      "so_what": "Keep strangers out of your clips, and ask before you film or post anyone. If someone is filming you, move towards the nearest police personnel and point the person out."
+      "tag": "Your cover",
+      "what": "A vehicle's owner cannot claim compensation when someone else was riding it, the Karnataka High Court has held, The Times of India reports.",
+      "so_what": "Before you lend your scooter or ride pillion on it, open your policy and look for who is covered for personal accident, and for how much. Ask the insurer in writing if it is unclear."
     },
     {
-      "tag": "Medical bills",
-      "what": "India Today reports on hospitals selling paracetamol that costs ₹17 for ₹800, and calls the practice an open secret.",
-      "so_what": "If someone in the family is admitted, ask for an itemised pharmacy bill as you go, not at discharge. Compare each medicine with the MRP on its strip, and ask in writing about anything that does not match."
-    },
-    {
-      "tag": "Money",
-      "what": "Indian shares rose in the year's last session but still recorded their first annual loss since 2015, Reuters reports.",
-      "so_what": "A red figure on your fund statement this year is not, by itself, a sign that you chose badly. Compare each fund with its own benchmark before you stop an SIP or switch."
+      "tag": "Prices",
+      "what": "Oil surged 7% as the US weighed resuming strikes on Iran, Reuters reports.",
+      "so_what": "One day's jump is not a pump price change, so there is no need to rush to fill up. If it lasts, fuel and airfares can follow, so compare fares now for any trip you have already decided on."
     },
     {
       "tag": "Worth a visit",
-      "what": "The Bengaluru Book Fair has opened in Basavanagudi, The Bengaluru Live reports. A three-day puppet festival is also coming up in the city, according to Deccan Herald.",
-      "so_what": "Both are easy, quieter plans for the days after tonight, especially with children. Check the dates and timings before you go, since the headlines do not give them."
+      "what": "Chitra Santhe is this Sunday, 3 January, The New Indian Express reports.",
+      "so_what": "Settle your plan today. If you want to buy, fix a budget and measure your wall before you go, because both are hard to judge in a crowd."
     }
   ],
   "carry_over": {
-    "id": "auto-refusal",
-    "prompt": "It is past midnight, and the only auto in sight refuses the meter and quotes double. What have you already conceded if you start haggling?",
-    "answer": "If you're arguing about the price, you've already accepted that he's the only option."
+    "id": "lost-item-ransom",
+    "prompt": "You left your phone in a cab, and the driver will return it only for ₹3,000 in cash. What gives the trap away?",
+    "answer": "Someone returning your property who sets the price after you have shown you are desperate."
   },
   "quiz": [
     {
-      "question": "What gives the driver holding your phone his power over the price?",
+      "question": "What does dialling *21* followed by a mobile number do?",
       "options": [
-        "The cost of his petrol",
-        "Your visible desperation",
-        "The late hour",
-        "The value of the ride"
-      ],
-      "answer": 1,
-      "why": "The object is worth far more to you than to him, and showing panic tells him so."
-    },
-    {
-      "question": "What should you do first when he names a figure?",
-      "options": [
-        "Offer half",
-        "Ask for his UPI ID",
-        "Tell him how much you need the phone",
-        "Agree nothing, and report it through the ride app"
-      ],
-      "answer": 3,
-      "why": "The app's trip record brings in a third party, which breaks his monopoly."
-    },
-    {
-      "question": "Which of these has the same shape as the phone held for ransom?",
-      "options": [
-        "A repair shop keeping your device until you pay an inflated bill",
-        "A shop that charges the printed MRP",
-        "A cab fare shown before you book",
-        "A library fine for a late book"
-      ],
-      "answer": 0,
-      "why": "Someone holds your property and sets the price after you need it back."
-    },
-    {
-      "question": "Your new manager wants to scrap an approval step that looks pointless. What is the best first question?",
-      "options": [
-        "Who likes this step?",
-        "How soon can we remove it?",
-        "What problem was it put there to solve?",
-        "Do other teams have it?"
+        "Confirms a delivery",
+        "Checks your balance",
+        "Sends all your incoming calls to that number",
+        "Blocks spam calls"
       ],
       "answer": 2,
-      "why": "Chesterton's fence: understand the original reason first. You may still remove it, but you will know the cost."
+      "why": "It is a genuine network command for forwarding every call, which is why nothing looks wrong."
     },
     {
-      "question": "The market has had a losing year and your fund is down. Which comparison tells you most?",
+      "question": "You realise you dialled such a code ten minutes ago. What comes first?",
       "options": [
-        "Your fund against its own benchmark",
-        "Your fund against a friend's best stock",
-        "This month against last month",
-        "Your fund against a fixed deposit"
+        "Dial ##002# to cancel forwarding",
+        "Restart the phone",
+        "Call the rider back",
+        "Wait for a bank alert"
       ],
       "answer": 0,
-      "why": "In a falling market most funds fall. The benchmark shows whether yours did worse than it should have."
+      "why": "Every minute it stays active, your bank's calls can reach someone else. Cancel it, then call the bank."
+    },
+    {
+      "question": "Why does this trick work on careful people?",
+      "options": [
+        "It needs a stolen SIM",
+        "It installs a hidden app",
+        "It only targets new phones",
+        "It involves no link or OTP, the things they guard"
+      ],
+      "answer": 3,
+      "why": "A guard trained on links and OTPs does not react to a short dialling code."
+    },
+    {
+      "question": "A builder says possession is 'definitely this December'. What is the best question to ask?",
+      "options": [
+        "How confident are you?",
+        "How late were your last three projects?",
+        "Can I see the brochure?",
+        "How many workers are on site?"
+      ],
+      "answer": 1,
+      "why": "The planning fallacy: past results predict the date better than the plan does."
+    },
+    {
+      "question": "A friend wants to borrow your scooter. After today's High Court report, what is worth checking first?",
+      "options": [
+        "The fuel level",
+        "The tyre pressure",
+        "Who your policy covers for personal accident",
+        "The resale value"
+      ],
+      "answer": 2,
+      "why": "Cover depends on the policy and on who was riding, so find out before a claim and not after."
     }
   ]
 }

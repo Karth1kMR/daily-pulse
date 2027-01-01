@@ -1,0 +1,154 @@
+{
+  "date": "2027-01-01",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2027-01-01T07:32:51+05:30",
+  "read_seconds": 95,
+  "weather": {
+    "now_c": 18.1,
+    "condition": "Mostly clear",
+    "high_c": 28.3,
+    "low_c": 17.5,
+    "rain_chance_pct": 0,
+    "tip": "Mostly clear and 18°C now, reaching 28°C, with no rain forecast. It is a comfortable morning if the rail cancellations push you on to the road, so leave early and carry a light layer."
+  },
+  "edge": {
+    "id": "call-forward-code",
+    "category": "Caller trick",
+    "title": "The code that gives your calls away",
+    "anchor": "A Bengaluru couple lost ₹10.4 lakh in what The Times of India calls a 'SIM forwarding scam'. The headline does not say how they were caught; the setup below is the common version of a call-forwarding fraud.",
+    "setup": "A courier rider calls: he has your parcel but cannot find the address. To reach 'the delivery office', he asks you to dial a short code he texts you. It starts with *21* and ends in a mobile number. It is not a link, an app or an OTP, so it feels harmless.",
+    "tell": "A caller wants you to dial a code that starts with a star and contains a phone number.",
+    "move": [
+      "Do not dial it. Hang up and check the delivery in the app or site where you placed the order.",
+      "If you already dialled one, dial ##002# to cancel call forwarding, then *#21# to check that it is off. If it is not, call your operator.",
+      "Then call your bank on the number printed on your card and ask it to check for recent activity.",
+      "If money has moved, call 1930 at once or report it at cybercrime.gov.in."
+    ],
+    "why": "*21* is a genuine network command that sends all your incoming calls to another number. Once it is active, a bank's verification call or a spoken OTP goes to the fraudster while your phone simply stays quiet. You have been trained to guard links and OTPs, so a request that involves neither gets past your guard.",
+    "variants": "Same shape: codes starting *61* or *67*, which forward calls you miss or calls that come while you are busy; a 'network technician' asking you to dial a code to fix your signal; a caller who wants you to change a phone setting while they wait.",
+    "scenario": {
+      "question": "You are expecting a parcel. A rider calls, says your address is unclear, and texts you *21* followed by a mobile number to dial so that 'the office can confirm'. He is polite and in a hurry. What do you do?",
+      "choices": [
+        {
+          "text": "Dial it. There is no link, no OTP and no payment involved.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask him for the order number, and dial if he gets it right.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Ignore him, but keep the text in case you need to dial it later.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Dial nothing, hang up, and check the delivery in the app you ordered from.",
+          "verdict": "best"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "planning-fallacy",
+    "name": "Planning fallacy",
+    "one_line": "We estimate time and cost from the best-case plan, so projects almost always run late and over budget.",
+    "detail": "People picture the plan going smoothly and forget the delays that hit every real project: approvals, weather, supply, rework. Asking 'how long did similar projects actually take?' gives a far better estimate than asking 'how long should this take?'. It is the base rate applied to schedules.",
+    "elsewhere": [
+      "Home renovations finishing weeks after the contractor's date.",
+      "Your own 'it will take ten minutes' tasks.",
+      "Possession dates promised by builders."
+    ],
+    "test": "What did the last three similar things actually take, and why would this one be different?",
+    "today": "Namma Metro has big expansion plans lined up for 2027, Bangalore Mirror reports, and the city plans 42 more fire stations, according to The Times of India. Plans announced on 1 January describe the year in which nothing goes wrong. Before you choose a flat or a job around a line that is 'opening this year', ask how late the last few openings were."
+  },
+  "moved": [
+    {
+      "tag": "Travel",
+      "what": "Nine rail services from Bengaluru have been cancelled because of subway works at Tumakuru, The Times of India reports.",
+      "so_what": "If you or a visitor has a train on the Tumakuru side, check its running status by train number before leaving for the station. The headline does not list the trains or dates, so do not assume yours is unaffected."
+    },
+    {
+      "tag": "Commute",
+      "what": "Namma Metro commuters say credit card payments are not accepted consistently, Deccan Herald reports.",
+      "so_what": "Do not rely on a credit card as your only way through the gate. Keep a second way to pay ready, especially when you have a train or flight to catch."
+    },
+    {
+      "tag": "Your cover",
+      "what": "A vehicle's owner cannot claim compensation when someone else was riding it, the Karnataka High Court has held, The Times of India reports.",
+      "so_what": "Before you lend your scooter or ride pillion on it, open your policy and look for who is covered for personal accident, and for how much. Ask the insurer in writing if it is unclear."
+    },
+    {
+      "tag": "Prices",
+      "what": "Oil surged 7% as the US weighed resuming strikes on Iran, Reuters reports.",
+      "so_what": "One day's jump is not a pump price change, so there is no need to rush to fill up. If it lasts, fuel and airfares can follow, so compare fares now for any trip you have already decided on."
+    },
+    {
+      "tag": "Worth a visit",
+      "what": "Chitra Santhe is this Sunday, 3 January, The New Indian Express reports.",
+      "so_what": "Settle your plan today. If you want to buy, fix a budget and measure your wall before you go, because both are hard to judge in a crowd."
+    }
+  ],
+  "carry_over": {
+    "id": "lost-item-ransom",
+    "prompt": "You left your phone in a cab, and the driver will return it only for ₹3,000 in cash. What gives the trap away?",
+    "answer": "Someone returning your property who sets the price after you have shown you are desperate."
+  },
+  "quiz": [
+    {
+      "question": "What does dialling *21* followed by a mobile number do?",
+      "options": [
+        "Confirms a delivery",
+        "Checks your balance",
+        "Sends all your incoming calls to that number",
+        "Blocks spam calls"
+      ],
+      "answer": 2,
+      "why": "It is a genuine network command for forwarding every call, which is why nothing looks wrong."
+    },
+    {
+      "question": "You realise you dialled such a code ten minutes ago. What comes first?",
+      "options": [
+        "Dial ##002# to cancel forwarding",
+        "Restart the phone",
+        "Call the rider back",
+        "Wait for a bank alert"
+      ],
+      "answer": 0,
+      "why": "Every minute it stays active, your bank's calls can reach someone else. Cancel it, then call the bank."
+    },
+    {
+      "question": "Why does this trick work on careful people?",
+      "options": [
+        "It needs a stolen SIM",
+        "It installs a hidden app",
+        "It only targets new phones",
+        "It involves no link or OTP, the things they guard"
+      ],
+      "answer": 3,
+      "why": "A guard trained on links and OTPs does not react to a short dialling code."
+    },
+    {
+      "question": "A builder says possession is 'definitely this December'. What is the best question to ask?",
+      "options": [
+        "How confident are you?",
+        "How late were your last three projects?",
+        "Can I see the brochure?",
+        "How many workers are on site?"
+      ],
+      "answer": 1,
+      "why": "The planning fallacy: past results predict the date better than the plan does."
+    },
+    {
+      "question": "A friend wants to borrow your scooter. After today's High Court report, what is worth checking first?",
+      "options": [
+        "The fuel level",
+        "The tyre pressure",
+        "Who your policy covers for personal accident",
+        "The resale value"
+      ],
+      "answer": 2,
+      "why": "Cover depends on the policy and on who was riding, so find out before a claim and not after."
+    }
+  ]
+}

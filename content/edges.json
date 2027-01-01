@@ -1154,6 +1154,43 @@
       ],
       "why": "The fixer sells access you cannot check, to a family that badly wants it to be true. Paying for a shortcut also feels faintly improper, so people skip the questions they would normally ask and stay quiet when it fails. A respected surname or a campus tour shows that the person is connected, not that they can allot a seat.",
       "variants": "Same shape: a government job through 'a contact in the department', a school seat for a 'donation' to an agent, a housing-board flat from someone who can 'manage the list', a faster visa slot for a fee."
+    },
+    {
+      "id": "call-forward-code",
+      "category": "Caller trick",
+      "title": "The code that gives your calls away",
+      "anchor": "A Bengaluru couple lost ₹10.4 lakh in what The Times of India calls a 'SIM forwarding scam'. The headline does not say how they were caught; the setup below is the common version of a call-forwarding fraud.",
+      "setup": "A courier rider calls: he has your parcel but cannot find the address. To reach 'the delivery office', he asks you to dial a short code he texts you. It starts with *21* and ends in a mobile number. It is not a link, an app or an OTP, so it feels harmless.",
+      "tell": "A caller wants you to dial a code that starts with a star and contains a phone number.",
+      "move": [
+        "Do not dial it. Hang up and check the delivery in the app or site where you placed the order.",
+        "If you already dialled one, dial ##002# to cancel call forwarding, then *#21# to check that it is off. If it is not, call your operator.",
+        "Then call your bank on the number printed on your card and ask it to check for recent activity.",
+        "If money has moved, call 1930 at once or report it at cybercrime.gov.in."
+      ],
+      "why": "*21* is a genuine network command that sends all your incoming calls to another number. Once it is active, a bank's verification call or a spoken OTP goes to the fraudster while your phone simply stays quiet. You have been trained to guard links and OTPs, so a request that involves neither gets past your guard.",
+      "variants": "Same shape: codes starting *61* or *67*, which forward calls you miss or calls that come while you are busy; a 'network technician' asking you to dial a code to fix your signal; a caller who wants you to change a phone setting while they wait.",
+      "scenario": {
+        "question": "You are expecting a parcel. A rider calls, says your address is unclear, and texts you *21* followed by a mobile number to dial so that 'the office can confirm'. He is polite and in a hurry. What do you do?",
+        "choices": [
+          {
+            "text": "Dial it. There is no link, no OTP and no payment involved.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Ask him for the order number, and dial if he gets it right.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Ignore him, but keep the text in case you need to dial it later.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Dial nothing, hang up, and check the delivery in the app you ordered from.",
+            "verdict": "best"
+          }
+        ]
+      }
     }
   ]
 }
