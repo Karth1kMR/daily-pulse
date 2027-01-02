@@ -1,0 +1,154 @@
+{
+  "date": "2027-01-02",
+  "edition": "morning",
+  "city": "Bengaluru",
+  "generated_at": "2027-01-02T07:32:46+05:30",
+  "read_seconds": 95,
+  "weather": {
+    "now_c": 16.8,
+    "condition": "Clear",
+    "high_c": 27.7,
+    "low_c": 16.1,
+    "rain_chance_pct": 0,
+    "tip": "Clear and 17°C now, reaching 28°C, with no rain forecast. Good conditions for getting any cross-town errand done today, so you can stay off the highways when the return rush builds on Sunday."
+  },
+  "edge": {
+    "id": "half-done-swap",
+    "category": "Money trap",
+    "title": "The man who will be right back",
+    "anchor": "A Bengaluru man promised a restaurant owner he would return with dirhams, then fled with ₹6 lakh from a metro parking area, The Times of India reports.",
+    "setup": "Someone offers you a good rate on foreign currency, or a buyer for something you own. You meet in a busy public place, which feels safe. He counts your cash, then says the other half is with his partner, in the car or upstairs. He will take the money, fetch it and be back in five minutes.",
+    "tell": "Your half of the swap is leaving your sight before their half is in your hand.",
+    "move": [
+      "Say it plainly: 'Bring yours here first, then we exchange.' An honest person loses only five minutes.",
+      "Do not accept a phone, a bag or an ID card as security while he is gone. You cannot tell what it is worth.",
+      "Buy foreign currency only from a bank or an RBI-authorised money changer, and take a receipt.",
+      "If he has gone with the money, call 112 from the spot and ask the police to secure the CCTV footage for that time."
+    ],
+    "why": "A swap is safe only while both halves are on the table. Once one side is holding both, finishing the deal becomes optional for them. A public place protects you from force, not from someone walking away through a crowd with many exits. Everything before that moment, such as the good rate, the friendly talk and the careful counting, exists to make a small change in the order feel like a formality.",
+    "variants": "Same shape: a phone buyer who wants to 'show it to my brother outside', a test ride with no one else on the scooter, a gold buyer who takes the chain to another room to weigh it, an agent who takes original documents and cash together to 'finish it at the counter'.",
+    "scenario": {
+      "question": "You need dirhams for a trip. A contact meets you at a metro station with a good rate, counts your ₹80,000 and says the currency is with his partner in the parking area. What do you do?",
+      "choices": [
+        {
+          "text": "Hand over the cash and wait by the entrance. It is a public place with cameras.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Keep the cash, walk away, and buy from a bank or authorised money changer with a receipt.",
+          "verdict": "best"
+        },
+        {
+          "text": "Give him half now and half when he returns.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Walk to the parking area with him, carrying the cash.",
+          "verdict": "risky"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "network-effects",
+    "name": "Network effects",
+    "one_line": "A line, app or network gets most of its value from what it connects to, so the first piece of it usually disappoints.",
+    "detail": "A single metro stretch, a payments app with few merchants or a phone exchange with ten subscribers is useful only for the few trips or transactions that start and end inside it. Each new link adds value to every existing one, so usefulness grows much faster than size. That is why early pieces look underused and then usage jumps when they join the rest of the system, and why judging a network on its first section is usually a mistake.",
+    "elsewhere": [
+      "UPI was a curiosity until enough shops accepted it, then it became the default.",
+      "A gated community's WhatsApp group is noise until most flats join, then it is where water and power updates appear first.",
+      "A credit card is worth little if the shops you use do not take it."
+    ],
+    "test": "Am I judging this by what it connects today, or by what it will connect once the missing link is built? And when is that link actually due?",
+    "today": "Prestige, Embassy and Bagmane are keen to build a 3.5-km skywalk along the Blue Line metro on the Outer Ring Road, says Krishna Byre Gowda, The Bengaluru Live reports. A station is worth only as much as the places you can reach from it on foot, so a walkway could add to the line's usefulness without adding a single train. It is interest, not a built link, so judge a home or office near the ORR by the walk that exists today."
+  },
+  "moved": [
+    {
+      "tag": "Commute",
+      "what": "Bengaluru traffic police are preparing for a rush of returning holidaymakers on Sunday, The Times of India reports. A traffic and parking advisory is also out for the India–Sri Lanka ODI, The Bengaluru Live reports.",
+      "so_what": "If you are driving back to the city, return today or early on Sunday rather than with everyone else. If you are going anywhere near the stadium, check the advisory for the match day, closed roads and parking before you leave."
+    },
+    {
+      "tag": "Travel",
+      "what": "The US has struck Iran with missiles, aircraft and drones, President Trump says, according to The Hindu's live updates.",
+      "so_what": "If you or family are flying to or through the Gulf in the next few days, check the flight status with the airline before leaving for the airport, and make sure it has your current phone number. Fuel prices and fares could follow if this lasts."
+    },
+    {
+      "tag": "Your phone",
+      "what": "A PG roommate stole an iPhone in Bengaluru and siphoned off ₹5.7 lakh from the owner's bank accounts and cards, The Times of India reports.",
+      "so_what": "People you live with can see you type your passcode. Change it today if anyone may know it, use a different PIN for UPI and bank apps, and lower your daily transfer limit to what you actually use."
+    },
+    {
+      "tag": "Property",
+      "what": "Buyers of plots around Bengaluru are being told to verify layout approvals on a government app, The Times of India reports.",
+      "so_what": "Do this before paying a token, not after. Get the app's name from an official government site rather than the seller, look up the layout yourself, and treat 'approval is in process' as not approved."
+    },
+    {
+      "tag": "Your entitlement",
+      "what": "Karnataka will reimburse Good Samaritans who help accident victims for court visits and lost wages, The Times of India reports.",
+      "so_what": "Fear of losing working days is one less reason to drive past a crash. Call 112 first. If you are later called to court, keep the summons, travel bills and proof of leave, and ask the police how to claim."
+    }
+  ],
+  "carry_over": {
+    "id": "no-refund-clause",
+    "prompt": "You ask a consultancy to return the unused part of your fee, and the polite reply is 'our policy is no refunds'. What gives the trap away?",
+    "answer": "You ask what they delivered for your money, and they answer with their own policy."
+  },
+  "quiz": [
+    {
+      "question": "A man has counted your cash and wants to fetch the currency from his car. What is the safest reply?",
+      "options": [
+        "'Leave me your phone as security.'",
+        "'Take half for now.'",
+        "'Bring yours here first, then we exchange.'",
+        "'Be quick, I am in a hurry.'"
+      ],
+      "answer": 2,
+      "why": "The swap is safe only while both halves are in front of you."
+    },
+    {
+      "question": "Why does a busy public place not protect you in this trap?",
+      "options": [
+        "It protects against force, not against someone walking away",
+        "Police do not act in public places",
+        "CCTV is not allowed there",
+        "Cash deals are safer in private"
+      ],
+      "answer": 0,
+      "why": "The trick needs no threat, only a crowd and an exit."
+    },
+    {
+      "question": "A new metro section opens and looks half empty. What does the network effects lens suggest?",
+      "options": [
+        "It was a mistake",
+        "Fares must be too low",
+        "It will always be empty",
+        "Its value depends on what it connects to, so look at the links still missing"
+      ],
+      "answer": 3,
+      "why": "Each new link adds value to the ones already there."
+    },
+    {
+      "question": "Someone you live with may have seen your phone passcode. What should you do first?",
+      "options": [
+        "Hide the phone at night",
+        "Change the passcode and use a different PIN for UPI and bank apps",
+        "Delete your photos",
+        "Switch off notifications"
+      ],
+      "answer": 1,
+      "why": "One code that opens both the phone and the money turns a theft into an empty account."
+    },
+    {
+      "question": "A coaching centre says 'our policy is no refunds'. What is the best next step?",
+      "options": [
+        "Accept it, because it is printed",
+        "Shout at the desk",
+        "Send a dated email asking for the unused part, and call 1915 if refused",
+        "Stop answering their calls"
+      ],
+      "answer": 2,
+      "why": "From last evening's Edge: a policy is the seller's own term, not a ruling."
+    }
+  ]
+}

@@ -1228,6 +1228,42 @@
           }
         ]
       }
+    },
+    {
+      "id": "half-done-swap",
+      "category": "Money trap",
+      "title": "The man who will be right back",
+      "setup": "Someone offers you a good rate on foreign currency, or a buyer for something you own. You meet in a busy public place, which feels safe. He counts your cash, then says the other half is with his partner, in the car or upstairs. He will take the money, fetch it and be back in five minutes.",
+      "tell": "Your half of the swap is leaving your sight before their half is in your hand.",
+      "move": [
+        "Say it plainly: 'Bring yours here first, then we exchange.' An honest person loses only five minutes.",
+        "Do not accept a phone, a bag or an ID card as security while he is gone. You cannot tell what it is worth.",
+        "Buy foreign currency only from a bank or an RBI-authorised money changer, and take a receipt.",
+        "If he has gone with the money, call 112 from the spot and ask the police to secure the CCTV footage for that time."
+      ],
+      "why": "A swap is safe only while both halves are on the table. Once one side is holding both, finishing the deal becomes optional for them. A public place protects you from force, not from someone walking away through a crowd with many exits. Everything before that moment, such as the good rate, the friendly talk and the careful counting, exists to make a small change in the order feel like a formality.",
+      "variants": "Same shape: a phone buyer who wants to 'show it to my brother outside', a test ride with no one else on the scooter, a gold buyer who takes the chain to another room to weigh it, an agent who takes original documents and cash together to 'finish it at the counter'.",
+      "scenario": {
+        "question": "You need dirhams for a trip. A contact meets you at a metro station with a good rate, counts your ₹80,000 and says the currency is with his partner in the parking area. What do you do?",
+        "choices": [
+          {
+            "text": "Hand over the cash and wait by the entrance. It is a public place with cameras.",
+            "verdict": "trap"
+          },
+          {
+            "text": "Keep the cash, walk away, and buy from a bank or authorised money changer with a receipt.",
+            "verdict": "best"
+          },
+          {
+            "text": "Give him half now and half when he returns.",
+            "verdict": "risky"
+          },
+          {
+            "text": "Walk to the parking area with him, carrying the cash.",
+            "verdict": "risky"
+          }
+        ]
+      }
     }
   ]
 }

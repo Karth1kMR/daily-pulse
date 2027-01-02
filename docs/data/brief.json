@@ -1,147 +1,154 @@
 {
-  "date": "2027-01-01",
-  "edition": "evening",
+  "date": "2027-01-02",
+  "edition": "morning",
   "city": "Bengaluru",
-  "generated_at": "2027-01-01T19:34:02+05:30",
+  "generated_at": "2027-01-02T07:32:46+05:30",
   "read_seconds": 95,
-  "weather": null,
+  "weather": {
+    "now_c": 16.8,
+    "condition": "Clear",
+    "high_c": 27.7,
+    "low_c": 16.1,
+    "rain_chance_pct": 0,
+    "tip": "Clear and 17°C now, reaching 28°C, with no rain forecast. Good conditions for getting any cross-town errand done today, so you can stay off the highways when the return rush builds on Sunday."
+  },
   "edge": {
-    "id": "no-refund-clause",
+    "id": "half-done-swap",
     "category": "Money trap",
-    "title": "The policy that ends the argument",
-    "anchor": "A study-abroad firm cited its 'no refund' policy to keep a man's ₹84,960 fee after one counselling session. Bengaluru's consumer commission called the condition one-sided and ordered it to return ₹83,464 with damages and costs, The Times of India reports.",
-    "setup": "You pay a consultancy in full, attend one session and realise it is not for you. You ask for the unused part back. The reply is courteous and final: 'Sorry, our policy is no refunds. It is on your receipt.' It sounds like a law, so you drop it.",
-    "tell": "You ask what they delivered for your money, and they answer with their own policy.",
+    "title": "The man who will be right back",
+    "anchor": "A Bengaluru man promised a restaurant owner he would return with dirhams, then fled with ₹6 lakh from a metro parking area, The Times of India reports.",
+    "setup": "Someone offers you a good rate on foreign currency, or a buyer for something you own. You meet in a busy public place, which feels safe. He counts your cash, then says the other half is with his partner, in the car or upstairs. He will take the money, fetch it and be back in five minutes.",
+    "tell": "Your half of the swap is leaving your sight before their half is in your hand.",
     "move": [
-      "Do not argue on the phone. Write an email: what you paid, what you received, what is left, the amount you want back, and a date to reply by.",
-      "Save the receipt, the terms, the payment proof and every chat before you send it.",
-      "If they refuse or go quiet, call the National Consumer Helpline on 1915. The next step is the district consumer commission.",
-      "Next time, ask for the refund terms in writing before you pay, and pay in stages."
+      "Say it plainly: 'Bring yours here first, then we exchange.' An honest person loses only five minutes.",
+      "Do not accept a phone, a bag or an ID card as security while he is gone. You cannot tell what it is worth.",
+      "Buy foreign currency only from a bank or an RBI-authorised money changer, and take a receipt.",
+      "If he has gone with the money, call 112 from the spot and ask the police to secure the CCTV footage for that time."
     ],
-    "why": "A policy is something the seller wrote, not a ruling. Printed on a receipt and said calmly, it borrows the authority of law, and most people stop there. The firm loses only to the few who continue, so refusing everyone is cheap. A commission can look at whether the term was fair, which is the question the desk will never raise. You may not always win, but a printed 'no' is not the end of it.",
-    "variants": "Same shape: 'goods once sold will not be taken back', coaching fees kept after you withdraw, a gym that will not cancel, an event organiser that offers only credit, a parking lot sign that disclaims all responsibility.",
+    "why": "A swap is safe only while both halves are on the table. Once one side is holding both, finishing the deal becomes optional for them. A public place protects you from force, not from someone walking away through a crowd with many exits. Everything before that moment, such as the good rate, the friendly talk and the careful counting, exists to make a small change in the order feel like a formality.",
+    "variants": "Same shape: a phone buyer who wants to 'show it to my brother outside', a test ride with no one else on the scooter, a gold buyer who takes the chain to another room to weigh it, an agent who takes original documents and cash together to 'finish it at the counter'.",
     "scenario": {
-      "question": "You paid a coaching centre ₹60,000 for six months and left after one week. The manager is polite and points to 'fees non-refundable' on your receipt. What do you do?",
+      "question": "You need dirhams for a trip. A contact meets you at a metro station with a good rate, counts your ₹80,000 and says the currency is with his partner in the parking area. What do you do?",
       "choices": [
         {
-          "text": "Accept it. You signed up, and the receipt is clear.",
+          "text": "Hand over the cash and wait by the entrance. It is a public place with cameras.",
           "verdict": "trap"
         },
         {
-          "text": "Argue at the desk until the manager gives in.",
-          "verdict": "risky"
-        },
-        {
-          "text": "Email a dated request for the unused portion, keep the papers, and call 1915 if they refuse.",
+          "text": "Keep the cash, walk away, and buy from a bank or authorised money changer with a receipt.",
           "verdict": "best"
         },
         {
-          "text": "Post an angry review first and hope they call you.",
+          "text": "Give him half now and half when he returns.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Walk to the parking area with him, carrying the cash.",
           "verdict": "risky"
         }
       ]
     }
   },
   "lens": {
-    "id": "perishable-inventory",
-    "name": "Perishable inventory",
-    "one_line": "An empty seat, room or slot is worth nothing once the moment passes — so its price bends toward whoever is still buying.",
-    "detail": "Some things cannot be stored: a flight seat after take-off, a hotel room after midnight, a cinema seat once the show starts, a vendor's unsold greens at closing. A seller of that kind of stock compares your offer not with a 'fair price' but with zero. Early on they price for the eager buyer; if the deadline nears with stock left over, the floor drops. When the stock is genuinely running out, the opposite happens and prices climb. Knowing which way the stock is moving tells you whether waiting is a bargain or a gamble.",
+    "id": "network-effects",
+    "name": "Network effects",
+    "one_line": "A line, app or network gets most of its value from what it connects to, so the first piece of it usually disappoints.",
+    "detail": "A single metro stretch, a payments app with few merchants or a phone exchange with ten subscribers is useful only for the few trips or transactions that start and end inside it. Each new link adds value to every existing one, so usefulness grows much faster than size. That is why early pieces look underused and then usage jumps when they join the rest of the system, and why judging a network on its first section is usually a mistake.",
     "elsewhere": [
-      "Hotel rates on booking apps dropping the same evening for rooms still unsold.",
-      "Vegetable vendors cutting prices at closing time rather than carrying stock home.",
-      "Coaching classes and gyms discounting seats in a batch that has already started."
+      "UPI was a curiosity until enough shops accepted it, then it became the default.",
+      "A gated community's WhatsApp group is noise until most flats join, then it is where water and power updates appear first.",
+      "A credit card is worth little if the shops you use do not take it."
     ],
-    "test": "Does this expire unsold — and is it running out, or left over?",
-    "today": "A Bengaluru banker on a Goa break lost his villa booking to someone offering ₹1,000 more, and got an Ignis instead of the Innova he had paid for in advance, The Times of India reports. In a holiday rush the last room goes to whoever is still bidding, and a loose booking does not stop that. For peak dates, get the confirmation in writing with a penalty if they cancel. On a quiet weekday the same pressure works for you, so ask for a lower price."
+    "test": "Am I judging this by what it connects today, or by what it will connect once the missing link is built? And when is that link actually due?",
+    "today": "Prestige, Embassy and Bagmane are keen to build a 3.5-km skywalk along the Blue Line metro on the Outer Ring Road, says Krishna Byre Gowda, The Bengaluru Live reports. A station is worth only as much as the places you can reach from it on foot, so a walkway could add to the line's usefulness without adding a single train. It is interest, not a built link, so judge a home or office near the ORR by the walk that exists today."
   },
   "moved": [
     {
-      "tag": "Your record",
-      "what": "Traffic violations could make vehicle insurance costlier under draft rules, The Bengaluru Live reports.",
-      "so_what": "These are draft rules, so nothing changes at your next renewal yet. Look up your vehicle's challans on the official portal this weekend, pay the genuine ones and dispute any that are not yours while the evidence is fresh."
+      "tag": "Commute",
+      "what": "Bengaluru traffic police are preparing for a rush of returning holidaymakers on Sunday, The Times of India reports. A traffic and parking advisory is also out for the India–Sri Lanka ODI, The Bengaluru Live reports.",
+      "so_what": "If you are driving back to the city, return today or early on Sunday rather than with everyone else. If you are going anywhere near the stadium, check the advisory for the match day, closed roads and parking before you leave."
+    },
+    {
+      "tag": "Travel",
+      "what": "The US has struck Iran with missiles, aircraft and drones, President Trump says, according to The Hindu's live updates.",
+      "so_what": "If you or family are flying to or through the Gulf in the next few days, check the flight status with the airline before leaving for the airport, and make sure it has your current phone number. Fuel prices and fares could follow if this lasts."
+    },
+    {
+      "tag": "Your phone",
+      "what": "A PG roommate stole an iPhone in Bengaluru and siphoned off ₹5.7 lakh from the owner's bank accounts and cards, The Times of India reports.",
+      "so_what": "People you live with can see you type your passcode. Change it today if anyone may know it, use a different PIN for UPI and bank apps, and lower your daily transfer limit to what you actually use."
     },
     {
       "tag": "Property",
-      "what": "Karnataka has introduced uniform zoning rules across the BMRDA limits and relaxed building norms, The Times of India reports.",
-      "so_what": "If you are looking at a plot on the city's outskirts, expect 'the new rules allow it' as a sales line. Ask for the sanctioned plan and the rule being relied on, and have your own lawyer or architect check both before you pay a token."
+      "what": "Buyers of plots around Bengaluru are being told to verify layout approvals on a government app, The Times of India reports.",
+      "so_what": "Do this before paying a token, not after. Get the app's name from an official government site rather than the seller, look up the layout yourself, and treat 'approval is in process' as not approved."
     },
     {
-      "tag": "Safety",
-      "what": "Three people were arrested for posing as Andhra Pradesh police and extorting a dating-app user, Deccan Herald reports. The Times of India says he was abducted and forced to arrange ₹5 lakh.",
-      "so_what": "Anyone who claims to be police and wants money is not settling a case. If you are stopped, stay where there are people, call 112 and ask for it to be handled at the nearest police station. Share your location with someone before a first meeting."
-    },
-    {
-      "tag": "Cash",
-      "what": "The RBI will issue new ₹10 and ₹20 notes with enhanced security features, The Times of India reports.",
-      "so_what": "A new design is not by itself a withdrawal of the old one, so do not let anyone exchange your existing notes at a discount. Look at the features on the RBI's own site before you accept or refuse one."
-    },
-    {
-      "tag": "Health",
-      "what": "A 14-year-old in Gujarat was given chemotherapy before his bone cancer diagnosis turned out to be false, ThePrint reports.",
-      "so_what": "Before a major treatment starts in your family, ask whether the biopsy can be reviewed by a second lab, and how soon. Ask the treating doctor how long it is safe to wait, and do not stop treatment on your own."
+      "tag": "Your entitlement",
+      "what": "Karnataka will reimburse Good Samaritans who help accident victims for court visits and lost wages, The Times of India reports.",
+      "so_what": "Fear of losing working days is one less reason to drive past a crash. Call 112 first. If you are later called to court, keep the summons, travel bills and proof of leave, and ask the police how to claim."
     }
   ],
   "carry_over": {
-    "id": "call-forward-code",
-    "prompt": "A courier rider cannot find your address and asks you to dial a short code he has texted you. What gives the trap away?",
-    "answer": "A caller wants you to dial a code that starts with a star and contains a phone number."
+    "id": "no-refund-clause",
+    "prompt": "You ask a consultancy to return the unused part of your fee, and the polite reply is 'our policy is no refunds'. What gives the trap away?",
+    "answer": "You ask what they delivered for your money, and they answer with their own policy."
   },
   "quiz": [
     {
-      "question": "A firm refuses a refund because 'it is our policy'. What is that policy?",
+      "question": "A man has counted your cash and wants to fetch the currency from his car. What is the safest reply?",
       "options": [
-        "A term the seller wrote, which can be challenged",
-        "A law that binds you",
-        "A court ruling",
-        "Proof that the service was delivered"
-      ],
-      "answer": 0,
-      "why": "In today's case the commission looked at the 'no refund' condition and called it one-sided."
-    },
-    {
-      "question": "What should your first refund request look like?",
-      "options": [
-        "A phone call to the manager",
-        "A public review",
-        "A legal threat with no figures",
-        "A dated email with what you paid, what you received and what you want back"
-      ],
-      "answer": 3,
-      "why": "A written request with figures is the first page of any later complaint."
-    },
-    {
-      "question": "You want a good rate on a hotel room. When is the hotel under most pressure to cut it?",
-      "options": [
-        "On New Year's Eve",
-        "On a quiet weekday with rooms still empty",
-        "During a large conference",
-        "On a long weekend"
-      ],
-      "answer": 1,
-      "why": "An empty room tonight earns nothing tomorrow, so low demand moves the price towards you."
-    },
-    {
-      "question": "Two men in plain clothes say they are police and offer to drop a case for ₹50,000. What is the best response?",
-      "options": [
-        "Pay half and ask for time",
-        "Go with them to sort it out quietly",
-        "Stay in public, call 112 and ask to go to the nearest station",
-        "Hand over your phone to prove your innocence"
+        "'Leave me your phone as security.'",
+        "'Take half for now.'",
+        "'Bring yours here first, then we exchange.'",
+        "'Be quick, I am in a hurry.'"
       ],
       "answer": 2,
-      "why": "Impostors need you alone and in a hurry. A station and a recorded call take away both."
+      "why": "The swap is safe only while both halves are in front of you."
     },
     {
-      "question": "A rider texts you a code starting *21* to dial. What does it do?",
+      "question": "Why does a busy public place not protect you in this trap?",
       "options": [
-        "Confirms your address",
-        "Forwards all your calls to another number",
-        "Cancels the delivery",
-        "Blocks his number"
+        "It protects against force, not against someone walking away",
+        "Police do not act in public places",
+        "CCTV is not allowed there",
+        "Cash deals are safer in private"
+      ],
+      "answer": 0,
+      "why": "The trick needs no threat, only a crowd and an exit."
+    },
+    {
+      "question": "A new metro section opens and looks half empty. What does the network effects lens suggest?",
+      "options": [
+        "It was a mistake",
+        "Fares must be too low",
+        "It will always be empty",
+        "Its value depends on what it connects to, so look at the links still missing"
+      ],
+      "answer": 3,
+      "why": "Each new link adds value to the ones already there."
+    },
+    {
+      "question": "Someone you live with may have seen your phone passcode. What should you do first?",
+      "options": [
+        "Hide the phone at night",
+        "Change the passcode and use a different PIN for UPI and bank apps",
+        "Delete your photos",
+        "Switch off notifications"
       ],
       "answer": 1,
-      "why": "From this morning's Edge: it is a genuine forwarding command, so your bank's calls could reach someone else."
+      "why": "One code that opens both the phone and the money turns a theft into an empty account."
+    },
+    {
+      "question": "A coaching centre says 'our policy is no refunds'. What is the best next step?",
+      "options": [
+        "Accept it, because it is printed",
+        "Shout at the desk",
+        "Send a dated email asking for the unused part, and call 1915 if refused",
+        "Stop answering their calls"
+      ],
+      "answer": 2,
+      "why": "From last evening's Edge: a policy is the seller's own term, not a ruling."
     }
   ]
 }
