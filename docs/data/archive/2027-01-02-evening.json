@@ -1,0 +1,152 @@
+{
+  "date": "2027-01-02",
+  "edition": "evening",
+  "city": "Bengaluru",
+  "generated_at": "2027-01-02T19:33:43+05:30",
+  "read_seconds": 95,
+  "weather": null,
+  "edge": {
+    "id": "mortgaged-plot",
+    "category": "Money trap",
+    "title": "The plot whose papers all come from the seller",
+    "anchor": "A Bengaluru family paid ₹7.44 lakh for three plots in Devanahalli and the project stalled without the necessary approvals. A consumer commission has ordered ₹2.48 lakh repaid with 9% interest, The Times of India reports.",
+    "setup": "You like a plot or flat in a layout. The seller shows a registered sale deed, khata and a neat bundle of photocopies, and the price is fair. What you cannot see from that bundle is whether the same property is already pledged to a lender, or has been sold to someone else.",
+    "tell": "Every paper you are shown was handed over by the seller; none is a record you pulled yourself.",
+    "move": [
+      "Get an Encumbrance Certificate yourself from the sub-registrar's office or the state's online registration portal, covering the full ownership history. It lists registered mortgages and sales.",
+      "Match the seller's name, survey number and khata across the sale deed, the EC and the tax receipt. Any mismatch means stop.",
+      "Pay the main amount only at registration, by traceable transfer to the seller named in the deed, never in cash or to a third party.",
+      "If a bank is funding your purchase, ask it to confirm in writing that its own lawyer has searched the title."
+    ],
+    "why": "Anything a seller hands you was chosen by the seller. A registry record is created independently of them, so it can show what they left out. Property fraud survives because buyers verify the documents they are given instead of the sources those documents should agree with.",
+    "variants": "Same shape: a used car with a hidden loan hypothecation, a flat sold twice by a builder, 'clear title' on inherited land with co-heirs nobody mentions.",
+    "scenario": {
+      "question": "A seller near Devanahalli shows you a sale deed, a khata and a letter saying layout approval is 'in process'. He wants ₹2 lakh tonight to hold the plot. What do you do?",
+      "choices": [
+        {
+          "text": "Pay the ₹2 lakh. The file is complete and the price is fair.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Ask him to send a fresh Encumbrance Certificate, then pay when it arrives.",
+          "verdict": "trap"
+        },
+        {
+          "text": "Pay ₹20,000 instead, so you lose less if it goes wrong.",
+          "verdict": "risky"
+        },
+        {
+          "text": "Pay nothing tonight. Pull the Encumbrance Certificate and check the layout approval yourself, then decide.",
+          "verdict": "best"
+        }
+      ]
+    }
+  },
+  "lens": {
+    "id": "regulatory-capture",
+    "name": "Regulatory capture",
+    "one_line": "Over time, regulators tend to serve the industry they regulate rather than the public.",
+    "detail": "The industry is concentrated, well-funded and intensely interested; the public is diffuse and distracted. Expertise flows from industry, careers move between the two, and 'reasonable' rules drift toward whatever incumbents can comply with and newcomers can't. Watch what a rule does to barriers to entry — that's often its real function.",
+    "elsewhere": [
+      "Licensing rules that protect existing practitioners more than customers.",
+      "Safety standards written around one firm's existing process.",
+      "Compliance burdens that only large players can absorb."
+    ],
+    "test": "Does this rule make it harder to become a competitor, or safer to be a customer?",
+    "today": "Karnataka has capped cab surge pricing at 20% and made digital meters mandatory for Uber, Ola, Rapido and Namma Yatri, The Times of India reports. Nothing in the report suggests the rule was written to suit any company, but this is the moment to ask the question. A surge cap protects the rider directly; a meter requirement also adds a cost that a large app can absorb more easily than a new one. Watch whether new cab apps keep appearing."
+  },
+  "moved": [
+    {
+      "tag": "Cabs",
+      "what": "Karnataka has capped cab surge pricing at 20% and fixed fares for hatchbacks, sedans and SUVs across the state, The Times of India reports.",
+      "so_what": "Screenshot the fare breakdown before you book, so you can show an overcharge later. A capped price can also mean fewer cabs willing to come at the busiest hour, so keep a metro or bus option ready for trips you cannot miss."
+    },
+    {
+      "tag": "Flights",
+      "what": "Air India and IndiGo have warned of delays and cancellations as the Iran war escalates, The Indian Express reports. The UAE has condemned Iranian attacks after an Indian was killed, says Hindustan Times.",
+      "so_what": "If you or family are due to fly to or through the Gulf, check the flight status on the airline's own app before leaving home. If a flight is cancelled, get that in writing before you accept a voucher or buy another ticket."
+    },
+    {
+      "tag": "Metro fares",
+      "what": "BMRCL may raise Namma Metro fares by up to 10% in February, Metro Rail News reports.",
+      "so_what": "It is not confirmed. If it happens, a ₹2,000 monthly metro spend would rise by at most ₹200, so it is a small budget change and not a reason to switch back to driving."
+    },
+    {
+      "tag": "Prices",
+      "what": "Rice prices have risen sharply in Bengaluru and are hitting homes and hotels, Hindusthan Samachar reports. Analysts say oil could top $100 again after the strikes on Iran, according to CNBC.",
+      "so_what": "Compare the per-kg price across two shops before your next monthly rice purchase, and buy what you normally use rather than stocking up in a spike. Leave some room in the month's budget for eating out and travel."
+    },
+    {
+      "tag": "Commute",
+      "what": "25 bus shelters in North Bengaluru are to be relocated and the towing drive will be stepped up, The Bengaluru Live reports.",
+      "so_what": "If you board in the north of the city, check that your stop is still where you expect it. If you park on the roadside there, use a marked space even for a short errand."
+    },
+    {
+      "tag": "Your rights",
+      "what": "A Bengaluru man made over 50 calls about his electric scooter. A consumer commission has told Ola Electric to fix it or take it back and pay ₹1 lakh with 6% interest, plus ₹20,000, The Times of India reports.",
+      "so_what": "When a product keeps failing, put each complaint in writing and keep every job card and bill. A dated trail is far easier to use than a memory of phone calls."
+    }
+  ],
+  "carry_over": {
+    "id": "half-done-swap",
+    "prompt": "A man counts your cash for a currency swap, then says the other half is with his partner and he will be back in five minutes. What gives the trap away?",
+    "answer": "Your half of the swap is leaving your sight before their half is in your hand."
+  },
+  "quiz": [
+    {
+      "question": "A seller hands you a neat file with the deed, khata and tax receipt. What is still missing?",
+      "options": [
+        "A notary stamp on each page",
+        "A record you pulled yourself",
+        "A second photocopy",
+        "A letter from the broker"
+      ],
+      "answer": 1,
+      "why": "Everything in the file was chosen by the seller."
+    },
+    {
+      "question": "When should the main payment for a plot be made?",
+      "options": [
+        "When the seller says another buyer is ready",
+        "After the first site visit",
+        "In cash, once the price is agreed",
+        "At registration, by traceable transfer to the seller named in the deed"
+      ],
+      "answer": 3,
+      "why": "Before registration you have paid, but you do not own anything yet."
+    },
+    {
+      "question": "Which question does the regulatory capture lens ask of a new rule?",
+      "options": [
+        "Does it make it harder to compete, or safer to be a customer?",
+        "Is it popular?",
+        "How long is the document?",
+        "Which party announced it?"
+      ],
+      "answer": 0,
+      "why": "What a rule does to new entrants often shows who it really serves."
+    },
+    {
+      "question": "Your scooter has come back from service with the same fault three times. What helps most if it becomes a dispute?",
+      "options": [
+        "Calling more often",
+        "Posting an angry review",
+        "A dated written trail with job cards and bills",
+        "Waiting for the warranty to end"
+      ],
+      "answer": 2,
+      "why": "A record can be shown to a commission. A phone call is hard to prove."
+    },
+    {
+      "question": "Someone wants to take your cash away to fetch the foreign currency. What do you say?",
+      "options": [
+        "'Leave your ID with me.'",
+        "'Bring yours here first, then we exchange.'",
+        "'Take half for now.'",
+        "'I will wait at the gate.'"
+      ],
+      "answer": 1,
+      "why": "From this morning's Edge: a swap is safe only while both halves are in front of you."
+    }
+  ]
+}
